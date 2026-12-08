@@ -2381,5 +2381,117 @@
     "url": "themes/theme-030.html",
     "category": "テーマ別解説",
     "reading": "つちにのこるせいぶんからうめたものをかんがえる"
+  },
+  {
+    "id": "page-researcher-001",
+    "title": "エドワード・S・モース",
+    "url": "researchers/researcher-001.html",
+    "category": "研究者図鑑",
+    "reading": "えどわーど・えす・もーす"
+  },
+  {
+    "id": "page-researcher-002",
+    "title": "坪井正五郎",
+    "url": "researchers/researcher-002.html",
+    "category": "研究者図鑑",
+    "reading": "つぼいしょうごろう"
+  },
+  {
+    "id": "page-researcher-003",
+    "title": "鳥居龍蔵",
+    "url": "researchers/researcher-003.html",
+    "category": "研究者図鑑",
+    "reading": "とりいりゅうぞう"
+  },
+  {
+    "id": "page-researcher-004",
+    "title": "濱田耕作",
+    "url": "researchers/researcher-004.html",
+    "category": "研究者図鑑",
+    "reading": "はまだこうさく"
+  },
+  {
+    "id": "page-researcher-005",
+    "title": "山内清男",
+    "url": "researchers/researcher-005.html",
+    "category": "研究者図鑑",
+    "reading": "やまのうちすがお"
+  },
+  {
+    "id": "page-researcher-006",
+    "title": "杉原荘介",
+    "url": "researchers/researcher-006.html",
+    "category": "研究者図鑑",
+    "reading": "すぎはらそうすけ"
+  },
+  {
+    "id": "page-researcher-007",
+    "title": "小林行雄",
+    "url": "researchers/researcher-007.html",
+    "category": "研究者図鑑",
+    "reading": "こばやしゆきお"
+  },
+  {
+    "id": "page-researcher-008",
+    "title": "金関丈夫",
+    "url": "researchers/researcher-008.html",
+    "category": "研究者図鑑",
+    "reading": "かなせきたけお"
+  },
+  {
+    "id": "page-researcher-009",
+    "title": "佐原真",
+    "url": "researchers/researcher-009.html",
+    "category": "研究者図鑑",
+    "reading": "さはらまこと"
+  },
+  {
+    "id": "page-researcher-010",
+    "title": "小林達雄",
+    "url": "researchers/researcher-010.html",
+    "category": "研究者図鑑",
+    "reading": "こばやしたつお"
+  },
+  {
+    "id": "page-researcher-011",
+    "title": "岡村道雄",
+    "url": "researchers/researcher-011.html",
+    "category": "研究者図鑑",
+    "reading": "おかむらみちお"
+  },
+  {
+    "id": "page-researcher-012",
+    "title": "西本豊弘",
+    "url": "researchers/researcher-012.html",
+    "category": "研究者図鑑",
+    "reading": "にしもととよひろ"
+  },
+  {
+    "id": "page-researcher-013",
+    "title": "藤尾慎一郎",
+    "url": "researchers/researcher-013.html",
+    "category": "研究者図鑑",
+    "reading": "ふじおしんいちろう"
+  },
+  {
+    "id": "page-researcher-014",
+    "title": "春成秀爾",
+    "url": "researchers/researcher-014.html",
+    "category": "研究者図鑑",
+    "reading": "はるなりひでじ"
+  },
+  {
+    "id": "page-researcher-015",
+    "title": "設楽博己",
+    "url": "researchers/researcher-015.html",
+    "category": "研究者図鑑",
+    "reading": "したらひろみ"
+  },
+  {
+    "id": "page-researcher-016",
+    "title": "小林謙一",
+    "url": "researchers/researcher-016.html",
+    "category": "研究者図鑑",
+    "reading": "こばやしけんいち"
   }
 ]
