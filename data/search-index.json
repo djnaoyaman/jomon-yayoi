@@ -979,5 +979,157 @@
     "category": "遺跡図鑑",
     "reading": "ひらばるいせき",
     "area": "福岡県糸島市"
+  },
+  {
+    "id": "page-site-052",
+    "title": "西ノ前遺跡",
+    "url": "sites/site-052.html",
+    "category": "遺跡図鑑",
+    "reading": "にしのまえいせき",
+    "area": "山形県舟形町"
+  },
+  {
+    "id": "page-site-053",
+    "title": "宮畑遺跡",
+    "url": "sites/site-053.html",
+    "category": "遺跡図鑑",
+    "reading": "みやはたいせき",
+    "area": "福島県福島市"
+  },
+  {
+    "id": "page-site-054",
+    "title": "千網谷戸遺跡",
+    "url": "sites/site-054.html",
+    "category": "遺跡図鑑",
+    "reading": "ちあみがいどいせき",
+    "area": "群馬県桐生市"
+  },
+  {
+    "id": "page-site-055",
+    "title": "桜町遺跡",
+    "url": "sites/site-055.html",
+    "category": "遺跡図鑑",
+    "reading": "さくらまちいせき",
+    "area": "富山県小矢部市"
+  },
+  {
+    "id": "page-site-056",
+    "title": "釈迦堂遺跡",
+    "url": "sites/site-056.html",
+    "category": "遺跡図鑑",
+    "reading": "しゃかどういせき",
+    "area": "山梨県笛吹市・甲州市"
+  },
+  {
+    "id": "page-site-057",
+    "title": "貝殻山貝塚",
+    "url": "sites/site-057.html",
+    "category": "遺跡図鑑",
+    "reading": "かいがらやまかいづか",
+    "area": "愛知県清須市"
+  },
+  {
+    "id": "page-site-058",
+    "title": "天白遺跡",
+    "url": "sites/site-058.html",
+    "category": "遺跡図鑑",
+    "reading": "てんぱくいせき",
+    "area": "三重県松阪市"
+  },
+  {
+    "id": "page-site-059",
+    "title": "大中の湖南遺跡",
+    "url": "sites/site-059.html",
+    "category": "遺跡図鑑",
+    "reading": "だいなかのこみなみいせき",
+    "area": "滋賀県近江八幡市（旧安土町）"
+  },
+  {
+    "id": "page-site-060",
+    "title": "桑飼下遺跡",
+    "url": "sites/site-060.html",
+    "category": "遺跡図鑑",
+    "reading": "くわがいしもいせき",
+    "area": "京都府舞鶴市"
+  },
+  {
+    "id": "page-site-061",
+    "title": "鳴神貝塚",
+    "url": "sites/site-061.html",
+    "category": "遺跡図鑑",
+    "reading": "なるかみかいづか",
+    "area": "和歌山県和歌山市"
+  },
+  {
+    "id": "page-site-062",
+    "title": "青谷上寺地遺跡",
+    "url": "sites/site-062.html",
+    "category": "遺跡図鑑",
+    "reading": "あおやかみじちいせき",
+    "area": "鳥取県鳥取市"
+  },
+  {
+    "id": "page-site-063",
+    "title": "荒神谷遺跡",
+    "url": "sites/site-063.html",
+    "category": "遺跡図鑑",
+    "reading": "こうじんだにいせき",
+    "area": "島根県出雲市"
+  },
+  {
+    "id": "page-site-064",
+    "title": "津島遺跡",
+    "url": "sites/site-064.html",
+    "category": "遺跡図鑑",
+    "reading": "つしまいせき",
+    "area": "岡山県岡山市"
+  },
+  {
+    "id": "page-site-065",
+    "title": "土井ヶ浜遺跡",
+    "url": "sites/site-065.html",
+    "category": "遺跡図鑑",
+    "reading": "どいがはまいせき",
+    "area": "山口県下関市"
+  },
+  {
+    "id": "page-site-066",
+    "title": "紫雲出山遺跡",
+    "url": "sites/site-066.html",
+    "category": "遺跡図鑑",
+    "reading": "しゅうでやまいせき",
+    "area": "香川県三豊市"
+  },
+  {
+    "id": "page-site-067",
+    "title": "上黒岩岩陰遺跡",
+    "url": "sites/site-067.html",
+    "category": "遺跡図鑑",
+    "reading": "かみくろいわいわかげいせき",
+    "area": "愛媛県久万高原町"
+  },
+  {
+    "id": "page-site-068",
+    "title": "居徳遺跡群",
+    "url": "sites/site-068.html",
+    "category": "遺跡図鑑",
+    "reading": "いとくいせきぐん",
+    "area": "高知県土佐市"
+  },
+  {
+    "id": "page-site-069",
+    "title": "上野原遺跡",
+    "url": "sites/site-069.html",
+    "category": "遺跡図鑑",
+    "reading": "うえのはらいせき",
+    "area": "鹿児島県霧島市"
+  },
+  {
+    "id": "page-site-070",
+    "title": "伊波貝塚",
+    "url": "sites/site-070.html",
+    "category": "遺跡図鑑",
+    "reading": "いはかいづか",
+    "area": "沖縄県うるま市"
   }
 ]
