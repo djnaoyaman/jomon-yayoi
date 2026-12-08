@@ -1,11 +1,11 @@
 {
-  "version": "0.7",
+  "version": "0.8",
   "date": "2026-12-08",
-  "base_commit": "8707a8ce34b9d0a45c7da496cf99acf1cfb8d61a",
-  "base_tree": "5c6162518cb8df5ff17f138b2ce52a8782815b49",
-  "verified_prior_drafts": 61,
-  "new_drafts": 39,
-  "cumulative_drafts": 100,
+  "base_commit": "1c2d94bf3fead8b6e21af1720065048aab79c1e0",
+  "base_tree": "bcd028b3fe53e3f1b1c055bc29c7d630e315ca04",
+  "verified_prior_drafts": 100,
+  "new_drafts": 18,
+  "cumulative_drafts": 118,
   "target": 570,
   "formal_passed": 0,
   "site_location_index": 17,
@@ -15,7 +15,7 @@
     "thought": 20,
     "history": 30,
     "news": 1,
-    "sites": 9
+    "sites": 27
   },
   "targets": {
     "features": 60,
