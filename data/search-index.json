@@ -787,5 +787,197 @@
     "url": "sites/site-027.html",
     "category": "遺跡図鑑",
     "terms": "奈良県田原本町 弥生 からこ・かぎいせき 土器の絵から、建物の姿を考える。"
+  },
+  {
+    "id": "page-site-028",
+    "title": "里浜貝塚",
+    "url": "sites/site-028.html",
+    "category": "遺跡図鑑",
+    "reading": "さとはまかいづか",
+    "area": "宮城県東松島市"
+  },
+  {
+    "id": "page-site-029",
+    "title": "大串貝塚",
+    "url": "sites/site-029.html",
+    "category": "遺跡図鑑",
+    "reading": "おおくしかいづか",
+    "area": "茨城県水戸市"
+  },
+  {
+    "id": "page-site-030",
+    "title": "陸平貝塚",
+    "url": "sites/site-030.html",
+    "category": "遺跡図鑑",
+    "reading": "おかだいらかいづか",
+    "area": "茨城県美浦村"
+  },
+  {
+    "id": "page-site-031",
+    "title": "上高津貝塚",
+    "url": "sites/site-031.html",
+    "category": "遺跡図鑑",
+    "reading": "かみたかつかいづか",
+    "area": "茨城県土浦市"
+  },
+  {
+    "id": "page-site-032",
+    "title": "根古谷台遺跡",
+    "url": "sites/site-032.html",
+    "category": "遺跡図鑑",
+    "reading": "ねごやだいいせき",
+    "area": "栃木県宇都宮市"
+  },
+  {
+    "id": "page-site-033",
+    "title": "水子貝塚",
+    "url": "sites/site-033.html",
+    "category": "遺跡図鑑",
+    "reading": "みずこかいづか",
+    "area": "埼玉県富士見市"
+  },
+  {
+    "id": "page-site-034",
+    "title": "大森貝塚",
+    "url": "sites/site-034.html",
+    "category": "遺跡図鑑",
+    "reading": "おおもりかいづか",
+    "area": "東京都品川区・大田区"
+  },
+  {
+    "id": "page-site-035",
+    "title": "中里貝塚",
+    "url": "sites/site-035.html",
+    "category": "遺跡図鑑",
+    "reading": "なかざとかいづか",
+    "area": "東京都北区"
+  },
+  {
+    "id": "page-site-036",
+    "title": "下宅部遺跡",
+    "url": "sites/site-036.html",
+    "category": "遺跡図鑑",
+    "reading": "しもやけべいせき",
+    "area": "東京都東村山市"
+  },
+  {
+    "id": "page-site-037",
+    "title": "三殿台遺跡",
+    "url": "sites/site-037.html",
+    "category": "遺跡図鑑",
+    "reading": "さんとのだいいせき",
+    "area": "神奈川県横浜市"
+  },
+  {
+    "id": "page-site-038",
+    "title": "馬高・三十稲場遺跡",
+    "url": "sites/site-038.html",
+    "category": "遺跡図鑑",
+    "reading": "うまたか・さんじゅういなばいせき",
+    "area": "新潟県長岡市"
+  },
+  {
+    "id": "page-site-039",
+    "title": "笹山遺跡",
+    "url": "sites/site-039.html",
+    "category": "遺跡図鑑",
+    "reading": "ささやまいせき",
+    "area": "新潟県十日町市"
+  },
+  {
+    "id": "page-site-040",
+    "title": "真脇遺跡",
+    "url": "sites/site-040.html",
+    "category": "遺跡図鑑",
+    "reading": "まわきいせき",
+    "area": "石川県能登町"
+  },
+  {
+    "id": "page-site-041",
+    "title": "鳥浜貝塚",
+    "url": "sites/site-041.html",
+    "category": "遺跡図鑑",
+    "reading": "とりはまかいづか",
+    "area": "福井県若狭町"
+  },
+  {
+    "id": "page-site-042",
+    "title": "井戸尻遺跡",
+    "url": "sites/site-042.html",
+    "category": "遺跡図鑑",
+    "reading": "いどじりいせき",
+    "area": "長野県富士見町"
+  },
+  {
+    "id": "page-site-043",
+    "title": "尖石遺跡",
+    "url": "sites/site-043.html",
+    "category": "遺跡図鑑",
+    "reading": "とがりいしいせき",
+    "area": "長野県茅野市"
+  },
+  {
+    "id": "page-site-044",
+    "title": "荒城神社遺跡",
+    "url": "sites/site-044.html",
+    "category": "遺跡図鑑",
+    "reading": "あらきじんじゃいせき",
+    "area": "岐阜県高山市"
+  },
+  {
+    "id": "page-site-045",
+    "title": "塩屋金清神社遺跡",
+    "url": "sites/site-045.html",
+    "category": "遺跡図鑑",
+    "reading": "しおやきんせいじんじゃいせき",
+    "area": "岐阜県飛騨市"
+  },
+  {
+    "id": "page-site-046",
+    "title": "池上曽根遺跡",
+    "url": "sites/site-046.html",
+    "category": "遺跡図鑑",
+    "reading": "いけがみそねいせき",
+    "area": "大阪府和泉市・泉大津市"
+  },
+  {
+    "id": "page-site-047",
+    "title": "安満遺跡",
+    "url": "sites/site-047.html",
+    "category": "遺跡図鑑",
+    "reading": "あまいせき",
+    "area": "大阪府高槻市"
+  },
+  {
+    "id": "page-site-048",
+    "title": "大中遺跡",
+    "url": "sites/site-048.html",
+    "category": "遺跡図鑑",
+    "reading": "おおなかいせき",
+    "area": "兵庫県播磨町"
+  },
+  {
+    "id": "page-site-049",
+    "title": "板付遺跡",
+    "url": "sites/site-049.html",
+    "category": "遺跡図鑑",
+    "reading": "いたづけいせき",
+    "area": "福岡県福岡市"
+  },
+  {
+    "id": "page-site-050",
+    "title": "須玖岡本遺跡",
+    "url": "sites/site-050.html",
+    "category": "遺跡図鑑",
+    "reading": "すぐおかもといせき",
+    "area": "福岡県春日市"
+  },
+  {
+    "id": "page-site-051",
+    "title": "平原遺跡",
+    "url": "sites/site-051.html",
+    "category": "遺跡図鑑",
+    "reading": "ひらばるいせき",
+    "area": "福岡県糸島市"
   }
 ]
