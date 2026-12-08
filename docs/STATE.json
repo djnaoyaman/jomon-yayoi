@@ -1,11 +1,11 @@
 {
-  "version": "0.20",
+  "version": "0.21",
   "date": "2026-12-09",
-  "base_commit": "eadf2424d99ed929038dc48b9962cd843c6c6840",
-  "base_tree": "aa828e591b7f8866a354826c6b9ea8fd34b8705b",
-  "verified_prior_drafts": 321,
-  "new_drafts": 16,
-  "cumulative_drafts": 337,
+  "base_commit": "8443b00190fe0c1e9405bfcb5656950ff9c52e05",
+  "base_tree": "9c648a8266b74a2c862abaf028a94a6564ea3a5f",
+  "verified_prior_drafts": 337,
+  "new_drafts": 14,
+  "cumulative_drafts": 351,
   "target": 570,
   "formal_passed": 0,
   "site_location_index": 17,
@@ -18,7 +18,7 @@
     "sites": 100,
     "objects": 100,
     "themes": 30,
-    "researchers": 16
+    "researchers": 30
   },
   "targets": {
     "features": 60,
@@ -35,5 +35,5 @@
   },
   "deployment": "preview commit; Pages status checked separately",
   "next": "docs/NEXT.md",
-  "baseline_zip_sha256": "3815c2f3ec4a79af62ef84a813899d5c9bfd9a3fd645698757d22c4e159ccacf"
+  "baseline_zip_sha256": "517611e82d5fd7f3243e9347165eeecc78e424411a675f2a12da844f949647f7"
 }
