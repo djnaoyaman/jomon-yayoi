@@ -1,0 +1,35 @@
+{
+  "version": "0.7",
+  "date": "2026-12-08",
+  "base_commit": "8707a8ce34b9d0a45c7da496cf99acf1cfb8d61a",
+  "base_tree": "5c6162518cb8df5ff17f138b2ce52a8782815b49",
+  "verified_prior_drafts": 61,
+  "new_drafts": 39,
+  "cumulative_drafts": 100,
+  "target": 570,
+  "formal_passed": 0,
+  "site_location_index": 17,
+  "by_category": {
+    "yamatai": 20,
+    "transition": 20,
+    "thought": 20,
+    "history": 30,
+    "news": 1,
+    "sites": 9
+  },
+  "targets": {
+    "features": 60,
+    "history": 30,
+    "themes": 30,
+    "sites": 100,
+    "objects": 100,
+    "researchers": 30,
+    "museums": 50,
+    "terms": 100,
+    "unresolved": 30,
+    "world_comparison": 20,
+    "news": 20
+  },
+  "deployment": "preview commit; Pages status checked separately",
+  "next": "docs/NEXT.md"
+}
