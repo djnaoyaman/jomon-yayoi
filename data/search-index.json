@@ -1131,5 +1131,117 @@
     "category": "遺跡図鑑",
     "reading": "いはかいづか",
     "area": "沖縄県うるま市"
+  },
+  {
+    "id": "page-site-071",
+    "title": "矢野遺跡",
+    "url": "sites/site-071.html",
+    "category": "遺跡図鑑",
+    "reading": "やのいせき",
+    "area": "徳島県徳島市"
+  },
+  {
+    "id": "page-site-072",
+    "title": "寄倉岩陰遺跡",
+    "url": "sites/site-072.html",
+    "category": "遺跡図鑑",
+    "reading": "よせくらいわかげいせき",
+    "area": "広島県庄原市"
+  },
+  {
+    "id": "page-site-073",
+    "title": "横尾貝塚",
+    "url": "sites/site-073.html",
+    "category": "遺跡図鑑",
+    "reading": "よこおかいづか",
+    "area": "大分県大分市"
+  },
+  {
+    "id": "page-site-074",
+    "title": "本野原遺跡",
+    "url": "sites/site-074.html",
+    "category": "遺跡図鑑",
+    "reading": "もとのばるいせき",
+    "area": "宮崎県宮崎市"
+  },
+  {
+    "id": "page-site-075",
+    "title": "阿高・黒橋貝塚",
+    "url": "sites/site-075.html",
+    "category": "遺跡図鑑",
+    "reading": "あだか・くろばしかいづか",
+    "area": "熊本県熊本市"
+  },
+  {
+    "id": "page-site-076",
+    "title": "福井洞窟",
+    "url": "sites/site-076.html",
+    "category": "遺跡図鑑",
+    "reading": "ふくいどうくつ",
+    "area": "長崎県佐世保市"
+  },
+  {
+    "id": "page-site-077",
+    "title": "菜畑遺跡",
+    "url": "sites/site-077.html",
+    "category": "遺跡図鑑",
+    "reading": "なばたけいせき",
+    "area": "佐賀県唐津市"
+  },
+  {
+    "id": "page-site-078",
+    "title": "纒向遺跡",
+    "url": "sites/site-078.html",
+    "category": "遺跡図鑑",
+    "reading": "まきむくいせき",
+    "area": "奈良県桜井市"
+  },
+  {
+    "id": "page-site-079",
+    "title": "田能遺跡",
+    "url": "sites/site-079.html",
+    "category": "遺跡図鑑",
+    "reading": "たのいせき",
+    "area": "兵庫県尼崎市・伊丹市"
+  },
+  {
+    "id": "page-site-080",
+    "title": "東奈良遺跡",
+    "url": "sites/site-080.html",
+    "category": "遺跡図鑑",
+    "reading": "ひがしならいせき",
+    "area": "大阪府茨木市"
+  },
+  {
+    "id": "page-site-081",
+    "title": "御領貝塚",
+    "url": "sites/site-081.html",
+    "category": "遺跡図鑑",
+    "reading": "ごりょうかいづか",
+    "area": "熊本県熊本市"
+  },
+  {
+    "id": "page-site-082",
+    "title": "百間川遺跡群",
+    "url": "sites/site-082.html",
+    "category": "遺跡図鑑",
+    "reading": "ひゃっけんがわいせきぐん",
+    "area": "岡山県岡山市"
+  },
+  {
+    "id": "page-site-083",
+    "title": "妻木晩田遺跡",
+    "url": "sites/site-083.html",
+    "category": "遺跡図鑑",
+    "reading": "むきばんだいせき",
+    "area": "鳥取県米子市・大山町"
+  },
+  {
+    "id": "page-site-084",
+    "title": "下那珂遺跡",
+    "url": "sites/site-084.html",
+    "category": "遺跡図鑑",
+    "reading": "しもなかいせき",
+    "area": "宮崎県宮崎市"
   }
 ]
