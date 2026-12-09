@@ -1,0 +1,256 @@
+{
+  "version": "0.30",
+  "date": "2026-12-09",
+  "baseline": "0d7c7a9f7bc568944f55b4142eac63214fb8ba22",
+  "baseline_zip_sha256": "b7421eb06a315aaaecef3efc9aeb2e2d74316bff8f533e40949557915c66ecd4",
+  "drafts": [
+    {
+      "id": "term-037",
+      "title": "骨角器",
+      "reading": "こっかくき",
+      "lead": "骨や角を生かした道具と飾り",
+      "know": "動物の骨や角を削って作った道具や飾りの総称です。石とは違う材料の性質を利用しています。",
+      "deep": "九州国立博物館の収蔵品J483には釣針や飾りなど53点が登録されています。骨や角は土の中で分解されやすいため、発見数の少なさを利用の少なさと同じに考えることはできません。",
+      "explore": "石、木、骨の材料の違いを表にして、残りやすさと使いやすさを別々に考えましょう。",
+      "sources": [
+        [
+          "九州国立博物館 骨角器J483",
+          "https://collection.kyuhaku.jp/advanced/37522.html"
+        ],
+        [
+          "東京国立博物館 縄文時代の暮らしの道具（2024年）",
+          "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=7498"
+        ]
+      ],
+      "category": "用語集",
+      "dir": "terms"
+    },
+    {
+      "id": "term-038",
+      "title": "釣針",
+      "reading": "つりばり",
+      "lead": "魚を釣り上げる曲がった道具",
+      "know": "魚を引き上げるための針です。縄文時代には骨や角で作られたものがあります。",
+      "deep": "宮城県の響貝塚から出土した釣針が東京国立博物館に収められています。針の大きさは対象の魚を考える手がかりですが、魚の種類は魚骨なども調べて判断します。",
+      "explore": "博物館の資料写真で針の形を比べ、魚骨の資料と組み合わせると何が分かるか考えましょう。",
+      "sources": [
+        [
+          "東京国立博物館 縄文時代の暮らしの道具（2021年）",
+          "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=6601"
+        ],
+        [
+          "東京国立博物館 縄文時代の暮らしの道具（2024年）",
+          "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=7498"
+        ]
+      ],
+      "category": "用語集",
+      "dir": "terms"
+    },
+    {
+      "id": "term-039",
+      "title": "銛頭",
+      "reading": "もりがしら",
+      "lead": "漁に使われた銛の先端",
+      "know": "銛の先端部分です。縄文時代の資料には骨や角でできたものがあります。",
+      "deep": "岩手県の中沢浜貝塚からは燕形銛頭が見つかっています。先端だけが残る場合もあり、柄やひもの形、実際の漁法は別の証拠を合わせて考える必要があります。",
+      "explore": "残っている部分と想像で補った部分を色分けして、道具全体の絵を描いてみましょう。",
+      "sources": [
+        [
+          "東京国立博物館 燕形銛頭・暮らしの道具",
+          "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=7046"
+        ],
+        [
+          "東京国立博物館 縄文時代の暮らしの道具（2024年）",
+          "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=7498"
+        ]
+      ],
+      "category": "用語集",
+      "dir": "terms"
+    },
+    {
+      "id": "term-040",
+      "title": "ヤス状刺突具",
+      "reading": "やすじょうしとつぐ",
+      "lead": "魚などをとらえる道具の先端",
+      "know": "魚などを突いてとらえる道具に似た形の出土品です。「状」はその形に似ているという意味です。",
+      "deep": "茨城県の神生貝塚や岩手県の獺沢貝塚の資料が東京国立博物館にあります。名前は形を表す分類でもあり、個々の道具の使い方がすべて確定しているわけではありません。",
+      "explore": "資料名に「状」が付く理由を考え、観察した形と用途の推定を分けて書きましょう。",
+      "sources": [
+        [
+          "東京国立博物館 ヤス状刺突具・暮らしの道具",
+          "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=7867"
+        ],
+        [
+          "東京国立博物館 縄文時代の暮らしの道具（2024年）",
+          "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=7498"
+        ]
+      ],
+      "category": "用語集",
+      "dir": "terms"
+    },
+    {
+      "id": "term-041",
+      "title": "貝輪",
+      "reading": "かいわ",
+      "lead": "貝殻を加工した腕飾り",
+      "know": "貝殻を輪の形に加工した装身具です。縄文時代にも弥生時代にも見られます。",
+      "deep": "神奈川県の毘沙門C洞窟から出土した弥生後期の貝輪が知られています。貝の種類や産地を調べると交流を考える材料になりますが、完成品と材料のどちらが運ばれたかは別の問題です。",
+      "explore": "貝が採れる海岸と出土地を地図で比べ、物の移動について二つの可能性を考えましょう。",
+      "sources": [
+        [
+          "東京国立博物館 弥生時代の装身具（2026年）",
+          "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=8268"
+        ],
+        [
+          "さいたま市立博物館 縄文時代の耳飾",
+          "https://www.city.saitama.lg.jp/004/005/004/005/008/shihakukaisetsu/p094106.html"
+        ]
+      ],
+      "category": "用語集",
+      "dir": "terms"
+    },
+    {
+      "id": "term-042",
+      "title": "耳飾",
+      "reading": "みみかざり",
+      "lead": "耳を飾る縄文のアクセサリー",
+      "know": "耳に着ける飾りです。縄文時代には土、石、骨や角などで作った例があります。",
+      "deep": "さいたま市立博物館は、切れ目のある玦状耳飾と糸巻きに似た滑車形耳飾を紹介しています。形や材質の違いは装着法や時代を調べる手がかりになります。",
+      "explore": "二つの形を資料写真から描き、共通点と違いを探しましょう。実際に耳へ装着する実験は不要です。",
+      "sources": [
+        [
+          "さいたま市立博物館 縄文時代の耳飾",
+          "https://www.city.saitama.lg.jp/004/005/004/005/008/shihakukaisetsu/p094106.html"
+        ]
+      ],
+      "category": "用語集",
+      "dir": "terms"
+    },
+    {
+      "id": "term-043",
+      "title": "勾玉",
+      "reading": "まがたま",
+      "lead": "曲がった形を持つ玉",
+      "know": "曲がった形をした飾りの玉で、ひもを通す穴があるものが一般的です。",
+      "deep": "縄文時代の出土例もあり、弥生時代には石やガラスの資料も見られます。長野県の光林寺裏山出土品などが知られています。形だけから宗教的な意味や持ち主の地位を決めることはできません。",
+      "explore": "異なる時代の勾玉を比べ、形、素材、出土地の三つを記録してみましょう。",
+      "sources": [
+        [
+          "さいたま市立博物館 縄文時代の耳飾",
+          "https://www.city.saitama.lg.jp/004/005/004/005/008/shihakukaisetsu/p094106.html"
+        ],
+        [
+          "東京国立博物館 弥生時代の装身具（2026年）",
+          "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=8268"
+        ]
+      ],
+      "category": "用語集",
+      "dir": "terms"
+    },
+    {
+      "id": "term-044",
+      "title": "管玉",
+      "reading": "くだたま",
+      "lead": "細長い筒形の飾り玉",
+      "know": "筒のような形で、長い方向に穴が開いた飾り玉です。ひもを通して使ったと考えられます。",
+      "deep": "福岡県糸島市の支石墓から出土した弥生時代の管玉が知られています。細い穴を持つ石の玉は加工技術を考える資料ですが、墓に入っていた玉が日常にも同じ組み合わせで使われたとは限りません。",
+      "explore": "玉を並べた資料写真を見て、穴の向きと玉の長さを記録しましょう。",
+      "sources": [
+        [
+          "東京国立博物館 弥生時代の装身具と祭りの道具（2024年）",
+          "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=7491"
+        ],
+        [
+          "東京国立博物館 弥生時代の装身具と祭りの道具（2021年）",
+          "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=6327"
+        ]
+      ],
+      "category": "用語集",
+      "dir": "terms"
+    },
+    {
+      "id": "term-045",
+      "title": "銅剣",
+      "reading": "どうけん",
+      "lead": "青銅で作られた剣形の道具",
+      "know": "銅を主な材料とする青銅で作られた剣形の道具です。弥生時代に使われました。",
+      "deep": "香川県善通寺市などから見つかった銅剣には形の違いがあります。実用的な形から祭りに用いたと考えられる形への変化が研究されていますが、個々の出土品の用途は形だけでは決まりません。",
+      "explore": "展示写真の輪郭を比較して、形の変化を記録しましょう。使い方は出土状況も調べて考えます。",
+      "sources": [
+        [
+          "東京国立博物館 弥生時代の祭りの道具（2026年4月）",
+          "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=8269&lang=ja"
+        ],
+        [
+          "東京国立博物館 弥生時代の祭りの道具（2026年9月）",
+          "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=8485"
+        ]
+      ],
+      "category": "用語集",
+      "dir": "terms"
+    },
+    {
+      "id": "term-046",
+      "title": "銅矛",
+      "reading": "どうほこ",
+      "lead": "青銅で作られた矛形の道具",
+      "know": "長い柄の先に付ける矛の形をした青銅器です。弥生時代には北部九州などで見られます。",
+      "deep": "東京国立博物館の解説では、武器形青銅器は時代が進むと祭りに関わる形へ変化したとされています。銅矛の分布と形の違いは地域の交流を調べる手がかりです。",
+      "explore": "地図と展示資料を見比べ、地域による出土品の違いを記録しましょう。",
+      "sources": [
+        [
+          "東京国立博物館 弥生時代の祭りの道具（2026年9月）",
+          "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=8485"
+        ],
+        [
+          "東京国立博物館 弥生時代の祭りの道具（2022年）",
+          "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=7051&lang=ja"
+        ]
+      ],
+      "category": "用語集",
+      "dir": "terms"
+    },
+    {
+      "id": "term-047",
+      "title": "銅戈",
+      "reading": "どうか",
+      "lead": "青銅で作られた戈形の道具",
+      "know": "戈という武器の形をした青銅器です。銅剣や銅矛とともに弥生時代の武器形青銅器に分類されます。",
+      "deep": "佐賀県鳥栖市の安永田出土品などが博物館に収蔵されています。細い形から広い形への変化が見られ、祭りとの関係が研究されています。具体的な儀式の内容は遺物だけからは分かりません。",
+      "explore": "三種類の青銅器を資料写真で見分け、分類の基準を言葉にしてみましょう。",
+      "sources": [
+        [
+          "東京国立博物館 弥生時代の祭りの道具（2026年4月）",
+          "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=8269&lang=ja"
+        ],
+        [
+          "東京国立博物館 弥生時代の祭りの道具（2022年）",
+          "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=7051&lang=ja"
+        ]
+      ],
+      "category": "用語集",
+      "dir": "terms"
+    },
+    {
+      "id": "term-048",
+      "title": "鋳型",
+      "reading": "いがた",
+      "lead": "金属製品の形を作る型",
+      "know": "溶かした金属を流し込んで形を作るための型です。弥生時代の青銅器作りを調べる資料になります。",
+      "deep": "佐賀市の久保泉町から出土した銅戈鋳型は重要文化財です。鋳型の発見は製作技術を考える重要な証拠ですが、完成品の生産数や使われた場所まで直ちに確定するものではありません。",
+      "explore": "鋳型と完成品の写真を比べ、くぼみとできあがった形がどう対応するか考えましょう。",
+      "sources": [
+        [
+          "東京国立博物館 弥生時代の祭りの道具（2022年）",
+          "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=7051&lang=ja"
+        ],
+        [
+          "東京国立博物館 弥生時代の祭りの道具（2026年4月）",
+          "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=8269&lang=ja"
+        ]
+      ],
+      "category": "用語集",
+      "dir": "terms"
+    }
+  ]
+}
