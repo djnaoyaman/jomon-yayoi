@@ -1,10 +1,10 @@
 {
-  "version": "0.37",
-  "date": "2026-12-09",
-  "base_commit": "0abe0bdc5db1b382c212cd3a53ffc2b6e86cc8e0",
-  "verified_prior_drafts": 536,
-  "new_drafts": 15,
-  "cumulative_drafts": 551,
+  "version": "0.38",
+  "date": "2026-12-10",
+  "base_commit": "7a447efd2468e2d9f20a7eccdafef47b92d84968",
+  "verified_prior_drafts": 551,
+  "new_drafts": 19,
+  "cumulative_drafts": 570,
   "target": 570,
   "formal_passed": 0,
   "site_location_index": 17,
@@ -13,7 +13,7 @@
     "transition": 20,
     "thought": 20,
     "history": 30,
-    "news": 1,
+    "news": 20,
     "sites": 100,
     "objects": 100,
     "themes": 30,
@@ -38,7 +38,7 @@
   },
   "deployment": "preview commit; Pages status checked separately",
   "next": "docs/NEXT.md",
-  "baseline_zip_sha256": "f898fa83860ea05d026ef46b9e3c944bea9aa38a5f488eec7fc65634346640b5",
-  "baseline_zip_kind": "v0.36 ZIP external and internal digests verified",
-  "base_tree": "dda4b5535fb880a20a3f1e8eec85d94229df196b"
+  "baseline_zip_sha256": "ca4c411d8450931f83864daa8aca6ea21c19176b0857cfde6d22acd9d108091b",
+  "baseline_zip_kind": "v0.37 ZIP external and internal digests verified",
+  "base_tree": "2205010e0e20519060c36360c2b8819a29a95636"
 }
