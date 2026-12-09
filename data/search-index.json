@@ -2941,5 +2941,89 @@
     "url": "museums/museum-050.html",
     "category": "博物館図鑑",
     "reading": "くまもとしつかわられきしみんぞくしりょうかん"
+  },
+  {
+    "id": "page-term-001",
+    "title": "遺跡",
+    "url": "terms/term-001.html",
+    "category": "用語集",
+    "reading": "いせき"
+  },
+  {
+    "id": "page-term-002",
+    "title": "遺構",
+    "url": "terms/term-002.html",
+    "category": "用語集",
+    "reading": "いこう"
+  },
+  {
+    "id": "page-term-003",
+    "title": "遺物",
+    "url": "terms/term-003.html",
+    "category": "用語集",
+    "reading": "いぶつ"
+  },
+  {
+    "id": "page-term-004",
+    "title": "遺物包含層",
+    "url": "terms/term-004.html",
+    "category": "用語集",
+    "reading": "いぶつほうがんそう"
+  },
+  {
+    "id": "page-term-005",
+    "title": "土層",
+    "url": "terms/term-005.html",
+    "category": "用語集",
+    "reading": "どそう"
+  },
+  {
+    "id": "page-term-006",
+    "title": "柱穴",
+    "url": "terms/term-006.html",
+    "category": "用語集",
+    "reading": "ちゅうけつ"
+  },
+  {
+    "id": "page-term-007",
+    "title": "土坑",
+    "url": "terms/term-007.html",
+    "category": "用語集",
+    "reading": "どこう"
+  },
+  {
+    "id": "page-term-008",
+    "title": "実測図",
+    "url": "terms/term-008.html",
+    "category": "用語集",
+    "reading": "じっそくず"
+  },
+  {
+    "id": "page-term-009",
+    "title": "竪穴建物",
+    "url": "terms/term-009.html",
+    "category": "用語集",
+    "reading": "たてあなたてもの"
+  },
+  {
+    "id": "page-term-010",
+    "title": "掘立柱建物",
+    "url": "terms/term-010.html",
+    "category": "用語集",
+    "reading": "ほったてばしらたてもの"
+  },
+  {
+    "id": "page-term-011",
+    "title": "環濠集落",
+    "url": "terms/term-011.html",
+    "category": "用語集",
+    "reading": "かんごうしゅうらく"
+  },
+  {
+    "id": "page-term-012",
+    "title": "方形周溝墓",
+    "url": "terms/term-012.html",
+    "category": "用語集",
+    "reading": "ほうけいしゅうこうぼ"
   }
 ]
