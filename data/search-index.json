@@ -3473,5 +3473,173 @@
     "url": "terms/term-076.html",
     "category": "用語集",
     "reading": "かふんぶんせき"
+  },
+  {
+    "id": "page-term-077",
+    "title": "安定同位体分析",
+    "url": "terms/term-077.html",
+    "category": "用語集",
+    "reading": "あんていどういたいぶんせき"
+  },
+  {
+    "id": "page-term-078",
+    "title": "ストロンチウム同位体比",
+    "url": "terms/term-078.html",
+    "category": "用語集",
+    "reading": "すとろんちうむどういたいひ"
+  },
+  {
+    "id": "page-term-079",
+    "title": "酸素同位体比",
+    "url": "terms/term-079.html",
+    "category": "用語集",
+    "reading": "さんそどういたいひ"
+  },
+  {
+    "id": "page-term-080",
+    "title": "骨コラーゲン",
+    "url": "terms/term-080.html",
+    "category": "用語集",
+    "reading": "ほねこらーげん"
+  },
+  {
+    "id": "page-term-081",
+    "title": "土器残存脂質分析",
+    "url": "terms/term-081.html",
+    "category": "用語集",
+    "reading": "どきざんぞんししつぶんせき"
+  },
+  {
+    "id": "page-term-082",
+    "title": "残存デンプン粒分析",
+    "url": "terms/term-082.html",
+    "category": "用語集",
+    "reading": "ざんぞんでんぷんりゅうぶんせき"
+  },
+  {
+    "id": "page-term-083",
+    "title": "動物遺存体",
+    "url": "terms/term-083.html",
+    "category": "用語集",
+    "reading": "どうぶついぞんたい"
+  },
+  {
+    "id": "page-term-084",
+    "title": "貝殻成長線分析",
+    "url": "terms/term-084.html",
+    "category": "用語集",
+    "reading": "かいがらせいちょうせんぶんせき"
+  },
+  {
+    "id": "page-term-085",
+    "title": "フローテーション法",
+    "url": "terms/term-085.html",
+    "category": "用語集",
+    "reading": "ふろーてーしょんほう"
+  },
+  {
+    "id": "page-term-086",
+    "title": "水洗選別",
+    "url": "terms/term-086.html",
+    "category": "用語集",
+    "reading": "すいせんせんべつ"
+  },
+  {
+    "id": "page-term-087",
+    "title": "貝塚",
+    "url": "terms/term-087.html",
+    "category": "用語集",
+    "reading": "かいづか"
+  },
+  {
+    "id": "page-term-088",
+    "title": "盛土遺構",
+    "url": "terms/term-088.html",
+    "category": "用語集",
+    "reading": "もりどいこう"
+  },
+  {
+    "id": "page-term-089",
+    "title": "縄文海進",
+    "url": "terms/term-089.html",
+    "category": "用語集",
+    "reading": "じょうもんかいしん"
+  },
+  {
+    "id": "page-term-090",
+    "title": "土偶",
+    "url": "terms/term-090.html",
+    "category": "用語集",
+    "reading": "どぐう"
+  },
+  {
+    "id": "page-term-091",
+    "title": "石棒",
+    "url": "terms/term-091.html",
+    "category": "用語集",
+    "reading": "せきぼう"
+  },
+  {
+    "id": "page-term-092",
+    "title": "土面",
+    "url": "terms/term-092.html",
+    "category": "用語集",
+    "reading": "どめん"
+  },
+  {
+    "id": "page-term-093",
+    "title": "土版",
+    "url": "terms/term-093.html",
+    "category": "用語集",
+    "reading": "どばん"
+  },
+  {
+    "id": "page-term-094",
+    "title": "銅鐸",
+    "url": "terms/term-094.html",
+    "category": "用語集",
+    "reading": "どうたく"
+  },
+  {
+    "id": "page-term-095",
+    "title": "青銅器",
+    "url": "terms/term-095.html",
+    "category": "用語集",
+    "reading": "せいどうき"
+  },
+  {
+    "id": "page-term-096",
+    "title": "鉄器",
+    "url": "terms/term-096.html",
+    "category": "用語集",
+    "reading": "てっき"
+  },
+  {
+    "id": "page-term-097",
+    "title": "黒曜石",
+    "url": "terms/term-097.html",
+    "category": "用語集",
+    "reading": "こくようせき"
+  },
+  {
+    "id": "page-term-098",
+    "title": "翡翠",
+    "url": "terms/term-098.html",
+    "category": "用語集",
+    "reading": "ひすい"
+  },
+  {
+    "id": "page-term-099",
+    "title": "琥珀",
+    "url": "terms/term-099.html",
+    "category": "用語集",
+    "reading": "こはく"
+  },
+  {
+    "id": "page-term-100",
+    "title": "漆器",
+    "url": "terms/term-100.html",
+    "category": "用語集",
+    "reading": "しっき"
   }
 ]
