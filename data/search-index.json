@@ -3361,5 +3361,117 @@
     "url": "terms/term-060.html",
     "category": "用語集",
     "reading": "くわ"
+  },
+  {
+    "id": "page-term-061",
+    "title": "型式",
+    "url": "terms/term-061.html",
+    "category": "用語集",
+    "reading": "けいしき"
+  },
+  {
+    "id": "page-term-062",
+    "title": "編年",
+    "url": "terms/term-062.html",
+    "category": "用語集",
+    "reading": "へんねん"
+  },
+  {
+    "id": "page-term-063",
+    "title": "層位学",
+    "url": "terms/term-063.html",
+    "category": "用語集",
+    "reading": "そういがく"
+  },
+  {
+    "id": "page-term-064",
+    "title": "放射性炭素年代測定",
+    "url": "terms/term-064.html",
+    "category": "用語集",
+    "reading": "ほうしゃせいたんそねんだいそくてい"
+  },
+  {
+    "id": "page-term-065",
+    "title": "暦年較正",
+    "url": "terms/term-065.html",
+    "category": "用語集",
+    "reading": "れきねんこうせい"
+  },
+  {
+    "id": "page-term-066",
+    "title": "加速器質量分析法（AMS）",
+    "url": "terms/term-066.html",
+    "category": "用語集",
+    "reading": "かそくきしつりょうぶんせきほう"
+  },
+  {
+    "id": "page-term-067",
+    "title": "年輪年代法",
+    "url": "terms/term-067.html",
+    "category": "用語集",
+    "reading": "ねんりんねんだいほう"
+  },
+  {
+    "id": "page-term-068",
+    "title": "蛍光X線分析",
+    "url": "terms/term-068.html",
+    "category": "用語集",
+    "reading": "けいこうえっくすせんぶんせき"
+  },
+  {
+    "id": "page-term-069",
+    "title": "原産地推定",
+    "url": "terms/term-069.html",
+    "category": "用語集",
+    "reading": "げんさんちすいてい"
+  },
+  {
+    "id": "page-term-070",
+    "title": "使用痕分析",
+    "url": "terms/term-070.html",
+    "category": "用語集",
+    "reading": "しようこんぶんせき"
+  },
+  {
+    "id": "page-term-071",
+    "title": "接合資料",
+    "url": "terms/term-071.html",
+    "category": "用語集",
+    "reading": "せつごうしりょう"
+  },
+  {
+    "id": "page-term-072",
+    "title": "植物珪酸体（プラント・オパール）",
+    "url": "terms/term-072.html",
+    "category": "用語集",
+    "reading": "しょくぶつけいさんたい"
+  },
+  {
+    "id": "page-term-073",
+    "title": "古代DNA",
+    "url": "terms/term-073.html",
+    "category": "用語集",
+    "reading": "こだいでぃーえぬえー"
+  },
+  {
+    "id": "page-term-074",
+    "title": "ミトコンドリアDNA",
+    "url": "terms/term-074.html",
+    "category": "用語集",
+    "reading": "みとこんどりあでぃーえぬえー"
+  },
+  {
+    "id": "page-term-075",
+    "title": "核DNA",
+    "url": "terms/term-075.html",
+    "category": "用語集",
+    "reading": "かくでぃーえぬえー"
+  },
+  {
+    "id": "page-term-076",
+    "title": "花粉分析",
+    "url": "terms/term-076.html",
+    "category": "用語集",
+    "reading": "かふんぶんせき"
   }
 ]
