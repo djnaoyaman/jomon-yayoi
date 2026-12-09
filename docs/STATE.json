@@ -1,10 +1,10 @@
 {
-  "version": "0.34",
+  "version": "0.35",
   "date": "2026-12-09",
-  "base_commit": "079febb400e42322fe19f11cf15ecd98709d19e9",
-  "verified_prior_drafts": 501,
+  "base_commit": "ee69b18671ca954879e537ce6696613f021be840",
+  "verified_prior_drafts": 513,
   "new_drafts": 12,
-  "cumulative_drafts": 513,
+  "cumulative_drafts": 525,
   "target": 570,
   "formal_passed": 0,
   "site_location_index": 17,
@@ -20,7 +20,7 @@
     "researchers": 30,
     "museums": 50,
     "terms": 100,
-    "unresolved": 12
+    "unresolved": 24
   },
   "targets": {
     "features": 60,
@@ -37,7 +37,7 @@
   },
   "deployment": "preview commit; Pages status checked separately",
   "next": "docs/NEXT.md",
-  "baseline_zip_sha256": "574b005f56ea86be0b1f3e6315c9108730b14ca461cca999336e11ee94d68249",
-  "baseline_zip_kind": "v0.33 saved public reconstruction, external and internal digests verified",
-  "base_tree": "0eaf8eb07d0fcf083f22ee9e369b4fcc2c38bfd6"
+  "baseline_zip_sha256": "921411fbb18c42d13ec797740205d1d43aec6b802f681534754bdff31bae85f5",
+  "baseline_zip_kind": "v0.34 saved public reconstruction, external and internal digests verified",
+  "base_tree": "6608e5c3b7b8096641093c1abd06a5769310a34a"
 }
