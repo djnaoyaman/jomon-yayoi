@@ -2738,5 +2738,75 @@
     "url": "museums/museum-021.html",
     "category": "博物館図鑑",
     "reading": "おおさかふりつやよいぶんかはくぶつかん"
+  },
+  {
+    "id": "page-museum-022",
+    "title": "糸島市立伊都国歴史博物館",
+    "url": "museums/museum-022.html",
+    "category": "博物館図鑑",
+    "reading": "いとしましりついとこくれきしはくぶつかん"
+  },
+  {
+    "id": "page-museum-023",
+    "title": "下関市立考古博物館",
+    "url": "museums/museum-023.html",
+    "category": "博物館図鑑",
+    "reading": "しものせきしりつこうこはくぶつかん"
+  },
+  {
+    "id": "page-museum-024",
+    "title": "島根県立古代出雲歴史博物館",
+    "url": "museums/museum-024.html",
+    "category": "博物館図鑑",
+    "reading": "しまねけんりつこだいいずもれきしはくぶつかん"
+  },
+  {
+    "id": "page-museum-025",
+    "title": "長野県立歴史館",
+    "url": "museums/museum-025.html",
+    "category": "博物館図鑑",
+    "reading": "ながのけんりつれきしかん"
+  },
+  {
+    "id": "page-museum-026",
+    "title": "石川県埋蔵文化財センター",
+    "url": "museums/museum-026.html",
+    "category": "博物館図鑑",
+    "reading": "いしかわけんまいぞうぶんかざいセンター"
+  },
+  {
+    "id": "page-museum-027",
+    "title": "富山県埋蔵文化財センター",
+    "url": "museums/museum-027.html",
+    "category": "博物館図鑑",
+    "reading": "とやまけんまいぞうぶんかざいセンター"
+  },
+  {
+    "id": "page-museum-028",
+    "title": "吉野ヶ里歴史公園・弥生くらし館",
+    "url": "museums/museum-028.html",
+    "category": "博物館図鑑",
+    "reading": "よしのがりれきしこうえん・やよいくらしかん"
+  },
+  {
+    "id": "page-museum-029",
+    "title": "栃木県立博物館",
+    "url": "museums/museum-029.html",
+    "category": "博物館図鑑",
+    "reading": "とちぎけんりつはくぶつかん"
+  },
+  {
+    "id": "page-museum-030",
+    "title": "鳥取県立むきばんだ史跡公園・弥生の館むきばんだ",
+    "url": "museums/museum-030.html",
+    "category": "博物館図鑑",
+    "reading": "とっとりけんりつむきばんだしせきこうえん・やよいのやかたむきばんだ"
+  },
+  {
+    "id": "page-museum-031",
+    "title": "岡山県古代吉備文化財センター",
+    "url": "museums/museum-031.html",
+    "category": "博物館図鑑",
+    "reading": "おかやまけんこだいきびぶんかざいセンター"
   }
 ]
