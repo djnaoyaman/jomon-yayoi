@@ -1,10 +1,10 @@
 {
-  "version": "0.30",
+  "version": "0.31",
   "date": "2026-12-09",
-  "base_commit": "0d7c7a9f7bc568944f55b4142eac63214fb8ba22",
-  "verified_prior_drafts": 437,
+  "base_commit": "a02b9a1d954d74a00851b2bbb2a687c4bd53238d",
+  "verified_prior_drafts": 449,
   "new_drafts": 12,
-  "cumulative_drafts": 449,
+  "cumulative_drafts": 461,
   "target": 570,
   "formal_passed": 0,
   "site_location_index": 17,
@@ -19,7 +19,7 @@
     "themes": 30,
     "researchers": 30,
     "museums": 50,
-    "terms": 48
+    "terms": 60
   },
   "targets": {
     "features": 60,
@@ -36,5 +36,6 @@
   },
   "deployment": "preview commit; Pages status checked separately",
   "next": "docs/NEXT.md",
-  "baseline_zip_sha256": "b7421eb06a315aaaecef3efc9aeb2e2d74316bff8f533e40949557915c66ecd4"
+  "baseline_zip_sha256": "a9ffaf3f74548c80a38fd82c8456c4b27c04cb46543dd509dbe23f1ec0a95e06",
+  "baseline_zip_kind": "v0.30 GitHub Pages artifact (verified digest; latest production-only ZIP unavailable in current runtime)"
 }
