@@ -2808,5 +2808,75 @@
     "url": "museums/museum-031.html",
     "category": "博物館図鑑",
     "reading": "おかやまけんこだいきびぶんかざいセンター"
+  },
+  {
+    "id": "page-museum-032",
+    "title": "岩手県立博物館",
+    "url": "museums/museum-032.html",
+    "category": "博物館図鑑",
+    "reading": "いわてけんりつはくぶつかん"
+  },
+  {
+    "id": "page-museum-033",
+    "title": "秋田県立博物館",
+    "url": "museums/museum-033.html",
+    "category": "博物館図鑑",
+    "reading": "あきたけんりつはくぶつかん"
+  },
+  {
+    "id": "page-museum-034",
+    "title": "群馬県立歴史博物館",
+    "url": "museums/museum-034.html",
+    "category": "博物館図鑑",
+    "reading": "ぐんまけんりつれきしはくぶつかん"
+  },
+  {
+    "id": "page-museum-035",
+    "title": "茨城県立歴史館",
+    "url": "museums/museum-035.html",
+    "category": "博物館図鑑",
+    "reading": "いばらきけんりつれきしかん"
+  },
+  {
+    "id": "page-museum-036",
+    "title": "神奈川県立歴史博物館",
+    "url": "museums/museum-036.html",
+    "category": "博物館図鑑",
+    "reading": "かながわけんりつれきしはくぶつかん"
+  },
+  {
+    "id": "page-museum-037",
+    "title": "岐阜県博物館",
+    "url": "museums/museum-037.html",
+    "category": "博物館図鑑",
+    "reading": "ぎふけんはくぶつかん"
+  },
+  {
+    "id": "page-museum-038",
+    "title": "あいち朝日遺跡ミュージアム",
+    "url": "museums/museum-038.html",
+    "category": "博物館図鑑",
+    "reading": "あいちあさひいせきミュージアム"
+  },
+  {
+    "id": "page-museum-039",
+    "title": "滋賀県立安土城考古博物館",
+    "url": "museums/museum-039.html",
+    "category": "博物館図鑑",
+    "reading": "しがけんりつあづちじょうこうこはくぶつかん"
+  },
+  {
+    "id": "page-museum-040",
+    "title": "兵庫県立考古博物館",
+    "url": "museums/museum-040.html",
+    "category": "博物館図鑑",
+    "reading": "ひょうごけんりつこうこはくぶつかん"
+  },
+  {
+    "id": "page-museum-041",
+    "title": "鹿児島県上野原縄文の森",
+    "url": "museums/museum-041.html",
+    "category": "博物館図鑑",
+    "reading": "かごしまけんうえのはらじょうもんのもり"
   }
 ]
