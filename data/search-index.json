@@ -2675,5 +2675,68 @@
     "url": "museums/museum-012.html",
     "category": "博物館図鑑",
     "reading": "しずおかしりつとろはくぶつかん"
+  },
+  {
+    "id": "page-museum-013",
+    "title": "東京都埋蔵文化財センター",
+    "url": "museums/museum-013.html",
+    "category": "博物館図鑑",
+    "reading": "とうきょうとまいぞうぶんかざいセンター"
+  },
+  {
+    "id": "page-museum-014",
+    "title": "横浜市歴史博物館",
+    "url": "museums/museum-014.html",
+    "category": "博物館図鑑",
+    "reading": "よこはましれきしはくぶつかん"
+  },
+  {
+    "id": "page-museum-015",
+    "title": "若狭三方縄文博物館",
+    "url": "museums/museum-015.html",
+    "category": "博物館図鑑",
+    "reading": "わかさみかたじょうもんはくぶつかん"
+  },
+  {
+    "id": "page-museum-016",
+    "title": "奈良県立橿原考古学研究所附属博物館",
+    "url": "museums/museum-016.html",
+    "category": "博物館図鑑",
+    "reading": "ならけんりつかしはらこうこがくけんきゅうしょふぞくはくぶつかん"
+  },
+  {
+    "id": "page-museum-017",
+    "title": "福岡市博物館",
+    "url": "museums/museum-017.html",
+    "category": "博物館図鑑",
+    "reading": "ふくおかしはくぶつかん"
+  },
+  {
+    "id": "page-museum-018",
+    "title": "国立歴史民俗博物館",
+    "url": "museums/museum-018.html",
+    "category": "博物館図鑑",
+    "reading": "こくりつれきしみんぞくはくぶつかん"
+  },
+  {
+    "id": "page-museum-019",
+    "title": "九州国立博物館",
+    "url": "museums/museum-019.html",
+    "category": "博物館図鑑",
+    "reading": "きゅうしゅうこくりつはくぶつかん"
+  },
+  {
+    "id": "page-museum-020",
+    "title": "埼玉県立歴史と民俗の博物館",
+    "url": "museums/museum-020.html",
+    "category": "博物館図鑑",
+    "reading": "さいたまけんりつれきしとみんぞくのはくぶつかん"
+  },
+  {
+    "id": "page-museum-021",
+    "title": "大阪府立弥生文化博物館",
+    "url": "museums/museum-021.html",
+    "category": "博物館図鑑",
+    "reading": "おおさかふりつやよいぶんかはくぶつかん"
   }
 ]
