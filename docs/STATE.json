@@ -1,10 +1,10 @@
 {
-  "version": "0.33",
+  "version": "0.34",
   "date": "2026-12-09",
-  "base_commit": "1b28b1677446fd07545d73c16eb7c8c98da8a9d9",
-  "verified_prior_drafts": 477,
-  "new_drafts": 24,
-  "cumulative_drafts": 501,
+  "base_commit": "079febb400e42322fe19f11cf15ecd98709d19e9",
+  "verified_prior_drafts": 501,
+  "new_drafts": 12,
+  "cumulative_drafts": 513,
   "target": 570,
   "formal_passed": 0,
   "site_location_index": 17,
@@ -19,7 +19,8 @@
     "themes": 30,
     "researchers": 30,
     "museums": 50,
-    "terms": 100
+    "terms": 100,
+    "unresolved": 12
   },
   "targets": {
     "features": 60,
@@ -36,7 +37,7 @@
   },
   "deployment": "preview commit; Pages status checked separately",
   "next": "docs/NEXT.md",
-  "baseline_zip_sha256": "5664d9535975ae69331c3cf4eb669ecef7c97e5758692a93c39d3ce8d5ab053d",
-  "baseline_zip_kind": "v0.32 saved public reconstruction, external digest matched",
-  "base_tree": "8592ffe0c3974300d47679188a10cf69109e5ed3"
+  "baseline_zip_sha256": "574b005f56ea86be0b1f3e6315c9108730b14ca461cca999336e11ee94d68249",
+  "baseline_zip_kind": "v0.33 saved public reconstruction, external and internal digests verified",
+  "base_tree": "0eaf8eb07d0fcf083f22ee9e369b4fcc2c38bfd6"
 }
