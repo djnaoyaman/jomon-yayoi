@@ -2878,5 +2878,68 @@
     "url": "museums/museum-041.html",
     "category": "博物館図鑑",
     "reading": "かごしまけんうえのはらじょうもんのもり"
+  },
+  {
+    "id": "page-museum-042",
+    "title": "おかだま縄文展示室",
+    "url": "museums/museum-042.html",
+    "category": "博物館図鑑",
+    "reading": "おかだまじょうもんてんじしつ"
+  },
+  {
+    "id": "page-museum-043",
+    "title": "縄文の学び舎・小牧野館",
+    "url": "museums/museum-043.html",
+    "category": "博物館図鑑",
+    "reading": "じょうもんのまなびや・こまきのかん"
+  },
+  {
+    "id": "page-museum-044",
+    "title": "じょーもぴあ宮畑",
+    "url": "museums/museum-044.html",
+    "category": "博物館図鑑",
+    "reading": "じょーもぴあみやはた"
+  },
+  {
+    "id": "page-museum-045",
+    "title": "井戸尻考古館",
+    "url": "museums/museum-045.html",
+    "category": "博物館図鑑",
+    "reading": "いどじりこうこかん"
+  },
+  {
+    "id": "page-museum-046",
+    "title": "唐古・鍵考古学ミュージアム",
+    "url": "museums/museum-046.html",
+    "category": "博物館図鑑",
+    "reading": "からこ・かぎこうこがくミュージアム"
+  },
+  {
+    "id": "page-museum-047",
+    "title": "福井県年縞博物館",
+    "url": "museums/museum-047.html",
+    "category": "博物館図鑑",
+    "reading": "ふくいけんねんこうはくぶつかん"
+  },
+  {
+    "id": "page-museum-048",
+    "title": "東名縄文館",
+    "url": "museums/museum-048.html",
+    "category": "博物館図鑑",
+    "reading": "ひがしみょうじょうもんかん"
+  },
+  {
+    "id": "page-museum-049",
+    "title": "国東市歴史体験学習館",
+    "url": "museums/museum-049.html",
+    "category": "博物館図鑑",
+    "reading": "くにさきしれきしたいけんがくしゅうかん"
+  },
+  {
+    "id": "page-museum-050",
+    "title": "熊本市塚原歴史民俗資料館",
+    "url": "museums/museum-050.html",
+    "category": "博物館図鑑",
+    "reading": "くまもとしつかわられきしみんぞくしりょうかん"
   }
 ]
