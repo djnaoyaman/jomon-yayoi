@@ -2591,5 +2591,89 @@
     "url": "researchers/researcher-030.html",
     "category": "研究者図鑑",
     "reading": "なかむらしんいち"
+  },
+  {
+    "id": "page-museum-001",
+    "title": "北海道博物館",
+    "url": "museums/museum-001.html",
+    "category": "博物館図鑑",
+    "reading": "ほっかいどうはくぶつかん"
+  },
+  {
+    "id": "page-museum-002",
+    "title": "函館市縄文文化交流センター",
+    "url": "museums/museum-002.html",
+    "category": "博物館図鑑",
+    "reading": "はこだてしじょうもんぶんかこうりゅうセンター"
+  },
+  {
+    "id": "page-museum-003",
+    "title": "三内丸山遺跡センター（縄文時遊館）",
+    "url": "museums/museum-003.html",
+    "category": "博物館図鑑",
+    "reading": "さんないまるやまいせきセンター"
+  },
+  {
+    "id": "page-museum-004",
+    "title": "是川縄文館",
+    "url": "museums/museum-004.html",
+    "category": "博物館図鑑",
+    "reading": "これかわじょうもんかん"
+  },
+  {
+    "id": "page-museum-005",
+    "title": "大湯ストーンサークル館",
+    "url": "museums/museum-005.html",
+    "category": "博物館図鑑",
+    "reading": "おおゆストーンサークルかん"
+  },
+  {
+    "id": "page-museum-006",
+    "title": "仙台市縄文の森広場",
+    "url": "museums/museum-006.html",
+    "category": "博物館図鑑",
+    "reading": "せんだいしじょうもんのもりひろば"
+  },
+  {
+    "id": "page-museum-007",
+    "title": "山形県立博物館",
+    "url": "museums/museum-007.html",
+    "category": "博物館図鑑",
+    "reading": "やまがたけんりつはくぶつかん"
+  },
+  {
+    "id": "page-museum-008",
+    "title": "千葉市立加曽利貝塚博物館",
+    "url": "museums/museum-008.html",
+    "category": "博物館図鑑",
+    "reading": "ちばしりつかそりかいづかはくぶつかん"
+  },
+  {
+    "id": "page-museum-009",
+    "title": "長岡市馬高縄文館",
+    "url": "museums/museum-009.html",
+    "category": "博物館図鑑",
+    "reading": "ながおかしうまたかじょうもんかん"
+  },
+  {
+    "id": "page-museum-010",
+    "title": "茅野市尖石縄文考古館",
+    "url": "museums/museum-010.html",
+    "category": "博物館図鑑",
+    "reading": "ちのしとがりいしじょうもんこうこかん"
+  },
+  {
+    "id": "page-museum-011",
+    "title": "山梨県立考古博物館",
+    "url": "museums/museum-011.html",
+    "category": "博物館図鑑",
+    "reading": "やまなしけんりつこうこはくぶつかん"
+  },
+  {
+    "id": "page-museum-012",
+    "title": "静岡市立登呂博物館",
+    "url": "museums/museum-012.html",
+    "category": "博物館図鑑",
+    "reading": "しずおかしりつとろはくぶつかん"
   }
 ]
