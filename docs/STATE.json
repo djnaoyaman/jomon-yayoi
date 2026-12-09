@@ -1,10 +1,10 @@
 {
-  "version": "0.36",
+  "version": "0.37",
   "date": "2026-12-09",
-  "base_commit": "e196a554949c38b0bcfd2d4efbe401794b5609dd",
-  "verified_prior_drafts": 525,
-  "new_drafts": 11,
-  "cumulative_drafts": 536,
+  "base_commit": "0abe0bdc5db1b382c212cd3a53ffc2b6e86cc8e0",
+  "verified_prior_drafts": 536,
+  "new_drafts": 15,
+  "cumulative_drafts": 551,
   "target": 570,
   "formal_passed": 0,
   "site_location_index": 17,
@@ -21,7 +21,7 @@
     "museums": 50,
     "terms": 100,
     "unresolved": 30,
-    "world_comparison": 5
+    "world_comparison": 20
   },
   "targets": {
     "features": 60,
@@ -38,7 +38,7 @@
   },
   "deployment": "preview commit; Pages status checked separately",
   "next": "docs/NEXT.md",
-  "baseline_zip_sha256": "42392ba1231c9e5995ad63bec8f90a5a034801a2b1d05eb9ce2b333ac08cda24",
-  "baseline_zip_kind": "v0.35 ZIP external and internal digests verified",
-  "base_tree": "c14a5657e6fc77dc75d70f841d52936469187093"
+  "baseline_zip_sha256": "f898fa83860ea05d026ef46b9e3c944bea9aa38a5f488eec7fc65634346640b5",
+  "baseline_zip_kind": "v0.36 ZIP external and internal digests verified",
+  "base_tree": "dda4b5535fb880a20a3f1e8eec85d94229df196b"
 }
