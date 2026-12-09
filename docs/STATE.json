@@ -1,10 +1,10 @@
 {
-  "version": "0.27",
+  "version": "0.28",
   "date": "2026-12-09",
-  "base_commit": "ada1473bb17ed9a99db4178a575d1046845356cc",
-  "verified_prior_drafts": 401,
+  "base_commit": "045cd1f9c50e0a583613149a2e10abc25ef60f37",
+  "verified_prior_drafts": 413,
   "new_drafts": 12,
-  "cumulative_drafts": 413,
+  "cumulative_drafts": 425,
   "target": 570,
   "formal_passed": 0,
   "site_location_index": 17,
@@ -19,7 +19,7 @@
     "themes": 30,
     "researchers": 30,
     "museums": 50,
-    "terms": 12
+    "terms": 24
   },
   "targets": {
     "features": 60,
@@ -36,5 +36,5 @@
   },
   "deployment": "preview commit; Pages status checked separately",
   "next": "docs/NEXT.md",
-  "baseline_zip_sha256": "39bff2b19f2858954b58c9ba2774aef2ce9fcde0755d751aec97facc0760d092"
+  "baseline_zip_sha256": "e2ddace817e3dbeb6a0ad32e49c4f723f162b24aa6c2a576e0629a3f5e12905c"
 }
