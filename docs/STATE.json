@@ -1,7 +1,7 @@
 {
-  "version": "0.90",
+  "version": "0.91",
   "date": "2026-12-12",
-  "base_commit": "e309a621eb4629aab61d01e1448dc03cdfa32ec0",
+  "base_commit": "0310bcfb439033a2f98d10fb11b0d80dfc605a0f",
   "verified_prior_drafts": 570,
   "new_drafts": 0,
   "cumulative_drafts": 570,
@@ -36,7 +36,7 @@
     "world_comparison": 20,
     "news": 20
   },
-  "deployment": "v0.90 three municipal source supplements and icons; Pages check separately; isolated delta",
+  "deployment": "v0.91 planned atomic commit; Pages not yet checked; isolated delta",
   "next": "docs/NEXT.md",
   "baseline_zip_sha256": "ac31f47415c5ebac74bda9238bb68c299f2790887d1a88cb1c85ae4ad948e135",
   "baseline_zip_kind": "v0.86 external and internal SHA256 verified",
@@ -98,9 +98,9 @@
   "source_passage_recheck_v83": 2,
   "source_note_published_v83": 1,
   "icons_local_html": 584,
-  "icons_main_html_verified": 206,
+  "icons_main_html_verified": 218,
   "icons_assets": 3,
-  "icons_pending_html": 378,
+  "icons_pending_html": 366,
   "illustration_new_candidates_v84": 3,
   "illustration_prototypes_v84": 12,
   "illustration_formal_verified_v84": 0,
@@ -109,7 +109,7 @@
   "source_passage_recheck_v84": 6,
   "source_article_modified_v84": 1,
   "icons_new_main_v85": 22,
-  "ruby_annotations_added_this_run": 3,
+  "ruby_annotations_added_this_run": 4,
   "illustration_new_candidates_v85": 4,
   "illustration_candidates_total": 23,
   "illustration_optimized_prototypes_v85": 12,
@@ -143,5 +143,10 @@
   "source_passage_recheck_v90": 3,
   "source_article_modified_v90": 3,
   "illustration_new_candidates_v90": 0,
-  "illustration_formal_verified_v90": 0
+  "illustration_formal_verified_v90": 0,
+  "icons_new_main_v91": 12,
+  "source_passage_recheck_v91": 3,
+  "source_article_modified_v91": 3,
+  "illustration_new_candidates_v91": 0,
+  "illustration_formal_verified_v91": 0
 }
