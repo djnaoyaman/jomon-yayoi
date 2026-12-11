@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-11",
+  "content_commit": "ffff1743caed260f73897d0a5ce3618d886084cc",
+  "content_commits": [
+    "4521977b1e05e7aec1fa683a2294e6f02228bec8",
+    "1b58dfae8d287cce96e849a4d7ca9d0ff2e59757",
+    "ffff1743caed260f73897d0a5ce3618d886084cc"
+  ],
+  "new_icons": 16,
+  "cumulative_icon_html": 38,
+  "unique_html_changed": 17,
+  "new_drafts": 0,
+  "new_artwork_candidates_local": 3,
+  "new_formal_illustrations": 0,
+  "prototype_source_reviews": 6,
+  "public_verification": "unconfirmed",
+  "pending": "source SHA recheck, individual artwork review and reader testing, high-resolution references, icon remaining 546, ruby backlog"
+}
