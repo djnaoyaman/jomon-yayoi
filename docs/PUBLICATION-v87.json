@@ -1,0 +1,143 @@
+{
+  "content_commit": "50cd964fbbe4745d7db79dfd016dfef457f190b7",
+  "commits": [
+    "5fa72604a95fc27b807659662fb656a282b3f822",
+    "0081c4891ece6d1ce47eb9d8d7f7096cbb6b6885",
+    "50cd964fbbe4745d7db79dfd016dfef457f190b7"
+  ],
+  "main_html_verified": 21,
+  "new_icons": 20,
+  "cumulative_icons": 112,
+  "ruby_improved_articles": 13,
+  "ruby_annotations": 43,
+  "formal_new": 0,
+  "main_files_verified": [
+    {
+      "path": "chapters/03-05.html",
+      "sha": "f74f61711b3e42624719445f4c6a4eaeaf51161b",
+      "ruby": 1,
+      "icon": true
+    },
+    {
+      "path": "chapters/03-06.html",
+      "sha": "d0d83fd431e3ff89774cfcaad045292ff4067991",
+      "ruby": 2,
+      "icon": true
+    },
+    {
+      "path": "chapters/03-07.html",
+      "sha": "fccd155898e0d5edf657375ffaf5e81cac2035f2",
+      "ruby": 5,
+      "icon": false
+    },
+    {
+      "path": "chapters/03-08.html",
+      "sha": "980e8725a05be85c2f172c070d83de7ac34e668d",
+      "ruby": 0,
+      "icon": true
+    },
+    {
+      "path": "chapters/03-09.html",
+      "sha": "bc4eddaa2a5e7774c7af6de1ece685af4a914f8a",
+      "ruby": 3,
+      "icon": true
+    },
+    {
+      "path": "chapters/03-10.html",
+      "sha": "fcb14ce2c530ca59c8efe2f08b455cb51ba40450",
+      "ruby": 1,
+      "icon": true
+    },
+    {
+      "path": "chapters/03-11.html",
+      "sha": "a3508a82b0f85aa934978309d93898edd7f70917",
+      "ruby": 9,
+      "icon": true
+    },
+    {
+      "path": "chapters/03-12.html",
+      "sha": "db7623f5d7d7fdd7cf1164f2d6b2c28a53c6ade0",
+      "ruby": 4,
+      "icon": true
+    },
+    {
+      "path": "chapters/03-14.html",
+      "sha": "e7957149f2f7cc4076deba4f31e41c76cb5afee2",
+      "ruby": 2,
+      "icon": true
+    },
+    {
+      "path": "chapters/03-15.html",
+      "sha": "6b724ee1a1f1a88070b5249b59a8d544ee163835",
+      "ruby": 1,
+      "icon": true
+    },
+    {
+      "path": "chapters/03-17.html",
+      "sha": "d99d6624c662bdcadbd686c9f897b109bc24833a",
+      "ruby": 1,
+      "icon": true
+    },
+    {
+      "path": "chapters/03-18.html",
+      "sha": "f253a06b7fa724d1a604a61e33c24bbb7a50f564",
+      "ruby": 8,
+      "icon": true
+    },
+    {
+      "path": "chapters/03-19.html",
+      "sha": "131a673ca753b5802a33e01a6a05574288d8a5e9",
+      "ruby": 3,
+      "icon": true
+    },
+    {
+      "path": "chapters/03-20.html",
+      "sha": "6831aa26711aa5d803fc9f72d2831dfd3c263682",
+      "ruby": 3,
+      "icon": true
+    },
+    {
+      "path": "terms/term-055.html",
+      "sha": "71df990dc7eec7eddf8c7b40d3056aa0e3784ddb",
+      "ruby": 0,
+      "icon": true
+    },
+    {
+      "path": "terms/term-056.html",
+      "sha": "2e100550192610ab96b2854d1a19d02f0f3633d8",
+      "ruby": 0,
+      "icon": true
+    },
+    {
+      "path": "terms/term-057.html",
+      "sha": "2e94b17ee61e8f8b782400c32b28f7370017d66a",
+      "ruby": 0,
+      "icon": true
+    },
+    {
+      "path": "terms/term-058.html",
+      "sha": "bfe8962cf6dc641e3f780bcb863969f92fc4035c",
+      "ruby": 0,
+      "icon": true
+    },
+    {
+      "path": "terms/term-059.html",
+      "sha": "fe622f537134af0cce5c6b9b54f962542b2c351c",
+      "ruby": 0,
+      "icon": true
+    },
+    {
+      "path": "terms/term-060.html",
+      "sha": "1422fa6dcab305ad3d560178270d8b04fe56bb87",
+      "ruby": 0,
+      "icon": true
+    },
+    {
+      "path": "terms/term-061.html",
+      "sha": "9006d1d838cb1d7c6f3304f19f0fe1a65bb9ede9",
+      "ruby": 0,
+      "icon": true
+    }
+  ],
+  "public_verification": "Pages URL unavailable; remote content fetched, byte-level local reconciliation pending"
+}
