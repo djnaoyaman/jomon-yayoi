@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "task": "記事ヘッダーロゴとMINA相互リンク",
+  "prepared_at_jst": "2026-12-12T18:52:56+09:00",
+  "base_commit": "62d7214b89132ad62ec76b25c999cc66cad5c274",
+  "jomon_url": "https://djnaoyaman.github.io/jomon-yayoi/",
+  "publisher_url": "https://djnaoyaman.github.io/",
+  "publisher_repository": "djnaoyaman/djnaoyaman.github.io",
+  "changes": {
+    "shared_article_headers": 574,
+    "publisher_footer_links": 586,
+    "logo_asset": "assets/icons/mina-dogu.svg",
+    "new_logo_created": false,
+    "home_header_images": 0,
+    "article_body_changes": 0,
+    "metadata_head_changes": 0,
+    "home_ogp_unchanged": true
+  },
+  "static_verification": {
+    "report": "docs/launch-static-audit.json",
+    "html_files": 586,
+    "internal_references_checked": 12708,
+    "fragments_checked": 2211,
+    "errors": 0,
+    "warnings": 0,
+    "brand_generator_idempotent": true,
+    "launch_metadata_current": true
+  },
+  "review": {
+    "separate_read_only_review": "公開を妨げる問題なし。代表7ページでリンクの入れ子0。既存CSSの優先順位と44px操作領域を確認。",
+    "narrow_width_scope": "320px・390pxはCSS上の幅計算で確認。現時点の実ブラウザ描画は未確認。"
+  },
+  "publication": {
+    "jomon_verified": false,
+    "mina_verified": false,
+    "blocked_at_jst": "2026-12-12T19:53:29+09:00",
+    "blocker": "自動承認審査がmainへの反映とMINAのレビュー用ブランチ送信を拒否。対象・内容へのユーザーの明示承認を確認できないとの理由。今回は未公開、PR未作成。",
+    "prepared_jomon_commit": "a56bc554beeebe37f12f0b787bfb4ea63d9e054e",
+    "prepared_mina_commit": "5ded3b700531fe43c34f0c5ed12e45385c03a4bc",
+    "authorization_confirmed_at_jst": "2026-12-12T20:42:56+09:00",
+    "authorization": "2サイトの変更をGitHubへ反映して公開し、既存GA4に縄文・弥生専用ストリームを追加して",
+    "blocker_status": "前回の承認ブロックは明示承認により解消。今回の公開結果は確認後に追記。"
+  },
+  "browser_verification": {
+    "completed": false
+  },
+  "resumed_at_jst": "2026-12-12T19:49:36+09:00",
+  "continuation_verification": {
+    "source_commit": "62d7214b89132ad62ec76b25c999cc66cad5c274",
+    "independent_worktree": true,
+    "static_verification": {
+      "html_files": 586,
+      "article_mastheads": 574,
+      "publisher_footer_links": 586,
+      "article_or_main_content_changes": 0,
+      "head_changes": 0,
+      "internal_references_checked": 12708,
+      "fragments_checked": 2211,
+      "errors": 0,
+      "warnings": 0
+    },
+    "brand_generator_check": true,
+    "launch_metadata_check": true,
+    "copyright": "Since 1989 ©️ MINA",
+    "local_browser": "Chromium executable unavailable; no responsive rendering result claimed."
+  }
+}

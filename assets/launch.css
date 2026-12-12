@@ -4,6 +4,75 @@
   --mina-pink: #ff49c6;
 }
 
+/* The article logo leads home; the publisher link leads to MINA. */
+.sitebar.site-header {
+  align-items: center;
+  flex-wrap: nowrap;
+  gap: 12px;
+  padding: 10px max(5vw, 16px);
+}
+
+.site-header .site-brand {
+  display: inline-flex;
+  align-items: center;
+  min-width: 0;
+  min-height: 44px;
+  gap: 8px;
+  color: #111;
+  font: 700 clamp(16px, 4.5vw, 23px)/1.4 "Hiragino Mincho ProN", "Yu Mincho", "Noto Serif CJK JP", serif;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.site-header .site-brand img {
+  display: block;
+  flex: 0 0 auto;
+  width: 44px;
+  height: 44px;
+}
+
+.site-header .site-publisher {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 auto;
+  min-width: 44px;
+  min-height: 44px;
+  gap: 5px;
+  color: #111;
+  font: 700 13px/1.4 system-ui, -apple-system, "Hiragino Sans", sans-serif;
+  letter-spacing: .06em;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.site-header a:hover {
+  color: #930066;
+}
+
+.publisher-link {
+  display: inline-flex;
+  align-items: center;
+  min-width: 44px;
+  min-height: 44px;
+  gap: 3px;
+  text-decoration: underline;
+  text-underline-offset: .25em;
+}
+
+.mina-publisher-footer {
+  margin-top: 40px;
+  padding: 24px max(5vw, 16px);
+  border-top: 1px solid #111;
+  font: 400 12px/1.6 system-ui, -apple-system, "Hiragino Sans", sans-serif;
+}
+
+@media (max-width: 360px) {
+  .sitebar.site-header { gap: 8px; }
+  .site-header .site-brand { gap: 6px; }
+  .site-header .site-brand img { width: 36px; height: 36px; }
+}
+
 img[width][height] {
   height: auto;
 }

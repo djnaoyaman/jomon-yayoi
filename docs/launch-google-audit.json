@@ -129,5 +129,30 @@
   ],
   "updated_at_jst": "2026-12-12T17:25:43+09:00",
   "initial_site_content_commit": "83f5c7c90e7dfe4187fecafb67af9b9669ec83ac",
-  "followup_audit": "docs/launch-followup-audit.json"
+  "followup_audit": "docs/launch-followup-audit.json",
+  "continuation_check_20261212": {
+    "recorded_at_jst": "2026-12-12T19:53:29+09:00",
+    "method": "別担当がGoogle管理画面のライブ表示を確認。",
+    "ga4_admin_available": true,
+    "existing_property_streams": 19,
+    "dedicated_stream_exists": false,
+    "dedicated_stream_created": false,
+    "measurement_id": null,
+    "create_blocker": "自動承認審査が対象ストリーム作成の明示承認を確認できず拒否。確認を閉じ、19件のままを確認。",
+    "search_console_sitemap_status": "サイトマップを読み込めませんでした",
+    "last_read_date_displayed": "2026/12/12",
+    "discovered_pages": 0,
+    "home_indexed": false,
+    "sitemap_resubmissions": 0,
+    "index_requests_added": 0,
+    "next": "対象と内容への明示承認後、既存GA4プロパティへ専用ウェブストリームを追加。検索語を送信しない設定を整合させる。"
+  },
+  "authorized_followup_20261212": {
+    "recorded_at_jst": "2026-12-12T20:42:56+09:00",
+    "explicit_authorization_confirmed": true,
+    "admin_page_recheck": "管理カードが空白で/admin/streamsと/admin/usersettingsがstatus 0 / Unknown Error。原因未特定。",
+    "new_streams_created": 0,
+    "measurement_id": null,
+    "browser_retry_scope": "ダイアログを閉じて1回再読込。アカウント・プロパティの選択導線を追加確認中。"
+  }
 }

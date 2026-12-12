@@ -10,7 +10,8 @@
 - 570記事と図鑑・通史の索引を、独立した固定URLで公開。
 - ページごとの検索情報、構造化データ、固有の横長共有カード。トップの共有画像は表紙02「遮光器土偶」。
 - ホーム画面アイコン、共有・URLコピー、検索・復帰導線。
-- フッターは `Since 1989 ©️ MINA`。
+- 記事共通ヘッダーは既存の土偶マークとサイト名。ロゴから教科書トップ、MINAから[編集元のサイト](https://djnaoyaman.github.io/)へ移動できます。
+- フッターは `Since 1989 ©️ MINA`。全ページからMINAへリンクします。
 
 ローンチパックの実施状況と未確認事項は [公開チェック記録](docs/LAUNCH_PACKAGE.md)、制作状態は [STATE.json](docs/STATE.json)、引き継ぎは [NEXT.md](docs/NEXT.md) を参照してください。自動制作・追加挿絵は停止中です。
 
@@ -19,6 +20,7 @@
 Python 3、Pillow、日本語Noto CJKフォントを使用します。既存記事URLを維持し、本文の変更と公開メタデータの変更を区別します。
 
 ```sh
+python3 tools/prepare_brand_links.py
 python3 tools/prepare_launch.py
 python3 tools/build_social_cards.py
 python3 tools/finalize_launch.py

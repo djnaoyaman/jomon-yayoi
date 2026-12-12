@@ -1,6 +1,6 @@
 # ローンチ 静的監査
 
-確認日時 JST　2026-12-12T18:38:45+09:00
+確認日時 JST　2026-12-12T19:48:00+09:00
 
 自動検査のエラー 0件、注意 0件。
 
@@ -9,11 +9,11 @@
 - inventory_pages　586
 - html_files　586
 - indexable_pages　582
-- internal_references_checked　12134
+- internal_references_checked　12708
 - fragments_checked　2211
 - social_images　586
 - unique_icon_declarations　7
-- unique_assets　652
+- unique_assets　653
 
 ## 検出事項
 
