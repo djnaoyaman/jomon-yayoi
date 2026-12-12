@@ -34,6 +34,7 @@ PC Chrome（1363×936）でトップ、記事検索、遺跡記事、旧URLか�
 | 静的検査 | [launch-static-audit.json](launch-static-audit.json) / [読みやすい版](launch-static-audit.md) |
 | 本番の主監査・1,233URL | [launch-live-audit.json](launch-live-audit.json) / [読みやすい版](launch-live-audit.md) |
 | 表紙5枚の補完・追加4URL | [launch-cover-http-audit.json](launch-cover-http-audit.json) |
+| Google側の設定・取得・登録の確認 | [launch-google-audit.json](launch-google-audit.json) |
 | 実ブラウザの観測 | [launch-browser-audit.json](launch-browser-audit.json) |
 | 共有カード実寸・ハッシュ | [launch-card-manifest.json](launch-card-manifest.json) |
 | 既存画像の同一性 | [launch-image-extraction.json](launch-image-extraction.json) |
@@ -47,7 +48,7 @@ PC Chrome（1363×936）でトップ、記事検索、遺跡記事、旧URLか�
 |---|---|---|
 | 1 | URL台帳・固有メタデータ | 全586ページを台帳化。title、description、canonical、H1が一致。各指定1件、重複0。生HTMLに設定。 |
 | 2 | 検索対象・旧URL | 582ページをindex、4ページをnoindex。旧ハッシュ転送101件を維持し、Object継承プロパティへの誤転送を修正。 |
-| 3 | sitemap | 正規・index対象582URLのみ。台帳と集合一致、noindex・ハッシュ・404・重複0。未確認のlastmodを追加しない。本番HTTPS 200、application/xml、ローカルとのバイト列一致を確認済み。 |
+| 3 | sitemap | 正規・index対象582URLのみ。台帳と集合一致、noindex・ハッシュ・404・重複0。未確認のlastmodを追加しない。本番HTTPS 200、application/xml、ローカルとのバイト列一致を確認済み。Search Consoleへの送信は受理されたが、Google側は読み込みエラー・検出0件で、取得成功は未確認。 |
 | 4 | JSON-LD | トップ、Article、CollectionPage、SearchResultsPage、案内ページを分け、本文の見出し・URL・画像と一致。架空の日付や専門家情報は追加しない。 |
 | 5 | LLMO | llms.txtに正規URL群、出典確認の方針、公開範囲、編集上の留意点を記載。全文複製のllms-full.txtは不要と判断。 |
 | 6 | SEM準備 | 3特集の着地先URL、ページ固有の説明、共有情報を整備。広告出稿・有料契約は行わない。コンバージョン計測はGA4設定後。 |
@@ -71,9 +72,9 @@ PC Chrome（1363×936）でトップ、記事検索、遺跡記事、旧URLか�
 | 24 | 速度・画像 | 表紙WebPを維持。カード全586枚で約9.8MB、1枚最大約30KB。既存44画像をバイト同一で外出し、寸法属性で領域確保。実ユーザーのCore Web Vitalsは未測定。 |
 | 25 | 日本語・内容・統一感 | 既存本文テキストは変更0。新規案内とメタデータを日本語で整備。厳密な原報告・史実の全件照合は別の継続課題。 |
 | 26 | YouTube Premium | 音楽サイトではないため対象外。 |
-| 27 | GA4 | ユーザー確認で専用測定IDは未作成。現時点ではタグ未設定、受信未確認。Google Analyticsのサインイン画面を確認。専用ストリーム設定にはGoogleログインが必要。 |
+| 27 | GA4 | Googleログインは成功。管理画面に必要な設定項目が表示されず、正規起点の新しいタブで1回確認しても内部エラー。今回は専用プロパティ・ストリーム・測定IDを作成できず、タグ未設定、受信未確認。既存の専用設定の有無とエラーの原因は未確認。 |
 | 28 | 安全性 | 最終HTMLに対応するscript SHA256付きCSP、same-origin資源、object/base制限、referrer設定を追加。外部への自動送信なし。新規タブリンクなし。 |
-| 29 | 本番巡回・外部確認 | 主監査1,233URLは全件成功・エラー0・注意0。表紙5枚の補完も5件成功で、新規4URLを加えたユニーク1,237URLを確認。SNS実プレビュー、Search Consoleの取得・実登録、スマホ実機は引き続き未確認。 |
+| 29 | 本番巡回・外部確認 | 主監査と表紙補完によるユニーク1,237URLの公開確認を完了。Search Consoleは専用プロパティ作成・所有権確認・sitemap送信・トップの登録リクエスト受理まで完了。Google側のsitemap取得は読み込みエラー、実登録は未確認。SNS実プレビュー・スマホ実機も未確認。 |
 | 30 | 根拠・継続検査 | 日時、件数、重複、例外、未確認をJSON/Markdownに保存。生成・検査コマンドをREADMEに記載。 |
 
 ## 検索・ホストの設定
@@ -84,20 +85,39 @@ GitHub Pagesのプロジェクト配下は `/jomon-yayoi/` です。プロジェ
 
 静的ホスティングのためCSPはmeta形式です。HTTPヘッダー限定のframe-ancestors、レポート専用CSP等の実装済みとは扱いません。JavaScriptを変更したら、必ず `finalize_launch.py` でハッシュを再計算します。
 
-## Google側の設定準備
+## Google側の設定と確認結果
 
-専用測定IDは未作成というユーザー回答を確認済みです。Google Analyticsはサインイン画面で停止しており、アカウントやストリームはまだ作成していません。ログイン後に既存のアカウント・プロパティを確認し、重複作成を避けて設定します。
+2026年12月12日16時29分52秒（日本時間）の記録は [launch-google-audit.json](launch-google-audit.json) を参照。Googleへのログインは成功しました。所有権、送信受付、Googleによる取得、実際の検索登録は、それぞれ別の段階として記録します。
+
+| 段階 | 確認結果 |
+|---|---|
+| 専用Search Consoleプロパティ | `https://djnaoyaman.github.io/jomon-yayoi/` のURLプレフィックスを新規作成済み。 |
+| 所有権 | 親プロパティにより自動確認。「所有権を自動確認しました」を確認済み。 |
+| サイトマップ送信 | `sitemap.xml` を1回送信し、「サイトマップを送信しました」と受理された。 |
+| Googleによるサイトマップ取得 | 最終再確認でも一覧は「取得できませんでした」、詳細は「サイトマップを読み込めませんでした」。最終読込表示は2026/12/12、検出ページ0件。取得成功は未確認で、原因は未特定。 |
+| トップのURL検査 | 検査時点では「URL が Google に登録されていません」「URL が Google に認識されていません」と表示された。 |
+| トップの公開URLテスト | 開始後にサマリー画面へ移り、テスト結果を取得できなかった。成功・失敗のいずれとも判定しない。 |
+| トップの登録リクエスト | 1回だけ送信。「インデックス登録をリクエスト済み」「URL を優先クロール キューに追加しました。」を確認し、受付は完了。 |
+| 実際のインデックス登録 | リクエスト受理後の実登録は未確認。サイト全体の検出・登録状況も引き続き確認が必要。 |
+
+公開側は同日16時25分21秒（日本時間）の通常HTTP取得で再確認しました。sitemapは200、application/xml、正規582URL、重複0で、前回監査と同じバイト列でした。ホストrobotsにも本サイトの拒否規則はなく、具体的な公開側の欠陥は確認されていません。この通常HTTPの結果と、Googleによる取得結果は別々に扱います。Google側の読み込みエラーの原因は未特定です。
+
+### GA4の状態
+
+ログイン後に管理画面の見出しは表示されましたが、操作に必要な設定項目が表示されませんでした。Google Analyticsの正規起点を新しいタブで開く回復確認を1回行っても「内部エラーが発生しました。しばらくしてからもう一度お試しください。」と表示されました。その後の自動再試行は行っていません。原因は未特定です。
+
+今回の作業では専用プロパティ・ウェブストリーム・測定IDの作成に至っていません。既存の専用設定の有無も、管理画面のエラーにより未確認です。タグの設定とイベント受信も未完了です。管理画面を利用できる状態で専用設定の有無を確認し、重複作成を避けて進めます。
 
 | 設定対象 | 用意した内容 |
 |---|---|
 | サイト名・ストリーム名 | 縄文・弥生の教科書 MINA |
 | ウェブストリームURL | https://djnaoyaman.github.io/jomon-yayoi/ |
-| 新しいプロパティが必要な場合のタイムゾーン | 日本 / Asia/Tokyo |
+| 新しいプロパティのタイムゾーン | 日本 / Asia/Tokyo |
 | 通貨 | 日本円 JPY |
-| Search Consoleの対象 | URLプレフィックス https://djnaoyaman.github.io/jomon-yayoi/ |
-| サイトマップ | https://djnaoyaman.github.io/jomon-yayoi/sitemap.xml |
+| 作成済みSearch Consoleプロパティ | URLプレフィックス https://djnaoyaman.github.io/jomon-yayoi/ |
+| 送信済みサイトマップ | https://djnaoyaman.github.io/jomon-yayoi/sitemap.xml |
 
-GA4は実際に発行された測定IDをコードへ設定し、CSPもタグ配信先に合わせて更新したうえで、タグの配信とイベント受信を別々に確認します。Search Consoleは既存プロパティの有無、所有権、サイトマップ取得、実際のインデックス登録を分けて記録します。
+GA4は実際に発行された専用測定IDをコードへ設定し、CSPもタグ配信先に合わせて更新したうえで、タグの配信とイベント受信を別々に確認します。Search Consoleは作成済みの専用プロパティで、サイトマップの取得状態とトップの登録結果を確認します。アカウントメール、他サイトの測定ID、認証情報は公開記録へ含めません。
 
 ## 維持する方針
 
