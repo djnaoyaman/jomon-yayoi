@@ -1,0 +1,194 @@
+#!/usr/bin/env python3
+"""Render deterministic, article-specific 1200×630 typographic sharing cards.
+
+Requires Pillow and Noto CJK fonts. Does not alter or generate article artwork.
+Run prepare_launch.py first; metadata and cards use the same URL inventory.
+"""
+from __future__ import annotations
+
+import argparse
+import hashlib
+import json
+import math
+from functools import lru_cache
+from pathlib import Path
+from urllib.parse import urlsplit
+
+from PIL import Image, ImageDraw, ImageFont
+
+ROOT = Path(__file__).resolve().parents[1]
+PINK = "#e9008e"
+INK = "#111111"
+SANS = Path("/usr/share/fonts/opentype/noto/NotoSansCJK-Regular.ttc")
+BOLD = Path("/usr/share/fonts/opentype/noto/NotoSansCJK-Bold.ttc")
+SERIF = Path("/usr/share/fonts/opentype/noto/NotoSerifCJK-Bold.ttc")
+NO_START = set("、。，．？！：；）］｝〉》」』】〕…ーぁぃぅぇぉっゃゅょァィゥェォッャュョ")
+NO_END = set("（［｛〈《「『【〔")
+
+
+@lru_cache(maxsize=64)
+def font(size: int, kind: str = "sans") -> ImageFont.FreeTypeFont:
+    path = {"sans": SANS, "bold": BOLD, "serif": SERIF}[kind]
+    if not path.exists():
+        raise SystemExit(f"Required font missing: {path}")
+    return ImageFont.truetype(str(path), size, index=0)
+
+
+def wrap(text: str, face: ImageFont.FreeTypeFont, width: int) -> list[str]:
+    lines, current = [], ""
+    for ch in text:
+        if current and face.getlength(current + ch) > width:
+            if ch in NO_START:
+                # Keep punctuation with the previous character, without overflow.
+                if len(current) > 1:
+                    lines.append(current[:-1])
+                    current = current[-1] + ch
+                else:
+                    lines.append(current)
+                    current = ch
+            elif current[-1] in NO_END:
+                lines.append(current[:-1])
+                current = current[-1] + ch
+            else:
+                lines.append(current)
+                current = ch
+        else:
+            current += ch
+    if current:
+        lines.append(current)
+    return lines
+
+
+def balanced_wrap(text: str, face: ImageFont.FreeTypeFont, width: int) -> list[str]:
+    greedy = wrap(text, face, width)
+    count = len(greedy)
+    if count <= 1 or count > 3:
+        return greedy
+    lengths = [0.0]
+    for ch in text:
+        lengths.append(lengths[-1] + face.getlength(ch))
+    target = lengths[-1] / count
+    best: tuple[float, list[str]] | None = None
+
+    def choose(start: int, left: int, parts: list[str], penalty: float) -> None:
+        nonlocal best
+        if left == 1:
+            line = text[start:]
+            if not line or face.getlength(line) > width:
+                return
+            score = penalty + (face.getlength(line) - target) ** 2
+            if best is None or score < best[0]:
+                best = (score, parts + [line])
+            return
+        for end in range(start + 1, len(text) - left + 2):
+            length = lengths[end] - lengths[start]
+            if length > width + face.size:
+                break
+            if text[end] in NO_START or text[end - 1] in NO_END:
+                continue
+            line = text[start:end]
+            exact_length = face.getlength(line)
+            if exact_length > width:
+                continue
+            score = penalty + (exact_length - target) ** 2
+            if text[end - 1] in "、。？！ /":
+                score -= face.size ** 2 / 3
+            if best is not None and score > best[0]:
+                continue
+            choose(end, left - 1, parts + [line], score)
+    choose(0, count, [], 0)
+    return best[1] if best else greedy
+
+
+def category_label(page: dict) -> str:
+    category = page.get("category") or "MINA EDITORIAL PROJECT"
+    if page["kind"] == "home":
+        return "日本の先史時代"
+    if category.startswith("邪馬台国"):
+        return "特集 01　邪馬台国"
+    if category.startswith("縄文時代と弥生時代"):
+        return "特集 02　縄文と弥生"
+    if category.startswith("現代にも"):
+        return "特集 03　縄文思想"
+    if page["kind"] == "collection" and category == page["heading"]:
+        return "図鑑・通史の索引"
+    return category
+
+
+def render(page: dict) -> tuple[Image.Image, dict]:
+    canvas = Image.new("RGB", (1200, 630), "white")
+    draw = ImageDraw.Draw(canvas)
+    draw.rectangle((0, 0, 1200, 14), fill=PINK)
+    draw.text((78, 63), "縄文・弥生の教科書", font=font(40, "serif"), fill=INK)
+    draw.line((78, 140, 1122, 140), fill=INK, width=2)
+    category = category_label(page)
+    category_face = font(27, "bold")
+    if category_face.getlength(category) > 1010:
+        category_face = font(22, "bold")
+    draw.text((80, 173), category, font=category_face, fill=PINK)
+
+    heading = page["heading"]
+    for size in range(78, 45, -2):
+        face = font(size, "serif")
+        lines = balanced_wrap(heading, face, 1040)
+        line_height = round(size * 1.43)
+        if len(lines) <= 3 and line_height * len(lines) <= 286:
+            break
+    else:
+        raise ValueError(f"Card title does not fit: {page['path']}: {heading}")
+    y = 236 + (275 - line_height * len(lines)) // 2
+    bounds = []
+    for line in lines:
+        box = draw.textbbox((78, y), line, font=face)
+        if box[2] > 1128 or box[3] > 518:
+            raise ValueError(f"Text exceeds card safe area: {page['path']}: {box}")
+        bounds.append(list(box))
+        draw.text((78, y), line, font=face, fill=INK)
+        y += line_height
+
+    draw.line((78, 543, 1122, 543), fill=INK, width=2)
+    draw.text((80, 567), "JŌMON / YAYOI", font=font(24, "bold"), fill=PINK)
+    credit = "MINA EDITORIAL PROJECT"
+    draw.text((1122 - font(21, "bold").getlength(credit), 570), credit,
+              font=font(21, "bold"), fill=INK)
+    return canvas, {"font_size": size, "lines": lines, "title_bounds": bounds}
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--sample", action="store_true", help="Render five representative cards only")
+    args = parser.parse_args()
+    inventory = json.loads((ROOT / "docs/launch-url-inventory.json").read_text())
+    pages = inventory["pages"]
+    if args.sample:
+        chosen = {"index.html", "features/yamatai.html", "sites/1632-007.html", "terms/term-100.html"}
+        longest = max(pages, key=lambda p: len(p["heading"]))["path"]
+        pages = [p for p in pages if p["path"] in chosen | {longest}]
+    manifest = []
+    for i, page in enumerate(pages, 1):
+        local_path = urlsplit(page["image"]).path.removeprefix("/jomon-yayoi/")
+        if not local_path.startswith("assets/social/") or ".." in local_path:
+            raise ValueError("Unexpected card path")
+        dest = ROOT / local_path
+        dest.parent.mkdir(parents=True, exist_ok=True)
+        image, layout = render(page)
+        # A restrained palette keeps small Japanese type sharp and the PNG light.
+        image = image.quantize(colors=128, method=Image.Quantize.MEDIANCUT)
+        image.save(dest, format="PNG", optimize=True)
+        manifest.append({"page": page["path"], "path": local_path, "width": 1200,
+                         "height": 630, "bytes": dest.stat().st_size,
+                         "sha256": hashlib.sha256(dest.read_bytes()).hexdigest(), **layout})
+        if i % 100 == 0:
+            print(f"Rendered {i}/{len(pages)} cards", flush=True)
+    if not args.sample:
+        (ROOT / "docs/launch-card-manifest.json").write_text(json.dumps({
+            "kind": "Article-specific typographic cards; no new article illustrations",
+            "fonts": "Noto CJK, SIL Open Font License 1.1",
+            "cards": manifest,
+        }, ensure_ascii=False, indent=2) + "\n")
+    print(json.dumps({"cards": len(manifest), "total_bytes": sum(x["bytes"] for x in manifest),
+                      "max_bytes": max(x["bytes"] for x in manifest)}, ensure_ascii=False))
+
+
+if __name__ == "__main__":
+    main()

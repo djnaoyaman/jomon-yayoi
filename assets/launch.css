@@ -1,0 +1,290 @@
+/* Shared page tools and accessibility. Keep the cover and article layouts intact. */
+:root {
+  --mina-focus: #930066;
+  --mina-pink: #ff49c6;
+}
+
+img[width][height] {
+  height: auto;
+}
+
+html {
+  scroll-padding-top: 1rem;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  padding: env(safe-area-inset-top, 0px) env(safe-area-inset-right, 0px)
+    env(safe-area-inset-bottom, 0px) env(safe-area-inset-left, 0px);
+}
+
+:where(a, button, input, select, textarea, summary, [tabindex]):focus-visible {
+  outline: 3px solid var(--mina-focus);
+  outline-offset: 4px;
+}
+
+.skip-link {
+  position: absolute;
+  top: max(8px, env(safe-area-inset-top, 0px));
+  left: max(16px, env(safe-area-inset-left, 0px));
+  z-index: 100;
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  padding: 8px 16px;
+  transform: translateY(-220%);
+  border: 2px solid #111;
+  background: #fff;
+  color: #111;
+  font: 700 1rem/1.5 system-ui, sans-serif;
+}
+
+.skip-link:focus {
+  transform: none;
+}
+
+:where(.topnav, .sitebar, .page-links, .group-nav, .toc, .toc-group) a {
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+}
+
+:where(button, input[type="search"], select, .btn) {
+  min-height: 44px;
+}
+
+.mina-page-tools {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 1040px;
+  margin: 20px auto 0;
+  padding: 0 24px;
+  color: #111;
+  font: 400 .875rem/1.6 system-ui, -apple-system, "Hiragino Sans", "Yu Gothic", Meiryo, sans-serif;
+}
+
+.mina-page-tools + footer {
+  margin-top: 16px;
+}
+
+.mina-tool-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 16px;
+}
+
+.mina-tool-actions > :where(button, a) {
+  box-sizing: border-box;
+  display: inline-flex;
+  min-width: 44px;
+  min-height: 44px;
+  align-items: center;
+  justify-content: center;
+  padding: 6px 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: #111;
+  font: inherit;
+  font-weight: 600;
+  letter-spacing: 0;
+  text-align: left;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: .25em;
+  cursor: pointer;
+}
+
+.mina-tool-actions > :where(button, a):hover {
+  color: #930066;
+}
+
+.mina-tool-actions > button:disabled {
+  cursor: progress;
+}
+
+.mina-tool-status {
+  margin: 4px 0 0;
+  color: #333;
+}
+
+.mina-tool-status:empty,
+.mina-page-tools [hidden] {
+  display: none;
+}
+
+.mina-copy-fallback {
+  max-width: 42rem;
+  margin: 10px 0 0;
+  padding: 12px;
+  border: 1px solid #777;
+}
+
+.mina-copy-fallback label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 600;
+}
+
+.mina-copy-fallback input {
+  box-sizing: border-box;
+  display: block;
+  width: 100%;
+  min-width: 0;
+  min-height: 44px;
+  padding: 8px;
+  border: 1px solid #666;
+  border-radius: 0;
+  background: #fff;
+  color: #111;
+  font: 1rem/1.5 system-ui, sans-serif;
+}
+
+.mina-copy-fallback p {
+  margin: 8px 0 0;
+}
+
+.mina-copy-fallback button {
+  min-height: 44px;
+  margin-top: 8px;
+  padding: 6px 12px;
+  border: 1px solid #111;
+  background: #fff;
+  color: #111;
+  font: inherit;
+  cursor: pointer;
+}
+
+.launch-document {
+  box-sizing: border-box;
+  margin: 0;
+  background: #fff;
+  color: #111;
+  font: 1rem/1.85 system-ui, -apple-system, "Hiragino Sans", "Yu Gothic", Meiryo, sans-serif;
+}
+
+.launch-document * {
+  box-sizing: border-box;
+}
+
+.launch-document a {
+  color: inherit;
+  text-underline-offset: .25em;
+}
+
+.launch-document a:hover {
+  color: #930066;
+}
+
+.launch-document-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 24px;
+  padding: 8px max(5vw, 16px);
+  border-bottom: 1px solid #111;
+  font-size: .875rem;
+}
+
+.launch-document-header a {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  font-weight: 650;
+}
+
+.launch-document-main {
+  width: min(100%, 800px);
+  margin: 32px auto 40px;
+  padding: 0 24px;
+  overflow-wrap: anywhere;
+}
+
+.launch-document-main h1,
+.launch-document-main h2 {
+  font-family: "Hiragino Mincho ProN", "Yu Mincho", serif;
+  line-height: 1.45;
+}
+
+.launch-document-main h1 {
+  margin: 8px 0 20px;
+  font-size: clamp(1.8rem, 5vw, 2.6rem);
+}
+
+.launch-document-main h2 {
+  margin: 0 0 12px;
+  font-size: 1.4rem;
+}
+
+.launch-document-main section {
+  margin-top: 28px;
+  padding-top: 24px;
+  border-top: 1px solid #b5b5b5;
+}
+
+.launch-document-main li + li {
+  margin-top: 8px;
+}
+
+.launch-document-main .launch-note {
+  color: #444;
+  font-size: .875rem;
+}
+
+.launch-document-main .launch-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+.launch-document-main .launch-actions a {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  padding: 8px 16px;
+  border: 1px solid #111;
+  text-decoration: none;
+  font-weight: 650;
+}
+
+.launch-document-main .launch-actions a:hover {
+  background: var(--mina-pink);
+  color: #111;
+}
+
+.launch-document-footer {
+  padding: 20px max(5vw, 16px);
+  border-top: 1px solid #111;
+  font-size: .875rem;
+}
+
+@media (max-width: 650px) {
+  .mina-page-tools,
+  .launch-document-main {
+    padding-right: 17px;
+    padding-left: 17px;
+  }
+
+  .mina-tool-actions {
+    gap: 0 14px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    scroll-behavior: auto !important;
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+  }
+}
+
+@media print {
+  .mina-page-tools,
+  .skip-link {
+    display: none !important;
+  }
+}

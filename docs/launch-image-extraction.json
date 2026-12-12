@@ -1,0 +1,357 @@
+{
+  "note": "Original embedded image bytes retained exactly; only delivery and intrinsic dimensions changed.",
+  "images": [
+    {
+      "page": "atlas.html",
+      "asset": "assets/illustrations/fd2283cb27fbbbb4e97e.webp",
+      "bytes": 41272,
+      "sha256": "fd2283cb27fbbbb4e97ed8e52ca148972d98f876b918e9dfe17d0c1256aba469",
+      "width": 337,
+      "height": 330
+    },
+    {
+      "page": "chapters/01-02.html",
+      "asset": "assets/illustrations/8586cf70c5b5b9ecc766.webp",
+      "bytes": 31224,
+      "sha256": "8586cf70c5b5b9ecc76640bafbdcc659ab238ed11b7ae738af2ea58a03726ee9",
+      "width": 1440,
+      "height": 960
+    },
+    {
+      "page": "chapters/01-03.html",
+      "asset": "assets/illustrations/6cdf5e9b1fd030c79f3a.webp",
+      "bytes": 34482,
+      "sha256": "6cdf5e9b1fd030c79f3ac20a691b7363bf42e3bf6ab63815bc38a2d2285f6589",
+      "width": 1440,
+      "height": 960
+    },
+    {
+      "page": "chapters/01-04.html",
+      "asset": "assets/illustrations/f8d1a5ac9288b94121e0.webp",
+      "bytes": 19558,
+      "sha256": "f8d1a5ac9288b94121e0fe025fb747c72ccdb51ac68e558dcd3f81b5302c0e5e",
+      "width": 1200,
+      "height": 800
+    },
+    {
+      "page": "chapters/01-05.html",
+      "asset": "assets/illustrations/fd42310cc3f8e784eaec.webp",
+      "bytes": 21828,
+      "sha256": "fd42310cc3f8e784eaec62b99ccfbdaa16dd34c4cd8ec14378089fc933954f8b",
+      "width": 1200,
+      "height": 800
+    },
+    {
+      "page": "chapters/01-06.html",
+      "asset": "assets/illustrations/796be6ed78d3dbde21d6.webp",
+      "bytes": 21766,
+      "sha256": "796be6ed78d3dbde21d6cdb9ae0f71312a2f9a95c32381c143cbb5af1b054ebc",
+      "width": 1200,
+      "height": 800
+    },
+    {
+      "page": "chapters/01-07.html",
+      "asset": "assets/illustrations/c5538e990e12354e3c77.webp",
+      "bytes": 18524,
+      "sha256": "c5538e990e12354e3c7773b31b1cce0848c1ca3975d88c19521605a55ed62ec5",
+      "width": 1200,
+      "height": 800
+    },
+    {
+      "page": "chapters/01-08.html",
+      "asset": "assets/illustrations/97bcd7bfc360674642fd.webp",
+      "bytes": 21752,
+      "sha256": "97bcd7bfc360674642fd09a668c686f5940fcecddee495269763d9127b929871",
+      "width": 1200,
+      "height": 800
+    },
+    {
+      "page": "chapters/01-09.html",
+      "asset": "assets/illustrations/ab4acf93f39604d62097.webp",
+      "bytes": 18176,
+      "sha256": "ab4acf93f39604d6209755a2ea4d94082f8b265ec25d13f79d76acde02bcd83d",
+      "width": 1200,
+      "height": 800
+    },
+    {
+      "page": "chapters/01-10.html",
+      "asset": "assets/illustrations/504b6c6a9c329ff63ec1.webp",
+      "bytes": 32178,
+      "sha256": "504b6c6a9c329ff63ec111c0bb84fe692bcf03247d209c5b12abc3e08b0e59a0",
+      "width": 1440,
+      "height": 960
+    },
+    {
+      "page": "chapters/01-11.html",
+      "asset": "assets/illustrations/2b0bba4d8c4e8b650eff.webp",
+      "bytes": 28790,
+      "sha256": "2b0bba4d8c4e8b650eff7f202445544f37e96c8c4800792bed52c316814d2280",
+      "width": 1440,
+      "height": 960
+    },
+    {
+      "page": "chapters/01-12.html",
+      "asset": "assets/illustrations/6f18be5461cf7fc3de2a.webp",
+      "bytes": 24250,
+      "sha256": "6f18be5461cf7fc3de2aa78b6babda9ca6ff3d99e0ef77f5b339db48ebe59fe1",
+      "width": 1440,
+      "height": 960
+    },
+    {
+      "page": "chapters/01-13.html",
+      "asset": "assets/illustrations/a9efbc8711e0c1c16d1a.webp",
+      "bytes": 31648,
+      "sha256": "a9efbc8711e0c1c16d1a26b9cad24591d8bece63e71212d3407114345ceffadf",
+      "width": 1440,
+      "height": 960
+    },
+    {
+      "page": "chapters/01-14.html",
+      "asset": "assets/illustrations/06743e8b52e2d7114378.webp",
+      "bytes": 32042,
+      "sha256": "06743e8b52e2d711437828c12e3ebc80d4a4f64b639bdf2166f4368d6223fa31",
+      "width": 1440,
+      "height": 960
+    },
+    {
+      "page": "chapters/01-15.html",
+      "asset": "assets/illustrations/3d674640fdceacffa4bb.webp",
+      "bytes": 29930,
+      "sha256": "3d674640fdceacffa4bb140bb23d5b5f569df652bf67c3f891899020bf25f5bd",
+      "width": 1440,
+      "height": 960
+    },
+    {
+      "page": "chapters/01-16.html",
+      "asset": "assets/illustrations/8c901de1b0b9821896fc.webp",
+      "bytes": 30104,
+      "sha256": "8c901de1b0b9821896fc536ee944324f1d177a00a5cb553665d111989f2a2782",
+      "width": 1440,
+      "height": 960
+    },
+    {
+      "page": "chapters/01-17.html",
+      "asset": "assets/illustrations/887d317910d1184257e4.webp",
+      "bytes": 26336,
+      "sha256": "887d317910d1184257e495ebf7ef35ede0dc3dc7a5f8ef36d3a973d358824623",
+      "width": 1440,
+      "height": 960
+    },
+    {
+      "page": "chapters/01-18.html",
+      "asset": "assets/illustrations/86b4c703baeb71fc936e.webp",
+      "bytes": 32438,
+      "sha256": "86b4c703baeb71fc936e14b18a87b8d8fcf81febda1e5bb9f02c161eb5093f76",
+      "width": 1440,
+      "height": 960
+    },
+    {
+      "page": "chapters/01-19.html",
+      "asset": "assets/illustrations/57253006eb526d40c98e.webp",
+      "bytes": 29810,
+      "sha256": "57253006eb526d40c98e3a34d8730a16ac57a726c8e13a77afdde331bed974db",
+      "width": 1440,
+      "height": 960
+    },
+    {
+      "page": "chapters/01-20.html",
+      "asset": "assets/illustrations/a164cc32276be01fe3f0.webp",
+      "bytes": 32664,
+      "sha256": "a164cc32276be01fe3f017b91239fe7f608102a913d663cdebc1b49ed5523cdf",
+      "width": 1440,
+      "height": 960
+    },
+    {
+      "page": "chapters/02-02.html",
+      "asset": "assets/illustrations/2b8e9ab82facab0b0760.webp",
+      "bytes": 31536,
+      "sha256": "2b8e9ab82facab0b0760022c2e81e6b42429ba60df2b61d2988799d68df6a7c2",
+      "width": 1440,
+      "height": 960
+    },
+    {
+      "page": "chapters/02-04.html",
+      "asset": "assets/illustrations/48da678f39d63d1258b8.webp",
+      "bytes": 33694,
+      "sha256": "48da678f39d63d1258b8d594736bbcbd01aa3a502e8ce989e2d8cd8f81415b7b",
+      "width": 1440,
+      "height": 960
+    },
+    {
+      "page": "chapters/02-06.html",
+      "asset": "assets/illustrations/315ae1570c549e4b50ca.webp",
+      "bytes": 32542,
+      "sha256": "315ae1570c549e4b50ca2e3f54f4a15a2b58272f0f1e2ca9e8b7d0a2fcceb9e2",
+      "width": 1440,
+      "height": 960
+    },
+    {
+      "page": "chapters/02-08.html",
+      "asset": "assets/illustrations/54b98cf4e56e30ce1c02.webp",
+      "bytes": 27286,
+      "sha256": "54b98cf4e56e30ce1c02626a0c7807a1389aa096ad3676d1095a5a32c29eb739",
+      "width": 1440,
+      "height": 960
+    },
+    {
+      "page": "chapters/02-09.html",
+      "asset": "assets/illustrations/ee16b2d8f26407c07ce7.webp",
+      "bytes": 26012,
+      "sha256": "ee16b2d8f26407c07ce74893341cacb2717d15a9c5f39617f459c1e646b81c43",
+      "width": 1440,
+      "height": 960
+    },
+    {
+      "page": "chapters/02-15.html",
+      "asset": "assets/illustrations/5b3fb91dcc0bb0b5db74.webp",
+      "bytes": 20104,
+      "sha256": "5b3fb91dcc0bb0b5db7488aae74b0bfd144a464acd92f93a7e1c1e9bede0a8c2",
+      "width": 1200,
+      "height": 800
+    },
+    {
+      "page": "chapters/02-18.html",
+      "asset": "assets/illustrations/63efe0ba2c66f791aed9.webp",
+      "bytes": 21688,
+      "sha256": "63efe0ba2c66f791aed976f8dfd16c9301957ca1b7e3b6c2c799b9f50c9dcda3",
+      "width": 1200,
+      "height": 800
+    },
+    {
+      "page": "chapters/03-02.html",
+      "asset": "assets/illustrations/1f654dc83aa902cca639.webp",
+      "bytes": 32286,
+      "sha256": "1f654dc83aa902cca6393d3c5a5436ff8725559328676fa87398158cec0749c2",
+      "width": 1440,
+      "height": 960
+    },
+    {
+      "page": "chapters/03-03.html",
+      "asset": "assets/illustrations/d08d458a8159f0f83f63.webp",
+      "bytes": 31018,
+      "sha256": "d08d458a8159f0f83f63851df53b80b9e3e6be107b1704669a94903583e9bd04",
+      "width": 1440,
+      "height": 960
+    },
+    {
+      "page": "chapters/03-06.html",
+      "asset": "assets/illustrations/39a1896d6adcb77194fc.webp",
+      "bytes": 31354,
+      "sha256": "39a1896d6adcb77194fc4f5005375341d512c597387fed573458a53468386eb4",
+      "width": 1440,
+      "height": 960
+    },
+    {
+      "page": "chapters/03-07.html",
+      "asset": "assets/illustrations/f350657ad165e07e1332.webp",
+      "bytes": 36824,
+      "sha256": "f350657ad165e07e133277525aa26fbf2d6ea164bb4fabc4516994f6baf47fcf",
+      "width": 1440,
+      "height": 960
+    },
+    {
+      "page": "chapters/03-08.html",
+      "asset": "assets/illustrations/1b9ebca7713bd816bfa4.webp",
+      "bytes": 21856,
+      "sha256": "1b9ebca7713bd816bfa454a580ecb136f1dbe2665de94bd8d6f6c5d820f5a5e9",
+      "width": 1200,
+      "height": 800
+    },
+    {
+      "page": "chapters/03-09.html",
+      "asset": "assets/illustrations/6d1fffca850883d30a1e.webp",
+      "bytes": 30548,
+      "sha256": "6d1fffca850883d30a1ef89a32ed1a50cf3b01d7781f6c9314feb68126effef0",
+      "width": 1440,
+      "height": 960
+    },
+    {
+      "page": "chapters/03-16.html",
+      "asset": "assets/illustrations/31bb4e4294d2c2f23aa9.webp",
+      "bytes": 36036,
+      "sha256": "31bb4e4294d2c2f23aa9f4e062cace99458f60b14af0f871c12154e50d0d67e1",
+      "width": 1440,
+      "height": 960
+    },
+    {
+      "page": "chapters/03-18.html",
+      "asset": "assets/illustrations/c191cb3752ce0b748800.webp",
+      "bytes": 31640,
+      "sha256": "c191cb3752ce0b748800c849896ff0592a7fc471fc9f9a487d55fe69fbc258b0",
+      "width": 1440,
+      "height": 960
+    },
+    {
+      "page": "chapters/03-20.html",
+      "asset": "assets/illustrations/31c4ab05c56b2877a641.webp",
+      "bytes": 35956,
+      "sha256": "31c4ab05c56b2877a64128e52c823f9a811e09b7bbd3b100ad09f57a735cd217",
+      "width": 1440,
+      "height": 960
+    },
+    {
+      "page": "chapters/N-01.html",
+      "asset": "assets/illustrations/c9a7325d6d873b87ef25.webp",
+      "bytes": 30606,
+      "sha256": "c9a7325d6d873b87ef258bc44932196f2fee8112001d8fd2a6651ef9a1e6b07a",
+      "width": 1440,
+      "height": 960
+    },
+    {
+      "page": "features/thought.html",
+      "asset": "assets/illustrations/014ce4f75dc97369145b.webp",
+      "bytes": 32492,
+      "sha256": "014ce4f75dc97369145bd240f6f3da1db539533511722f45dd06adf5116436e7",
+      "width": 337,
+      "height": 325
+    },
+    {
+      "page": "features/transition.html",
+      "asset": "assets/illustrations/b161f7492bea4b840b08.webp",
+      "bytes": 40012,
+      "sha256": "b161f7492bea4b840b08393042274dbba6d4f3d86177ce603bd9e3f3cc47ac65",
+      "width": 343,
+      "height": 331
+    },
+    {
+      "page": "features/yamatai.html",
+      "asset": "assets/illustrations/6b8dc4e736fbba5b4c08.webp",
+      "bytes": 44086,
+      "sha256": "6b8dc4e736fbba5b4c0852d9ee15258a8780be2162673aa632d7be6d93b2a771",
+      "width": 341,
+      "height": 332
+    },
+    {
+      "page": "history/h-01.html",
+      "asset": "assets/illustrations/3ba483b36fbcb93ccaf9.webp",
+      "bytes": 30600,
+      "sha256": "3ba483b36fbcb93ccaf9ab401449d1395e06bd7b7c5909105170727593d247c0",
+      "width": 1440,
+      "height": 960
+    },
+    {
+      "page": "history/h-02.html",
+      "asset": "assets/illustrations/392bb1e3fe2ba4a2f06b.webp",
+      "bytes": 31996,
+      "sha256": "392bb1e3fe2ba4a2f06bcd9bdb7940655902a6ebc8b77b00762f5db1e08fb801",
+      "width": 1440,
+      "height": 960
+    },
+    {
+      "page": "history/h-03.html",
+      "asset": "assets/illustrations/bc59a14506468f36045b.webp",
+      "bytes": 32080,
+      "sha256": "bc59a14506468f36045bafcdd767020bf6434ec12e55ab42eab14bafcc0512a8",
+      "width": 1440,
+      "height": 960
+    },
+    {
+      "page": "history/h-04.html",
+      "asset": "assets/illustrations/9b6f2eea410b1fb7217f.webp",
+      "bytes": 27304,
+      "sha256": "9b6f2eea410b1fb7217f64e9dfbadb773a5ee0b92332a1a2b8d5c2b84b39983d",
+      "width": 1440,
+      "height": 960
+    }
+  ]
+}

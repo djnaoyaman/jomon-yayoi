@@ -1,0 +1,37 @@
+{
+  "id": "/jomon-yayoi/",
+  "name": "縄文・弥生の教科書 MINA",
+  "short_name": "縄文・弥生",
+  "description": "史実・学説・考察を区別しながら、縄文・弥生時代を学ぶオンライン教科書。",
+  "lang": "ja",
+  "dir": "ltr",
+  "start_url": "/jomon-yayoi/",
+  "scope": "/jomon-yayoi/",
+  "display": "standalone",
+  "background_color": "#FFFFFF",
+  "theme_color": "#FFFFFF",
+  "categories": [
+    "education",
+    "books"
+  ],
+  "icons": [
+    {
+      "src": "/jomon-yayoi/assets/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/jomon-yayoi/assets/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/jomon-yayoi/assets/icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

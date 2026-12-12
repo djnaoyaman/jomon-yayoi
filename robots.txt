@@ -1,0 +1,5 @@
+# GitHub Pages project-path reference. Robots rules are read at the host root.
+# Public-page inclusion is controlled by each page robots meta tag.
+User-agent: *
+Allow: /jomon-yayoi/
+Sitemap: https://djnaoyaman.github.io/jomon-yayoi/sitemap.xml
