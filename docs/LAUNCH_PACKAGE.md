@@ -11,17 +11,30 @@
 - インデックス対象582ページ。検索、旧版一覧、使い方案内、404の4ページはnoindex。
 - 個別共有カード586枚。1200×630px、PNG。タイトルとカテゴリに対応した組版で、記事の新規挿絵ではありません。
 - 既存の埋め込み画像44件は元のバイト列を保持して外出し。寸法と可変高さを設定しました。
-- ローカル検査で内部参照11,542件、ページ内参照2,211件を確認。エラー0、重複title・description・canonical・og:url・og:imageは0件。
+- 最新の静的検査で内部参照11,547件、ページ内参照2,211件、固有アセット650件を確認。エラー0・注意0、重複title・description・canonical・og:url・og:imageは0件。
 
 ## 公開・検証の記録
 
-公開前の静的検査は完了。本番の配信検査と実ブラウザ確認は公開後に記録します。
+公開コミット `83f5c7c90e7dfe4187fecafb67af9b9669ec83ac` のGitHub Pages配信が成功しました（[run 48941961561](https://github.com/djnaoyaman/jomon-yayoi/actions/runs/48941961561)）。対象URLの本番照合も完了しました。
+
+2026年12月12日15時38分22秒〜15時47分51秒（日本時間）の主監査は、正規HTML586、アセット646、存在しないURL1の計1,233URLが成功し、エラー0・注意0でした。HTTP 200が1,232件、期待どおりのHTTP 404が1件で、全応答のバイト列がローカルの検査対象と一致しました。
+
+同日15時46分42秒〜15時46分53秒（日本時間）に表紙5枚を別途確認し、5件すべてでHTTPS 200、image/webp、1024×1536px、画像のデコード、バイト列一致を確認しました。01は主監査と重複するため、新たに確認したURLは02〜05の4件です。主監査と補完を合わせた確認済みURLは、重複を除いて1,237件です。
+
+JS内の表紙パスも検査対象に加えた静的検査は、同日15時50分36秒（日本時間）に完了しました。全586HTML、固有アセット650件が対象で、エラー0・注意0です。主監査の記録は1,233件のまま保持し、表紙の補完記録と区別しています。
+
+PC Chrome（1363×936）でトップ、記事検索、遺跡記事、旧URLからの特集記事、404からの復帰を確認しました。トップのヘッダー内ロゴ画像は0、表紙は1024×1536から440×660で表示し、切り替えも動作。検索「三内丸山」は5件を返し、記事へ移動できました。各確認ページで横方向のはみ出しはありません。
+
+リンクコピーは成功通知と正規URLを持つ代替入力欄まで確認しました。ブラウザツールのクリップボード読戻しは空だったため、OSへの貼り付け結果は確認済みとしません。ネイティブのWeb Shareとスマホ実機は別途確認が必要です。
 
 | 項目 | 証拠 |
 |---|---|
 | 変更前の公開コミット | `868f09d566d8d5359a66fda4a9e5bf5ad4e6ea17` |
 | URLと検索掲載方針 | [launch-url-inventory.json](launch-url-inventory.json) |
 | 静的検査 | [launch-static-audit.json](launch-static-audit.json) / [読みやすい版](launch-static-audit.md) |
+| 本番の主監査・1,233URL | [launch-live-audit.json](launch-live-audit.json) / [読みやすい版](launch-live-audit.md) |
+| 表紙5枚の補完・追加4URL | [launch-cover-http-audit.json](launch-cover-http-audit.json) |
+| 実ブラウザの観測 | [launch-browser-audit.json](launch-browser-audit.json) |
 | 共有カード実寸・ハッシュ | [launch-card-manifest.json](launch-card-manifest.json) |
 | 既存画像の同一性 | [launch-image-extraction.json](launch-image-extraction.json) |
 | アイコン仕様・来歴 | [assets/icons/README.md](../assets/icons/README.md) |
@@ -34,13 +47,13 @@
 |---|---|---|
 | 1 | URL台帳・固有メタデータ | 全586ページを台帳化。title、description、canonical、H1が一致。各指定1件、重複0。生HTMLに設定。 |
 | 2 | 検索対象・旧URL | 582ページをindex、4ページをnoindex。旧ハッシュ転送101件を維持し、Object継承プロパティへの誤転送を修正。 |
-| 3 | sitemap | 正規・index対象582URLのみ。台帳と集合一致、noindex・ハッシュ・404・重複0。未確認のlastmodを追加しない。本番HTTP確認は公開後。 |
+| 3 | sitemap | 正規・index対象582URLのみ。台帳と集合一致、noindex・ハッシュ・404・重複0。未確認のlastmodを追加しない。本番HTTPS 200、application/xml、ローカルとのバイト列一致を確認済み。 |
 | 4 | JSON-LD | トップ、Article、CollectionPage、SearchResultsPage、案内ページを分け、本文の見出し・URL・画像と一致。架空の日付や専門家情報は追加しない。 |
 | 5 | LLMO | llms.txtに正規URL群、出典確認の方針、公開範囲、編集上の留意点を記載。全文複製のllms-full.txtは不要と判断。 |
 | 6 | SEM準備 | 3特集の着地先URL、ページ固有の説明、共有情報を整備。広告出稿・有料契約は行わない。コンバージョン計測はGA4設定後。 |
 | 7 | OGP・Xカード | 生HTMLに1組。タイトル、説明、URL、画像、alt、実寸を一致。 |
 | 8 | 固有の共有カード | 586枚のファイルハッシュがすべて異なる。各本文の題を示す組版。別記事でトップカードを流用しない。 |
-| 9 | 画像配信・権利 | 公開HTTPS URLとPNG1200×630を指定。カードはサイトの題・カテゴリの自作組版。Noto CJK利用。実寸と容量検査済み、本番MIME/200は公開後。 |
+| 9 | 画像配信・権利 | カード586枚すべてで本番HTTPS 200、image/png、1200×630px、ローカルとのバイト列一致を確認。カードはサイトの題・カテゴリの自作組版。Noto CJK利用。表紙5枚のWebP配信も別記録で確認済み。 |
 | 10 | 小さいカードでの判読 | 白地・黒文字・ピンクの見出し、最大3行。余白内の描画を機械確認し、代表カードを目視。SNSアプリ内の切り抜きは未確認。 |
 | 11 | 共有・コピー・旧リンク | 正規URLからqueryとhashを除いて共有。Clipboard拒否時は手動コピー欄。101旧リンクの転送先は実在。代表SNS実プレビュー・再取得は未確認。 |
 | 12 | favicon | SVG、ICO16/32/48、PNG16/32を整備。 |
@@ -49,27 +62,42 @@
 | 15 | Safari固定タブ | 単色のベクターマスクを設定。 |
 | 16 | manifest | 表示名、説明、言語、standalone、色、scope/start_url/idをプロジェクト配下に統一。オフライン対応は実装していない。 |
 | 17 | ホーム画面案内 | [使い方](../about/use.html)を追加。Apple/Google公式案内へのリンク付き。 |
-| 18 | 画面幅・縦横 | 表紙の自然な2対3比率、可変幅、画像の自動高さを維持。スマホ・タブレット実機と縦横操作は未確認。PC実ブラウザは公開後。 |
+| 18 | 画面幅・縦横 | 表紙の自然な2対3比率、可変幅、画像の自動高さを維持。スマホ・タブレット実機と縦横操作は未確認。PC実ブラウザでは主要5ページ型・経路を確認済み。 |
 | 19 | セーフエリア・操作 | viewport-fit、safe-area、44pxの主要操作領域、本文スキップとフォーカス表示を整備。 |
 | 20 | 読み上げ・色・動き | ボタンの読み上げ名、通知用status、選択可能なURL、フォーカス復帰、reduced-motionを実装。全画面の実支援技術検査は未実施。 |
 | 21 | ページ上部へ | フッター付近のリンク。既存の上部リンクがあるページでは追加せず重複回避。 |
 | 22 | 操作バーの余白 | 共有操作はフッター前の小型列。固定バーを増やさず、空通知欄は非表示。 |
-| 23 | 本物の404 | GitHub Pages用404.htmlを追加。noindex、アイコン、トップ・記事検索への絶対リンク付き。実在しないURLのHTTP404は公開後確認。 |
+| 23 | 本物の404 | 実在しないURLで本番HTTP 404を確認。独自404.htmlとのバイト列一致、noindex、トップ・記事検索への復帰リンクも確認済み。 |
 | 24 | 速度・画像 | 表紙WebPを維持。カード全586枚で約9.8MB、1枚最大約30KB。既存44画像をバイト同一で外出し、寸法属性で領域確保。実ユーザーのCore Web Vitalsは未測定。 |
 | 25 | 日本語・内容・統一感 | 既存本文テキストは変更0。新規案内とメタデータを日本語で整備。厳密な原報告・史実の全件照合は別の継続課題。 |
 | 26 | YouTube Premium | 音楽サイトではないため対象外。 |
-| 27 | GA4 | ユーザー確認で専用測定IDは未作成。現時点ではタグ未設定、受信未確認。専用ストリーム設定後に別途判定。 |
+| 27 | GA4 | ユーザー確認で専用測定IDは未作成。現時点ではタグ未設定、受信未確認。Google Analyticsのサインイン画面を確認。専用ストリーム設定にはGoogleログインが必要。 |
 | 28 | 安全性 | 最終HTMLに対応するscript SHA256付きCSP、same-origin資源、object/base制限、referrer設定を追加。外部への自動送信なし。新規タブリンクなし。 |
-| 29 | 本番巡回・外部確認 | 公開後に全URLとアセットを機械巡回する。SNS実プレビュー、Search Consoleの取得、実際の登録はそれぞれ未確認。 |
+| 29 | 本番巡回・外部確認 | 主監査1,233URLは全件成功・エラー0・注意0。表紙5枚の補完も5件成功で、新規4URLを加えたユニーク1,237URLを確認。SNS実プレビュー、Search Consoleの取得・実登録、スマホ実機は引き続き未確認。 |
 | 30 | 根拠・継続検査 | 日時、件数、重複、例外、未確認をJSON/Markdownに保存。生成・検査コマンドをREADMEに記載。 |
 
 ## 検索・ホストの設定
 
 GitHub Pagesのプロジェクト配下は `/jomon-yayoi/` です。プロジェクト内のrobots.txtはホスト直下のrobots.txtを置き換えないため、検索除外は各HTMLのrobotsメタで指定します。ホスト直下の現行robots.txtは `/MINERALion/` のみをクロール除外しており、本サイトのクロールは禁止していません。
 
-本サイトのsitemapをホスト直下から案内する設定は、本番サイトマップ配信後に記録します。Search Consoleでの取得成功と実際のインデックス登録は、ファイル配信の成功だけでは確認できません。
+ホスト直下のrobots.txtに本サイトのsitemap案内1行を追加し、公開HTTP 200と配信内容を確認しました（[設定コミット d3bfd61](https://github.com/djnaoyaman/djnaoyaman.github.io/commit/d3bfd61b9c19c32acf85bd1015e0c51a41c71e51)）。他サイトの行とクロール制限は保持しています。Search Consoleでの取得成功と実際のインデックス登録は、ファイル配信の成功だけでは確認できません。
 
 静的ホスティングのためCSPはmeta形式です。HTTPヘッダー限定のframe-ancestors、レポート専用CSP等の実装済みとは扱いません。JavaScriptを変更したら、必ず `finalize_launch.py` でハッシュを再計算します。
+
+## Google側の設定準備
+
+専用測定IDは未作成というユーザー回答を確認済みです。Google Analyticsはサインイン画面で停止しており、アカウントやストリームはまだ作成していません。ログイン後に既存のアカウント・プロパティを確認し、重複作成を避けて設定します。
+
+| 設定対象 | 用意した内容 |
+|---|---|
+| サイト名・ストリーム名 | 縄文・弥生の教科書 MINA |
+| ウェブストリームURL | https://djnaoyaman.github.io/jomon-yayoi/ |
+| 新しいプロパティが必要な場合のタイムゾーン | 日本 / Asia/Tokyo |
+| 通貨 | 日本円 JPY |
+| Search Consoleの対象 | URLプレフィックス https://djnaoyaman.github.io/jomon-yayoi/ |
+| サイトマップ | https://djnaoyaman.github.io/jomon-yayoi/sitemap.xml |
+
+GA4は実際に発行された測定IDをコードへ設定し、CSPもタグ配信先に合わせて更新したうえで、タグの配信とイベント受信を別々に確認します。Search Consoleは既存プロパティの有無、所有権、サイトマップ取得、実際のインデックス登録を分けて記録します。
 
 ## 維持する方針
 
@@ -81,3 +109,6 @@ GitHub Pagesのプロジェクト配下は `/jomon-yayoi/` です。プロジェ
 - [MDN — Content Security Policy](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/CSP)
 - [Apple — iPhoneのSafariでホーム画面に追加](https://support.apple.com/ja-jp/guide/iphone/iph42ab2f3a7/ios)
 - [Google — Chromeでウェブサイトのショートカットを作成](https://support.google.com/chrome/answer/15085120?co=GENIE.Platform%3DAndroid&hl=ja)
+
+- [Google — GA4のプロパティとデータストリーム](https://support.google.com/analytics/answer/9304153?hl=ja)
+- [Google — Search Consoleのプロパティ追加](https://support.google.com/webmasters/answer/34592?hl=ja)

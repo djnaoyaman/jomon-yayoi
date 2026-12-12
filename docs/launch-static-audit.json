@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
   "mode": "static",
-  "started_at": "2026-12-12T06:22:47+00:00",
-  "finished_at": "2026-12-12T06:22:49+00:00",
+  "started_at": "2026-12-12T06:50:34+00:00",
+  "finished_at": "2026-12-12T06:50:36+00:00",
   "base_url": "https://djnaoyaman.github.io/jomon-yayoi/",
-  "source_commit": "868f09d566d8d5359a66fda4a9e5bf5ad4e6ea17",
+  "source_commit": "83f5c7c90e7dfe4187fecafb67af9b9669ec83ac",
   "scope": {
     "inventory_pages": 586,
     "html_files": 586,
     "indexable_pages": 582,
-    "internal_references_checked": 11542,
+    "internal_references_checked": 11547,
     "fragments_checked": 2211,
     "social_images": 586,
     "unique_icon_declarations": 7,
-    "unique_assets": 646
+    "unique_assets": 650
   },
   "summary": {
     "errors": 0,
@@ -12418,7 +12418,8 @@
   "limitations": [
     "スマートフォン実機での表示・操作は、この自動検査では未確認。",
     "SNS各社の実際のカードプレビュー・キャッシュ更新は未確認。",
-    "GA4の設定・イベント受信とGoogle Search Consoleの登録・インデックス状況は未確認。",
+    "GA4は専用測定IDが未作成のため今回の公開版では未設定。イベント受信は未確認。",
+    "Google Search Consoleの登録・インデックス状況は未確認。",
     "歴史記述・出典内容・ルビの専門的な正確性は、この公開監査の対象外。",
     "外部出典サイトの到達性・内容とホストルートのrobots.txtの管理状態は対象外。"
   ]

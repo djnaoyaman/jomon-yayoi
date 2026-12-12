@@ -1,0 +1,84 @@
+{
+  "checked_at": "2026-12-12T15:37:53+09:00",
+  "release_commit": "83f5c7c90e7dfe4187fecafb67af9b9669ec83ac",
+  "browser": "Cloud Chrome desktop",
+  "viewport_css_pixels": [
+    1363,
+    936
+  ],
+  "observations": [
+    {
+      "page": "/jomon-yayoi/",
+      "title_matches": true,
+      "canonical": "https://djnaoyaman.github.io/jomon-yayoi/",
+      "og_url_matches_canonical": true,
+      "header_logo_image_count": 0,
+      "cover_loaded": true,
+      "cover_natural_size": [
+        1024,
+        1536
+      ],
+      "cover_display_size": [
+        440,
+        660
+      ],
+      "cover_switch": "01 -> 03",
+      "horizontal_overflow": false,
+      "share_tools_count": 1
+    },
+    {
+      "page": "/jomon-yayoi/library.html",
+      "query": "三内丸山",
+      "results": 5,
+      "click_destination": "/jomon-yayoi/sites/1632-007.html",
+      "robots": "noindex,follow",
+      "horizontal_overflow": false
+    },
+    {
+      "page": "/jomon-yayoi/sites/1632-007.html",
+      "title_matches": true,
+      "canonical_matches_og_url": true,
+      "copy_field_matches_canonical": true,
+      "main_landmarks": 1,
+      "share_tools_count": 1,
+      "horizontal_overflow": false
+    },
+    {
+      "legacy_url": "/jomon-yayoi/#page-features-yamatai",
+      "resolved_url": "/jomon-yayoi/features/yamatai.html",
+      "title_matches": true,
+      "canonical_matches": true,
+      "article_image_loaded": true,
+      "horizontal_overflow": false
+    },
+    {
+      "page": "/jomon-yayoi/__launch_missing_check__.html",
+      "custom_404_visible": true,
+      "robots": "noindex,follow",
+      "share_tools_count": 0,
+      "return_home_click_success": true,
+      "horizontal_overflow": false
+    }
+  ],
+  "clipboard": {
+    "success_notice_seen": true,
+    "canonical_value_present_in_manual_copy_input": true,
+    "browser_clipboard_readback": "empty in browser tool; exact clipboard contents not verified",
+    "native_web_share": "not available in this desktop browser; copy alternative present"
+  },
+  "console": {
+    "site_csp_violations_observed": 0,
+    "extension_metadata_errors_excluded": true
+  },
+  "not_verified": [
+    "physical iPhone/Android/tablet and orientation",
+    "representative social-network preview/cache refresh",
+    "OS-level paste result and native Web Share",
+    "assistive-technology audit across all pages"
+  ],
+  "ga4": {
+    "dedicated_id_exists": false,
+    "reason": "User confirmed no dedicated measurement ID on 2026-12-12",
+    "browser_state": "Google Analytics sign-in screen; login required to create a dedicated stream"
+  }
+}

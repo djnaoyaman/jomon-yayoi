@@ -15,7 +15,7 @@ import argparse
 import base64
 from collections import Counter, defaultdict
 from concurrent.futures import ThreadPoolExecutor, as_completed
-from datetime import datetime, timezone
+from datetime import datetime, timezone, timedelta
 import hashlib
 from html.parser import HTMLParser
 import json
@@ -432,6 +432,20 @@ class Audit:
             if target.suffix.lower() != ".html":
                 self.resource(resolved)
 
+        if path == "index.html":
+            # The other four covers are selected by JS rather than an HTML src.
+            # Read only these fixed quoted paths; never execute page scripts.
+            cover_paths = {
+                match.group(2)
+                for script in parsed.scripts
+                for match in re.finditer(r"(['\"])(assets/covers/portrait-[0-9]{2}\.webp)\1", script["text"])
+            }
+            for value in sorted(cover_paths):
+                self.reference_count += 1
+                resolved = urljoin(expected["url"], value)
+                if self.resource(resolved) is None:
+                    self.issue("cover_asset_missing", path, "表紙切り替えで使う画像の実体がありません。", value)
+
     def icon(self, url: str, declared: str, origin: str) -> None:
         asset = self.resource(url, "icon")
         if asset is None:
@@ -715,7 +729,7 @@ def run_live(audit: Audit, timeout: int, workers: int) -> dict:
     jobs.append(missing)
     unique_jobs = {job["url"]: job for job in jobs}
     results = []
-    with ThreadPoolExecutor(max_workers=min(6, workers)) as pool:
+    with ThreadPoolExecutor(max_workers=min(12, workers)) as pool:
         futures = {pool.submit(live_request, job, audit.root, audit.base, timeout): job["url"] for job in unique_jobs.values()}
         for future in as_completed(futures):
             try:
@@ -730,7 +744,7 @@ def run_live(audit: Audit, timeout: int, workers: int) -> dict:
               for row in results for item in row.get("issues", [])]
     return {"schema_version": 1, "mode": "live", "started_at": started, "finished_at": stamp(),
             "base_url": audit.base, "source_commit": git_commit(audit.root),
-            "request_settings": {"method": "GET", "parallel_requests": min(6, workers), "timeout_seconds": timeout,
+            "request_settings": {"method": "GET", "parallel_requests": min(12, workers), "timeout_seconds": timeout,
                                  "maximum_attempts": 2, "cache_control": "no-cache"},
             "scope": {"urls": len(unique_jobs), "canonical_pages": len(audit.page_results),
                       "assets": len(audit.resources), "missing_page_checks": 1},
@@ -746,7 +760,8 @@ def write_report(root: Path, report: dict) -> None:
     base.with_suffix(".json").write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     label = "静的" if mode == "static" else "公開URL"
     status = report["summary"]
-    lines = [f"# ローンチ {label}監査", "", f"確認日時 UTC　{report['finished_at']}", "",
+    checked_jst = datetime.fromisoformat(report["finished_at"]).astimezone(timezone(timedelta(hours=9)))
+    lines = [f"# ローンチ {label}監査", "", f"確認日時 JST　{checked_jst.isoformat(timespec='seconds')}", "",
              f"自動検査のエラー {status['errors']}件、注意 {status['warnings']}件。", "",
              "## 確認範囲", ""]
     for key, value in report["scope"].items():
@@ -769,7 +784,7 @@ def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--root", type=Path, default=ROOT, help="Repository checkout to inspect")
     parser.add_argument("--live", action="store_true", help="GET every canonical URL and unique referenced asset")
-    parser.add_argument("--workers", type=int, default=6, choices=range(1, 7), metavar="1..6")
+    parser.add_argument("--workers", type=int, default=6, choices=range(1, 13), metavar="1..12")
     parser.add_argument("--timeout", type=int, default=20, choices=range(1, 21), metavar="1..20")
     args = parser.parse_args()
     root = args.root.resolve()

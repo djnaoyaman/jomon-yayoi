@@ -31,6 +31,8 @@ python3 tools/check_launch.py
 python3 tools/check_launch.py --live
 ```
 
+本番巡回の並列数は標準6です。必要に応じて `--workers 12` まで指定できます。HTTPの失敗は1回だけ再試行します。
+
 ホーム画面用アイコンの再生成は `python3 tools/build_icons.py`。元マークの来歴は [アイコン仕様](assets/icons/README.md) を参照してください。
 
 ## 検索・計測の扱い

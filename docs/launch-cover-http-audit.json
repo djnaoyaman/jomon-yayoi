@@ -1,0 +1,184 @@
+{
+  "audit": "MINA production cover images HTTP and byte audit",
+  "release_commit": "83f5c7c",
+  "started_at_jst": "2026-12-12T15:46:42.500238+09:00",
+  "completed_at_jst": "2026-12-12T15:46:53.037452+09:00",
+  "concurrency": 5,
+  "maximum_attempts_per_url": 2,
+  "expected_count": 5,
+  "checked_count": 5,
+  "passed_count": 5,
+  "all_passed": true,
+  "results": [
+    {
+      "path": "assets/covers/portrait-01.webp",
+      "url": "https://djnaoyaman.github.io/jomon-yayoi/assets/covers/portrait-01.webp",
+      "local_bytes": 327862,
+      "local_sha256": "b6b57e0c8ba0021cfde96a854970c937baf972afb074ed69e042bbf5abf9689c",
+      "expected_dimensions": [
+        1024,
+        1536
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "checked_at_jst": "2026-12-12T15:46:42.507107+09:00",
+          "http_status": 200,
+          "content_type": "image/webp",
+          "content_type_header": "image/webp",
+          "final_url": "https://djnaoyaman.github.io/jomon-yayoi/assets/covers/portrait-01.webp",
+          "content_length_header": "327862",
+          "bytes": 327862,
+          "sha256": "b6b57e0c8ba0021cfde96a854970c937baf972afb074ed69e042bbf5abf9689c",
+          "image_format": "WEBP",
+          "dimensions": [
+            1024,
+            1536
+          ],
+          "mode": "RGB",
+          "pil_decode_ok": true,
+          "sha256_matches_local": true,
+          "bytes_equal_local": true,
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "path": "assets/covers/portrait-02.webp",
+      "url": "https://djnaoyaman.github.io/jomon-yayoi/assets/covers/portrait-02.webp",
+      "local_bytes": 322298,
+      "local_sha256": "08ed9820793c0dad80ca0e0e9495b74b145c8c7686b1651f805d92259a3a3de7",
+      "expected_dimensions": [
+        1024,
+        1536
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "checked_at_jst": "2026-12-12T15:46:42.506437+09:00",
+          "http_status": 200,
+          "content_type": "image/webp",
+          "content_type_header": "image/webp",
+          "final_url": "https://djnaoyaman.github.io/jomon-yayoi/assets/covers/portrait-02.webp",
+          "content_length_header": "322298",
+          "bytes": 322298,
+          "sha256": "08ed9820793c0dad80ca0e0e9495b74b145c8c7686b1651f805d92259a3a3de7",
+          "image_format": "WEBP",
+          "dimensions": [
+            1024,
+            1536
+          ],
+          "mode": "RGB",
+          "pil_decode_ok": true,
+          "sha256_matches_local": true,
+          "bytes_equal_local": true,
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "path": "assets/covers/portrait-03.webp",
+      "url": "https://djnaoyaman.github.io/jomon-yayoi/assets/covers/portrait-03.webp",
+      "local_bytes": 316606,
+      "local_sha256": "119d84430baae99a3815d1cb6e9e5b1ea68d8ac1bdca35fba6808583c1fc3599",
+      "expected_dimensions": [
+        1024,
+        1536
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "checked_at_jst": "2026-12-12T15:46:42.507529+09:00",
+          "http_status": 200,
+          "content_type": "image/webp",
+          "content_type_header": "image/webp",
+          "final_url": "https://djnaoyaman.github.io/jomon-yayoi/assets/covers/portrait-03.webp",
+          "content_length_header": "316606",
+          "bytes": 316606,
+          "sha256": "119d84430baae99a3815d1cb6e9e5b1ea68d8ac1bdca35fba6808583c1fc3599",
+          "image_format": "WEBP",
+          "dimensions": [
+            1024,
+            1536
+          ],
+          "mode": "RGB",
+          "pil_decode_ok": true,
+          "sha256_matches_local": true,
+          "bytes_equal_local": true,
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "path": "assets/covers/portrait-04.webp",
+      "url": "https://djnaoyaman.github.io/jomon-yayoi/assets/covers/portrait-04.webp",
+      "local_bytes": 359692,
+      "local_sha256": "bd26c22f5e34ad2a631244632c5e6dddc625d9c235601be862d79ef67810b4f6",
+      "expected_dimensions": [
+        1024,
+        1536
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "checked_at_jst": "2026-12-12T15:46:42.508085+09:00",
+          "http_status": 200,
+          "content_type": "image/webp",
+          "content_type_header": "image/webp",
+          "final_url": "https://djnaoyaman.github.io/jomon-yayoi/assets/covers/portrait-04.webp",
+          "content_length_header": "359692",
+          "bytes": 359692,
+          "sha256": "bd26c22f5e34ad2a631244632c5e6dddc625d9c235601be862d79ef67810b4f6",
+          "image_format": "WEBP",
+          "dimensions": [
+            1024,
+            1536
+          ],
+          "mode": "RGB",
+          "pil_decode_ok": true,
+          "sha256_matches_local": true,
+          "bytes_equal_local": true,
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "path": "assets/covers/portrait-05.webp",
+      "url": "https://djnaoyaman.github.io/jomon-yayoi/assets/covers/portrait-05.webp",
+      "local_bytes": 312206,
+      "local_sha256": "0f410e3e8696d0fd8276e69bc716e1e40432cd1768e09c2c8c1624ec87cc1272",
+      "expected_dimensions": [
+        1024,
+        1536
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "checked_at_jst": "2026-12-12T15:46:42.509081+09:00",
+          "http_status": 200,
+          "content_type": "image/webp",
+          "content_type_header": "image/webp",
+          "final_url": "https://djnaoyaman.github.io/jomon-yayoi/assets/covers/portrait-05.webp",
+          "content_length_header": "312206",
+          "bytes": 312206,
+          "sha256": "0f410e3e8696d0fd8276e69bc716e1e40432cd1768e09c2c8c1624ec87cc1272",
+          "image_format": "WEBP",
+          "dimensions": [
+            1024,
+            1536
+          ],
+          "mode": "RGB",
+          "pil_decode_ok": true,
+          "sha256_matches_local": true,
+          "bytes_equal_local": true,
+          "passed": true
+        }
+      ],
+      "passed": true
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "observed_at": "2026-12-12T06:38:19+00:00",
+  "source_commit": "83f5c7c90e7dfe4187fecafb67af9b9669ec83ac",
+  "state": "interrupted",
+  "preliminary_checked_urls": 425,
+  "total_urls": 1233,
+  "observed_failed_urls": 0,
+  "parallel_requests": 6,
+  "process_exit_code": 130,
+  "reason": "Root approved restarting the full crawl with 12 workers to reduce elapsed time. No libraries, proxy settings or network routes were changed.",
+  "evidence_limit": "Only progress counters were emitted before interruption. This preliminary result is not the final full-crawl evidence."
+}
