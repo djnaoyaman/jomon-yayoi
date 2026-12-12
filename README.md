@@ -19,6 +19,15 @@
 
 Python 3、Pillow、日本語Noto CJKフォントを使用します。既存記事URLを維持し、本文の変更と公開メタデータの変更を区別します。
 
+初稿・制作日・進捗メモは公開ページに記載しません。出典、資料の刊行日・会期、確認範囲など、読者が根拠を判断するための情報は残します。変更したページだけを指定して、実際の日本時間の更新日をフッターへ反映します。
+
+```sh
+python3 tools/update_public_dates.py --date YYYY-MM-DD path/to/changed-page.html
+python3 tools/update_public_dates.py --check
+```
+
+`--all` は全ページを編集したリリースに限ります。画像や別ページを更新しただけで、対象外のページの日付は進めません。
+
 ```sh
 python3 tools/prepare_brand_links.py
 python3 tools/prepare_launch.py
