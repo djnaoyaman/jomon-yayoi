@@ -1,0 +1,80 @@
+{
+  "checked_at_jst": "2026-12-12T20:45:47+09:00",
+  "commit": "9405eb9006260f6e1298bca72938b286e5741951",
+  "pages_run_id": 48970228624,
+  "checked_urls": 7,
+  "passed_urls": 7,
+  "results": [
+    {
+      "path": "index.html",
+      "url": "https://djnaoyaman.github.io/jomon-yayoi/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 22241,
+      "sha256": "e9914a5548e7d06e7a64d71c89d93a9a4b1bee49c5564867699eb8814e840214",
+      "matches_local": true,
+      "passed": true
+    },
+    {
+      "path": "chapters/01-02.html",
+      "url": "https://djnaoyaman.github.io/jomon-yayoi/chapters/01-02.html",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 13690,
+      "sha256": "6a80b7aaaa80e6f3fbde6c74d95ab35b67f7f5c31fccb67461f1e934edee3ad5",
+      "matches_local": true,
+      "passed": true
+    },
+    {
+      "path": "library.html",
+      "url": "https://djnaoyaman.github.io/jomon-yayoi/library.html",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 137303,
+      "sha256": "efa3689f1b0ff4193b9097104686b476e1767d5eac844d4403d690e3d606b6da",
+      "matches_local": true,
+      "passed": true
+    },
+    {
+      "path": "about/use.html",
+      "url": "https://djnaoyaman.github.io/jomon-yayoi/about/use.html",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 9319,
+      "sha256": "1b8eb07aeb803b664f16ab6a7bf0e591b1bf1e402d226f30000e85619906d60b",
+      "matches_local": true,
+      "passed": true
+    },
+    {
+      "path": "404.html",
+      "url": "https://djnaoyaman.github.io/jomon-yayoi/404.html",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 6233,
+      "sha256": "19f7ca02dcfc0ce31a68d4e1c23c31432dedb52fc3e66b0d99c8bb45e573fb5b",
+      "matches_local": true,
+      "passed": true
+    },
+    {
+      "path": "assets/launch.css",
+      "url": "https://djnaoyaman.github.io/jomon-yayoi/assets/launch.css",
+      "status": 200,
+      "content_type": "text/css; charset=utf-8",
+      "bytes": 6917,
+      "sha256": "4cda80f2fadb398a5a6373c0fc82345e60db88243c7d429ec300a5d9878b4eb4",
+      "matches_local": true,
+      "passed": true
+    },
+    {
+      "path": "assets/icons/mina-dogu.svg",
+      "url": "https://djnaoyaman.github.io/jomon-yayoi/assets/icons/mina-dogu.svg",
+      "status": 200,
+      "content_type": "image/svg+xml",
+      "bytes": 5008,
+      "sha256": "ce9835a372c0959ae4c6f4a385e2525cc1ef053eba6d01a3806187fbb18c9fde",
+      "matches_local": true,
+      "passed": true
+    }
+  ],
+  "scope": "公開した代表HTML・共通CSS・ロゴの配信とローカルバイト一致。画面描画、GA4受信、Google検索登録とは別の確認。"
+}

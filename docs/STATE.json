@@ -36,14 +36,14 @@
     "world_comparison": 20,
     "news": 20
   },
-  "deployment": "トップ共有画像02を含むba740767のPages run48958958288が成功。トップHTMLとOGP画像のHTTP200・内容一致を確認。従来の公開確認は各監査記録に保持。",
+  "deployment": "記事ヘッダーロゴとMINA相互リンクを含む9405eb9のPages run48970228624が成功。代表7URLのHTTP200・ローカルバイト一致を確認。MINA側af4b76aもPagesと全CIが成功し代表5URLを照合済み。",
   "next": "docs/NEXT.md",
   "baseline_zip_sha256": "c9eea89c354bad862b68fd5378e973f447d7616bb5824b05b89217a36445f8d9",
   "baseline_zip_kind": "v0.94 internal manifest verified",
   "quality_reviewed_this_run": 2,
   "static_audited": 570,
   "quality_reviewed_cumulative": 570,
-  "published_commit": "ba7407678e8db1800dea08e9d94f5224fca1fb3d",
+  "published_commit": "9405eb9006260f6e1298bca72938b286e5741951",
   "ogp_text_complete": 570,
   "ogp_image_complete": 570,
   "ruby_present": 570,
@@ -156,10 +156,10 @@
   "illustration_formal_verified_v92": 0,
   "illustration_launch_required": false,
   "launch_target_date_jst": "2026-12-12",
-  "launch_status": "ローンチパックv2、UI修正、ID nullの計測準備コードを公開・検証済み。GA4の既存プロパティへのWebストリーム追加は管理画面エラーで未完。GSC取得・登録、SNS実プレビュー、スマホ実機は未確認。",
+  "launch_status": "ローンチパックv2、記事ヘッダーロゴとMINA相互リンクを公開・確認済み。GA4専用ストリームは明示承認済みだが管理画面の内部エラーで未作成・測定ID未発行。",
   "launch_practical_passed": 570,
   "launch_major_remaining": [
-    "既存GitHub共通GA4プロパティで本サイト用ストリームの有無を確認し、必要な場合だけ追加",
+    "既存GitHub共通GA4プロパティへ本サイト用Webストリームを追加。前回19件を確認し未作成、今回は管理画面エラーで停止。再承認は不要。",
     "実際の本サイト用測定IDで有効化し、タグ配信とGA4受信を別々に確認",
     "Search Consoleのサイトマップ読み込みエラーの原因と取得成功",
     "トップとサイト全体の実際のインデックス登録",
@@ -194,10 +194,10 @@
     "static_errors": 0,
     "static_internal_references": 12134,
     "static_fragments": 2211,
-    "site_release_commit": "ba7407678e8db1800dea08e9d94f5224fca1fb3d",
-    "pages_run_id": 48958958288,
+    "site_release_commit": "9405eb9006260f6e1298bca72938b286e5741951",
+    "pages_run_id": 48970228624,
     "pages_deployment_verified": true,
-    "ga4_configuration_state": "Windsorの読取専用GA4接続で既存GitHub共通プロパティを確認。ユーザー指定どおり既存プロパティにWebストリームを追加し、新規プロパティは作成しない。対象管理画面でも管理カードが表示されずproperty/usersettingsはstatus 0 / Unknown Error。対象ストリームの既存有無、新ストリーム・測定ID・有効化・受信は未確認。原因未特定。",
+    "ga4_configuration_state": "対象ストリーム作成は明示承認済み。前回19ストリームを確認し本サイト用なし。今回は設定欄空白・/admin/streamsと/admin/usersettingsがstatus0 Unknown Error、正規起点でも同じ状態。作成0・実測定IDなし。",
     "browser_audit": "docs/launch-browser-audit.json",
     "host_robots_sitemap_verified": true,
     "host_robots_commit": "d3bfd61b9c19c32acf85bd1015e0c51a41c71e51",
@@ -283,7 +283,7 @@
     "public_sitemap_recheck_at_jst": "2026-12-12T16:25:21+09:00",
     "public_sitemap_recheck_defect_found": false,
     "ga4_existing_dedicated_configuration_verified": false,
-    "latest_published_scope": "UI修正、ID nullの計測準備コード、表紙02を使ったトップ共有画像。GA4自体は未有効。",
+    "latest_published_scope": "共通記事ヘッダー574ページへの既存土偶ロゴ、全586ページのMINAリンク、MINA側の紹介カードとの相互リンク。GA4はID nullの無効設定を維持。",
     "initial_release_commit": "83f5c7c90e7dfe4187fecafb67af9b9669ec83ac",
     "initial_pages_run_id": 48941961561,
     "followup_audit": "docs/launch-followup-audit.json",
@@ -329,7 +329,8 @@
       "height": 630,
       "public_url_verified": true,
       "report": "docs/home-ogp-update.json"
-    }
+    },
+    "brand_reciprocal_report": "docs/brand-reciprocal-update.json"
   },
   "updated_at_jst": "2026-12-12T18:41:25+09:00"
 }

@@ -64,10 +64,10 @@
     "web_stream_created": false,
     "tag_installed": false,
     "reception_verified": false,
-    "admin_observation": "確認済みの既存プロパティの管理画面を開いたが、管理カードが表示されなかった。",
-    "error_message": "property/usersettings: status 0 / Unknown Error",
-    "failure_cause": "未特定。設定取得のエラーを確認したのみで、権限不足やサービス障害とは断定しない。",
-    "creation_scope": "今回の新規作成実績はない。対象は既存GitHub共通プロパティ内の本サイト用Webストリーム。画面を読めず既存対象ストリームの有無は未確認。",
+    "admin_observation": "今回の既存管理画面は設定欄が空白。正規起点からも同じアカウント・プロパティのホームを経て空白の管理画面へ戻り、選択UIは表示されなかった。",
+    "error_message": "/admin/streams and /admin/usersettings: status 0 / Unknown Error",
+    "failure_cause": "原因未特定。今回の停止は承認待ちではない。",
+    "creation_scope": "前回、全19ストリームを表示し本サイト用が未作成であることを確認。今回は明示承認後に管理画面エラーが再発し、新規作成0・測定ID未発行。",
     "existing_dedicated_configuration_verified": false,
     "initial_admin_check": {
       "admin_observation": "管理者、アカウント設定、プロパティ設定の見出しは表示されたが、操作に必要な設定項目が表示されなかった。",
@@ -127,7 +127,7 @@
     "Search Consoleのサイトマップ取得状態と読み込みエラーの原因を確認する。送信受理を取得成功と扱わない。",
     "トップとサイト全体の実登録を確認する。先の登録リクエスト1回の受理を維持し、受理を登録完了と扱わない。"
   ],
-  "updated_at_jst": "2026-12-12T17:25:43+09:00",
+  "updated_at_jst": "2026-12-12T20:46:31+09:00",
   "initial_site_content_commit": "83f5c7c90e7dfe4187fecafb67af9b9669ec83ac",
   "followup_audit": "docs/launch-followup-audit.json",
   "continuation_check_20261212": {
@@ -153,6 +153,10 @@
     "admin_page_recheck": "管理カードが空白で/admin/streamsと/admin/usersettingsがstatus 0 / Unknown Error。原因未特定。",
     "new_streams_created": 0,
     "measurement_id": null,
-    "browser_retry_scope": "ダイアログを閉じて1回再読込。アカウント・プロパティの選択導線を追加確認中。"
+    "browser_retry_scope": "ダイアログを閉じて1回再読込。アカウント・プロパティの選択導線を追加確認中。",
+    "normal_entry_check": "正規起点を1回開いても、設定欄空白の管理画面へ遷移。プロパティの選択UIは表示されない。",
+    "connector_fallback": "WindsorのGA4接続に書込アクションなし。利用可能なツール・プラグインにもGA4ストリーム作成用の管理APIなし。",
+    "stream_created": false,
+    "requires_manual_browser_recovery": true
   }
 }

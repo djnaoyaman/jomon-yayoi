@@ -31,18 +31,70 @@
     "narrow_width_scope": "320px・390pxはCSS上の幅計算で確認。現時点の実ブラウザ描画は未確認。"
   },
   "publication": {
-    "jomon_verified": false,
-    "mina_verified": false,
+    "jomon_verified": true,
+    "mina_verified": true,
     "blocked_at_jst": "2026-12-12T19:53:29+09:00",
     "blocker": "自動承認審査がmainへの反映とMINAのレビュー用ブランチ送信を拒否。対象・内容へのユーザーの明示承認を確認できないとの理由。今回は未公開、PR未作成。",
     "prepared_jomon_commit": "a56bc554beeebe37f12f0b787bfb4ea63d9e054e",
     "prepared_mina_commit": "5ded3b700531fe43c34f0c5ed12e45385c03a4bc",
     "authorization_confirmed_at_jst": "2026-12-12T20:42:56+09:00",
     "authorization": "2サイトの変更をGitHubへ反映して公開し、既存GA4に縄文・弥生専用ストリームを追加して",
-    "blocker_status": "前回の承認ブロックは明示承認により解消。今回の公開結果は確認後に追記。"
+    "blocker_status": "ユーザーの明示承認後に両サイトの公開・HTTP配信確認が完了。blocked_at_jstとblockerは前回の履歴。",
+    "jomon_commit": "9405eb9006260f6e1298bca72938b286e5741951",
+    "jomon_pages_run_id": 48970228624,
+    "jomon_pages_result": "success",
+    "jomon_http_report": "docs/brand-links-live-audit.json",
+    "jomon_http_checked_urls": 7,
+    "jomon_http_passed_urls": 7,
+    "mina_commit": "af4b76aff874f405282e449d44e00bc5997f892b",
+    "mina_pages_run_id": 48969993535,
+    "mina_pages_result": "success",
+    "mina_site_checks_run_id": 48969994609,
+    "mina_site_checks_result": "success",
+    "mina_http_checked_urls": 5,
+    "mina_http_passed_urls": 5,
+    "verified_at_jst": "2026-12-12T20:46:31+09:00"
   },
   "browser_verification": {
-    "completed": false
+    "completed": true,
+    "scope": "公開後のPC Chrome、代表記事chapters/01-02.htmlとトップのみ。スマホ・タブレット実機と別viewportは未確認。",
+    "viewport": {
+      "width": 1363,
+      "height": 936,
+      "device_pixel_ratio": 1
+    },
+    "article": {
+      "logo_count": 1,
+      "logo_rendered_size": [
+        44,
+        44
+      ],
+      "logo_loaded": true,
+      "brand_url": "https://djnaoyaman.github.io/jomon-yayoi/",
+      "publisher_url": "https://djnaoyaman.github.io/",
+      "overlap_observed": false,
+      "horizontal_overflow": false,
+      "document_scroll_width": 1348
+    },
+    "home": {
+      "header_logo_images": 0,
+      "displayed_cover": "03/05 稲作のはじまり",
+      "cover_natural_size": [
+        1024,
+        1536
+      ],
+      "cover_rendered_size": [
+        440,
+        660
+      ],
+      "duplicate_logo_observed": false,
+      "horizontal_overflow": false,
+      "copyright_and_publisher_link_confirmed": true
+    },
+    "mina_browser_ci": {
+      "run_id": 48969994609,
+      "conclusion": "success"
+    }
   },
   "resumed_at_jst": "2026-12-12T19:49:36+09:00",
   "continuation_verification": {
