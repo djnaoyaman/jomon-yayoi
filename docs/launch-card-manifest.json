@@ -1,5 +1,5 @@
 {
-  "kind": "Article-specific typographic cards; no new article illustrations",
+  "kind": "Page-specific sharing cards; homepage preserves selected cover 02",
   "fonts": "Noto CJK, SIL Open Font License 1.1",
   "cards": [
     {
@@ -1988,23 +1988,14 @@
     },
     {
       "page": "index.html",
-      "path": "assets/social/home.png",
+      "path": "assets/social/home-cover-02.png",
       "width": 1200,
       "height": 630,
-      "bytes": 18867,
-      "sha256": "91320b6cdb11451e7a465db267eadbb2e30276049599ef2cb245c1fa562e97c9",
-      "font_size": 78,
-      "lines": [
-        "文字のない時代を、読む。"
-      ],
-      "title_bounds": [
-        [
-          78,
-          339,
-          1014,
-          417
-        ]
-      ]
+      "bytes": 1083471,
+      "sha256": "3ec701322f8d55762a3394ea6a08d9ac11c9a596d265522774f8d14f26bf3d1f",
+      "kind": "preserved-cover",
+      "cover": "02",
+      "subject": "遮光器土偶"
     },
     {
       "page": "library.html",

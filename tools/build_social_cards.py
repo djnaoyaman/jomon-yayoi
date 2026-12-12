@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Render deterministic, article-specific 1200×630 typographic sharing cards.
+"""Render page-specific 1200×630 cards, preserving the selected homepage cover.
 
 Requires Pillow and Noto CJK fonts. Does not alter or generate article artwork.
 Run prepare_launch.py first; metadata and cards use the same URL inventory.
@@ -15,6 +15,7 @@ from pathlib import Path
 from urllib.parse import urlsplit
 
 from PIL import Image, ImageDraw, ImageFont
+from prepare_launch import HOME_SOCIAL_IMAGE
 
 ROOT = Path(__file__).resolve().parents[1]
 PINK = "#e9008e"
@@ -24,6 +25,7 @@ BOLD = Path("/usr/share/fonts/opentype/noto/NotoSansCJK-Bold.ttc")
 SERIF = Path("/usr/share/fonts/opentype/noto/NotoSerifCJK-Bold.ttc")
 NO_START = set("、。，．？！：；）］｝〉》」』】〕…ーぁぃぅぇぉっゃゅょァィゥェォッャュョ")
 NO_END = set("（［｛〈《「『【〔")
+MANIFEST_KIND = "Page-specific sharing cards; homepage preserves selected cover 02"
 
 
 @lru_cache(maxsize=64)
@@ -154,22 +156,70 @@ def render(page: dict) -> tuple[Image.Image, dict]:
     return canvas, {"font_size": size, "lines": lines, "title_bounds": bounds}
 
 
+def preserved_home(page: dict, root: Path) -> dict:
+    """Validate the completed cover without decoding/re-saving its pixel data."""
+    local_path = urlsplit(page["image"]).path.removeprefix("/jomon-yayoi/")
+    if local_path != HOME_SOCIAL_IMAGE:
+        raise ValueError("Homepage card URL is stale; run prepare_launch.py first")
+    source = root / local_path
+    if not source.is_file():
+        raise ValueError(f"Completed homepage cover is required: {source}")
+    with Image.open(source) as image:
+        if image.format != "PNG" or image.size != (1200, 630):
+            raise ValueError("Completed homepage cover must be a 1200×630 PNG")
+        image.verify()
+    data = source.read_bytes()
+    return {"page": "index.html", "path": local_path, "width": 1200, "height": 630,
+            "bytes": len(data), "sha256": hashlib.sha256(data).hexdigest(),
+            "kind": "preserved-cover", "cover": "02", "subject": "遮光器土偶"}
+
+
+def update_home_manifest(root: Path, pages: list[dict], home: dict) -> None:
+    """Replace only the home entry, retaining all other existing card records."""
+    path = root / "docs/launch-card-manifest.json"
+    manifest = json.loads(path.read_text())
+    cards = manifest["cards"]
+    by_page = {card["page"]: card for card in cards}
+    expected = {page["path"] for page in pages}
+    if len(by_page) != len(cards) or set(by_page) != expected:
+        raise ValueError("Existing card manifest must match the inventory before --home-only")
+    manifest["kind"] = MANIFEST_KIND
+    manifest["cards"] = [home if card["page"] == "index.html" else card for card in cards]
+    path.write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + "\n")
+
+
 def main() -> None:
     parser = argparse.ArgumentParser()
-    parser.add_argument("--sample", action="store_true", help="Render five representative cards only")
+    parser.add_argument("--root", type=Path, default=ROOT, help="Repository checkout to build")
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument("--sample", action="store_true", help="Render five representative cards only")
+    mode.add_argument("--home-only", action="store_true", help="Validate the homepage cover and update only its manifest entry")
     args = parser.parse_args()
-    inventory = json.loads((ROOT / "docs/launch-url-inventory.json").read_text())
-    pages = inventory["pages"]
+    root = args.root.resolve()
+    inventory = json.loads((root / "docs/launch-url-inventory.json").read_text())
+    all_pages = inventory["pages"]
+    home_pages = [page for page in all_pages if page["path"] == "index.html"]
+    if len(home_pages) != 1:
+        raise ValueError("Expected one homepage in the inventory")
+    # Preflight before rendering anything, so a missing cover cannot cause a
+    # partial rebuild or silently replace the selected cover with typography.
+    home = preserved_home(home_pages[0], root)
+    pages = all_pages
+    if args.home_only:
+        pages = home_pages
     if args.sample:
         chosen = {"index.html", "features/yamatai.html", "sites/1632-007.html", "terms/term-100.html"}
         longest = max(pages, key=lambda p: len(p["heading"]))["path"]
         pages = [p for p in pages if p["path"] in chosen | {longest}]
     manifest = []
     for i, page in enumerate(pages, 1):
+        if page["path"] == "index.html":
+            manifest.append(home)
+            continue
         local_path = urlsplit(page["image"]).path.removeprefix("/jomon-yayoi/")
         if not local_path.startswith("assets/social/") or ".." in local_path:
             raise ValueError("Unexpected card path")
-        dest = ROOT / local_path
+        dest = root / local_path
         dest.parent.mkdir(parents=True, exist_ok=True)
         image, layout = render(page)
         # A restrained palette keeps small Japanese type sharp and the PNG light.
@@ -180,9 +230,11 @@ def main() -> None:
                          "sha256": hashlib.sha256(dest.read_bytes()).hexdigest(), **layout})
         if i % 100 == 0:
             print(f"Rendered {i}/{len(pages)} cards", flush=True)
-    if not args.sample:
-        (ROOT / "docs/launch-card-manifest.json").write_text(json.dumps({
-            "kind": "Article-specific typographic cards; no new article illustrations",
+    if args.home_only:
+        update_home_manifest(root, all_pages, home)
+    elif not args.sample:
+        (root / "docs/launch-card-manifest.json").write_text(json.dumps({
+            "kind": MANIFEST_KIND,
             "fonts": "Noto CJK, SIL Open Font License 1.1",
             "cards": manifest,
         }, ensure_ascii=False, indent=2) + "\n")

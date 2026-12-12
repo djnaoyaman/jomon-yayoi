@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "recorded_at_jst": "2026-12-12T18:39:40+09:00",
+  "request": "トップページのOGPに5種類の表紙のいずれかを使用し、公開する。",
+  "selected_cover": "02 遮光器土偶・眼",
+  "asset": {
+    "path": "assets/social/home-cover-02.png",
+    "width": 1200,
+    "height": 630,
+    "format": "PNG",
+    "bytes": 1083471,
+    "sha256": "3ec701322f8d55762a3394ea6a08d9ac11c9a596d265522774f8d14f26bf3d1f",
+    "url": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/home-cover-02.png"
+  },
+  "editing": {
+    "mode": "built-in imagegen",
+    "input": "既存の表紙02の横長版 cover-02.webp",
+    "input_sha256": "74d4a5e3812f2f82db6a41b5f42c9916f97388f7b3e221a51bc1b47803f90626",
+    "prompt": "Use case: ads-marketing, edit existing approved cover. Asset type: the homepage Open Graph sharing image for the Japanese website 縄文・弥生の教科書 MINA. Input image is the exact approved cover 02, 遮光器土偶・眼, and is the edit target. Adapt this existing artwork into a wide 1200×630-pixel (1.9047619:1) social sharing card. Preserve the exact recognizable black pen-and-ink dogu face and body, the brilliant magenta brush strokes, Japanese masthead, pink dogu logo, huge JŌMON / YAYOI lettering, and lower-right MINA seal. Keep the same arrangement with lettering left and large dogu face right. The original is already landscape: make only the small canvas/proportion adjustment needed for the requested ratio, primarily using the existing white background at the sides. Do not crop off any lettering, masthead, face, or MINA seal. Keep one Japanese masthead and one pink dogu logo, as in the source, with no duplication. Preserve the existing small top caption 02 遮光器土偶・眼. White opaque background, crisp black lines, magenta accents. This is reuse of the selected approved pattern, not a new creative variation: do not invent objects, change the illustration style, add text, or replace typography. Output one finished horizontal image at exactly 1200×630 if possible, otherwise the exact same 1.9047619:1 aspect ratio at a higher resolution.",
+    "generated_size": [
+      1732,
+      908
+    ],
+    "export": "縦横比を保持して1200×629へ縮小し、白い1200×630のPNGへ書き出し。",
+    "original_portrait_covers_changed": false
+  },
+  "metadata": [
+    "og:image",
+    "twitter:image",
+    "JSON-LD ImageObject"
+  ],
+  "generator_preserves_selected_asset": true,
+  "non_home_html_unchanged": 585,
+  "non_home_cards_unchanged": 585,
+  "homepage_body_unchanged": true,
+  "old_home_png_retained_for_existing_shares": true,
+  "static_audit": {
+    "report": "docs/launch-static-audit.json",
+    "scope": {
+      "inventory_pages": 586,
+      "html_files": 586,
+      "indexable_pages": 582,
+      "internal_references_checked": 12134,
+      "fragments_checked": 2211,
+      "social_images": 586,
+      "unique_icon_declarations": 7,
+      "unique_assets": 652
+    },
+    "summary": {
+      "errors": 0,
+      "warnings": 0,
+      "automated_checks_passed": true
+    }
+  },
+  "publication": {
+    "verified": false,
+    "note": "公開コミットとHTTP照合は配信後に追記。"
+  },
+  "actual_social_platform_preview_verified": false
+}

@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "mode": "static",
-  "started_at": "2026-12-12T08:17:40+00:00",
-  "finished_at": "2026-12-12T08:17:42+00:00",
+  "started_at": "2026-12-12T09:38:43+00:00",
+  "finished_at": "2026-12-12T09:38:45+00:00",
   "base_url": "https://djnaoyaman.github.io/jomon-yayoi/",
-  "source_commit": "0900c062c87a28c30d6aaa44935c101f5859cbdc",
+  "source_commit": "ac3c6f113e18891d5b85d4868b3face4f23c8769",
   "scope": {
     "inventory_pages": 586,
     "html_files": 586,
@@ -1181,12 +1181,12 @@
       "url": "https://djnaoyaman.github.io/jomon-yayoi/",
       "indexable": true,
       "kind": "home",
-      "sha256": "bbce42c720364e5965e269f6032a9bdc99d279b893ee939ee57a69720a04ee89",
+      "sha256": "5e16000fc381f672febcd5e778c270a71b00f2da8aeed20b7e08e39946bc710c",
       "title": "文字のない時代を、読む。 | 縄文・弥生の教科書 MINA",
       "h1": [
         "文字のない時代を、読む。"
       ],
-      "og_image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/home.png"
+      "og_image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/home-cover-02.png"
     },
     {
       "path": "library.html",
@@ -7927,9 +7927,9 @@
     },
     {
       "page": "index.html",
-      "url": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/home.png",
-      "sha256": "91320b6cdb11451e7a465db267eadbb2e30276049599ef2cb245c1fa562e97c9",
-      "bytes": 18867,
+      "url": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/home-cover-02.png",
+      "sha256": "3ec701322f8d55762a3394ea6a08d9ac11c9a596d265522774f8d14f26bf3d1f",
+      "bytes": 1083471,
       "format": "png",
       "width": 1200,
       "height": 630

@@ -24,6 +24,8 @@ from urllib.parse import urlsplit
 BASE_URL = "https://djnaoyaman.github.io/jomon-yayoi/"
 BASE_PATH = "/jomon-yayoi/"
 SITE_NAME = "縄文・弥生の教科書 MINA"
+HOME_SOCIAL_IMAGE = "assets/social/home-cover-02.png"
+HOME_SOCIAL_IMAGE_ALT = "遮光器土偶を描いた『縄文・弥生の教科書 MINA』の表紙02"
 INVENTORY_PATH = "docs/launch-url-inventory.json"
 ANALYTICS_CONFIG_PATH = "tools/launch-config.json"
 MEASUREMENT_ID_RE = re.compile(r"G-[A-Z0-9]{10}\Z")
@@ -208,6 +210,10 @@ def make_description(page: dict, counts: Counter, duplicate_descriptions: set[st
     return bounded_description(sentence(summary))
 
 
+def social_image_alt(page: dict) -> str:
+    return HOME_SOCIAL_IMAGE_ALT if page["path"] == "index.html" else page["heading"] + " | " + SITE_NAME
+
+
 def schema_graph(page: dict, category_urls: dict[str, str]) -> dict:
     url, image, kind = page["url"], page["image"], page["kind"]
     publisher_id, site_id = BASE_URL + "#publisher", BASE_URL + "#website"
@@ -216,7 +222,7 @@ def schema_graph(page: dict, category_urls: dict[str, str]) -> dict:
         {"@type": "WebSite", "@id": site_id, "url": BASE_URL, "name": SITE_NAME,
          "inLanguage": "ja", "publisher": {"@id": publisher_id}},
         {"@type": "ImageObject", "@id": image, "url": image, "width": 1200,
-         "height": 630, "caption": page["heading"] + " | " + SITE_NAME},
+         "height": 630, "caption": social_image_alt(page)},
     ]
     page_type = {"collection": "CollectionPage", "search": "SearchResultsPage"}.get(kind, "WebPage")
     webpage = {
@@ -294,7 +300,7 @@ def make_head(page: dict, old_head: str, category_urls: dict[str, str],
     esc = lambda value: html.escape(str(value), quote=True)
     robots = "index,follow,max-image-preview:large" if page["indexable"] else "noindex,follow"
     title, description, url, image = (esc(page[key]) for key in ("title", "description", "url", "image"))
-    image_alt = esc(page["heading"] + " | " + SITE_NAME)
+    image_alt = esc(social_image_alt(page))
     og_type = "article" if page["kind"] == "article" else "website"
     # Retain the security policies byte-for-byte, before every script or style.
     # finalize_launch.security() inserts these directly after charset and leaves
@@ -389,12 +395,13 @@ def main() -> None:
             raise ValueError(f"Expected one visible h1: {path}: {visible.headings}")
         kind, category, indexable = classify(path, ledger)
         heading = visible.headings[0]
-        image_name = "home" if path == "index.html" else path.removesuffix(".html").replace("/", "--")
+        image_path = (HOME_SOCIAL_IMAGE if path == "index.html"
+                      else "assets/social/" + path.removesuffix(".html").replace("/", "--") + ".png")
         pages.append({
             "path": path, "url": BASE_URL if path == "index.html" else BASE_URL + path,
             "title": heading + " | " + SITE_NAME, "heading": heading,
             "description": "", "category": category, "indexable": indexable,
-            "kind": kind, "image": BASE_URL + "assets/social/" + image_name + ".png",
+            "kind": kind, "image": BASE_URL + image_path,
             "existing_description": read_description(head.group(2)),
             "paragraphs": visible.paragraphs, "source": source,
             "original_source": original_source, "head_match": head,
