@@ -1,0 +1,899 @@
+{
+  "schema_version": 1,
+  "recorded_at_utc": "2026-12-12T14:16:02.557429+00:00",
+  "scope": "First 14 ready header-image pages",
+  "baseline_commit": "0d85a81475fc8230fac087a4d4abc9a92756dbb8",
+  "rendering_status": "blocked_before_rendering",
+  "browser_setup": {
+    "playwright_version": "1.62.1",
+    "attempt": "playwright install chromium-headless-shell",
+    "browser": "Chrome Headless Shell 151.0.7922.34, build v1234",
+    "result": "failed",
+    "download_url": "https://cdn.playwright.dev/builds/cft/151.0.7922.34/linux64/chrome-headless-shell-linux64.zip",
+    "http_status": 403,
+    "error_summary": "Site Unavailable; Unable to access this site. Standard Playwright retries all failed.",
+    "credential_search_performed": false
+  },
+  "local_http": {
+    "requested_url": "http://127.0.0.1:8765/jomon-yayoi/",
+    "observed": "curl connection refused before and after temporary HTTP server start; started process subsequently stopped",
+    "rendering_attempted": false
+  },
+  "requested_render_cases": [
+    {
+      "page": "history/index.html",
+      "viewports": [
+        {
+          "width": 1360,
+          "height": 900
+        },
+        {
+          "width": 390,
+          "height": 844
+        }
+      ]
+    },
+    {
+      "page": "objects/index.html",
+      "viewports": [
+        {
+          "width": 1360,
+          "height": 900
+        },
+        {
+          "width": 390,
+          "height": 844
+        }
+      ]
+    },
+    {
+      "page": "objects/object-001.html",
+      "viewports": [
+        {
+          "width": 1360,
+          "height": 900
+        },
+        {
+          "width": 390,
+          "height": 844
+        }
+      ]
+    },
+    {
+      "page": "terms/term-005.html",
+      "viewports": [
+        {
+          "width": 1360,
+          "height": 900
+        },
+        {
+          "width": 390,
+          "height": 844
+        }
+      ]
+    },
+    {
+      "page": "world/world-002.html",
+      "viewports": [
+        {
+          "width": 1360,
+          "height": 900
+        },
+        {
+          "width": 390,
+          "height": 844
+        }
+      ]
+    }
+  ],
+  "text_resize_case": {
+    "page": "world/world-002.html",
+    "text_size_percent": 200,
+    "viewport_width": 390,
+    "status": "not_run"
+  },
+  "pending_browser_checks": [
+    "actual image and logo loading",
+    "horizontal overflow at 1360px and 390px",
+    "jump-link click behavior and focus/scroll placement",
+    "200% text-size rendering",
+    "visual clipping, overlap, and full-figure visibility"
+  ],
+  "screenshots": [],
+  "requested_screenshot_directory": "/tmp/header-preview",
+  "static_summary": {
+    "pages_checked": 14,
+    "pages_with_issues": 0,
+    "original_content_unchanged": true,
+    "all_image_files_exist": true,
+    "all_jump_targets_exist": true,
+    "limitation": "Static presence and content checks do not establish successful browser rendering."
+  },
+  "pages": [
+    {
+      "page": "history/index.html",
+      "html_sha256": "59e24682c9f421e8cceda3cafd435060d54a8ecbeebb135ae872fc635619c8c5",
+      "managed_figures": 1,
+      "main_images": 1,
+      "signature_logos": 1,
+      "image_files": [
+        {
+          "url": "/jomon-yayoi/assets/headers/history-v1-1440.webp",
+          "exists": true,
+          "bytes": 308070
+        },
+        {
+          "url": "/jomon-yayoi/assets/headers/history-v1-480.webp",
+          "exists": true,
+          "bytes": 42312
+        },
+        {
+          "url": "/jomon-yayoi/assets/headers/history-v1-960.webp",
+          "exists": true,
+          "bytes": 155100
+        },
+        {
+          "url": "/jomon-yayoi/assets/headers/history-v1-1440.webp",
+          "exists": true,
+          "bytes": 308070
+        },
+        {
+          "url": "/jomon-yayoi/assets/headers/mina-logo.svg",
+          "exists": true,
+          "bytes": 23725
+        }
+      ],
+      "jump": {
+        "href": "#chapter-articles",
+        "target_file_exists": true,
+        "fragment_exists": true
+      },
+      "original_content": {
+        "method": "normalized main text after removing managed figure, jump, intro, and eyebrow only when absent from baseline; article-list link tuples compared",
+        "unchanged": true,
+        "baseline_text_sha256": "5cdd0d38bb3058ca2d11e8d5f838b1403062d8d015881758df19a68960df3867",
+        "current_text_sha256": "5cdd0d38bb3058ca2d11e8d5f838b1403062d8d015881758df19a68960df3867",
+        "article_list_links_unchanged": true,
+        "article_list_link_count": 30
+      },
+      "static_issues": [],
+      "main_image_markup": {
+        "alt": "海辺の舟、森の集落、水田をつないだ風景。",
+        "width": "1440",
+        "height": "960",
+        "loading": "eager",
+        "fetchpriority": "high",
+        "decoding": "async",
+        "sizes": "(max-width: 363px) calc(100vw - 34px), (max-width: 650px) 330px, (max-width: 1040px) calc(40vw - 33.6px), 383px"
+      }
+    },
+    {
+      "page": "news/index.html",
+      "html_sha256": "ab1ffe871ee13f5da48d12227c38178c38e3f65d928b6097dbe904f9bac97cb9",
+      "managed_figures": 1,
+      "main_images": 1,
+      "signature_logos": 1,
+      "image_files": [
+        {
+          "url": "/jomon-yayoi/assets/headers/news-v1-1440.webp",
+          "exists": true,
+          "bytes": 222430
+        },
+        {
+          "url": "/jomon-yayoi/assets/headers/news-v1-480.webp",
+          "exists": true,
+          "bytes": 25806
+        },
+        {
+          "url": "/jomon-yayoi/assets/headers/news-v1-960.webp",
+          "exists": true,
+          "bytes": 105330
+        },
+        {
+          "url": "/jomon-yayoi/assets/headers/news-v1-1440.webp",
+          "exists": true,
+          "bytes": 222430
+        },
+        {
+          "url": "/jomon-yayoi/assets/headers/mina-logo.svg",
+          "exists": true,
+          "bytes": 23725
+        }
+      ],
+      "jump": {
+        "href": "#chapter-articles",
+        "target_file_exists": true,
+        "fragment_exists": true
+      },
+      "original_content": {
+        "method": "normalized main text after removing managed figure, jump, intro, and eyebrow only when absent from baseline; article-list link tuples compared",
+        "unchanged": true,
+        "baseline_text_sha256": "6ff410b5bea2cec12734768a2cfd0505993e5dfd146e54f8c8e78dab9d1e58e3",
+        "current_text_sha256": "6ff410b5bea2cec12734768a2cfd0505993e5dfd146e54f8c8e78dab9d1e58e3",
+        "article_list_links_unchanged": true,
+        "article_list_link_count": 20
+      },
+      "static_issues": [],
+      "main_image_markup": {
+        "alt": "手に持った土器片をルーペで観察し、記録する研究の手元。",
+        "width": "1440",
+        "height": "960",
+        "loading": "eager",
+        "fetchpriority": "high",
+        "decoding": "async",
+        "sizes": "(max-width: 363px) calc(100vw - 34px), (max-width: 650px) 330px, (max-width: 1040px) calc(40vw - 33.6px), 383px"
+      }
+    },
+    {
+      "page": "sites/index.html",
+      "html_sha256": "84229232f5ace063d60009208189daf256c02381eeef4f402c3bdfb38559978d",
+      "managed_figures": 1,
+      "main_images": 1,
+      "signature_logos": 1,
+      "image_files": [
+        {
+          "url": "/jomon-yayoi/assets/headers/sites-v1-1440.webp",
+          "exists": true,
+          "bytes": 321852
+        },
+        {
+          "url": "/jomon-yayoi/assets/headers/sites-v1-480.webp",
+          "exists": true,
+          "bytes": 41444
+        },
+        {
+          "url": "/jomon-yayoi/assets/headers/sites-v1-960.webp",
+          "exists": true,
+          "bytes": 159246
+        },
+        {
+          "url": "/jomon-yayoi/assets/headers/sites-v1-1440.webp",
+          "exists": true,
+          "bytes": 321852
+        },
+        {
+          "url": "/jomon-yayoi/assets/headers/mina-logo.svg",
+          "exists": true,
+          "bytes": 23725
+        }
+      ],
+      "jump": {
+        "href": "#chapter-articles",
+        "target_file_exists": true,
+        "fragment_exists": true
+      },
+      "original_content": {
+        "method": "normalized main text after removing managed figure, jump, intro, and eyebrow only when absent from baseline; article-list link tuples compared",
+        "unchanged": true,
+        "baseline_text_sha256": "10df8bacd8944cf809948529101fa8f275661f1b51adbfcae625698414e84ab2",
+        "current_text_sha256": "10df8bacd8944cf809948529101fa8f275661f1b51adbfcae625698414e84ab2",
+        "article_list_links_unchanged": true,
+        "article_list_link_count": 100
+      },
+      "static_issues": [],
+      "main_image_markup": {
+        "alt": "丘陵の地形の中に、地面を掘り下げた調査区と穴の跡が見える。",
+        "width": "1440",
+        "height": "960",
+        "loading": "eager",
+        "fetchpriority": "high",
+        "decoding": "async",
+        "sizes": "(max-width: 363px) calc(100vw - 34px), (max-width: 650px) 330px, (max-width: 1040px) calc(40vw - 33.6px), 383px"
+      }
+    },
+    {
+      "page": "objects/index.html",
+      "html_sha256": "4346a3d3fc49ee926216487f9195f36c87bf847560d4d3dcdd1e70cf545e473b",
+      "managed_figures": 1,
+      "main_images": 1,
+      "signature_logos": 1,
+      "image_files": [
+        {
+          "url": "/jomon-yayoi/assets/headers/venus-v1-1440.webp",
+          "exists": true,
+          "bytes": 147656
+        },
+        {
+          "url": "/jomon-yayoi/assets/headers/venus-v1-480.webp",
+          "exists": true,
+          "bytes": 16138
+        },
+        {
+          "url": "/jomon-yayoi/assets/headers/venus-v1-960.webp",
+          "exists": true,
+          "bytes": 68344
+        },
+        {
+          "url": "/jomon-yayoi/assets/headers/venus-v1-1440.webp",
+          "exists": true,
+          "bytes": 147656
+        },
+        {
+          "url": "/jomon-yayoi/assets/headers/mina-logo.svg",
+          "exists": true,
+          "bytes": 23725
+        }
+      ],
+      "jump": {
+        "href": "#chapter-articles",
+        "target_file_exists": true,
+        "fragment_exists": true
+      },
+      "original_content": {
+        "method": "normalized main text after removing managed figure, jump, intro, and eyebrow only when absent from baseline; article-list link tuples compared",
+        "unchanged": true,
+        "baseline_text_sha256": "539cc82ac108aed72fbcfa0cb299a7e1067b59aed674344b2ee61320a8d2107a",
+        "current_text_sha256": "539cc82ac108aed72fbcfa0cb299a7e1067b59aed674344b2ee61320a8d2107a",
+        "article_list_links_unchanged": true,
+        "article_list_link_count": 100
+      },
+      "static_issues": [],
+      "main_image_markup": {
+        "alt": "縄文のビーナスの丸い腰、張り出した腹、短い腕と二つの脚。",
+        "width": "1440",
+        "height": "960",
+        "loading": "eager",
+        "fetchpriority": "high",
+        "decoding": "async",
+        "sizes": "(max-width: 363px) calc(100vw - 34px), (max-width: 650px) 330px, (max-width: 1040px) calc(40vw - 33.6px), 383px"
+      }
+    },
+    {
+      "page": "themes/index.html",
+      "html_sha256": "2775c55f98444ee9d2dd81c181f9ab52a118478cba74cf64b4cccf0d3c32190b",
+      "managed_figures": 1,
+      "main_images": 1,
+      "signature_logos": 1,
+      "image_files": [
+        {
+          "url": "/jomon-yayoi/assets/headers/themes-v1-1440.webp",
+          "exists": true,
+          "bytes": 300684
+        },
+        {
+          "url": "/jomon-yayoi/assets/headers/themes-v1-480.webp",
+          "exists": true,
+          "bytes": 40110
+        },
+        {
+          "url": "/jomon-yayoi/assets/headers/themes-v1-960.webp",
+          "exists": true,
+          "bytes": 148810
+        },
+        {
+          "url": "/jomon-yayoi/assets/headers/themes-v1-1440.webp",
+          "exists": true,
+          "bytes": 300684
+        },
+        {
+          "url": "/jomon-yayoi/assets/headers/mina-logo.svg",
+          "exists": true,
+          "bytes": 23725
+        }
+      ],
+      "jump": {
+        "href": "#chapter-articles",
+        "target_file_exists": true,
+        "fragment_exists": true
+      },
+      "original_content": {
+        "method": "normalized main text after removing managed figure, jump, intro, and eyebrow only when absent from baseline; article-list link tuples compared",
+        "unchanged": true,
+        "baseline_text_sha256": "b7bc34894b63d3e2b7b3009a10a14dad70effa448ac831567cc25ff3a2a20203",
+        "current_text_sha256": "b7bc34894b63d3e2b7b3009a10a14dad70effa448ac831567cc25ff3a2a20203",
+        "article_list_links_unchanged": true,
+        "article_list_link_count": 30
+      },
+      "static_issues": [],
+      "main_image_markup": {
+        "alt": "植物の繊維を交互に通し、かごを編んでいく両手。",
+        "width": "1440",
+        "height": "960",
+        "loading": "eager",
+        "fetchpriority": "high",
+        "decoding": "async",
+        "sizes": "(max-width: 363px) calc(100vw - 34px), (max-width: 650px) 330px, (max-width: 1040px) calc(40vw - 33.6px), 383px"
+      }
+    },
+    {
+      "page": "researchers/index.html",
+      "html_sha256": "8876bd24a3f308a2a5e06322b979b2ab43af35a8d283f5d98ec3bc096948204e",
+      "managed_figures": 1,
+      "main_images": 1,
+      "signature_logos": 1,
+      "image_files": [
+        {
+          "url": "/jomon-yayoi/assets/headers/researchers-v1-1440.webp",
+          "exists": true,
+          "bytes": 258042
+        },
+        {
+          "url": "/jomon-yayoi/assets/headers/researchers-v1-480.webp",
+          "exists": true,
+          "bytes": 28988
+        },
+        {
+          "url": "/jomon-yayoi/assets/headers/researchers-v1-960.webp",
+          "exists": true,
+          "bytes": 119568
+        },
+        {
+          "url": "/jomon-yayoi/assets/headers/researchers-v1-1440.webp",
+          "exists": true,
+          "bytes": 258042
+        },
+        {
+          "url": "/jomon-yayoi/assets/headers/mina-logo.svg",
+          "exists": true,
+          "bytes": 23725
+        }
+      ],
+      "jump": {
+        "href": "#chapter-articles",
+        "target_file_exists": true,
+        "fragment_exists": true
+      },
+      "original_content": {
+        "method": "normalized main text after removing managed figure, jump, intro, and eyebrow only when absent from baseline; article-list link tuples compared",
+        "unchanged": true,
+        "baseline_text_sha256": "6607579823be896cd03c663a0e41d4104d58a9b947b08a39a22c49e7437a5724",
+        "current_text_sha256": "6607579823be896cd03c663a0e41d4104d58a9b947b08a39a22c49e7437a5724",
+        "article_list_links_unchanged": true,
+        "article_list_link_count": 30
+      },
+      "static_issues": [],
+      "main_image_markup": {
+        "alt": "発掘区の土や遺物を観察し、ノートに記録する研究者の後ろ姿。",
+        "width": "1440",
+        "height": "960",
+        "loading": "eager",
+        "fetchpriority": "high",
+        "decoding": "async",
+        "sizes": "(max-width: 363px) calc(100vw - 34px), (max-width: 650px) 330px, (max-width: 1040px) calc(40vw - 33.6px), 383px"
+      }
+    },
+    {
+      "page": "museums/index.html",
+      "html_sha256": "c4abecf2621dc234c12532a593cc19816d4f8e99caa2d076304695f739dacc84",
+      "managed_figures": 1,
+      "main_images": 1,
+      "signature_logos": 1,
+      "image_files": [
+        {
+          "url": "/jomon-yayoi/assets/headers/museums-v1-1440.webp",
+          "exists": true,
+          "bytes": 206926
+        },
+        {
+          "url": "/jomon-yayoi/assets/headers/museums-v1-480.webp",
+          "exists": true,
+          "bytes": 24766
+        },
+        {
+          "url": "/jomon-yayoi/assets/headers/museums-v1-960.webp",
+          "exists": true,
+          "bytes": 101902
+        },
+        {
+          "url": "/jomon-yayoi/assets/headers/museums-v1-1440.webp",
+          "exists": true,
+          "bytes": 206926
+        },
+        {
+          "url": "/jomon-yayoi/assets/headers/mina-logo.svg",
+          "exists": true,
+          "bytes": 23725
+        }
+      ],
+      "jump": {
+        "href": "#chapter-articles",
+        "target_file_exists": true,
+        "fragment_exists": true
+      },
+      "original_content": {
+        "method": "normalized main text after removing managed figure, jump, intro, and eyebrow only when absent from baseline; article-list link tuples compared",
+        "unchanged": true,
+        "baseline_text_sha256": "2327ca6674ae6741211eb0151f299b1f1bdb07512d1aaf6d303af2d076de3be7",
+        "current_text_sha256": "2327ca6674ae6741211eb0151f299b1f1bdb07512d1aaf6d303af2d076de3be7",
+        "article_list_links_unchanged": true,
+        "article_list_link_count": 50
+      },
+      "static_issues": [],
+      "main_image_markup": {
+        "alt": "展示ケースに並ぶ土器と土偶を、来館者が静かに見ている。",
+        "width": "1440",
+        "height": "960",
+        "loading": "eager",
+        "fetchpriority": "high",
+        "decoding": "async",
+        "sizes": "(max-width: 363px) calc(100vw - 34px), (max-width: 650px) 330px, (max-width: 1040px) calc(40vw - 33.6px), 383px"
+      }
+    },
+    {
+      "page": "terms/index.html",
+      "html_sha256": "697e3faf523d616ffe539111821e1e619496354320eb14e8faa447a8e5f80528",
+      "managed_figures": 1,
+      "main_images": 1,
+      "signature_logos": 1,
+      "image_files": [
+        {
+          "url": "/jomon-yayoi/assets/headers/terms-v1.svg",
+          "exists": true,
+          "bytes": 86564
+        },
+        {
+          "url": "/jomon-yayoi/assets/headers/mina-logo.svg",
+          "exists": true,
+          "bytes": 23725
+        }
+      ],
+      "jump": {
+        "href": "#chapter-articles",
+        "target_file_exists": true,
+        "fragment_exists": true
+      },
+      "original_content": {
+        "method": "normalized main text after removing managed figure, jump, intro, and eyebrow only when absent from baseline; article-list link tuples compared",
+        "unchanged": true,
+        "baseline_text_sha256": "e795f8cc3a94a9f91897f97fb1b093f6e183d0c48d15d7f2e2d621c1f8f56634",
+        "current_text_sha256": "e795f8cc3a94a9f91897f97fb1b093f6e183d0c48d15d7f2e2d621c1f8f56634",
+        "article_list_links_unchanged": true,
+        "article_list_link_count": 100
+      },
+      "static_issues": [],
+      "main_image_markup": {
+        "alt": "土の重なりと、掘られた穴の中の土器片。右上の円に同じ小片を拡大して示す。",
+        "width": "1440",
+        "height": "960",
+        "loading": "eager",
+        "fetchpriority": "high",
+        "decoding": "async",
+        "sizes": null
+      }
+    },
+    {
+      "page": "unresolved/index.html",
+      "html_sha256": "cde97ff3dec8b9aa1268cc188b6dce81fbe8a7d7a57daf78634fdb4bdda337bb",
+      "managed_figures": 1,
+      "main_images": 1,
+      "signature_logos": 1,
+      "image_files": [
+        {
+          "url": "/jomon-yayoi/assets/headers/unresolved-v1-1440.webp",
+          "exists": true,
+          "bytes": 187010
+        },
+        {
+          "url": "/jomon-yayoi/assets/headers/unresolved-v1-480.webp",
+          "exists": true,
+          "bytes": 24628
+        },
+        {
+          "url": "/jomon-yayoi/assets/headers/unresolved-v1-960.webp",
+          "exists": true,
+          "bytes": 93950
+        },
+        {
+          "url": "/jomon-yayoi/assets/headers/unresolved-v1-1440.webp",
+          "exists": true,
+          "bytes": 187010
+        },
+        {
+          "url": "/jomon-yayoi/assets/headers/mina-logo.svg",
+          "exists": true,
+          "bytes": 23725
+        }
+      ],
+      "jump": {
+        "href": "#chapter-articles",
+        "target_file_exists": true,
+        "fragment_exists": true
+      },
+      "original_content": {
+        "method": "normalized main text after removing managed figure, jump, intro, and eyebrow only when absent from baseline; article-list link tuples compared",
+        "unchanged": true,
+        "baseline_text_sha256": "13f5d528f429497f4a4e7801cb5f3ca3e41f7f61a4a3d77c0a43f77f4c1e5b19",
+        "current_text_sha256": "13f5d528f429497f4a4e7801cb5f3ca3e41f7f61a4a3d77c0a43f77f4c1e5b19",
+        "article_list_links_unchanged": true,
+        "article_list_link_count": 30
+      },
+      "static_issues": [],
+      "main_image_markup": {
+        "alt": "三つの土器片と、その上に点線で描いた未完成の器の輪郭。",
+        "width": "1440",
+        "height": "960",
+        "loading": "eager",
+        "fetchpriority": "high",
+        "decoding": "async",
+        "sizes": "(max-width: 363px) calc(100vw - 34px), (max-width: 650px) 330px, (max-width: 1040px) calc(40vw - 33.6px), 383px"
+      }
+    },
+    {
+      "page": "world/index.html",
+      "html_sha256": "e6a1db7ef1397edf67a84132fce1ef138cd2c2f9c3d79d1a26f6069f187402ee",
+      "managed_figures": 1,
+      "main_images": 1,
+      "signature_logos": 1,
+      "image_files": [
+        {
+          "url": "/jomon-yayoi/assets/headers/world-v2-1440.webp",
+          "exists": true,
+          "bytes": 208662
+        },
+        {
+          "url": "/jomon-yayoi/assets/headers/world-v2-480.webp",
+          "exists": true,
+          "bytes": 24582
+        },
+        {
+          "url": "/jomon-yayoi/assets/headers/world-v2-960.webp",
+          "exists": true,
+          "bytes": 96940
+        },
+        {
+          "url": "/jomon-yayoi/assets/headers/world-v2-1440.webp",
+          "exists": true,
+          "bytes": 208662
+        },
+        {
+          "url": "/jomon-yayoi/assets/headers/mina-logo.svg",
+          "exists": true,
+          "bytes": 23725
+        }
+      ],
+      "jump": {
+        "href": "#chapter-articles",
+        "target_file_exists": true,
+        "fragment_exists": true
+      },
+      "original_content": {
+        "method": "normalized main text after removing managed figure, jump, intro, and eyebrow only when absent from baseline; article-list link tuples compared",
+        "unchanged": true,
+        "baseline_text_sha256": "a704addc5f120b1cf21fe7f7a4ffed36b42c25cd4c46965b3af1deb831eb36b5",
+        "current_text_sha256": "a704addc5f120b1cf21fe7f7a4ffed36b42c25cd4c46965b3af1deb831eb36b5",
+        "article_list_links_unchanged": true,
+        "article_list_link_count": 20
+      },
+      "static_issues": [],
+      "main_image_markup": {
+        "alt": "左にストーンヘンジの立石と横石、右に大湯環状列石の一部の組石を並べた比較。",
+        "width": "1440",
+        "height": "960",
+        "loading": "eager",
+        "fetchpriority": "high",
+        "decoding": "async",
+        "sizes": "(max-width: 363px) calc(100vw - 34px), (max-width: 650px) 330px, (max-width: 1040px) calc(40vw - 33.6px), 383px"
+      }
+    },
+    {
+      "page": "objects/object-001.html",
+      "html_sha256": "cb20adad8170acb1d282fa1b89a98d5be27fe98623b61312cf7a52d13a854dd7",
+      "managed_figures": 1,
+      "main_images": 1,
+      "signature_logos": 1,
+      "image_files": [
+        {
+          "url": "/jomon-yayoi/assets/headers/venus-v1-1440.webp",
+          "exists": true,
+          "bytes": 147656
+        },
+        {
+          "url": "/jomon-yayoi/assets/headers/venus-v1-480.webp",
+          "exists": true,
+          "bytes": 16138
+        },
+        {
+          "url": "/jomon-yayoi/assets/headers/venus-v1-960.webp",
+          "exists": true,
+          "bytes": 68344
+        },
+        {
+          "url": "/jomon-yayoi/assets/headers/venus-v1-1440.webp",
+          "exists": true,
+          "bytes": 147656
+        },
+        {
+          "url": "/jomon-yayoi/assets/headers/mina-logo.svg",
+          "exists": true,
+          "bytes": 23725
+        }
+      ],
+      "jump": {
+        "href": "index.html",
+        "target_file_exists": true,
+        "fragment_exists": null
+      },
+      "original_content": {
+        "method": "canonical DOM of original div.body, including text, links, ruby, and references",
+        "unchanged": true,
+        "baseline_sha256": "c63e4cb5fac5e4e8f7d17cca8c34f6a7286c566ae0569e444a588e635514ba5a",
+        "current_sha256": "c63e4cb5fac5e4e8f7d17cca8c34f6a7286c566ae0569e444a588e635514ba5a"
+      },
+      "static_issues": [],
+      "main_image_markup": {
+        "alt": "縄文のビーナスの丸い腰、張り出した腹、短い腕と二つの脚。",
+        "width": "1440",
+        "height": "960",
+        "loading": "eager",
+        "fetchpriority": "high",
+        "decoding": "async",
+        "sizes": "(max-width: 363px) calc(100vw - 34px), (max-width: 650px) 330px, (max-width: 1040px) calc(40vw - 33.6px), 383px"
+      }
+    },
+    {
+      "page": "terms/term-005.html",
+      "html_sha256": "b882271414a97e0a337c925efab57a8b3b886470e80c17d9f5d7192a5d6fab77",
+      "managed_figures": 1,
+      "main_images": 1,
+      "signature_logos": 1,
+      "image_files": [
+        {
+          "url": "/jomon-yayoi/assets/headers/soil-layers-v1.svg",
+          "exists": true,
+          "bytes": 131643
+        },
+        {
+          "url": "/jomon-yayoi/assets/headers/mina-logo.svg",
+          "exists": true,
+          "bytes": 23725
+        }
+      ],
+      "jump": {
+        "href": "index.html",
+        "target_file_exists": true,
+        "fragment_exists": null
+      },
+      "original_content": {
+        "method": "canonical DOM of original div.body, including text, links, ruby, and references",
+        "unchanged": true,
+        "baseline_sha256": "6b3ff5eb2e0d8038edd4c4582a82f8d94d39c8a75284a4d98c45239037152922",
+        "current_sha256": "6b3ff5eb2e0d8038edd4c4582a82f8d94d39c8a75284a4d98c45239037152922"
+      },
+      "static_issues": [],
+      "main_image_markup": {
+        "alt": "模様の異なる四つの土層と、上の三つの層に切り込む穴の埋土。",
+        "width": "1440",
+        "height": "960",
+        "loading": "eager",
+        "fetchpriority": "high",
+        "decoding": "async",
+        "sizes": null
+      }
+    },
+    {
+      "page": "world/world-002.html",
+      "html_sha256": "6522da7e5f7676e882b12c02163fc87cf9418b8b25a0e830014a250bf91ff98a",
+      "managed_figures": 1,
+      "main_images": 1,
+      "signature_logos": 1,
+      "image_files": [
+        {
+          "url": "/jomon-yayoi/assets/headers/world-v2-1440.webp",
+          "exists": true,
+          "bytes": 208662
+        },
+        {
+          "url": "/jomon-yayoi/assets/headers/world-v2-480.webp",
+          "exists": true,
+          "bytes": 24582
+        },
+        {
+          "url": "/jomon-yayoi/assets/headers/world-v2-960.webp",
+          "exists": true,
+          "bytes": 96940
+        },
+        {
+          "url": "/jomon-yayoi/assets/headers/world-v2-1440.webp",
+          "exists": true,
+          "bytes": 208662
+        },
+        {
+          "url": "/jomon-yayoi/assets/headers/mina-logo.svg",
+          "exists": true,
+          "bytes": 23725
+        }
+      ],
+      "jump": {
+        "href": "index.html",
+        "target_file_exists": true,
+        "fragment_exists": null
+      },
+      "original_content": {
+        "method": "canonical DOM of original div.body, including text, links, ruby, and references",
+        "unchanged": true,
+        "baseline_sha256": "332a0379343a10227fe5565acc7037384808efd53e6807e5d173742f2ed5a885",
+        "current_sha256": "332a0379343a10227fe5565acc7037384808efd53e6807e5d173742f2ed5a885"
+      },
+      "static_issues": [],
+      "main_image_markup": {
+        "alt": "左にストーンヘンジの立石と横石、右に大湯環状列石の一部の組石を並べた比較。",
+        "width": "1440",
+        "height": "960",
+        "loading": "eager",
+        "fetchpriority": "high",
+        "decoding": "async",
+        "sizes": "(max-width: 363px) calc(100vw - 34px), (max-width: 650px) 330px, (max-width: 1040px) calc(40vw - 33.6px), 383px"
+      }
+    },
+    {
+      "page": "history/h-22.html",
+      "html_sha256": "9df4b89d79419b97b57c8e06f046a9524c6f4e58e7ff8717ab951a2020830aae",
+      "managed_figures": 1,
+      "main_images": 1,
+      "signature_logos": 1,
+      "image_files": [
+        {
+          "url": "/jomon-yayoi/assets/headers/rice-v1-1440.webp",
+          "exists": true,
+          "bytes": 243946
+        },
+        {
+          "url": "/jomon-yayoi/assets/headers/rice-v1-480.webp",
+          "exists": true,
+          "bytes": 42976
+        },
+        {
+          "url": "/jomon-yayoi/assets/headers/rice-v1-960.webp",
+          "exists": true,
+          "bytes": 134166
+        },
+        {
+          "url": "/jomon-yayoi/assets/headers/rice-v1-1440.webp",
+          "exists": true,
+          "bytes": 243946
+        },
+        {
+          "url": "/jomon-yayoi/assets/headers/mina-logo.svg",
+          "exists": true,
+          "bytes": 23725
+        }
+      ],
+      "jump": {
+        "href": "index.html",
+        "target_file_exists": true,
+        "fragment_exists": null
+      },
+      "original_content": {
+        "method": "canonical DOM of original div.body, including text, links, ruby, and references",
+        "unchanged": true,
+        "baseline_sha256": "a2cda0a43b72d41cf09469536b6a4245347ef4dc50cab9d12102fb1a465dbb1e",
+        "current_sha256": "a2cda0a43b72d41cf09469536b6a4245347ef4dc50cab9d12102fb1a465dbb1e"
+      },
+      "static_issues": [],
+      "main_image_markup": {
+        "alt": "畦で区切られた浅い水田と水路、苗を植える手。水路の一部をピンクで示す。",
+        "width": "1440",
+        "height": "960",
+        "loading": "eager",
+        "fetchpriority": "high",
+        "decoding": "async",
+        "sizes": "(max-width: 363px) calc(100vw - 34px), (max-width: 650px) 330px, (max-width: 1040px) calc(40vw - 33.6px), 383px"
+      }
+    }
+  ],
+  "next_step": "After publication, use the cloud browser to inspect the representative pages. Do not mark rendering QA complete based on this report.",
+  "production_browser": {
+    "checked_at_jst": "2026-12-12T23:19:43.313332+09:00",
+    "browser": "Cloud Chrome",
+    "viewport": [
+      1363,
+      936
+    ],
+    "pages": [
+      "history/index.html",
+      "objects/index.html",
+      "objects/object-001.html",
+      "terms/term-005.html",
+      "world/world-002.html"
+    ],
+    "images_loaded": true,
+    "horizontal_overflow": false,
+    "visual_overlap": false,
+    "actual_mina_logo_loaded": true,
+    "article_list_jump_hash_and_focus": true,
+    "source_details_expanded": true,
+    "mobile_390_rendered": false,
+    "text_200_percent_rendered": false,
+    "note": "実際の5画面で図とタイトルの収まりを確認。ジャンプ操作で対象hashとfocusを確認。スマホ実機・狭幅・200%文字拡大は今回未確認。"
+  }
+}

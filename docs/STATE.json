@@ -339,12 +339,17 @@
     "target_pages": 520,
     "baseline_existing_pages": 5,
     "baseline_missing_pages": 515,
-    "ready_pages": 14,
-    "published_new_pages": 0,
-    "local_unique_images": 12,
-    "publication_status": "prepared",
+    "ready_pages": 42,
+    "published_new_pages": 14,
+    "local_unique_images": 29,
+    "publication_status": "published_verified",
     "manifest": "data/header-images.json",
     "specification": "docs/HEADER_IMAGES.md",
-    "automation_restarted": false
+    "automation_restarted": false,
+    "published_commit": "7022f32d126c6ba42346b40b2ddf99711cdb7328",
+    "pages_run_id": 48984560784,
+    "remaining_missing_pages": 501,
+    "release_record": "docs/header-release-01.json",
+    "pending_publication_pages": 28
   }
 }

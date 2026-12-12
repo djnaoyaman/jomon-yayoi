@@ -1,0 +1,604 @@
+{
+  "schema_version": 1,
+  "recorded_at_utc": "2026-12-12T14:25:51.547666+00:00",
+  "baseline_commit": "7022f32d126c6ba42346b40b2ddf99711cdb7328",
+  "audit_status": "pass",
+  "method": "The 28 newly ready manifest entries are compared with baseline 7022f32. Canonical DOM equality of div.body includes original prose, ruby and reference markup. Body link tuples and managed header counts are also checked. The five original illustrated pages are compared separately.",
+  "limitations": [
+    "Static content audit only; no browser rendering or visual accuracy is asserted."
+  ],
+  "summary": {
+    "ready_pages_total": 42,
+    "baseline_ready_pages": 14,
+    "new_pages_checked": 28,
+    "expected_new_pages": 28,
+    "new_page_count_matches": true,
+    "original_body_unchanged_all": true,
+    "ruby_and_body_references_unchanged_all": true,
+    "one_managed_header_per_new_page": true,
+    "preexisting_five_headers_unchanged": true,
+    "preexisting_five_html_files_unchanged": true,
+    "new_pages_with_issues": 0
+  },
+  "new_pages": [
+    {
+      "page": "objects/object-002.html",
+      "baseline_html_sha256": "e9fe68212959cc4f6f10d2f81005714f38ad90a2b8c4ad632a7cb41850cfc53d",
+      "current_html_sha256": "fb1a42e5f693a5e4cf43daf7b9ce9f8d98c122172dcb20cb2329551543de55d9",
+      "original_body": {
+        "baseline_nodes": 1,
+        "current_nodes": 1,
+        "canonical_dom_match": true,
+        "baseline_sha256": "388b3c811f60ce9941219e87890e03868a849499ae1fa9018f9e8a056f85cbc8",
+        "current_sha256": "388b3c811f60ce9941219e87890e03868a849499ae1fa9018f9e8a056f85cbc8",
+        "ruby_count_before": 13,
+        "ruby_count_after": 13,
+        "body_links_and_reference_targets_match": true,
+        "body_link_count": 7
+      },
+      "data_header_image_1_count": 1,
+      "all_managed_header_image_count": 1,
+      "issues": []
+    },
+    {
+      "page": "objects/object-003.html",
+      "baseline_html_sha256": "d45646ce23e772040a383ee7149bad8520aa55783d3abc1a54df016c07dce4e1",
+      "current_html_sha256": "039cbd993ea114a46fea18917686297a28b10c265f8aa812742dfb1e9e88ddbe",
+      "original_body": {
+        "baseline_nodes": 1,
+        "current_nodes": 1,
+        "canonical_dom_match": true,
+        "baseline_sha256": "81a8adbf81b3b6198ef928488c8d7104c22b9a28a7b552f0bca7aebf5a2dc505",
+        "current_sha256": "81a8adbf81b3b6198ef928488c8d7104c22b9a28a7b552f0bca7aebf5a2dc505",
+        "ruby_count_before": 11,
+        "ruby_count_after": 11,
+        "body_links_and_reference_targets_match": true,
+        "body_link_count": 10
+      },
+      "data_header_image_1_count": 1,
+      "all_managed_header_image_count": 1,
+      "issues": []
+    },
+    {
+      "page": "objects/object-004.html",
+      "baseline_html_sha256": "f4fff7fbaaec9ec5bade11de2b1693f03d2e0f0cd88c9d81c5a723029c097894",
+      "current_html_sha256": "905b7b5fa454d2aef74a24b80b5f2841949dc4e2a32fab998a85d214a76edf27",
+      "original_body": {
+        "baseline_nodes": 1,
+        "current_nodes": 1,
+        "canonical_dom_match": true,
+        "baseline_sha256": "24caf5d1c0f91f93da56f5d9da93d17a52afa348d248a254f2512b1c449b9c27",
+        "current_sha256": "24caf5d1c0f91f93da56f5d9da93d17a52afa348d248a254f2512b1c449b9c27",
+        "ruby_count_before": 8,
+        "ruby_count_after": 8,
+        "body_links_and_reference_targets_match": true,
+        "body_link_count": 7
+      },
+      "data_header_image_1_count": 1,
+      "all_managed_header_image_count": 1,
+      "issues": []
+    },
+    {
+      "page": "objects/object-005.html",
+      "baseline_html_sha256": "5a2a750f26f9d0dc8304a332cc3109be1b8b326b49433bb2a732ca600bd6aa9b",
+      "current_html_sha256": "2246880bb17e6ea8bbbb97f3a4e04f2468692d28326f0a979466888cd0fc3c9c",
+      "original_body": {
+        "baseline_nodes": 1,
+        "current_nodes": 1,
+        "canonical_dom_match": true,
+        "baseline_sha256": "75332f66d7c7d56fa048fd0b9aadaf1fe2a12a6199419307d708e85df90ad9c9",
+        "current_sha256": "75332f66d7c7d56fa048fd0b9aadaf1fe2a12a6199419307d708e85df90ad9c9",
+        "ruby_count_before": 12,
+        "ruby_count_after": 12,
+        "body_links_and_reference_targets_match": true,
+        "body_link_count": 10
+      },
+      "data_header_image_1_count": 1,
+      "all_managed_header_image_count": 1,
+      "issues": []
+    },
+    {
+      "page": "objects/object-006.html",
+      "baseline_html_sha256": "fad0d66ba206a8d8d1fb9a2168bdebd40ab25b343c91a7993669938bd277416e",
+      "current_html_sha256": "48c287bfa424a3b89b8c907ef54b0fef8f6caa19ceb94290af0a048803a95275",
+      "original_body": {
+        "baseline_nodes": 1,
+        "current_nodes": 1,
+        "canonical_dom_match": true,
+        "baseline_sha256": "b0921ca82202a68ef67088d762263afcdb2465de6aa825bae26b881fc5dedc31",
+        "current_sha256": "b0921ca82202a68ef67088d762263afcdb2465de6aa825bae26b881fc5dedc31",
+        "ruby_count_before": 15,
+        "ruby_count_after": 15,
+        "body_links_and_reference_targets_match": true,
+        "body_link_count": 12
+      },
+      "data_header_image_1_count": 1,
+      "all_managed_header_image_count": 1,
+      "issues": []
+    },
+    {
+      "page": "objects/object-007.html",
+      "baseline_html_sha256": "9011b163432a5183f327fb22da0c27d53b8ca1530e3bd2a5454e970e13d23257",
+      "current_html_sha256": "756298ed8b986a9c9af0e60525314e58734f9cea412f5932addedec891fe9e9d",
+      "original_body": {
+        "baseline_nodes": 1,
+        "current_nodes": 1,
+        "canonical_dom_match": true,
+        "baseline_sha256": "0382d2d6106b254bae0eb14ba5c0ab184c7cfcfa9395eb17546f8b551415adfd",
+        "current_sha256": "0382d2d6106b254bae0eb14ba5c0ab184c7cfcfa9395eb17546f8b551415adfd",
+        "ruby_count_before": 16,
+        "ruby_count_after": 16,
+        "body_links_and_reference_targets_match": true,
+        "body_link_count": 13
+      },
+      "data_header_image_1_count": 1,
+      "all_managed_header_image_count": 1,
+      "issues": []
+    },
+    {
+      "page": "objects/object-008.html",
+      "baseline_html_sha256": "a4f3e87248b3f8d5ca17a5754d9e23480559b85a71f9b5325f4fb91d3ed0e0e7",
+      "current_html_sha256": "62de7544e6e6109e16b89482ec1ea201296c7327a4ea63afe74e6ca1bfb7cfdd",
+      "original_body": {
+        "baseline_nodes": 1,
+        "current_nodes": 1,
+        "canonical_dom_match": true,
+        "baseline_sha256": "ec0296f57fcd881917b35bde3541f1190e1fff2d13dea834b18821c79a8206fe",
+        "current_sha256": "ec0296f57fcd881917b35bde3541f1190e1fff2d13dea834b18821c79a8206fe",
+        "ruby_count_before": 7,
+        "ruby_count_after": 7,
+        "body_links_and_reference_targets_match": true,
+        "body_link_count": 10
+      },
+      "data_header_image_1_count": 1,
+      "all_managed_header_image_count": 1,
+      "issues": []
+    },
+    {
+      "page": "objects/object-009.html",
+      "baseline_html_sha256": "8ead18bf0ad5070a134fa07885434c22c7f731352def218a25a5d25e19d730c1",
+      "current_html_sha256": "7bfc6c3d40b012aebecb8e12be14d7604a3465fa03e4f3e883e93070bba38450",
+      "original_body": {
+        "baseline_nodes": 1,
+        "current_nodes": 1,
+        "canonical_dom_match": true,
+        "baseline_sha256": "f8559773acf1aacb1282ef929970b58ce51a368fd34fc790634919bfc9b4f027",
+        "current_sha256": "f8559773acf1aacb1282ef929970b58ce51a368fd34fc790634919bfc9b4f027",
+        "ruby_count_before": 7,
+        "ruby_count_after": 7,
+        "body_links_and_reference_targets_match": true,
+        "body_link_count": 10
+      },
+      "data_header_image_1_count": 1,
+      "all_managed_header_image_count": 1,
+      "issues": []
+    },
+    {
+      "page": "objects/object-010.html",
+      "baseline_html_sha256": "cd3b966495fd6f6bff9c01db4a6a9bed596bd2e1f62b4f21e44414e94a572178",
+      "current_html_sha256": "5de1e9c2fdf650dc5734daedebd67cff1231a32c6b04119dcd5f35fb622b846d",
+      "original_body": {
+        "baseline_nodes": 1,
+        "current_nodes": 1,
+        "canonical_dom_match": true,
+        "baseline_sha256": "c018ccaf12c4441a2c9543331bde302d8501d269115cba21d26fdfb44f39785c",
+        "current_sha256": "c018ccaf12c4441a2c9543331bde302d8501d269115cba21d26fdfb44f39785c",
+        "ruby_count_before": 12,
+        "ruby_count_after": 12,
+        "body_links_and_reference_targets_match": true,
+        "body_link_count": 11
+      },
+      "data_header_image_1_count": 1,
+      "all_managed_header_image_count": 1,
+      "issues": []
+    },
+    {
+      "page": "sites/site-052.html",
+      "baseline_html_sha256": "aac7f5c7b9804f417dfdfb91d3044151470968af049ea6e57a475549939be8ff",
+      "current_html_sha256": "009dead01cefd26855cf17d8c05c85504030e14a124079a52cdc759b5fd67fc2",
+      "original_body": {
+        "baseline_nodes": 1,
+        "current_nodes": 1,
+        "canonical_dom_match": true,
+        "baseline_sha256": "e8f0419e996cada5e288eb9d587ec2f25fbbfe55f658da7fd0414f851a7d593b",
+        "current_sha256": "e8f0419e996cada5e288eb9d587ec2f25fbbfe55f658da7fd0414f851a7d593b",
+        "ruby_count_before": 16,
+        "ruby_count_after": 16,
+        "body_links_and_reference_targets_match": true,
+        "body_link_count": 13
+      },
+      "data_header_image_1_count": 1,
+      "all_managed_header_image_count": 1,
+      "issues": []
+    },
+    {
+      "page": "sites/site-039.html",
+      "baseline_html_sha256": "a943c29a375383f53ab0175f7440183ab5b781c617ca853d0ae6379ff9831f34",
+      "current_html_sha256": "54ae71a27f0f716132d55c9f47b31a010c70a839de6a748dd17e392308a851f0",
+      "original_body": {
+        "baseline_nodes": 1,
+        "current_nodes": 1,
+        "canonical_dom_match": true,
+        "baseline_sha256": "0436094761ffcffe72cde6353228ae4a179339469049efdb43e6ef132a9d2f22",
+        "current_sha256": "0436094761ffcffe72cde6353228ae4a179339469049efdb43e6ef132a9d2f22",
+        "ruby_count_before": 18,
+        "ruby_count_after": 18,
+        "body_links_and_reference_targets_match": true,
+        "body_link_count": 7
+      },
+      "data_header_image_1_count": 1,
+      "all_managed_header_image_count": 1,
+      "issues": []
+    },
+    {
+      "page": "sites/site-099.html",
+      "baseline_html_sha256": "edd8fa3ba570d4556346a606bc990843cfcc67b1477c6affbfbe8edcac1a3fe3",
+      "current_html_sha256": "f180ffefbde2fa222d820db3a9a4e1b2bb79ade7de5d9d905d52302623c375c2",
+      "original_body": {
+        "baseline_nodes": 1,
+        "current_nodes": 1,
+        "canonical_dom_match": true,
+        "baseline_sha256": "276b5af3074782539510b614c9fe81ddba3c1ec9a73b7946a5ae06ee40395bbb",
+        "current_sha256": "276b5af3074782539510b614c9fe81ddba3c1ec9a73b7946a5ae06ee40395bbb",
+        "ruby_count_before": 8,
+        "ruby_count_after": 8,
+        "body_links_and_reference_targets_match": true,
+        "body_link_count": 10
+      },
+      "data_header_image_1_count": 1,
+      "all_managed_header_image_count": 1,
+      "issues": []
+    },
+    {
+      "page": "sites/site-096.html",
+      "baseline_html_sha256": "a63e78cac1a0a1a2fca58aa43d24d82ac45455727b3f1a2f938a065fedb2442f",
+      "current_html_sha256": "552aad1c205e5a29f6567cfb9ffb53a715e017dee62ce28f45161402a99aa112",
+      "original_body": {
+        "baseline_nodes": 1,
+        "current_nodes": 1,
+        "canonical_dom_match": true,
+        "baseline_sha256": "3b3c2753faacd51081c5c75acca59b936e3a2e124eed0a572bff8ec43ef4e401",
+        "current_sha256": "3b3c2753faacd51081c5c75acca59b936e3a2e124eed0a572bff8ec43ef4e401",
+        "ruby_count_before": 10,
+        "ruby_count_after": 10,
+        "body_links_and_reference_targets_match": true,
+        "body_link_count": 10
+      },
+      "data_header_image_1_count": 1,
+      "all_managed_header_image_count": 1,
+      "issues": []
+    },
+    {
+      "page": "sites/1632-005.html",
+      "baseline_html_sha256": "270825e121763fb12f04fe296ae55cc717a59927aecdbcd0f8925d6c4146e549",
+      "current_html_sha256": "24d08783aecacfe972c5393fe3b889f3994ddd5bb17245885782ef6c036f81b9",
+      "original_body": {
+        "baseline_nodes": 1,
+        "current_nodes": 1,
+        "canonical_dom_match": true,
+        "baseline_sha256": "3fe51e350cca7239e704555b710ee108690343ee00a0091f4b59feaf6a7ccf33",
+        "current_sha256": "3fe51e350cca7239e704555b710ee108690343ee00a0091f4b59feaf6a7ccf33",
+        "ruby_count_before": 17,
+        "ruby_count_after": 17,
+        "body_links_and_reference_targets_match": true,
+        "body_link_count": 6
+      },
+      "data_header_image_1_count": 1,
+      "all_managed_header_image_count": 1,
+      "issues": []
+    },
+    {
+      "page": "museums/museum-002.html",
+      "baseline_html_sha256": "048ca957bbade496c4689f70adc4872c2d6bddaef78f5ff4a2819f4f65a95da9",
+      "current_html_sha256": "c4b3b903bc16ae46c7c4757724a84df0aceae6ee22390d47848a91960d13863a",
+      "original_body": {
+        "baseline_nodes": 1,
+        "current_nodes": 1,
+        "canonical_dom_match": true,
+        "baseline_sha256": "4421575c9fd962bdc591c769eded08f89727e3c8cf7042b671802b065d6347f2",
+        "current_sha256": "4421575c9fd962bdc591c769eded08f89727e3c8cf7042b671802b065d6347f2",
+        "ruby_count_before": 23,
+        "ruby_count_after": 23,
+        "body_links_and_reference_targets_match": true,
+        "body_link_count": 4
+      },
+      "data_header_image_1_count": 1,
+      "all_managed_header_image_count": 1,
+      "issues": []
+    },
+    {
+      "page": "museums/museum-004.html",
+      "baseline_html_sha256": "7bf950adefe8990e19576b09d7db911ca238298a8299d003806084ab52cc5c28",
+      "current_html_sha256": "f3a0ae2a2c07e6cdf2c7bb99192d5994f8c33fa9e9f4db36617061cf6a1db0d0",
+      "original_body": {
+        "baseline_nodes": 1,
+        "current_nodes": 1,
+        "canonical_dom_match": true,
+        "baseline_sha256": "9d68ecc39d3adbb2f403685774833920933700cbc5136886e459dbb05716e70b",
+        "current_sha256": "9d68ecc39d3adbb2f403685774833920933700cbc5136886e459dbb05716e70b",
+        "ruby_count_before": 21,
+        "ruby_count_after": 21,
+        "body_links_and_reference_targets_match": true,
+        "body_link_count": 4
+      },
+      "data_header_image_1_count": 1,
+      "all_managed_header_image_count": 1,
+      "issues": []
+    },
+    {
+      "page": "museums/museum-007.html",
+      "baseline_html_sha256": "e756638230f2505b229a36e4c3ef6e67256a23cbba455c182db99b3d57c9cf01",
+      "current_html_sha256": "aad7cbda0f2240a672729f037e382b141350495ee705907e3e7d284f7d070ed9",
+      "original_body": {
+        "baseline_nodes": 1,
+        "current_nodes": 1,
+        "canonical_dom_match": true,
+        "baseline_sha256": "cc271e7de5bd11cd610ad2b7189ee3cd1cec095060dd45a5d494207870aec661",
+        "current_sha256": "cc271e7de5bd11cd610ad2b7189ee3cd1cec095060dd45a5d494207870aec661",
+        "ruby_count_before": 28,
+        "ruby_count_after": 28,
+        "body_links_and_reference_targets_match": true,
+        "body_link_count": 4
+      },
+      "data_header_image_1_count": 1,
+      "all_managed_header_image_count": 1,
+      "issues": []
+    },
+    {
+      "page": "museums/museum-010.html",
+      "baseline_html_sha256": "26cd86214ce662e08ac0217bbad34d4c0e4c5fb0eb3f20bea0aed748daf51c24",
+      "current_html_sha256": "59a377bf53af94e6be6a021fbea7febc9da2f06b22d8d29ca704618a7c38e815",
+      "original_body": {
+        "baseline_nodes": 1,
+        "current_nodes": 1,
+        "canonical_dom_match": true,
+        "baseline_sha256": "2f67bdd7c641830efec73268b4663a397ff712ee52c9f9dbda5f765a907ccea0",
+        "current_sha256": "2f67bdd7c641830efec73268b4663a397ff712ee52c9f9dbda5f765a907ccea0",
+        "ruby_count_before": 27,
+        "ruby_count_after": 27,
+        "body_links_and_reference_targets_match": true,
+        "body_link_count": 4
+      },
+      "data_header_image_1_count": 1,
+      "all_managed_header_image_count": 1,
+      "issues": []
+    },
+    {
+      "page": "museums/museum-017.html",
+      "baseline_html_sha256": "812dc3f1aebcfd998a4d643d1815347fc769a3cd52a7834e0e105b0842e2eab7",
+      "current_html_sha256": "b5f5cd02f6351b8def905b507805e0440c6b42b8d4d35e03c865576deb7d54a6",
+      "original_body": {
+        "baseline_nodes": 1,
+        "current_nodes": 1,
+        "canonical_dom_match": true,
+        "baseline_sha256": "3a478b5996eb85fc9bae7350e0999bb76fa7c8f30395f313577d307698475091",
+        "current_sha256": "3a478b5996eb85fc9bae7350e0999bb76fa7c8f30395f313577d307698475091",
+        "ruby_count_before": 17,
+        "ruby_count_after": 17,
+        "body_links_and_reference_targets_match": true,
+        "body_link_count": 4
+      },
+      "data_header_image_1_count": 1,
+      "all_managed_header_image_count": 1,
+      "issues": []
+    },
+    {
+      "page": "museums/museum-048.html",
+      "baseline_html_sha256": "148966e37d985e42486ddb22dc2b72ed0611242c39fec4c7b6e41bd966ab2763",
+      "current_html_sha256": "47d388aabcdacdb009616a738d7c066f2b10c680299472677d81de8ed231bed3",
+      "original_body": {
+        "baseline_nodes": 1,
+        "current_nodes": 1,
+        "canonical_dom_match": true,
+        "baseline_sha256": "160ccd5c10ee8b6c8e045f69d72cd79b3a4868e2a61a87e8644d0c255767d3e0",
+        "current_sha256": "160ccd5c10ee8b6c8e045f69d72cd79b3a4868e2a61a87e8644d0c255767d3e0",
+        "ruby_count_before": 21,
+        "ruby_count_after": 21,
+        "body_links_and_reference_targets_match": true,
+        "body_link_count": 6
+      },
+      "data_header_image_1_count": 1,
+      "all_managed_header_image_count": 1,
+      "issues": []
+    },
+    {
+      "page": "terms/term-006.html",
+      "baseline_html_sha256": "627f6606e8ae106036b7e4634e46be3fadfa2dc79f73400aef3386760e678bb6",
+      "current_html_sha256": "8ccff994012aa3039b581f8d81f960e4e3e12d558cb26c2dbfd9c180d11eaa7b",
+      "original_body": {
+        "baseline_nodes": 1,
+        "current_nodes": 1,
+        "canonical_dom_match": true,
+        "baseline_sha256": "62801decfd4517b77f19610f19e1d08a0b6100eff7cccb019ec95a1600499b38",
+        "current_sha256": "62801decfd4517b77f19610f19e1d08a0b6100eff7cccb019ec95a1600499b38",
+        "ruby_count_before": 12,
+        "ruby_count_after": 12,
+        "body_links_and_reference_targets_match": true,
+        "body_link_count": 4
+      },
+      "data_header_image_1_count": 1,
+      "all_managed_header_image_count": 1,
+      "issues": []
+    },
+    {
+      "page": "terms/term-007.html",
+      "baseline_html_sha256": "c8456abc35df826e62a4797fb3327763dfb118446dcc94cdde889d5b41538a7f",
+      "current_html_sha256": "658c290ace00f6c652f64543dc1441b08b9786787fe2538eabed447ea7bf7c22",
+      "original_body": {
+        "baseline_nodes": 1,
+        "current_nodes": 1,
+        "canonical_dom_match": true,
+        "baseline_sha256": "f80433b98d0c9ad1886bfe94a0f970867e17f377c0122f8acaf340ded1f066b8",
+        "current_sha256": "f80433b98d0c9ad1886bfe94a0f970867e17f377c0122f8acaf340ded1f066b8",
+        "ruby_count_before": 14,
+        "ruby_count_after": 14,
+        "body_links_and_reference_targets_match": true,
+        "body_link_count": 4
+      },
+      "data_header_image_1_count": 1,
+      "all_managed_header_image_count": 1,
+      "issues": []
+    },
+    {
+      "page": "terms/term-008.html",
+      "baseline_html_sha256": "b84f95b410f7578cb3c1fd7a86f358186300e964d922192b952e8184f2ec6af0",
+      "current_html_sha256": "17078839e9bd337b19cfa9f561b064d7c270ff2913638c0be57a57d17c157f9c",
+      "original_body": {
+        "baseline_nodes": 1,
+        "current_nodes": 1,
+        "canonical_dom_match": true,
+        "baseline_sha256": "6c095a30a0ca93c1e5cd5e5424d17a3b5cd3b50b3b30f2b3127552e5e2e69a1e",
+        "current_sha256": "6c095a30a0ca93c1e5cd5e5424d17a3b5cd3b50b3b30f2b3127552e5e2e69a1e",
+        "ruby_count_before": 13,
+        "ruby_count_after": 13,
+        "body_links_and_reference_targets_match": true,
+        "body_link_count": 4
+      },
+      "data_header_image_1_count": 1,
+      "all_managed_header_image_count": 1,
+      "issues": []
+    },
+    {
+      "page": "terms/term-009.html",
+      "baseline_html_sha256": "90d96637bea17bcbf2a721a5e99d4473da1123c58cf7e551c76589b40316723e",
+      "current_html_sha256": "7de1d7df43becaaa50574f3d3002d8af2388972e5f510a808c2a7d1f5290e1cb",
+      "original_body": {
+        "baseline_nodes": 1,
+        "current_nodes": 1,
+        "canonical_dom_match": true,
+        "baseline_sha256": "18071169bef60da29a636bcddb60427bc0989852d1775850dde16aa960e408fe",
+        "current_sha256": "18071169bef60da29a636bcddb60427bc0989852d1775850dde16aa960e408fe",
+        "ruby_count_before": 20,
+        "ruby_count_after": 20,
+        "body_links_and_reference_targets_match": true,
+        "body_link_count": 4
+      },
+      "data_header_image_1_count": 1,
+      "all_managed_header_image_count": 1,
+      "issues": []
+    },
+    {
+      "page": "terms/term-010.html",
+      "baseline_html_sha256": "4e1f3c63e8bf2da938e0b6fcd52dda93325f5a0c330f30d34b0639922beaf130",
+      "current_html_sha256": "b5f279ce89d646eab3e069a26eb45b1e90264c528682af1a1c4688cacad76206",
+      "original_body": {
+        "baseline_nodes": 1,
+        "current_nodes": 1,
+        "canonical_dom_match": true,
+        "baseline_sha256": "06cef8d1efc5fd38b6bd46ca87443791896028f5d47becfedec661d9961337e3",
+        "current_sha256": "06cef8d1efc5fd38b6bd46ca87443791896028f5d47becfedec661d9961337e3",
+        "ruby_count_before": 11,
+        "ruby_count_after": 11,
+        "body_links_and_reference_targets_match": true,
+        "body_link_count": 4
+      },
+      "data_header_image_1_count": 1,
+      "all_managed_header_image_count": 1,
+      "issues": []
+    },
+    {
+      "page": "terms/term-011.html",
+      "baseline_html_sha256": "15648a323ac7f5284a8993b8330533d9fd7db938c2c0728960319691aaed1866",
+      "current_html_sha256": "7a9057fc5e714b2fae3c0f3441e7426c6c51a78d3631ab13ba75fc12fbe1465e",
+      "original_body": {
+        "baseline_nodes": 1,
+        "current_nodes": 1,
+        "canonical_dom_match": true,
+        "baseline_sha256": "7d87ab4353d8e687bcfa16b6d66eb150a2ac6764ba692216d0e48dfdb1c04121",
+        "current_sha256": "7d87ab4353d8e687bcfa16b6d66eb150a2ac6764ba692216d0e48dfdb1c04121",
+        "ruby_count_before": 12,
+        "ruby_count_after": 12,
+        "body_links_and_reference_targets_match": true,
+        "body_link_count": 4
+      },
+      "data_header_image_1_count": 1,
+      "all_managed_header_image_count": 1,
+      "issues": []
+    },
+    {
+      "page": "terms/term-012.html",
+      "baseline_html_sha256": "9324dd5f2b2fd4b1fba0b1aa445751eb82ac8fb17800747a8b78c610179f6d59",
+      "current_html_sha256": "fa98c3c27c5021e332e6cacb7222cfc048317cf0dcecff6ddd09afbc0f5e8be9",
+      "original_body": {
+        "baseline_nodes": 1,
+        "current_nodes": 1,
+        "canonical_dom_match": true,
+        "baseline_sha256": "8031b3b1e86141aff146f4922aaffeb592cecb03406b333ad345bed1f1345912",
+        "current_sha256": "8031b3b1e86141aff146f4922aaffeb592cecb03406b333ad345bed1f1345912",
+        "ruby_count_before": 17,
+        "ruby_count_after": 17,
+        "body_links_and_reference_targets_match": true,
+        "body_link_count": 4
+      },
+      "data_header_image_1_count": 1,
+      "all_managed_header_image_count": 1,
+      "issues": []
+    },
+    {
+      "page": "terms/term-013.html",
+      "baseline_html_sha256": "0ba08a21a408f3d8e306138a7e24418d9adbf128bb6f81490b21493d5bc31e94",
+      "current_html_sha256": "f6161119c74e0e1d252229cc2e0a340f57487e159e8bdbd21e548fa92d82f336",
+      "original_body": {
+        "baseline_nodes": 1,
+        "current_nodes": 1,
+        "canonical_dom_match": true,
+        "baseline_sha256": "0b1787df39108a342ee0f384ad5be1d44adae1e42c83b91eda24d99bc3bdbaea",
+        "current_sha256": "0b1787df39108a342ee0f384ad5be1d44adae1e42c83b91eda24d99bc3bdbaea",
+        "ruby_count_before": 17,
+        "ruby_count_after": 17,
+        "body_links_and_reference_targets_match": true,
+        "body_link_count": 4
+      },
+      "data_header_image_1_count": 1,
+      "all_managed_header_image_count": 1,
+      "issues": []
+    }
+  ],
+  "preexisting_headers": [
+    {
+      "page": "history/h-01.html",
+      "entire_html_unchanged": true,
+      "baseline_html_sha256": "5766d62577da314b1fece5ffa965886c75d492ab9d253dc1fb33c587fdd3cd24",
+      "current_html_sha256": "5766d62577da314b1fece5ffa965886c75d492ab9d253dc1fb33c587fdd3cd24",
+      "hero_dom_unchanged": true,
+      "baseline_hero_count": 1,
+      "current_hero_count": 1
+    },
+    {
+      "page": "history/h-02.html",
+      "entire_html_unchanged": true,
+      "baseline_html_sha256": "cdc9567e11d6bd33f2df3a40ad91730495005f9f27c93ff273fa59b8a8781fb0",
+      "current_html_sha256": "cdc9567e11d6bd33f2df3a40ad91730495005f9f27c93ff273fa59b8a8781fb0",
+      "hero_dom_unchanged": true,
+      "baseline_hero_count": 1,
+      "current_hero_count": 1
+    },
+    {
+      "page": "history/h-03.html",
+      "entire_html_unchanged": true,
+      "baseline_html_sha256": "dbd86217047130a78020bc7032ce931e2f6f764d7c0c3041946079116d58248c",
+      "current_html_sha256": "dbd86217047130a78020bc7032ce931e2f6f764d7c0c3041946079116d58248c",
+      "hero_dom_unchanged": true,
+      "baseline_hero_count": 1,
+      "current_hero_count": 1
+    },
+    {
+      "page": "history/h-04.html",
+      "entire_html_unchanged": true,
+      "baseline_html_sha256": "54d053e7222a98f51407cc7154711233abe344eb405a93ca16ec8039bdc57218",
+      "current_html_sha256": "54d053e7222a98f51407cc7154711233abe344eb405a93ca16ec8039bdc57218",
+      "hero_dom_unchanged": true,
+      "baseline_hero_count": 1,
+      "current_hero_count": 1
+    },
+    {
+      "page": "chapters/N-01.html",
+      "entire_html_unchanged": true,
+      "baseline_html_sha256": "51be6cc7414e804ca35e6e98696dac7157d1e0f2adb6c7cc1ecef77c63ab80a0",
+      "current_html_sha256": "51be6cc7414e804ca35e6e98696dac7157d1e0f2adb6c7cc1ecef77c63ab80a0",
+      "hero_dom_unchanged": true,
+      "baseline_hero_count": 1,
+      "current_hero_count": 1
+    }
+  ]
+}

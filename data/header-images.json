@@ -379,6 +379,758 @@
           "width": 1440
         }
       ]
+    },
+    {
+      "page": "objects/object-002.html",
+      "src": "assets/headers/object-002-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "逆三角形の仮面、横に短く伸びる腕、渦巻きの文様と太い二本の脚を持つ仮面の女神。",
+      "caption": "茅野市尖石縄文考古館の公開写真を参照した「仮面の女神」のイラスト。",
+      "kind": "artifact-reference",
+      "sources": [
+        {
+          "label": "茅野市尖石縄文考古館",
+          "url": "https://www.city.chino.lg.jp/site/togariishi/1754.html"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/object-002-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/object-002-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/object-002-v1-1440.webp",
+          "width": 1440
+        }
+      ]
+    },
+    {
+      "page": "objects/object-003.html",
+      "src": "assets/headers/object-003-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "細くくびれた胴と張り出した腰、横線の文様がある長い二本の脚を持つ縄文の女神。",
+      "caption": "山形県立博物館の公開写真を参照した「縄文の女神」のイラスト。",
+      "kind": "artifact-reference",
+      "sources": [
+        {
+          "label": "山形県立博物館",
+          "url": "https://www.yamagata-museum.jp/treasures/jomon-no-megami"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/object-003-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/object-003-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/object-003-v1-1440.webp",
+          "width": 1440
+        }
+      ]
+    },
+    {
+      "page": "objects/object-004.html",
+      "src": "assets/headers/object-004-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "丸い頭と細い胴、文様のある二本の脚を持ち、両前腕が失われている中空土偶カックウ。",
+      "caption": "北海道デジタルミュージアムの公開写真を参照した中空土偶「カックウ」のイラスト。",
+      "kind": "artifact-reference",
+      "sources": [
+        {
+          "label": "北海道デジタルミュージアム",
+          "url": "https://hokkaido-digital-museum.jp/hokkaido/jomon/j-06/"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/object-004-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/object-004-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/object-004-v1-1440.webp",
+          "width": 1440
+        }
+      ]
+    },
+    {
+      "page": "objects/object-005.html",
+      "src": "assets/headers/object-005-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "両膝を立てて座り、胸の前で両手を合わせた姿の合掌土偶。",
+      "caption": "是川縄文館の公開図を参照した、風張1遺跡出土「合掌土偶」のイラスト。",
+      "kind": "artifact-reference",
+      "sources": [
+        {
+          "label": "八戸市埋蔵文化財センター 是川縄文館",
+          "url": "https://www.korekawa-jomon.jp/parmanent_dogu/"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/object-005-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/object-005-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/object-005-v1-1440.webp",
+          "width": 1440
+        }
+      ]
+    },
+    {
+      "page": "objects/object-006.html",
+      "src": "assets/headers/object-006-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "口の周りに大きな突起が立ち上がり、底へ向けて細くなる笹山遺跡出土の火焔型土器。",
+      "caption": "十日町市の公開写真を参照した、笹山遺跡出土の火焔型土器・指定番号1のイラスト。",
+      "kind": "artifact-reference",
+      "sources": [
+        {
+          "label": "十日町市",
+          "url": "https://www.city.tokamachi.lg.jp/soshiki/kyoikuiinkai_bunkasportsbu/bunkazaika/2/gyomu/1450421056650.html"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/object-006-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/object-006-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/object-006-v1-1440.webp",
+          "width": 1440
+        }
+      ]
+    },
+    {
+      "page": "objects/object-007.html",
+      "src": "assets/headers/object-007-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "丸い底から上へ細くなり、上端から編み材が垂れる、東名遺跡の出土かごをもとにした復元品。",
+      "caption": "東名遺跡の出土資料をもとに2011年に制作された復元編みかご「イヌビー」の参照イラスト。",
+      "kind": "reconstruction",
+      "sources": [
+        {
+          "label": "佐賀市「ひがしみょう通信 第3号」",
+          "url": "https://www.city.saga.lg.jp/bunka-sports/rekishi-bunkazai/4/4/1/1511.html"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/object-007-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/object-007-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/object-007-v1-1440.webp",
+          "width": 1440
+        }
+      ]
+    },
+    {
+      "page": "objects/object-008.html",
+      "src": "assets/headers/object-008-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "保存された複数の柱根。幅広い木材の朽ちた上端と縦方向の木目が見える。",
+      "caption": "石川県の公開写真を参照した、チカモリ遺跡出土柱根のイラスト。残された木材の姿を示しています。",
+      "kind": "artifact-reference",
+      "sources": [
+        {
+          "label": "石川県の文化財解説",
+          "url": "https://www.pref.ishikawa.lg.jp/kyoiku/bunkazai/kouko/k-2.html"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/object-008-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/object-008-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/object-008-v1-1440.webp",
+          "width": 1440
+        }
+      ]
+    },
+    {
+      "page": "objects/object-009.html",
+      "src": "assets/headers/object-009-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "正方形の台の上に蛇の形のつまみがあり、その下に穴が見える金印。印面は見せていない。",
+      "caption": "福岡市博物館の公開写真を参照した、蛇鈕側から見た金印のイラスト。",
+      "kind": "artifact-reference",
+      "sources": [
+        {
+          "label": "福岡市博物館",
+          "url": "https://museum.city.fukuoka.jp/sp/gold/"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/object-009-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/object-009-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/object-009-v1-1440.webp",
+          "width": 1440
+        }
+      ]
+    },
+    {
+      "page": "objects/object-010.html",
+      "src": "assets/headers/object-010-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "大きな横長の目と広い肩を持つ遮光器土偶。本人の左脚、画面右側の脚は失われている。",
+      "caption": "東京国立博物館の公開写真を参照した、亀ヶ岡出土の遮光器土偶（J-38392）のイラスト。欠損した左脚は補っていません。",
+      "kind": "artifact-reference",
+      "sources": [
+        {
+          "label": "東京国立博物館 J-38392",
+          "url": "https://www.tnm.jp/modules/r_collection/?colid=J38392&controller=dtl&lang=ja"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/object-010-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/object-010-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/object-010-v1-1440.webp",
+          "width": 1440
+        }
+      ]
+    },
+    {
+      "page": "sites/site-052.html",
+      "src": "assets/headers/object-003-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "細くくびれた胴と張り出した腰、横線の文様がある長い二本の脚を持つ縄文の女神。",
+      "caption": "西ノ前遺跡から出土した「縄文の女神」。山形県立博物館の公開写真を参照したイラスト。",
+      "kind": "artifact-reference",
+      "sources": [
+        {
+          "label": "山形県立博物館",
+          "url": "https://www.yamagata-museum.jp/treasures/jomon-no-megami"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/object-003-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/object-003-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/object-003-v1-1440.webp",
+          "width": 1440
+        }
+      ]
+    },
+    {
+      "page": "sites/site-039.html",
+      "src": "assets/headers/object-006-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "口の周りに大きな突起が立ち上がり、底へ向けて細くなる笹山遺跡出土の火焔型土器。",
+      "caption": "十日町市の公開写真を参照した、笹山遺跡出土の火焔型土器・指定番号1のイラスト。",
+      "kind": "artifact-reference",
+      "sources": [
+        {
+          "label": "十日町市",
+          "url": "https://www.city.tokamachi.lg.jp/soshiki/kyoikuiinkai_bunkasportsbu/bunkazaika/2/gyomu/1450421056650.html"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/object-006-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/object-006-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/object-006-v1-1440.webp",
+          "width": 1440
+        }
+      ]
+    },
+    {
+      "page": "sites/site-099.html",
+      "src": "assets/headers/object-007-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "丸い底から上へ細くなり、上端から編み材が垂れる、東名遺跡の出土かごをもとにした復元品。",
+      "caption": "東名遺跡の出土資料をもとに2011年に制作された復元編みかご「イヌビー」の参照イラスト。",
+      "kind": "reconstruction",
+      "sources": [
+        {
+          "label": "佐賀市「ひがしみょう通信 第3号」",
+          "url": "https://www.city.saga.lg.jp/bunka-sports/rekishi-bunkazai/4/4/1/1511.html"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/object-007-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/object-007-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/object-007-v1-1440.webp",
+          "width": 1440
+        }
+      ]
+    },
+    {
+      "page": "sites/site-096.html",
+      "src": "assets/headers/object-008-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "保存された複数の柱根。幅広い木材の朽ちた上端と縦方向の木目が見える。",
+      "caption": "石川県の公開写真を参照した、チカモリ遺跡出土柱根のイラスト。残された木材の姿を示しています。",
+      "kind": "artifact-reference",
+      "sources": [
+        {
+          "label": "石川県の文化財解説",
+          "url": "https://www.pref.ishikawa.lg.jp/kyoiku/bunkazai/kouko/k-2.html"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/object-008-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/object-008-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/object-008-v1-1440.webp",
+          "width": 1440
+        }
+      ]
+    },
+    {
+      "page": "sites/1632-005.html",
+      "src": "assets/headers/object-010-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "大きな横長の目と広い肩を持つ遮光器土偶。本人の左脚、画面右側の脚は失われている。",
+      "caption": "亀ヶ岡出土、東京国立博物館所蔵の遮光器土偶（J-38392）。公開写真を参照し、左脚が欠けた現状を描いています。",
+      "kind": "artifact-reference",
+      "sources": [
+        {
+          "label": "東京国立博物館 J-38392",
+          "url": "https://www.tnm.jp/modules/r_collection/?colid=J38392&controller=dtl&lang=ja"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/object-010-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/object-010-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/object-010-v1-1440.webp",
+          "width": 1440
+        }
+      ]
+    },
+    {
+      "page": "museums/museum-002.html",
+      "src": "assets/headers/object-004-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "丸い頭と細い胴、文様のある二本の脚を持ち、両前腕が失われている中空土偶カックウ。",
+      "caption": "函館市縄文文化交流センターの所蔵品「カックウ」。著保内野遺跡出土の中空土偶を、公開写真に基づいて描いたイラスト。",
+      "kind": "artifact-reference",
+      "sources": [
+        {
+          "label": "北海道デジタルミュージアム",
+          "url": "https://hokkaido-digital-museum.jp/hokkaido/jomon/j-06/"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/object-004-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/object-004-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/object-004-v1-1440.webp",
+          "width": 1440
+        }
+      ]
+    },
+    {
+      "page": "museums/museum-004.html",
+      "src": "assets/headers/object-005-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "両膝を立てて座り、胸の前で両手を合わせた姿の合掌土偶。",
+      "caption": "是川縄文館の所蔵品「合掌土偶」。風張1遺跡出土の資料を、同館の公開図に基づいて描いたイラスト。",
+      "kind": "artifact-reference",
+      "sources": [
+        {
+          "label": "八戸市埋蔵文化財センター 是川縄文館",
+          "url": "https://www.korekawa-jomon.jp/parmanent_dogu/"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/object-005-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/object-005-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/object-005-v1-1440.webp",
+          "width": 1440
+        }
+      ]
+    },
+    {
+      "page": "museums/museum-007.html",
+      "src": "assets/headers/object-003-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "細くくびれた胴と張り出した腰、横線の文様がある長い二本の脚を持つ縄文の女神。",
+      "caption": "山形県立博物館の所蔵品「縄文の女神」。西ノ前遺跡出土の資料を、同館の公開写真に基づいて描いたイラスト。",
+      "kind": "artifact-reference",
+      "sources": [
+        {
+          "label": "山形県立博物館",
+          "url": "https://www.yamagata-museum.jp/treasures/jomon-no-megami"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/object-003-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/object-003-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/object-003-v1-1440.webp",
+          "width": 1440
+        }
+      ]
+    },
+    {
+      "page": "museums/museum-010.html",
+      "src": "assets/headers/object-002-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "逆三角形の仮面、横に短く伸びる腕、渦巻きの文様と太い二本の脚を持つ仮面の女神。",
+      "caption": "茅野市尖石縄文考古館の所蔵品「仮面の女神」。中ッ原遺跡出土の資料を、公開写真に基づいて描いたイラスト。",
+      "kind": "artifact-reference",
+      "sources": [
+        {
+          "label": "茅野市尖石縄文考古館",
+          "url": "https://www.city.chino.lg.jp/site/togariishi/1754.html"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/object-002-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/object-002-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/object-002-v1-1440.webp",
+          "width": 1440
+        }
+      ]
+    },
+    {
+      "page": "museums/museum-017.html",
+      "src": "assets/headers/object-009-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "正方形の台の上に蛇の形のつまみがあり、その下に穴が見える金印。印面は見せていない。",
+      "caption": "福岡市博物館の所蔵品「金印」。同館の公開写真を参照し、蛇鈕のある側から描いたイラスト。",
+      "kind": "artifact-reference",
+      "sources": [
+        {
+          "label": "福岡市博物館",
+          "url": "https://museum.city.fukuoka.jp/sp/gold/"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/object-009-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/object-009-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/object-009-v1-1440.webp",
+          "width": 1440
+        }
+      ]
+    },
+    {
+      "page": "museums/museum-048.html",
+      "src": "assets/headers/object-007-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "丸い底から上へ細くなり、上端から編み材が垂れる、東名遺跡の出土かごをもとにした復元品。",
+      "caption": "東名遺跡の出土資料をもとに2011年に制作された復元編みかご「イヌビー」の参照イラスト。",
+      "kind": "reconstruction",
+      "sources": [
+        {
+          "label": "佐賀市「ひがしみょう通信 第3号」",
+          "url": "https://www.city.saga.lg.jp/bunka-sports/rekishi-bunkazai/4/4/1/1511.html"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/object-007-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/object-007-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/object-007-v1-1440.webp",
+          "width": 1440
+        }
+      ]
+    },
+    {
+      "page": "terms/term-006.html",
+      "src": "assets/headers/term-006-v1.svg",
+      "width": 1440,
+      "height": 960,
+      "alt": "左は柱の痕跡が残る穴の断面、右は六つの柱穴が並ぶ平面の模式例。",
+      "caption": "柱の痕跡が残る場合の断面と、柱穴の並びを示す模式例。地上の破線は柱の位置の例示で、特定の建物の復元ではありません。",
+      "kind": "schematic",
+      "sources": [
+        {
+          "label": "佐賀県の遺構解説",
+          "url": "https://www.pref.saga.lg.jp/kiji0031320/index.html"
+        },
+        {
+          "label": "大阪府文化財センター「発掘調査とは」",
+          "url": "https://www.occh.or.jp/センターの活動/文化財の発掘調査/発掘調査とは/"
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "page": "terms/term-007.html",
+      "src": "assets/headers/term-007-v1.svg",
+      "width": 1440,
+      "height": 960,
+      "alt": "土坑を上から見た形と、埋まった土を横から見た断面。土は三つの模様で分かれている。",
+      "caption": "土坑の平面と埋土の断面を示す模式例。穴の形と埋まり方を観察するための図で、用途や年代を確定するものではありません。",
+      "kind": "schematic",
+      "sources": [
+        {
+          "label": "津金学校の発掘調査解説",
+          "url": "https://tsugane.jp/meiji/doki_iseki/hakkutu.html"
+        },
+        {
+          "label": "岩手県文化振興事業団 埋蔵文化財センター",
+          "url": "https://www.iwate-maibun.jp/work"
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "page": "terms/term-008.html",
+      "src": "assets/headers/term-008-v1.svg",
+      "width": 1440,
+      "height": 960,
+      "alt": "左で器の幅と高さを測り、右で形と厚みを図に記録する仕組みの模式例。",
+      "caption": "測って図に残す仕組みを示した模式例。器は架空で、数値や縮尺を伴う実際の実測図ではありません。",
+      "kind": "schematic",
+      "sources": [
+        {
+          "label": "岩手県文化振興事業団 埋蔵文化財センター",
+          "url": "https://www.iwate-maibun.jp/work"
+        },
+        {
+          "label": "津金学校の発掘調査解説",
+          "url": "https://tsugane.jp/meiji/doki_iseki/hakkutu.html"
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "page": "terms/term-009.html",
+      "src": "assets/headers/term-009-v1.svg",
+      "width": 1440,
+      "height": 960,
+      "alt": "周囲の地面より低い位置に床を掘り下げ、柱で屋根を支える竪穴建物の断面模式図。",
+      "caption": "地面を掘り下げた床と柱の関係を示す模式図。破線の屋根は構造を説明するための例で、特定の建物の復元ではありません。",
+      "kind": "schematic",
+      "sources": [
+        {
+          "label": "北海道・北東北の縄文遺跡群 用語集",
+          "url": "https://jomon-japan.jp/learn/glossary"
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "page": "terms/term-010.html",
+      "src": "assets/headers/term-010-v1.svg",
+      "width": 1440,
+      "height": 960,
+      "alt": "柱を地面に直接据えた二つの建物の模式図。左は地面を床とし、右は床を高くしている。",
+      "caption": "柱を地面に据える建物には、地面を床とするものと床を高くするものがあります。柱と床の関係を示す模式例で、屋根の形や用途を確定する図ではありません。",
+      "kind": "schematic",
+      "sources": [
+        {
+          "label": "北海道・北東北の縄文遺跡群 用語集",
+          "url": "https://jomon-japan.jp/learn/glossary"
+        },
+        {
+          "label": "佐賀県の遺構解説",
+          "url": "https://www.pref.saga.lg.jp/kiji0031320/index.html"
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "page": "terms/term-011.html",
+      "src": "assets/headers/term-011-v1.svg",
+      "width": 1440,
+      "height": 960,
+      "alt": "建物のまとまりの周りを溝が囲み、手前に出入口がある集落の模式図。",
+      "caption": "集落とそれを囲む溝の関係を示す模式例。建物の数や配置、溝の目的は特定の遺跡を再現したものではありません。",
+      "kind": "schematic",
+      "sources": [
+        {
+          "label": "吉野ヶ里歴史公園",
+          "url": "https://www.yoshinogari.jp/ym/episode02/feature01.html"
+        },
+        {
+          "label": "吉野ヶ里歴史公園",
+          "url": "https://www.yoshinogari.jp/ym/episode02/feature02.html"
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "page": "terms/term-012.html",
+      "src": "assets/headers/term-012-v1.svg",
+      "width": 1440,
+      "height": 960,
+      "alt": "四角い溝で囲んだ墓の区画を上から見た図と、低い盛土の内部に埋葬部がある横からの図。",
+      "caption": "四角い溝と、低い盛土に覆われた埋葬部の関係を示す模式例。溝のつながり方や埋葬部には地域・時期による違いがあります。 平面と断面の縮尺は別々です。",
+      "kind": "schematic",
+      "sources": [
+        {
+          "label": "横浜市の大塚・歳勝土遺跡公園の解説",
+          "url": "https://www.city.yokohama.lg.jp/kurashi/machizukuri-kankyo/midori-koen/koen/koen/daihyoteki/otuka-saikatido_park.html"
+        },
+        {
+          "label": "三重県埋蔵文化財センター",
+          "url": "https://www.pref.mie.lg.jp/maibun/hp/p0041000484.htm"
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "page": "terms/term-013.html",
+      "src": "assets/headers/term-013-v1.svg",
+      "width": 1440,
+      "height": 960,
+      "alt": "土の中に、口を合わせた二つの大型土器を納めた甕棺墓の模式例。",
+      "caption": "二つの土器を口で合わせる甕棺の模式例。単棺など別の形式もあり、特定の墓の出土状況を再現したものではありません。",
+      "kind": "schematic",
+      "sources": [
+        {
+          "label": "吉野ヶ里歴史公園",
+          "url": "https://www.yoshinogari.jp/introduction/restore/kamekanboretsu/"
+        }
+      ],
+      "status": "ready"
     }
   ]
 }

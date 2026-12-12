@@ -1,0 +1,351 @@
+{
+  "batch": 1,
+  "commit": "7022f32d126c6ba42346b40b2ddf99711cdb7328",
+  "pages_run_id": 48984560784,
+  "checked_at_jst": "2026-12-12T23:18:58.189463+09:00",
+  "new_pages": 14,
+  "unique_artworks": 12,
+  "urls_checked": 48,
+  "passed": 48,
+  "results": [
+    {
+      "path": "assets/header-images.css",
+      "status": 200,
+      "bytes": 3163,
+      "match": true,
+      "sha256": "cd7ee0f776c62d38dfc20ac06f5ce69fead57e02b8823fc97451652e4ff41883"
+    },
+    {
+      "path": "assets/headers/history-v1-1440.webp",
+      "status": 200,
+      "bytes": 308070,
+      "match": true,
+      "sha256": "4088cc3251d017d8898759d6a7254b32a2986412f96883c50769d9ba08b90637"
+    },
+    {
+      "path": "assets/headers/history-v1-480.webp",
+      "status": 200,
+      "bytes": 42312,
+      "match": true,
+      "sha256": "8108736270eba1d801d1c2172b97073030f2b4ec391c8762759e659dbe8cba71"
+    },
+    {
+      "path": "assets/headers/history-v1-960.webp",
+      "status": 200,
+      "bytes": 155100,
+      "match": true,
+      "sha256": "3a2cfbd3554e19ae1b2af380f44baa78dfbe5c603e5eb383006ad97efa3d48fa"
+    },
+    {
+      "path": "assets/headers/mina-logo.svg",
+      "status": 200,
+      "bytes": 23725,
+      "match": true,
+      "sha256": "58522d8d99cd58f7e02eae3aa4a1e2f480c5eb215bfeb46ee55c3a8e777c9dce"
+    },
+    {
+      "path": "assets/headers/museums-v1-1440.webp",
+      "status": 200,
+      "bytes": 206926,
+      "match": true,
+      "sha256": "a6f8bb71fde72d44700b3784ee4d7e096c2f7b42c496d3c1e9a3f0e0d23669a3"
+    },
+    {
+      "path": "assets/headers/museums-v1-480.webp",
+      "status": 200,
+      "bytes": 24766,
+      "match": true,
+      "sha256": "1138b7c8794ba9e887a334f97a050948ed2660c5a0030ca6c505aa15d8938efb"
+    },
+    {
+      "path": "assets/headers/museums-v1-960.webp",
+      "status": 200,
+      "bytes": 101902,
+      "match": true,
+      "sha256": "83a7556043c116c0475e82bfa691319f256caa14d9373fe866e2eda992d59aad"
+    },
+    {
+      "path": "assets/headers/news-v1-1440.webp",
+      "status": 200,
+      "bytes": 222430,
+      "match": true,
+      "sha256": "33e2279b15efd27cc87dfb1c0cd227faaf817ba1a371cff3aca71b4ef6df5589"
+    },
+    {
+      "path": "assets/headers/news-v1-480.webp",
+      "status": 200,
+      "bytes": 25806,
+      "match": true,
+      "sha256": "58571b3a23e58adea429ab0e4fb90e16cdc9cee5a719cfa85077a7e8efc0ae26"
+    },
+    {
+      "path": "assets/headers/news-v1-960.webp",
+      "status": 200,
+      "bytes": 105330,
+      "match": true,
+      "sha256": "148cc7bfd9dec7943b0fffe9660183efb0a0e3090b0c83946935e5ee163f36bd"
+    },
+    {
+      "path": "assets/headers/researchers-v1-1440.webp",
+      "status": 200,
+      "bytes": 258042,
+      "match": true,
+      "sha256": "128768a8eac3193448ac885671f0aa9726131814e0fc268702036b59d3e45f81"
+    },
+    {
+      "path": "assets/headers/researchers-v1-480.webp",
+      "status": 200,
+      "bytes": 28988,
+      "match": true,
+      "sha256": "25e8544d6de99049dbac3e3bb2bba81fced0f2a08269f4adc548ea40b3975871"
+    },
+    {
+      "path": "assets/headers/researchers-v1-960.webp",
+      "status": 200,
+      "bytes": 119568,
+      "match": true,
+      "sha256": "890af9621ca1737d50b2ca55ad9b183d8aa2fafc9ca93b2726a4680edde22dc7"
+    },
+    {
+      "path": "assets/headers/rice-v1-1440.webp",
+      "status": 200,
+      "bytes": 243946,
+      "match": true,
+      "sha256": "d81e1b45b662fb6707c5bd9edb3700dcf6321a652ddcf92c357b6549900c20bf"
+    },
+    {
+      "path": "assets/headers/rice-v1-480.webp",
+      "status": 200,
+      "bytes": 42976,
+      "match": true,
+      "sha256": "4a8e7b4480b3a273b3f27b96601d34f5c6d0c9b48c27976e41caad75c2264c4b"
+    },
+    {
+      "path": "assets/headers/rice-v1-960.webp",
+      "status": 200,
+      "bytes": 134166,
+      "match": true,
+      "sha256": "1eb9a53e7c294fe67fd4f581600738b4b23b4989a91dd709e4e97c1a06c84763"
+    },
+    {
+      "path": "assets/headers/sites-v1-1440.webp",
+      "status": 200,
+      "bytes": 321852,
+      "match": true,
+      "sha256": "0e3a9bde8766b07fb8f2ca71ca3f72d934ed51a0c7a1882b7c11f7ece254b7d0"
+    },
+    {
+      "path": "assets/headers/sites-v1-480.webp",
+      "status": 200,
+      "bytes": 41444,
+      "match": true,
+      "sha256": "1710f16e6c303ec854f06b58ea1651476be97bc76882b8dc58f8ff5bb65dd6f6"
+    },
+    {
+      "path": "assets/headers/sites-v1-960.webp",
+      "status": 200,
+      "bytes": 159246,
+      "match": true,
+      "sha256": "0da9d00d19499950fd0d2a942618d2bebe914f2c54b16d45efe217ca251f813d"
+    },
+    {
+      "path": "assets/headers/soil-layers-v1.svg",
+      "status": 200,
+      "bytes": 131643,
+      "match": true,
+      "sha256": "6146a3f6ee2bc44267a8bd8add12ef7d37fe9192763875c6071e6af777429b7e"
+    },
+    {
+      "path": "assets/headers/terms-v1.svg",
+      "status": 200,
+      "bytes": 86564,
+      "match": true,
+      "sha256": "df5deab634f7a5b271955d56a0f5da82a748f05eaac653901e66dae9577b234f"
+    },
+    {
+      "path": "assets/headers/themes-v1-1440.webp",
+      "status": 200,
+      "bytes": 300684,
+      "match": true,
+      "sha256": "6a2940badb34f584fc0c01f30be38d2e5b589b574dd78b634e66686ccdba5d44"
+    },
+    {
+      "path": "assets/headers/themes-v1-480.webp",
+      "status": 200,
+      "bytes": 40110,
+      "match": true,
+      "sha256": "832a199b4343e71f07943a5519839db2a1560e780fa36a39ac3ad48405c190d8"
+    },
+    {
+      "path": "assets/headers/themes-v1-960.webp",
+      "status": 200,
+      "bytes": 148810,
+      "match": true,
+      "sha256": "9450d76c98c3ad68635f08bf5683e3dd7bebb385be0d2d4ea0a36cee6248acc9"
+    },
+    {
+      "path": "assets/headers/unresolved-v1-1440.webp",
+      "status": 200,
+      "bytes": 187010,
+      "match": true,
+      "sha256": "9d44eff86eb5d1d9b75ef9a17aff958fa0cfd7324ee3ccfb58abf78b0e4ef89c"
+    },
+    {
+      "path": "assets/headers/unresolved-v1-480.webp",
+      "status": 200,
+      "bytes": 24628,
+      "match": true,
+      "sha256": "8d41fbe35e9587a15b3dd64398b340209bdb331d8e85ac45ff28bc44dd44f797"
+    },
+    {
+      "path": "assets/headers/unresolved-v1-960.webp",
+      "status": 200,
+      "bytes": 93950,
+      "match": true,
+      "sha256": "f5a3aae3afa79420c2a952ddf84271b3d2e0f7943509290850d38f6024425c74"
+    },
+    {
+      "path": "assets/headers/venus-v1-1440.webp",
+      "status": 200,
+      "bytes": 147656,
+      "match": true,
+      "sha256": "fe0a9d02ef0720b7f6f77e2a8802e3c92359022e285991cd1d350f44e51e7d7a"
+    },
+    {
+      "path": "assets/headers/venus-v1-480.webp",
+      "status": 200,
+      "bytes": 16138,
+      "match": true,
+      "sha256": "798f1cb83bb8f0b6e3d35453d94bad1172b2de5d5da1e3f455b885c063c38a69"
+    },
+    {
+      "path": "assets/headers/venus-v1-960.webp",
+      "status": 200,
+      "bytes": 68344,
+      "match": true,
+      "sha256": "ecb91a88adf3dc189498dc9d7d0f5579da9b7ea078c616490a5b13dba42fb438"
+    },
+    {
+      "path": "assets/headers/world-v2-1440.webp",
+      "status": 200,
+      "bytes": 208662,
+      "match": true,
+      "sha256": "9a1848f8ddd94fc7f97f989d0a49d988d581e1f5b61bfc672f2223534408494c"
+    },
+    {
+      "path": "assets/headers/world-v2-480.webp",
+      "status": 200,
+      "bytes": 24582,
+      "match": true,
+      "sha256": "3465002918190cb164567b324e1bc482abe821a04619dda49f42abdccd3eeb48"
+    },
+    {
+      "path": "assets/headers/world-v2-960.webp",
+      "status": 200,
+      "bytes": 96940,
+      "match": true,
+      "sha256": "345aba2430c6d1bf9e65b824ea6e6cfe710303cf17df6ab64df59a24caae99a6"
+    },
+    {
+      "path": "history/h-22.html",
+      "status": 200,
+      "bytes": 11574,
+      "match": true,
+      "sha256": "9df4b89d79419b97b57c8e06f046a9524c6f4e58e7ff8717ab951a2020830aae"
+    },
+    {
+      "path": "history/index.html",
+      "status": 200,
+      "bytes": 9705,
+      "match": true,
+      "sha256": "59e24682c9f421e8cceda3cafd435060d54a8ecbeebb135ae872fc635619c8c5"
+    },
+    {
+      "path": "museums/index.html",
+      "status": 200,
+      "bytes": 14195,
+      "match": true,
+      "sha256": "c4abecf2621dc234c12532a593cc19816d4f8e99caa2d076304695f739dacc84"
+    },
+    {
+      "path": "news/index.html",
+      "status": 200,
+      "bytes": 10032,
+      "match": true,
+      "sha256": "ab1ffe871ee13f5da48d12227c38178c38e3f65d928b6097dbe904f9bac97cb9"
+    },
+    {
+      "path": "objects/index.html",
+      "status": 200,
+      "bytes": 20951,
+      "match": true,
+      "sha256": "4346a3d3fc49ee926216487f9195f36c87bf847560d4d3dcdd1e70cf545e473b"
+    },
+    {
+      "path": "objects/object-001.html",
+      "status": 200,
+      "bytes": 11280,
+      "match": true,
+      "sha256": "cb20adad8170acb1d282fa1b89a98d5be27fe98623b61312cf7a52d13a854dd7"
+    },
+    {
+      "path": "researchers/index.html",
+      "status": 200,
+      "bytes": 11347,
+      "match": true,
+      "sha256": "8876bd24a3f308a2a5e06322b979b2ab43af35a8d283f5d98ec3bc096948204e"
+    },
+    {
+      "path": "sites/index.html",
+      "status": 200,
+      "bytes": 16508,
+      "match": true,
+      "sha256": "84229232f5ace063d60009208189daf256c02381eeef4f402c3bdfb38559978d"
+    },
+    {
+      "path": "terms/index.html",
+      "status": 200,
+      "bytes": 17933,
+      "match": true,
+      "sha256": "697e3faf523d616ffe539111821e1e619496354320eb14e8faa447a8e5f80528"
+    },
+    {
+      "path": "terms/term-005.html",
+      "status": 200,
+      "bytes": 9843,
+      "match": true,
+      "sha256": "b882271414a97e0a337c925efab57a8b3b886470e80c17d9f5d7192a5d6fab77"
+    },
+    {
+      "path": "themes/index.html",
+      "status": 200,
+      "bytes": 11697,
+      "match": true,
+      "sha256": "2775c55f98444ee9d2dd81c181f9ab52a118478cba74cf64b4cccf0d3c32190b"
+    },
+    {
+      "path": "unresolved/index.html",
+      "status": 200,
+      "bytes": 13066,
+      "match": true,
+      "sha256": "cde97ff3dec8b9aa1268cc188b6dce81fbe8a7d7a57daf78634fdb4bdda337bb"
+    },
+    {
+      "path": "world/index.html",
+      "status": 200,
+      "bytes": 11286,
+      "match": true,
+      "sha256": "e6a1db7ef1397edf67a84132fce1ef138cd2c2f9c3d79d1a26f6069f187402ee"
+    },
+    {
+      "path": "world/world-002.html",
+      "status": 200,
+      "bytes": 12237,
+      "match": true,
+      "sha256": "6522da7e5f7676e882b12c02163fc87cf9418b8b25a0e830014a250bf91ff98a"
+    }
+  ],
+  "pages_conclusion": "success",
+  "pages_run_url": "https://github.com/djnaoyaman/jomon-yayoi/actions/runs/48984560784",
+  "browser_audit": "docs/header-browser-audit-01.json"
+}

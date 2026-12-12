@@ -1,0 +1,399 @@
+{
+  "schema_version": 1,
+  "recorded_at_utc": "2026-12-12T14:23:57.117150+00:00",
+  "reviewer_role": "Archaeological-source AI review",
+  "scope": "objects/object-002.html through objects/object-010.html",
+  "review_scope": [
+    "identity",
+    "major silhouette and form",
+    "preserved or missing parts",
+    "posture",
+    "unsupported reconstruction"
+  ],
+  "not_covered": [
+    "exact dimensions or proportions",
+    "complete circumferential ornament",
+    "precise count or position of every incised line",
+    "expert archaeological certification",
+    "browser rendering",
+    "publication status"
+  ],
+  "common_adoption_condition": "参照資料に基づくイラストとして掲載し、実測図や原資料写真として扱わない。写真参照と画像転載許諾を混同しない。",
+  "summary": {
+    "reviewed": 9,
+    "accepted": 9,
+    "requires_revision": 0,
+    "pending": 0
+  },
+  "reviews": [
+    {
+      "page": "objects/object-002.html",
+      "title": "仮面の女神",
+      "artwork": {
+        "path": "/workspace/scratch/d6a427667dc9/jomon-yayoi/assets/headers/object-002-v1.png",
+        "sha256": "2470e5a39203ec9c0b3f36a8c87a196e03806a4301e43a1c11a42d818c1e2b78",
+        "pixel_size": [
+          1536,
+          1024
+        ]
+      },
+      "reference_images": [
+        {
+          "path": "/workspace/scratch/d6a427667dc9/header-references/masked-goddess-chino-official.jpg",
+          "sha256": "03b8ba4d6903db3a4810a29cbc5abddfa1f4b3beca6d1e22377f0dfd52bc215f",
+          "pixel_size": [
+            1074,
+            386
+          ]
+        }
+      ],
+      "reference_pages": [
+        "https://www.city.chino.lg.jp/site/togariishi/1754.html"
+      ],
+      "reviewed_at_utc": "2026-12-12T14:18:50.948969+00:00",
+      "review_method": "AI visual comparison of generated artwork against official photographs and, where provided, multi-view drawings",
+      "decision": "accept_for_header_illustration",
+      "major_identification_or_form_error_observed": false,
+      "findings": [
+        "逆三角形の仮面と短い横腕を保持している。",
+        "胴の主な斜線帯・同心円、独立した太い二脚の配置が公式正面写真に対応する。",
+        "現在の接合された姿を描き、別個体のビーナスの身体形状へ置き換えていない。"
+      ],
+      "required_corrections": [],
+      "interpretation_limit": "公開資料を参照した挿絵として扱う。全周の微細な文様、線数、実測比率や寸法を保証する資料ではない。",
+      "notes": []
+    },
+    {
+      "page": "objects/object-003.html",
+      "title": "縄文の女神",
+      "artwork": {
+        "path": "/workspace/scratch/d6a427667dc9/jomon-yayoi/assets/headers/object-003-v1.png",
+        "sha256": "b5c062debdfc02e55b524f3236b625fcbe0377cdb00b4626d231aade65febcef",
+        "pixel_size": [
+          1536,
+          1024
+        ]
+      },
+      "reference_images": [
+        {
+          "path": "/workspace/scratch/d6a427667dc9/header-references/jomon-goddess-yamagata-front.jpg",
+          "sha256": "4bd2164c83345429db8282e9002b0948dd8ec52a0f7356ed7c1d53f8010f3901",
+          "pixel_size": [
+            320,
+            478
+          ]
+        },
+        {
+          "path": "/workspace/scratch/d6a427667dc9/header-references/jomon-goddess-yamagata-side.jpg",
+          "sha256": "296db62176b8b636ac22d3e9771366cd895b3e0b2ecf0458b830c17b67162760",
+          "pixel_size": [
+            320,
+            478
+          ]
+        }
+      ],
+      "reference_pages": [
+        "https://www.yamagata-museum.jp/treasures/jomon-no-megami"
+      ],
+      "reviewed_at_utc": "2026-12-12T14:18:50.948969+00:00",
+      "review_method": "AI visual comparison of generated artwork against official photographs and, where provided, multi-view drawings",
+      "decision": "accept_for_header_illustration",
+      "major_identification_or_form_error_observed": false,
+      "findings": [
+        "頭部の輪郭、張り出す短い肩、細い胴、長く分かれた二脚を保持している。",
+        "側面写真でも確認できる臀部の張り出しを、主参照の斜め正面像に沿って表現している。",
+        "人間の顔や完全な手足を補っていない。"
+      ],
+      "required_corrections": [],
+      "interpretation_limit": "公開資料を参照した挿絵として扱う。全周の微細な文様、線数、実測比率や寸法を保証する資料ではない。",
+      "notes": []
+    },
+    {
+      "page": "objects/object-004.html",
+      "title": "中空土偶（カックウ）",
+      "artwork": {
+        "path": "/workspace/scratch/d6a427667dc9/jomon-yayoi/assets/headers/object-004-v1.png",
+        "sha256": "d16d08e9435562f6c4450ce9f30f79f04b3c44d8998778a4e2d21a0a55db09c3",
+        "pixel_size": [
+          1536,
+          1024
+        ]
+      },
+      "reference_images": [
+        {
+          "path": "/workspace/scratch/d6a427667dc9/header-references/kakku-hokkaido-official.jpg",
+          "sha256": "788078ab30ecc763c2005be105e942cca9494c96371bac6858afccca84f64408",
+          "pixel_size": [
+            417,
+            640
+          ]
+        }
+      ],
+      "reference_pages": [
+        "https://hokkaido-digital-museum.jp/hokkaido/jomon/j-06/"
+      ],
+      "reviewed_at_utc": "2026-12-12T14:18:50.948969+00:00",
+      "review_method": "AI visual comparison of generated artwork against official photographs and, where provided, multi-view drawings",
+      "decision": "accept_for_header_illustration",
+      "major_identification_or_form_error_observed": false,
+      "findings": [
+        "丸い頭、幅広い肩、細い胴、文様のある二脚の主要な輪郭を保持している。",
+        "両腕の先端が残っていない現状を維持し、前腕や手を補っていない。",
+        "膝の円形表現と下肢間の開口が参照写真に対応する。内部の切断面は創作していない。"
+      ],
+      "required_corrections": [],
+      "interpretation_limit": "公開資料を参照した挿絵として扱う。全周の微細な文様、線数、実測比率や寸法を保証する資料ではない。",
+      "notes": []
+    },
+    {
+      "page": "objects/object-005.html",
+      "title": "合掌土偶",
+      "artwork": {
+        "path": "/workspace/scratch/d6a427667dc9/jomon-yayoi/assets/headers/object-005-v1.png",
+        "sha256": "c833b5d8a89fb23ddcfcb2a19d6efef6165b30f060c704d67dadaf0e4c9de69f",
+        "pixel_size": [
+          1536,
+          1024
+        ]
+      },
+      "reference_images": [
+        {
+          "path": "/workspace/scratch/d6a427667dc9/header-references/gassho-korekawa-exhibit.jpg",
+          "sha256": "1a50c3e079515fb737084ac44d8f02e116631922059d291f2cd57f3f3c968868",
+          "pixel_size": [
+            321,
+            480
+          ]
+        },
+        {
+          "path": "/workspace/scratch/d6a427667dc9/header-references/gassho-korekawa-drawing.png",
+          "sha256": "ea26b0e7f178152b42871ef2312ecc989a0684caec119ceeab4ce2e14a95f60f",
+          "pixel_size": [
+            384,
+            554
+          ]
+        }
+      ],
+      "reference_pages": [
+        "https://www.korekawa-jomon.jp/parmanent_dogu/",
+        "https://www.korekawa-jomon.jp/permanent/"
+      ],
+      "reviewed_at_utc": "2026-12-12T14:18:50.948969+00:00",
+      "review_method": "AI visual comparison of generated artwork against official photographs and, where provided, multi-view drawings",
+      "decision": "accept_for_header_illustration",
+      "major_identification_or_form_error_observed": false,
+      "findings": [
+        "両膝を立てて座り、両手を前で合わせる姿勢を保持している。",
+        "頭頂の突起、顔、腕・肘・膝・足の主な位置関係が公式正面図と実物写真に対応する。",
+        "立像や蓮華座へ変更しておらず、展示台を土偶の一部として描いていない。"
+      ],
+      "required_corrections": [],
+      "interpretation_limit": "公開資料を参照した挿絵として扱う。全周の微細な文様、線数、実測比率や寸法を保証する資料ではない。",
+      "notes": []
+    },
+    {
+      "page": "objects/object-006.html",
+      "title": "笹山遺跡出土火焔型土器・指定番号1",
+      "artwork": {
+        "path": "/workspace/scratch/d6a427667dc9/jomon-yayoi/assets/headers/object-006-v1.png",
+        "sha256": "6d7e56f3cf2539d404b0c27b07f620723b9ed7b0bd7d324446eb512ce07d9c6d",
+        "pixel_size": [
+          1536,
+          1024
+        ]
+      },
+      "reference_images": [
+        {
+          "path": "/workspace/scratch/d6a427667dc9/header-references/firepot-sasayama-no1-tokamachi.jpg",
+          "sha256": "896294c0ce68b70b5b4575aa6f6bc712f3cdffe95fae7de737a3d45b55454397",
+          "pixel_size": [
+            263,
+            319
+          ]
+        }
+      ],
+      "reference_pages": [
+        "https://www.city.tokamachi.lg.jp/soshiki/kyoikuiinkai_bunkasportsbu/bunkazaika/2/gyomu/1450421056650.html"
+      ],
+      "reviewed_at_utc": "2026-12-12T14:18:50.948969+00:00",
+      "review_method": "AI visual comparison of generated artwork against official photographs and, where provided, multi-view drawings",
+      "decision": "accept_for_header_illustration",
+      "major_identification_or_form_error_observed": false,
+      "findings": [
+        "指定番号1の立ち上がる主な鶏冠状突起、鋸歯状の口縁、細い底部へすぼまる輪郭に対応する。",
+        "主参照と同じ個体を識別できる主要な突起の位置と胴部の装飾領域を保持している。",
+        "別形の王冠型土器や、炎そのものを描いた図に置き換えていない。"
+      ],
+      "required_corrections": [],
+      "interpretation_limit": "公開資料を参照した挿絵として扱う。全周の微細な文様、線数、実測比率や寸法を保証する資料ではない。",
+      "notes": [
+        "参照写真は263×319。見える斜め正面の主な形態を確認した。背面や全周文様は未確認。"
+      ]
+    },
+    {
+      "page": "objects/object-007.html",
+      "title": "東名遺跡出土編みかご（2011年復元品イヌビー）",
+      "artwork": {
+        "path": "/workspace/scratch/d6a427667dc9/jomon-yayoi/assets/headers/object-007-v1.png",
+        "sha256": "1c04b41efa3365b5ef2d3137d99961e8a9a3b971cf95113a8e9c1309246da749",
+        "pixel_size": [
+          1536,
+          1024
+        ]
+      },
+      "reference_images": [
+        {
+          "path": "/workspace/scratch/d6a427667dc9/header-references/higashimyo-basket-original-reconstruction.jpg",
+          "sha256": "402e1c8f880b18a8da6aae411eecc9d3ce6fe91ee83feb1aaf50343438ec0d57",
+          "pixel_size": [
+            640,
+            513
+          ]
+        },
+        {
+          "path": "/workspace/scratch/d6a427667dc9/header-references/higashimyo-basket-reconstructions.jpg",
+          "sha256": "21846bebbb0a22cb5452700eea3d13c801d320dd1113496289f1d95d24bd2858",
+          "pixel_size": [
+            640,
+            546
+          ]
+        }
+      ],
+      "reference_pages": [
+        "https://www.city.saga.lg.jp/bunka-sports/rekishi-bunkazai/4/4/1/1511.html"
+      ],
+      "reviewed_at_utc": "2026-12-12T14:19:30.452646+00:00",
+      "review_method": "AI visual comparison with the right-hand reconstructed Inubii basket in both official photographs",
+      "decision": "accept_with_reconstruction_caption",
+      "major_identification_or_form_error_observed": false,
+      "findings": [
+        "丸みのある底から上へ細くなる輪郭、上端の垂れる材、胴の編み方と帯状の領域差が復元品イヌビーに対応する。",
+        "持ち手や現代の装飾を追加しておらず、比較写真の別個体ムクローとの大きな取り違えは見られない。",
+        "出土した平たい現状ではなく、2011年に制作された立体復元品を描いた画像である。"
+      ],
+      "required_corrections": [],
+      "required_caption_fact": "東名遺跡の出土資料をもとに2011年に制作された復元編みかご「イヌビー」の参照イラストであると明示する。",
+      "interpretation_limit": "編材の本数、厳密な編み目、寸法を保証する図ではない。復元品の姿を出土品の現状として掲載しない。",
+      "notes": [
+        "caption案で復元品と制作年を明示する計画を制作担当から確認した。"
+      ]
+    },
+    {
+      "page": "objects/object-008.html",
+      "title": "チカモリ遺跡出土柱根",
+      "artwork": {
+        "path": "/workspace/scratch/d6a427667dc9/jomon-yayoi/assets/headers/object-008-v1.png",
+        "sha256": "f8fe95f39bbaab2098863ad69bb75d2c26b0606132e312e526d9ec89421c9d1f",
+        "pixel_size": [
+          1536,
+          1024
+        ]
+      },
+      "reference_images": [
+        {
+          "path": "/workspace/scratch/d6a427667dc9/header-references/chikamori-root-ishikawa.jpg",
+          "sha256": "26fdc41fb32f1a4f5c817bc271b503bb0f12f2523551909747dccd2843591af3",
+          "pixel_size": [
+            480,
+            337
+          ]
+        }
+      ],
+      "reference_pages": [
+        "https://www.pref.ishikawa.lg.jp/kyoiku/bunkazai/kouko/k-2.html"
+      ],
+      "reviewed_at_utc": "2026-12-12T14:20:37.764943+00:00",
+      "review_method": "AI visual comparison with official photograph of the preserved pillar-root group",
+      "decision": "accept_for_header_illustration",
+      "major_identification_or_form_error_observed": false,
+      "findings": [
+        "保存された幅広い木材群、朽ちた上端、縦方向の木目、前景下端の加工部が参照写真に対応する。",
+        "枝根の伸びる切り株や、柱の元の全高を再現した像へ置き換えていない。",
+        "屋根や環状の遺構配置を付け足していない。"
+      ],
+      "required_corrections": [],
+      "interpretation_limit": "保存された木材を参照した挿絵として扱う。原写真の解像度を超える細かな木目・加工痕・寸法の正確さは保証しない。",
+      "notes": [
+        "木柱列全体や建物の復元図としては使わない。"
+      ]
+    },
+    {
+      "page": "objects/object-009.html",
+      "title": "金印「漢委奴国王」",
+      "artwork": {
+        "path": "/workspace/scratch/d6a427667dc9/jomon-yayoi/assets/headers/object-009-v1.png",
+        "sha256": "b30794fe829b92a938bd94719b51d4e4ef3959b7d177afd790817d2ec1531cfa",
+        "pixel_size": [
+          1536,
+          1024
+        ]
+      },
+      "reference_images": [
+        {
+          "path": "/workspace/scratch/d6a427667dc9/header-references/gold-seal-fukuoka-a01a.jpg",
+          "sha256": "9459aedf982e2e3f741482ed8c8bf5556c102d162bc5204c1bcdd28c676a54c1",
+          "pixel_size": [
+            842,
+            1191
+          ]
+        }
+      ],
+      "reference_pages": [
+        "https://museum.city.fukuoka.jp/sp/gold/"
+      ],
+      "reviewed_at_utc": "2026-12-12T14:21:49.008877+00:00",
+      "review_method": "AI visual comparison with the artifact photograph inside the official explanatory sheet",
+      "decision": "accept_for_header_illustration",
+      "major_identification_or_form_error_observed": false,
+      "findings": [
+        "正方形の台、巻いた蛇をかたどる鈕、鈕の下の穴、丸い刻みを含む主な外観が公式写真に対応する。",
+        "印面を表示せず、篆書らしい文字を創作していない。",
+        "公式解説図の数字・矢印・文字や組版を描き移していない。"
+      ],
+      "required_corrections": [],
+      "interpretation_limit": "蛇鈕側の外観の参照挿絵として扱う。刻みの正確な個数、寸法、印面文字の形を示す資料ではない。",
+      "notes": []
+    },
+    {
+      "page": "objects/object-010.html",
+      "title": "遮光器土偶（亀ヶ岡出土、東京国立博物館 J-38392）",
+      "artwork": {
+        "path": "/workspace/scratch/d6a427667dc9/jomon-yayoi/assets/headers/object-010-v1.png",
+        "sha256": "cac872086545736472a882774ad18c2fe3bb26ee08bfd38b766bd765a670c5de",
+        "pixel_size": [
+          1536,
+          1024
+        ]
+      },
+      "reference_images": [
+        {
+          "path": "/workspace/scratch/d6a427667dc9/header-references/shakoki-tnm-j38392.jpg",
+          "sha256": "7a6230175c6c2d9473cc9b54bab760326873ae5dbc3e494439d96c77f2e7a576",
+          "pixel_size": [
+            670,
+            764
+          ]
+        }
+      ],
+      "reference_pages": [
+        "https://www.tnm.jp/modules/r_collection/?colid=J38392&controller=dtl&lang=ja"
+      ],
+      "reviewed_at_utc": "2026-12-12T14:23:57.117150+00:00",
+      "review_method": "AI visual comparison against the official Tokyo National Museum J-38392 photograph",
+      "decision": "accept_for_header_illustration",
+      "major_identification_or_form_error_observed": false,
+      "findings": [
+        "本人の左脚、正面画像の右側の欠失を維持し、画面左の脚だけが残っている。",
+        "大きな左右の目、目の横線、頭頂の装飾、広い肩、短い腕、くびれた胴の主な輪郭が参照写真に対応する。",
+        "現代のゴーグルや宇宙服、寸法表示などの解釈を追加していない。"
+      ],
+      "required_corrections": [],
+      "interpretation_limit": "欠失を含む現在の外観を参照した挿絵として扱う。細かな文様、損傷痕の全て、寸法の正確さを保証しない。",
+      "notes": [
+        "本人左脚と画面右の対応を確認した。"
+      ]
+    }
+  ],
+  "pending": [],
+  "review_status": "complete"
+}
