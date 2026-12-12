@@ -1,0 +1,27 @@
+name: MINA v94 release batch
+on:
+  push:
+    branches: [mina-v94-launch-prep]
+permissions:
+  contents: write
+jobs:
+  batch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Build audited release candidate
+        run: |
+          set -euo pipefail
+          cp .mina-v94.py /tmp/mina-v94.py
+          git worktree add --detach /tmp/mina-v94 7b5b6c02d2c76c828024e2eb184218dae5cdc331
+          cd /tmp/mina-v94
+          python /tmp/mina-v94.py
+          git diff --check
+          git config user.name "MINA production"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "v0.94: practical release of 570 articles; continuous editorial updates"
+          git push origin HEAD:refs/heads/mina-v94-launch-candidate
+          git rev-parse HEAD
