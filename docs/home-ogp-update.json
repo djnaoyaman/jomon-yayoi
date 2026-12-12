@@ -53,8 +53,38 @@
     }
   },
   "publication": {
-    "verified": false,
-    "note": "公開コミットとHTTP照合は配信後に追記。"
+    "verified": true,
+    "checked_at_jst": "2026-12-12T18:41:25+09:00",
+    "release_commit": "ba7407678e8db1800dea08e9d94f5224fca1fb3d",
+    "pages_run_id": 48958958288,
+    "pages_status": "success",
+    "checked_urls": 2,
+    "passed_urls": 2,
+    "results": [
+      {
+        "path": "index.html",
+        "url": "https://djnaoyaman.github.io/jomon-yayoi/",
+        "status": 200,
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 22082,
+        "sha256": "5e16000fc381f672febcd5e778c270a71b00f2da8aeed20b7e08e39946bc710c",
+        "matches_local": true,
+        "og_image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/home-cover-02.png",
+        "twitter_image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/home-cover-02.png",
+        "same_image": true
+      },
+      {
+        "path": "assets/social/home-cover-02.png",
+        "url": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/home-cover-02.png",
+        "status": 200,
+        "content_type": "image/png",
+        "bytes": 1083471,
+        "sha256": "3ec701322f8d55762a3394ea6a08d9ac11c9a596d265522774f8d14f26bf3d1f",
+        "matches_local": true,
+        "width": 1200,
+        "height": 630
+      }
+    ]
   },
   "actual_social_platform_preview_verified": false
 }

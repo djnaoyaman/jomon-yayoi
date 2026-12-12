@@ -36,14 +36,14 @@
     "world_comparison": 20,
     "news": 20
   },
-  "deployment": "UI修正0900c062と計測準備55e4b224のPages配信成功。後者のrun48951794130と代表13URLのHTTP応答・バイト列一致を確認。初回83f5c7cの全件監査は元の範囲と時刻を保持。",
+  "deployment": "トップ共有画像02を含むba740767のPages run48958958288が成功。トップHTMLとOGP画像のHTTP200・内容一致を確認。従来の公開確認は各監査記録に保持。",
   "next": "docs/NEXT.md",
   "baseline_zip_sha256": "c9eea89c354bad862b68fd5378e973f447d7616bb5824b05b89217a36445f8d9",
   "baseline_zip_kind": "v0.94 internal manifest verified",
   "quality_reviewed_this_run": 2,
   "static_audited": 570,
   "quality_reviewed_cumulative": 570,
-  "published_commit": "55e4b2240c721fb527ee5935fcc1c91b479aa3d7",
+  "published_commit": "ba7407678e8db1800dea08e9d94f5224fca1fb3d",
   "ogp_text_complete": 570,
   "ogp_image_complete": 570,
   "ruby_present": 570,
@@ -194,8 +194,8 @@
     "static_errors": 0,
     "static_internal_references": 12134,
     "static_fragments": 2211,
-    "site_release_commit": "55e4b2240c721fb527ee5935fcc1c91b479aa3d7",
-    "pages_run_id": 48951794130,
+    "site_release_commit": "ba7407678e8db1800dea08e9d94f5224fca1fb3d",
+    "pages_run_id": 48958958288,
     "pages_deployment_verified": true,
     "ga4_configuration_state": "Windsorの読取専用GA4接続で既存GitHub共通プロパティを確認。ユーザー指定どおり既存プロパティにWebストリームを追加し、新規プロパティは作成しない。対象管理画面でも管理カードが表示されずproperty/usersettingsはstatus 0 / Unknown Error。対象ストリームの既存有無、新ストリーム・測定ID・有効化・受信は未確認。原因未特定。",
     "browser_audit": "docs/launch-browser-audit.json",
@@ -283,12 +283,12 @@
     "public_sitemap_recheck_at_jst": "2026-12-12T16:25:21+09:00",
     "public_sitemap_recheck_defect_found": false,
     "ga4_existing_dedicated_configuration_verified": false,
-    "latest_published_scope": "UI修正とID nullの計測準備コード。GA4自体は未有効。",
+    "latest_published_scope": "UI修正、ID nullの計測準備コード、表紙02を使ったトップ共有画像。GA4自体は未有効。",
     "initial_release_commit": "83f5c7c90e7dfe4187fecafb67af9b9669ec83ac",
     "initial_pages_run_id": 48941961561,
     "followup_audit": "docs/launch-followup-audit.json",
     "static_audit_started_at_jst": "2026-12-12T17:17:40+09:00",
-    "static_audit_scope": "55e4b224に含めた作業ツリーの公開前静的検査。",
+    "static_audit_scope": "トップ共有画像変更を含むba740767に対応する作業ツリーの公開前静的検査。",
     "initial_static_audit": {
       "completed_at_jst": "2026-12-12T15:50:36+09:00",
       "internal_references": 11547,
@@ -321,7 +321,15 @@
     "followup_http_checked_urls": 13,
     "followup_http_failed_urls": 0,
     "desktop_copy_paste_verified": true,
-    "five_cover_switching_verified": true
+    "five_cover_switching_verified": true,
+    "home_ogp": {
+      "cover": "02 遮光器土偶",
+      "image_url": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/home-cover-02.png",
+      "width": 1200,
+      "height": 630,
+      "public_url_verified": true,
+      "report": "docs/home-ogp-update.json"
+    }
   },
-  "updated_at_jst": "2026-12-12T17:25:43+09:00"
+  "updated_at_jst": "2026-12-12T18:41:25+09:00"
 }
