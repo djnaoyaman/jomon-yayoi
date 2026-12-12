@@ -1,0 +1,173 @@
+{
+  "schema_version": 1,
+  "started_at_jst": "2026-12-12T17:22:52+09:00",
+  "completed_at_jst": "2026-12-12T17:23:07+09:00",
+  "site_content_commit": "55e4b2240c721fb527ee5935fcc1c91b479aa3d7",
+  "pages_run_id": 48951794130,
+  "method": "公開URLへの通常HTTP GET。変更ファイルと代表ページを対象にローカルのバイト列と照合。全URL再巡回ではない。",
+  "checked_urls": 13,
+  "passed_urls": 13,
+  "failed_urls": 0,
+  "results": [
+    {
+      "path": "index.html",
+      "url": "https://djnaoyaman.github.io/jomon-yayoi/",
+      "expected_status": 200,
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "redirected": false,
+      "bytes": 22022,
+      "sha256": "bbce42c720364e5965e269f6032a9bdc99d279b893ee939ee57a69720a04ee89",
+      "matches_local": true,
+      "passed": true
+    },
+    {
+      "path": "library.html",
+      "url": "https://djnaoyaman.github.io/jomon-yayoi/library.html",
+      "expected_status": 200,
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "redirected": false,
+      "bytes": 137047,
+      "sha256": "1d9aff09058f2c9eec0c612db82b94fe6b8a3c7a30fea21ad1daa5b27f70cb8f",
+      "matches_local": true,
+      "passed": true
+    },
+    {
+      "path": "atlas.html",
+      "url": "https://djnaoyaman.github.io/jomon-yayoi/atlas.html",
+      "expected_status": 200,
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "redirected": false,
+      "bytes": 19165,
+      "sha256": "0d236f6aacdfd07cc81f308ac6bf526ad5b94c52da094a924c2cc3b31d810304",
+      "matches_local": true,
+      "passed": true
+    },
+    {
+      "path": "sites/1632-001.html",
+      "url": "https://djnaoyaman.github.io/jomon-yayoi/sites/1632-001.html",
+      "expected_status": 200,
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "redirected": false,
+      "bytes": 9783,
+      "sha256": "934ffe11f0b04127fe0b6bbd4a0a89c7c42aed7925f59985303c792fff9168ec",
+      "matches_local": true,
+      "passed": true
+    },
+    {
+      "path": "features/yamatai.html",
+      "url": "https://djnaoyaman.github.io/jomon-yayoi/features/yamatai.html",
+      "expected_status": 200,
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "redirected": false,
+      "bytes": 20663,
+      "sha256": "37d1aebfa36cd31aa720ce4df9b5080e6b0bc5941abf49f8e3a0ed671ce7a08c",
+      "matches_local": true,
+      "passed": true
+    },
+    {
+      "path": "about/use.html",
+      "url": "https://djnaoyaman.github.io/jomon-yayoi/about/use.html",
+      "expected_status": 200,
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "redirected": false,
+      "bytes": 9160,
+      "sha256": "c4e8a263dd77490fedd9313f1203dbf199cd24d52abe79c6ccef939b19b961c6",
+      "matches_local": true,
+      "passed": true
+    },
+    {
+      "path": "404.html",
+      "url": "https://djnaoyaman.github.io/jomon-yayoi/404.html",
+      "expected_status": 200,
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "redirected": false,
+      "bytes": 6074,
+      "sha256": "a8fba051aeb247b62222b88f51f6860da3b68eb88a16a88e8cf3538f40fb5a8b",
+      "matches_local": true,
+      "passed": true
+    },
+    {
+      "path": "assets/reader.css",
+      "url": "https://djnaoyaman.github.io/jomon-yayoi/assets/reader.css",
+      "expected_status": 200,
+      "status": 200,
+      "content_type": "text/css; charset=utf-8",
+      "redirected": false,
+      "bytes": 7232,
+      "sha256": "e2de2f19d89365bb2df1d0220c984ab86a47aaebb950cbcfd8d69853aa17cdb9",
+      "matches_local": true,
+      "passed": true
+    },
+    {
+      "path": "assets/atlas.js",
+      "url": "https://djnaoyaman.github.io/jomon-yayoi/assets/atlas.js",
+      "expected_status": 200,
+      "status": 200,
+      "content_type": "application/javascript; charset=utf-8",
+      "redirected": false,
+      "bytes": 5095,
+      "sha256": "ff6b451ce3115cd61e39dc5fe0027494bc54bc285b42293ef9fb7bdfb296ff38",
+      "matches_local": true,
+      "passed": true
+    },
+    {
+      "path": "assets/launch.js",
+      "url": "https://djnaoyaman.github.io/jomon-yayoi/assets/launch.js",
+      "expected_status": 200,
+      "status": 200,
+      "content_type": "application/javascript; charset=utf-8",
+      "redirected": false,
+      "bytes": 7986,
+      "sha256": "ef674c6137c5740e73f19ab6fa582b49750936bc7638b6d690a92a9809a0e401",
+      "matches_local": true,
+      "passed": true
+    },
+    {
+      "path": "assets/analytics.js",
+      "url": "https://djnaoyaman.github.io/jomon-yayoi/assets/analytics.js",
+      "expected_status": 200,
+      "status": 200,
+      "content_type": "application/javascript; charset=utf-8",
+      "redirected": false,
+      "bytes": 3338,
+      "sha256": "562780b386c8954ebdd00acb27d5d197d628b1ba7d4174ae573ccd9a06cc4dbe",
+      "matches_local": true,
+      "passed": true
+    },
+    {
+      "path": "sitemap.xml",
+      "url": "https://djnaoyaman.github.io/jomon-yayoi/sitemap.xml",
+      "expected_status": 200,
+      "status": 200,
+      "content_type": "application/xml",
+      "redirected": false,
+      "bytes": 50838,
+      "sha256": "61c3186442d0a25703c18b38b7e2e9c554a24deb9d6f9cf5a2988f78dbf8eae1",
+      "matches_local": true,
+      "passed": true
+    },
+    {
+      "path": "404.html",
+      "url": "https://djnaoyaman.github.io/jomon-yayoi/__launch_missing_followup_check__.html",
+      "expected_status": 404,
+      "status": 404,
+      "content_type": "text/html; charset=utf-8",
+      "redirected": false,
+      "bytes": 6074,
+      "sha256": "a8fba051aeb247b62222b88f51f6860da3b68eb88a16a88e8cf3538f40fb5a8b",
+      "matches_local": true,
+      "passed": true
+    }
+  ],
+  "limitations": [
+    "Googleによるサイトマップ取得・インデックス登録とは別の検査。",
+    "GA4へのイベント受信、SNSカード実表示、スマホ実機は対象外。"
+  ]
+}

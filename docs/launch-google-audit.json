@@ -1,10 +1,10 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "recorded_at_jst": "2026-12-12T16:29:52+09:00",
   "site_url": "https://djnaoyaman.github.io/jomon-yayoi/",
-  "site_content_commit": "83f5c7c90e7dfe4187fecafb67af9b9669ec83ac",
+  "site_content_commit": "0900c062c87a28c30d6aaa44935c101f5859cbdc",
   "documentation_base_commit": "bba36a6999e95cabbec70a4a540968e3f59e4f64",
-  "evidence_method": "Google管理画面のライブ表示と公開ファイルの通常HTTP取得。秘密の認証情報・アカウント識別子は記録しない。",
+  "evidence_method": "Google管理画面のライブ表示、公開ファイルの通常HTTP取得、Windsorの読取専用GA4接続による対象プロパティ確認。アカウントメール、GA4アカウント・プロパティの数値ID、他サイトの測定ID、認証情報は記録しない。",
   "google_sign_in_confirmed": true,
   "search_console": {
     "property_url": "https://djnaoyaman.github.io/jomon-yayoi/",
@@ -24,7 +24,15 @@
       "discovered_pages": 0,
       "discovered_videos": 0,
       "retrieval_verified": false,
-      "failure_cause": "未特定。公開側のHTTP正常だけではGoogleによる取得成功を判定できない。"
+      "failure_cause": "未特定。公開側のHTTP正常だけではGoogleによる取得成功を判定できない。",
+      "followup": {
+        "checked_date_jst": "2026-12-12",
+        "page_reload_attempts": 1,
+        "detail_status": "サイトマップを読み込めませんでした",
+        "last_read_date_displayed": "2026/12/12",
+        "discovered_pages": 0,
+        "resubmissions": 0
+      }
     },
     "home_url_inspection": {
       "url": "https://djnaoyaman.github.io/jomon-yayoi/",
@@ -38,9 +46,17 @@
       "index_request_accepted": true,
       "request_message": "インデックス登録をリクエスト済み",
       "queue_message": "URL を優先クロール キューに追加しました。",
-      "actual_indexing_verified": false
+      "actual_indexing_verified": false,
+      "followup": {
+        "checked_date_jst": "2026-12-12",
+        "index_status": "URL が Google に登録されていません",
+        "reason": "URL が Google に認識されていません",
+        "indexed_at_check": false,
+        "additional_index_requests": 0
+      }
     },
-    "reporting_status": "データを処理しています。1 日後にもう一度ご確認ください"
+    "reporting_status": "データを処理しています。1 日後にもう一度ご確認ください",
+    "reporting_status_scope": "初回記録時の表示。今回この文言の更新は確認していない。"
   },
   "analytics": {
     "dedicated_measurement_id": null,
@@ -48,14 +64,39 @@
     "web_stream_created": false,
     "tag_installed": false,
     "reception_verified": false,
-    "admin_observation": "管理者、アカウント設定、プロパティ設定の見出しは表示されたが、操作に必要な設定項目が表示されなかった。",
-    "recovery_attempts": 1,
-    "recovery_action": "Google Analyticsの正規起点を新しいタブで開き、ログイン後の状態を確認。",
-    "recovery_result": "同じ管理画面で内部エラーを表示。以後の自動再試行は実施していない。",
-    "error_message": "内部エラーが発生しました。しばらくしてからもう一度お試しください。",
-    "failure_cause": "未特定。Google管理画面の表示エラーを確認したのみ。",
-    "creation_scope": "今回の作業での作成実績。既存の専用プロパティ・ストリームの有無は、管理画面のエラーにより未確認。",
-    "existing_dedicated_configuration_verified": false
+    "admin_observation": "確認済みの既存プロパティの管理画面を開いたが、管理カードが表示されなかった。",
+    "error_message": "property/usersettings: status 0 / Unknown Error",
+    "failure_cause": "未特定。設定取得のエラーを確認したのみで、権限不足やサービス障害とは断定しない。",
+    "creation_scope": "今回の新規作成実績はない。対象は既存GitHub共通プロパティ内の本サイト用Webストリーム。画面を読めず既存対象ストリームの有無は未確認。",
+    "existing_dedicated_configuration_verified": false,
+    "initial_admin_check": {
+      "admin_observation": "管理者、アカウント設定、プロパティ設定の見出しは表示されたが、操作に必要な設定項目が表示されなかった。",
+      "recovery_attempts": 1,
+      "recovery_action": "Google Analyticsの正規起点を新しいタブで開き、ログイン後の状態を確認。",
+      "recovery_result": "同じ管理画面で内部エラーを表示。以後の自動再試行は実施していない。",
+      "error_message": "内部エラーが発生しました。しばらくしてからもう一度お試しください。"
+    },
+    "property_strategy": "既存のGitHub共通プロパティに本サイトのWebストリームを追加する。新規プロパティは作成しない。",
+    "new_property_planned": false,
+    "target_existing_property_confirmed": true,
+    "target_property_confirmation_method": "Windsorの読取専用GA4接続。数値IDやアカウントメールは非公開。",
+    "configuration_creation_available_via_connector": false,
+    "existing_target_web_stream_verified": false,
+    "property_settings_modified": false,
+    "local_preparation": {
+      "report": "docs/launch-followup-audit.json",
+      "config_file": "tools/launch-config.json",
+      "ga4_measurement_id": null,
+      "state": "published_disabled",
+      "html_pages_with_first_party_loader": 586,
+      "loader_instances_per_page": 1,
+      "google_tags_when_disabled": 0,
+      "google_requests_when_disabled": 0,
+      "publication_record": "docs/launch-followup-audit.json#analytics_preparation.publication",
+      "publication_verified": true,
+      "google_tag_enabled": false
+    },
+    "latest_observation_date_jst": "2026-12-12"
   },
   "public_sitemap_recheck": {
     "checked_at_jst": "2026-12-12T16:25:21+09:00",
@@ -81,9 +122,12 @@
     "concrete_public_site_defect_found": false
   },
   "next_checks": [
-    "GA4管理画面が利用できる状態で専用プロパティ・ストリームの有無を確認し、未作成なら作成する。",
-    "発行された専用測定IDでタグとCSPを設定し、配信と実際の受信を分けて確認する。",
-    "Search Consoleのサイトマップ取得状態を再確認する。送信済みと取得成功を混同しない。",
-    "トップのインデックス登録結果と、サイト全体の検出・登録状況を確認する。リクエスト受理を登録完了と扱わない。"
-  ]
+    "GA4管理画面を利用できる状態で、既存GitHub共通プロパティに本サイト用ストリームがあるか確認し、なければWebストリームを追加する。新規プロパティは作成しない。",
+    "実際の本サイト用測定IDをtools/launch-config.jsonへ設定し、再生成したタグとCSPの配信、GA4での実受信を分けて確認する。現時点ではnullを維持する。",
+    "Search Consoleのサイトマップ取得状態と読み込みエラーの原因を確認する。送信受理を取得成功と扱わない。",
+    "トップとサイト全体の実登録を確認する。先の登録リクエスト1回の受理を維持し、受理を登録完了と扱わない。"
+  ],
+  "updated_at_jst": "2026-12-12T17:25:43+09:00",
+  "initial_site_content_commit": "83f5c7c90e7dfe4187fecafb67af9b9669ec83ac",
+  "followup_audit": "docs/launch-followup-audit.json"
 }

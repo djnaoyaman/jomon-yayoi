@@ -1,0 +1,336 @@
+{
+  "schema_version": 1,
+  "recorded_at_jst": "2026-12-12T17:25:43+09:00",
+  "observation_date_jst": "2026-12-12",
+  "site_url": "https://djnaoyaman.github.io/jomon-yayoi/",
+  "evidence_method": "公開サイトのライブブラウザ観測、静的・Node検証、実リポジトリの生成・静的監査、公開URLの通常HTTP照合。",
+  "initial_audits_retained": {
+    "release_commit": "83f5c7c90e7dfe4187fecafb67af9b9669ec83ac",
+    "main_audit": "docs/launch-live-audit.json",
+    "main_urls": 1233,
+    "main_started_at_jst": "2026-12-12T15:38:22+09:00",
+    "main_completed_at_jst": "2026-12-12T15:47:51+09:00",
+    "cover_audit": "docs/launch-cover-http-audit.json",
+    "cover_urls": 5,
+    "additional_unique_cover_urls": 4,
+    "combined_unique_urls": 1237,
+    "scope_note": "初回公開版の全件HTTP履歴。UI修正・計測準備コードの公開後に全件再巡回した結果ではない。",
+    "initial_static_completed_at_jst": "2026-12-12T15:50:36+09:00",
+    "initial_static_internal_references": 11547,
+    "initial_static_fragments": 2211,
+    "initial_static_unique_assets": 650,
+    "initial_existing_html_body_changed_pages": 0,
+    "initial_existing_html_body_comparison_pages": 584
+  },
+  "ui_release": {
+    "release_commit": "0900c062c87a28c30d6aaa44935c101f5859cbdc",
+    "tree": "12bbcce0b50775b8fadcbd6fbfffacb0477b0ccf",
+    "pages_run_id": 48951029049,
+    "pages_run_url": "https://github.com/djnaoyaman/jomon-yayoi/actions/runs/48951029049",
+    "pages_status": "success",
+    "pages_deployment_verified": true
+  },
+  "ui_checks": {
+    "hero_static_review": {
+      "rule": ".hero > :only-child { grid-column: 1 / -1; }",
+      "matching_pages": 512,
+      "matching_pages_with_images": 0,
+      "image_pages_excluded": 44,
+      "headings_images_and_breakpoints_changed": false
+    },
+    "atlas_browser": {
+      "url": "https://djnaoyaman.github.io/jomon-yayoi/atlas.html",
+      "viewport_css_px": {
+        "width": 1363,
+        "height": 936
+      },
+      "total_sites": 17,
+      "hokkaido_visible_rows": 6,
+      "hokkaido_visible_pins": 6,
+      "kakinoshima_selected": {
+        "pin_fill": "black",
+        "pin_radius": 8,
+        "aria_pressed": true
+      },
+      "aomori_visible_rows": 8,
+      "selection_cleared_after_aomori_filter": true,
+      "clear_restored_rows": 17,
+      "enter_key_selected_site": "大平山元",
+      "horizontal_overflow": false,
+      "hero_children": 2,
+      "existing_two_column_hero_preserved": true,
+      "hero_image_natural_size_px": {
+        "width": 337,
+        "height": 330
+      }
+    },
+    "image_free_article_browser": {
+      "url": "https://djnaoyaman.github.io/jomon-yayoi/sites/1632-001.html",
+      "viewport_css_px": {
+        "width": 749,
+        "height": 252
+      },
+      "hero_width_px": 686,
+      "content_width_px": 686,
+      "hero_children": 1,
+      "horizontal_overflow": false,
+      "evidence_scope": "PCブラウザでの観測。スマホ実機や端末エミュレーションの合格ではない。"
+    },
+    "atlas_semantic_node_check": {
+      "result": "pass",
+      "checks": {
+        "initial_all_sites": 17,
+        "prefecture_counts": {
+          "北海道": 6,
+          "青森県": 8,
+          "岩手県": 1,
+          "秋田県": 2
+        },
+        "all_site_selection_and_toggle": 17,
+        "selection_retained_in_filter": true,
+        "selection_cleared_when_excluded": true,
+        "clear_restores_all": true,
+        "readout_and_map_labels_updated": true,
+        "duplicate_initialization_prevented": true
+      },
+      "limitations": [
+        "ブラウザ描画と実際の支援技術による読み上げはこの検証には含みません。"
+      ]
+    },
+    "excluded_mobile_check": "拡大ショートカットではCSS viewportが変わらなかったため、狭幅検査には算入していない。",
+    "mobile_and_tablet_device_testing_verified": false,
+    "device_portrait_and_landscape_verified": false,
+    "native_web_share_device_testing_verified": false,
+    "post_analytics_browser": {
+      "site_content_commit": "55e4b2240c721fb527ee5935fcc1c91b479aa3d7",
+      "viewport_css_px": {
+        "width": 1363,
+        "height": 936
+      },
+      "browser": "PC Chrome",
+      "search": {
+        "query": "三内丸山",
+        "visible_results": 5,
+        "working": true
+      },
+      "copy_paste": {
+        "page": "https://djnaoyaman.github.io/jomon-yayoi/library.html",
+        "success_notification": true,
+        "clipboard_pasted_with_browser_shortcut": true,
+        "pasted_url": "https://djnaoyaman.github.io/jomon-yayoi/library.html",
+        "manual_fallback_not_used": true
+      },
+      "analytics_dom": {
+        "first_party_script_count": 1,
+        "measurement_id_attribute": null,
+        "google_script_count": 0
+      },
+      "covers": {
+        "distinct_covers_switched": 5,
+        "order": [
+          "01",
+          "05",
+          "03",
+          "04",
+          "02"
+        ],
+        "all_displayed_size_px": {
+          "width": 440,
+          "height": 660
+        },
+        "all_natural_size_px": {
+          "width": 1024,
+          "height": 1536
+        },
+        "header_logo_image_count": 0,
+        "horizontal_overflow": false
+      },
+      "scope_note": "PC Chromeの同一ブラウザ内で操作。スマホ実機・ネイティブWeb Share・GA4実受信の検査ではない。"
+    }
+  },
+  "analytics_preparation": {
+    "state": "published_disabled",
+    "config_file": "tools/launch-config.json",
+    "ga4_measurement_id": null,
+    "enabled": false,
+    "first_party_script": "assets/analytics.js",
+    "html_pages_with_loader": 586,
+    "loader_instances_per_page": 1,
+    "google_tags_when_disabled": 0,
+    "google_requests_when_disabled": 0,
+    "initial_page_views_when_enabled": 1,
+    "google_signals_enabled": false,
+    "advertising_personalization_enabled": false,
+    "allowed_events": {
+      "share": {
+        "condition": "native share resolved successfully",
+        "fields": [
+          "location",
+          "method"
+        ]
+      },
+      "copy_link": {
+        "condition": "Clipboard.writeText resolved successfully",
+        "fields": [
+          "location",
+          "method"
+        ]
+      },
+      "site_search": {
+        "condition": "400ms debounce; IME composition and duplicate query excluded",
+        "fields": [
+          "location",
+          "result_count"
+        ]
+      }
+    },
+    "raw_search_terms_sent": false,
+    "cancel_error_and_manual_copy_fallback_counted_as_success": false,
+    "local_static_validation": {
+      "report": "docs/launch-static-audit.json",
+      "started_at_jst": "2026-12-12T17:17:40+09:00",
+      "completed_at_jst": "2026-12-12T17:17:42+09:00",
+      "base_commit": "0900c062c87a28c30d6aaa44935c101f5859cbdc",
+      "scope": "UI修正版から変更したローカル作業ツリー。計測準備コードの公開前検査。",
+      "html_pages": 586,
+      "articles": 570,
+      "indexable_pages": 582,
+      "internal_references": 12134,
+      "fragments": 2211,
+      "social_cards": 586,
+      "unique_assets": 652,
+      "errors": 0,
+      "warnings": 0,
+      "prepare_changed_html_pages": 586,
+      "prepare_check_differences": 0,
+      "html_changes_only_in_head": true,
+      "body_changed_pages_against_ui_release": 0,
+      "analytics_configured": false,
+      "measurement_id": null,
+      "reception_verified": false
+    },
+    "hooks_semantic_node_check": {
+      "result": "pass",
+      "checks": [
+        "native share success only",
+        "share cancel and error excluded",
+        "clipboard success only",
+        "manual fallback excluded",
+        "400ms debounce",
+        "same query deduplicated",
+        "IME pending excluded and committed once",
+        "raw search text absent",
+        "disabled/missing/failing analytics is no-op",
+        "existing filters unchanged",
+        "initialization idempotent"
+      ],
+      "actual_result_counts": {
+        "index.html": {
+          "jomon_results": 2,
+          "rice_results": 0,
+          "empty_result_count": 0
+        },
+        "library.html": {
+          "jomon_results": 99,
+          "rice_results": 5,
+          "empty_result_count": 0
+        }
+      },
+      "limitations": [
+        "ブラウザ・外部GA4送受信はこの検証には含みません。"
+      ]
+    },
+    "integration_validation": {
+      "runtime": {
+        "result": "pass",
+        "runtime_scenarios": 11,
+        "external_requests": 0,
+        "valid_id_single_page_view": true,
+        "duplicate_initialization_blocked": true,
+        "private_values_removed": true,
+        "evidence_method": "計測担当が一時環境で実行したNode検証の標準出力による報告。実GA4への通信を行う検証ではない。"
+      },
+      "isolated_generation": {
+        "disabled_config_passed": true,
+        "enabled_format_test_config_passed": true,
+        "pages_each": 586,
+        "errors_each": 0,
+        "warnings_each": 0,
+        "prepare_check_differences_each": 0,
+        "invalid_configs_rejected_before_html_write": 4,
+        "negative_checks": [
+          "測定ID不一致",
+          "Googleタグ重複",
+          "計測script重複",
+          "CSP不足"
+        ],
+        "evidence_method": "計測担当の一時コピーでの生成・監査結果。形式検証用の架空IDは公開記録へ転載しない。disabled結果は実行ログ、enabled結果は一時監査JSONの集計による。",
+        "external_requests": 0
+      }
+    },
+    "real_google_tag_delivery_verified": false,
+    "real_ga4_reception_verified": false,
+    "publication": {
+      "status": "success",
+      "release_commit": "55e4b2240c721fb527ee5935fcc1c91b479aa3d7",
+      "tree": "5d42f256e52d608a505d9e3ed73813e63395ea78",
+      "pages_run_id": 48951794130,
+      "pages_run_url": "https://github.com/djnaoyaman/jomon-yayoi/actions/runs/48951794130",
+      "pages_deployment_verified": true,
+      "targeted_http": {
+        "performed": true,
+        "recorded_at_jst": "2026-12-12T17:23:07+09:00",
+        "report": "docs/launch-followup-http-audit.json",
+        "checked_urls": 13,
+        "passed_urls": 13,
+        "failed_urls": 0,
+        "all_responses_match_local": true
+      },
+      "note": "Pages配信成功と、代表ページ・変更資源・sitemap・独自404の13URLで期待したHTTP応答およびローカルとのバイト列一致を確認。ID nullのためGA4計測は無効。"
+    }
+  },
+  "google_followup": {
+    "report": "docs/launch-google-audit.json",
+    "ga4_existing_shared_property_confirmed": true,
+    "ga4_new_property_planned": false,
+    "ga4_target_web_stream_existence_verified": false,
+    "ga4_web_stream_created": false,
+    "ga4_measurement_id_issued": false,
+    "ga4_admin_error": "property/usersettings: status 0 / Unknown Error",
+    "gsc_sitemap_page_reload_attempts_this_followup": 1,
+    "gsc_sitemap_status": "サイトマップを読み込めませんでした",
+    "gsc_sitemap_last_read_display": "2026/12/12",
+    "gsc_sitemap_discovered_pages": 0,
+    "gsc_sitemap_retrieval_verified": false,
+    "gsc_sitemap_resubmissions_this_followup": 0,
+    "gsc_home_indexed_at_check": false,
+    "gsc_home_index_request_total_attempts": 1,
+    "gsc_home_index_request_accepted": true,
+    "gsc_home_index_request_resubmissions_this_followup": 0,
+    "failure_causes_identified": false
+  },
+  "social_previews": {
+    "linkedin": {
+      "official_tool": "https://www.linkedin.com/post-inspector/",
+      "submitted_url": "https://djnaoyaman.github.io/jomon-yayoi/",
+      "action": "Inspect",
+      "observed_result": "redirected_to_login",
+      "redirect_path": "/post-inspector/login",
+      "authentication_required_for_this_attempt": true,
+      "real_preview_verified": false,
+      "cache_refresh_verified": false
+    },
+    "representative_services_real_previews_verified": false,
+    "external_posts_created": 0,
+    "unofficial_simulators_counted_as_real_previews": false
+  },
+  "remaining": [
+    "既存GitHub共通GA4プロパティで本サイト用ストリームの有無を確認し、必要な場合だけ追加",
+    "実際の本サイト用測定IDで有効化し、タグ配信とGA4受信を別々に確認",
+    "Search Consoleのサイトマップ読み込みエラーの原因と取得成功",
+    "トップとサイト全体の実際のインデックス登録",
+    "代表SNSでの実プレビューとキャッシュ更新",
+    "スマホ・タブレット実機の縦横表示と共有・コピー操作",
+    "全史実・原報告・ルビの厳密な編集品質確認"
+  ]
+}
