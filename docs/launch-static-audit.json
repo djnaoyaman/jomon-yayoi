@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
   "mode": "static",
-  "started_at": "2026-12-12T10:47:58+00:00",
-  "finished_at": "2026-12-12T10:48:00+00:00",
+  "started_at": "2026-12-12T14:09:26+00:00",
+  "finished_at": "2026-12-12T14:09:28+00:00",
   "base_url": "https://djnaoyaman.github.io/jomon-yayoi/",
-  "source_commit": "62d7214b89132ad62ec76b25c999cc66cad5c274",
+  "source_commit": "0d85a81475fc8230fac087a4d4abc9a92756dbb8",
   "scope": {
     "inventory_pages": 586,
     "html_files": 586,
     "indexable_pages": 582,
-    "internal_references_checked": 12708,
-    "fragments_checked": 2211,
+    "internal_references_checked": 12814,
+    "fragments_checked": 2221,
     "social_images": 586,
     "unique_icon_declarations": 7,
-    "unique_assets": 653
+    "unique_assets": 687
   },
   "summary": {
     "errors": 0,
@@ -1061,7 +1061,7 @@
       "url": "https://djnaoyaman.github.io/jomon-yayoi/history/h-22.html",
       "indexable": true,
       "kind": "article",
-      "sha256": "821db61222afa91f517623b16af9a0f83733adc0e36f87d9cddcf57b046a856b",
+      "sha256": "9df4b89d79419b97b57c8e06f046a9524c6f4e58e7ff8717ab951a2020830aae",
       "title": "水田稲作の広がり | 縄文・弥生の教科書 MINA",
       "h1": [
         "水田稲作の広がり"
@@ -1169,7 +1169,7 @@
       "url": "https://djnaoyaman.github.io/jomon-yayoi/history/index.html",
       "indexable": true,
       "kind": "collection",
-      "sha256": "249768cab3c62b7ba2062c9b0c2b964ff4f3973e25edd960d9214cd81a0f26e2",
+      "sha256": "59e24682c9f421e8cceda3cafd435060d54a8ecbeebb135ae872fc635619c8c5",
       "title": "通史 | 縄文・弥生の教科書 MINA",
       "h1": [
         "通史"
@@ -1205,7 +1205,7 @@
       "url": "https://djnaoyaman.github.io/jomon-yayoi/museums/index.html",
       "indexable": true,
       "kind": "collection",
-      "sha256": "f5028a402daea1628542c7a21964162a8af2e9e098194bea759fb1288c542da5",
+      "sha256": "c4abecf2621dc234c12532a593cc19816d4f8e99caa2d076304695f739dacc84",
       "title": "博物館図鑑 | 縄文・弥生の教科書 MINA",
       "h1": [
         "博物館図鑑"
@@ -1817,7 +1817,7 @@
       "url": "https://djnaoyaman.github.io/jomon-yayoi/news/index.html",
       "indexable": true,
       "kind": "collection",
-      "sha256": "d2c5b51231f16aaf0a35366a426b9593ec09b1de372e99286d3c7314a2e7628c",
+      "sha256": "ab1ffe871ee13f5da48d12227c38178c38e3f65d928b6097dbe904f9bac97cb9",
       "title": "考古学ニュース | 縄文・弥生の教科書 MINA",
       "h1": [
         "考古学ニュース"
@@ -2057,7 +2057,7 @@
       "url": "https://djnaoyaman.github.io/jomon-yayoi/objects/index.html",
       "indexable": true,
       "kind": "collection",
-      "sha256": "3a4d53d992f450be3c63ac69c885b41d1e8d3a077499b72e2737729438d2fc0a",
+      "sha256": "4346a3d3fc49ee926216487f9195f36c87bf847560d4d3dcdd1e70cf545e473b",
       "title": "出土品図鑑 | 縄文・弥生の教科書 MINA",
       "h1": [
         "出土品図鑑"
@@ -2069,7 +2069,7 @@
       "url": "https://djnaoyaman.github.io/jomon-yayoi/objects/object-001.html",
       "indexable": true,
       "kind": "article",
-      "sha256": "eedbdfcb1a6f6161c133c2838ab9d3ac11d9daa5147370bdcdfae136cf22e2e1",
+      "sha256": "cb20adad8170acb1d282fa1b89a98d5be27fe98623b61312cf7a52d13a854dd7",
       "title": "縄文のビーナス | 縄文・弥生の教科書 MINA",
       "h1": [
         "縄文のビーナス"
@@ -3269,7 +3269,7 @@
       "url": "https://djnaoyaman.github.io/jomon-yayoi/researchers/index.html",
       "indexable": true,
       "kind": "collection",
-      "sha256": "d6051c704fabbd219f521b615399f74417f9dceb777d291de71ee3de42ba37f0",
+      "sha256": "8876bd24a3f308a2a5e06322b979b2ab43af35a8d283f5d98ec3bc096948204e",
       "title": "研究者図鑑 | 縄文・弥生の教科書 MINA",
       "h1": [
         "研究者図鑑"
@@ -3857,7 +3857,7 @@
       "url": "https://djnaoyaman.github.io/jomon-yayoi/sites/index.html",
       "indexable": true,
       "kind": "collection",
-      "sha256": "0af9a928596b4e73880d126f2395da2a3c98c27c265b857de393eefeeeba5c54",
+      "sha256": "84229232f5ace063d60009208189daf256c02381eeef4f402c3bdfb38559978d",
       "title": "遺跡図鑑 | 縄文・弥生の教科書 MINA",
       "h1": [
         "遺跡図鑑"
@@ -4865,7 +4865,7 @@
       "url": "https://djnaoyaman.github.io/jomon-yayoi/terms/index.html",
       "indexable": true,
       "kind": "collection",
-      "sha256": "7ad7c4a43ff8c5168be5cbbd84f0f5081dcb222fb03e78bbad45b6987399be5e",
+      "sha256": "697e3faf523d616ffe539111821e1e619496354320eb14e8faa447a8e5f80528",
       "title": "用語集 | 縄文・弥生の教科書 MINA",
       "h1": [
         "用語集"
@@ -4925,7 +4925,7 @@
       "url": "https://djnaoyaman.github.io/jomon-yayoi/terms/term-005.html",
       "indexable": true,
       "kind": "article",
-      "sha256": "c396ed54cceb4e0b0212c1269fc6f02264778644a402d6efd7b09ad534afdfb7",
+      "sha256": "b882271414a97e0a337c925efab57a8b3b886470e80c17d9f5d7192a5d6fab77",
       "title": "土層 | 縄文・弥生の教科書 MINA",
       "h1": [
         "土層"
@@ -6077,7 +6077,7 @@
       "url": "https://djnaoyaman.github.io/jomon-yayoi/themes/index.html",
       "indexable": true,
       "kind": "collection",
-      "sha256": "dd3ac3864a319816ea34317be205457a892c592f25e7aabe19cae13f1042a697",
+      "sha256": "2775c55f98444ee9d2dd81c181f9ab52a118478cba74cf64b4cccf0d3c32190b",
       "title": "テーマ別解説 | 縄文・弥生の教科書 MINA",
       "h1": [
         "テーマ別解説"
@@ -6449,7 +6449,7 @@
       "url": "https://djnaoyaman.github.io/jomon-yayoi/unresolved/index.html",
       "indexable": true,
       "kind": "collection",
-      "sha256": "ceebf15f03adf60cb5cb14ceaeb640e8e95486c2923b76e23316d69afbaa2cae",
+      "sha256": "cde97ff3dec8b9aa1268cc188b6dce81fbe8a7d7a57daf78634fdb4bdda337bb",
       "title": "未解決問題 | 縄文・弥生の教科書 MINA",
       "h1": [
         "未解決問題"
@@ -6821,7 +6821,7 @@
       "url": "https://djnaoyaman.github.io/jomon-yayoi/world/index.html",
       "indexable": true,
       "kind": "collection",
-      "sha256": "d472f31aaeb630acf0c487e4d061dcd574ec3f508eea4f6222ef28aec08a15f0",
+      "sha256": "e6a1db7ef1397edf67a84132fce1ef138cd2c2f9c3d79d1a26f6069f187402ee",
       "title": "世界史比較 | 縄文・弥生の教科書 MINA",
       "h1": [
         "世界史比較"
@@ -6845,7 +6845,7 @@
       "url": "https://djnaoyaman.github.io/jomon-yayoi/world/world-002.html",
       "indexable": true,
       "kind": "article",
-      "sha256": "7580cb26271b85113078c565e23ce0ed3f315fb3896ec84248b200d97b4a4d0c",
+      "sha256": "6522da7e5f7676e882b12c02163fc87cf9418b8b25a0e830014a250bf91ff98a",
       "title": "ストーンヘンジと縄文の環状列石 | 縄文・弥生の教科書 MINA",
       "h1": [
         "ストーンヘンジと縄文の環状列石"

@@ -1,0 +1,435 @@
+{
+  "assets": {
+    "history-v1": {
+      "options": {
+        "method": 6,
+        "pillow": "13.0.0",
+        "quality": 86,
+        "resampling": "LANCZOS",
+        "widths": [
+          480,
+          960,
+          1440
+        ]
+      },
+      "source_height": 1024,
+      "source_name": "history-v1.png",
+      "source_sha256": "12c22dc575b8ebf788aa6f087679bc1bcc0a600a73d6184f74907b80d8a4de6f",
+      "source_width": 1536,
+      "variants": [
+        {
+          "bytes": 42312,
+          "height": 320,
+          "sha256": "8108736270eba1d801d1c2172b97073030f2b4ec391c8762759e659dbe8cba71",
+          "src": "assets/headers/history-v1-480.webp",
+          "upscaled": false,
+          "width": 480
+        },
+        {
+          "bytes": 155100,
+          "height": 640,
+          "sha256": "3a2cfbd3554e19ae1b2af380f44baa78dfbe5c603e5eb383006ad97efa3d48fa",
+          "src": "assets/headers/history-v1-960.webp",
+          "upscaled": false,
+          "width": 960
+        },
+        {
+          "bytes": 308070,
+          "height": 960,
+          "sha256": "4088cc3251d017d8898759d6a7254b32a2986412f96883c50769d9ba08b90637",
+          "src": "assets/headers/history-v1-1440.webp",
+          "upscaled": false,
+          "width": 1440
+        }
+      ]
+    },
+    "museums-v1": {
+      "options": {
+        "method": 6,
+        "pillow": "13.0.0",
+        "quality": 86,
+        "resampling": "LANCZOS",
+        "widths": [
+          480,
+          960,
+          1440
+        ]
+      },
+      "source_height": 1024,
+      "source_name": "museums-v1.png",
+      "source_sha256": "909122749409e49d10c432f8546ed0cac47291b2b1f39ca60aa42746aa5d310d",
+      "source_width": 1536,
+      "variants": [
+        {
+          "bytes": 24766,
+          "height": 320,
+          "sha256": "1138b7c8794ba9e887a334f97a050948ed2660c5a0030ca6c505aa15d8938efb",
+          "src": "assets/headers/museums-v1-480.webp",
+          "upscaled": false,
+          "width": 480
+        },
+        {
+          "bytes": 101902,
+          "height": 640,
+          "sha256": "83a7556043c116c0475e82bfa691319f256caa14d9373fe866e2eda992d59aad",
+          "src": "assets/headers/museums-v1-960.webp",
+          "upscaled": false,
+          "width": 960
+        },
+        {
+          "bytes": 206926,
+          "height": 960,
+          "sha256": "a6f8bb71fde72d44700b3784ee4d7e096c2f7b42c496d3c1e9a3f0e0d23669a3",
+          "src": "assets/headers/museums-v1-1440.webp",
+          "upscaled": false,
+          "width": 1440
+        }
+      ]
+    },
+    "news-v1": {
+      "options": {
+        "method": 6,
+        "pillow": "13.0.0",
+        "quality": 86,
+        "resampling": "LANCZOS",
+        "widths": [
+          480,
+          960,
+          1440
+        ]
+      },
+      "source_height": 1024,
+      "source_name": "news-v1.png",
+      "source_sha256": "84c9d515e3fc9a71fabf5ca4eaa1ecd37c4e6d2c229a4421b56bcf37bb81f496",
+      "source_width": 1536,
+      "variants": [
+        {
+          "bytes": 25806,
+          "height": 320,
+          "sha256": "58571b3a23e58adea429ab0e4fb90e16cdc9cee5a719cfa85077a7e8efc0ae26",
+          "src": "assets/headers/news-v1-480.webp",
+          "upscaled": false,
+          "width": 480
+        },
+        {
+          "bytes": 105330,
+          "height": 640,
+          "sha256": "148cc7bfd9dec7943b0fffe9660183efb0a0e3090b0c83946935e5ee163f36bd",
+          "src": "assets/headers/news-v1-960.webp",
+          "upscaled": false,
+          "width": 960
+        },
+        {
+          "bytes": 222430,
+          "height": 960,
+          "sha256": "33e2279b15efd27cc87dfb1c0cd227faaf817ba1a371cff3aca71b4ef6df5589",
+          "src": "assets/headers/news-v1-1440.webp",
+          "upscaled": false,
+          "width": 1440
+        }
+      ]
+    },
+    "researchers-v1": {
+      "options": {
+        "method": 6,
+        "pillow": "13.0.0",
+        "quality": 86,
+        "resampling": "LANCZOS",
+        "widths": [
+          480,
+          960,
+          1440
+        ]
+      },
+      "source_height": 1024,
+      "source_name": "researchers-v1.png",
+      "source_sha256": "9df6d007dd7d2f1fcfd2331dc77e7193e8ebc7084b4677011d4d5f466f004edf",
+      "source_width": 1536,
+      "variants": [
+        {
+          "bytes": 28988,
+          "height": 320,
+          "sha256": "25e8544d6de99049dbac3e3bb2bba81fced0f2a08269f4adc548ea40b3975871",
+          "src": "assets/headers/researchers-v1-480.webp",
+          "upscaled": false,
+          "width": 480
+        },
+        {
+          "bytes": 119568,
+          "height": 640,
+          "sha256": "890af9621ca1737d50b2ca55ad9b183d8aa2fafc9ca93b2726a4680edde22dc7",
+          "src": "assets/headers/researchers-v1-960.webp",
+          "upscaled": false,
+          "width": 960
+        },
+        {
+          "bytes": 258042,
+          "height": 960,
+          "sha256": "128768a8eac3193448ac885671f0aa9726131814e0fc268702036b59d3e45f81",
+          "src": "assets/headers/researchers-v1-1440.webp",
+          "upscaled": false,
+          "width": 1440
+        }
+      ]
+    },
+    "rice-v1": {
+      "options": {
+        "method": 6,
+        "pillow": "13.0.0",
+        "quality": 86,
+        "resampling": "LANCZOS",
+        "widths": [
+          480,
+          960,
+          1440
+        ]
+      },
+      "source_height": 1024,
+      "source_name": "rice-v1.png",
+      "source_sha256": "f099394cc95d1854e7335bfc28914e50429db89354b50bbe4e5bfd3ffa4a433a",
+      "source_width": 1536,
+      "variants": [
+        {
+          "bytes": 42976,
+          "height": 320,
+          "sha256": "4a8e7b4480b3a273b3f27b96601d34f5c6d0c9b48c27976e41caad75c2264c4b",
+          "src": "assets/headers/rice-v1-480.webp",
+          "upscaled": false,
+          "width": 480
+        },
+        {
+          "bytes": 134166,
+          "height": 640,
+          "sha256": "1eb9a53e7c294fe67fd4f581600738b4b23b4989a91dd709e4e97c1a06c84763",
+          "src": "assets/headers/rice-v1-960.webp",
+          "upscaled": false,
+          "width": 960
+        },
+        {
+          "bytes": 243946,
+          "height": 960,
+          "sha256": "d81e1b45b662fb6707c5bd9edb3700dcf6321a652ddcf92c357b6549900c20bf",
+          "src": "assets/headers/rice-v1-1440.webp",
+          "upscaled": false,
+          "width": 1440
+        }
+      ]
+    },
+    "sites-v1": {
+      "options": {
+        "method": 6,
+        "pillow": "13.0.0",
+        "quality": 86,
+        "resampling": "LANCZOS",
+        "widths": [
+          480,
+          960,
+          1440
+        ]
+      },
+      "source_height": 1024,
+      "source_name": "sites-v1.png",
+      "source_sha256": "934bb1af5e0db985568e6a363345ffe0d75d5241fcceaf1024b5c167e2216db7",
+      "source_width": 1536,
+      "variants": [
+        {
+          "bytes": 41444,
+          "height": 320,
+          "sha256": "1710f16e6c303ec854f06b58ea1651476be97bc76882b8dc58f8ff5bb65dd6f6",
+          "src": "assets/headers/sites-v1-480.webp",
+          "upscaled": false,
+          "width": 480
+        },
+        {
+          "bytes": 159246,
+          "height": 640,
+          "sha256": "0da9d00d19499950fd0d2a942618d2bebe914f2c54b16d45efe217ca251f813d",
+          "src": "assets/headers/sites-v1-960.webp",
+          "upscaled": false,
+          "width": 960
+        },
+        {
+          "bytes": 321852,
+          "height": 960,
+          "sha256": "0e3a9bde8766b07fb8f2ca71ca3f72d934ed51a0c7a1882b7c11f7ece254b7d0",
+          "src": "assets/headers/sites-v1-1440.webp",
+          "upscaled": false,
+          "width": 1440
+        }
+      ]
+    },
+    "themes-v1": {
+      "options": {
+        "method": 6,
+        "pillow": "13.0.0",
+        "quality": 86,
+        "resampling": "LANCZOS",
+        "widths": [
+          480,
+          960,
+          1440
+        ]
+      },
+      "source_height": 1024,
+      "source_name": "themes-v1.png",
+      "source_sha256": "ae12e8ba3dcc281f6a1cccf57f63e9ece173d7b07fa83f07835cb2939db59ce0",
+      "source_width": 1536,
+      "variants": [
+        {
+          "bytes": 40110,
+          "height": 320,
+          "sha256": "832a199b4343e71f07943a5519839db2a1560e780fa36a39ac3ad48405c190d8",
+          "src": "assets/headers/themes-v1-480.webp",
+          "upscaled": false,
+          "width": 480
+        },
+        {
+          "bytes": 148810,
+          "height": 640,
+          "sha256": "9450d76c98c3ad68635f08bf5683e3dd7bebb385be0d2d4ea0a36cee6248acc9",
+          "src": "assets/headers/themes-v1-960.webp",
+          "upscaled": false,
+          "width": 960
+        },
+        {
+          "bytes": 300684,
+          "height": 960,
+          "sha256": "6a2940badb34f584fc0c01f30be38d2e5b589b574dd78b634e66686ccdba5d44",
+          "src": "assets/headers/themes-v1-1440.webp",
+          "upscaled": false,
+          "width": 1440
+        }
+      ]
+    },
+    "unresolved-v1": {
+      "options": {
+        "method": 6,
+        "pillow": "13.0.0",
+        "quality": 86,
+        "resampling": "LANCZOS",
+        "widths": [
+          480,
+          960,
+          1440
+        ]
+      },
+      "source_height": 1024,
+      "source_name": "unresolved-v1.png",
+      "source_sha256": "15d068a934795ac4deaaecafaee685ddb447a7bcda2b49e6e52864c7b4b06199",
+      "source_width": 1536,
+      "variants": [
+        {
+          "bytes": 24628,
+          "height": 320,
+          "sha256": "8d41fbe35e9587a15b3dd64398b340209bdb331d8e85ac45ff28bc44dd44f797",
+          "src": "assets/headers/unresolved-v1-480.webp",
+          "upscaled": false,
+          "width": 480
+        },
+        {
+          "bytes": 93950,
+          "height": 640,
+          "sha256": "f5a3aae3afa79420c2a952ddf84271b3d2e0f7943509290850d38f6024425c74",
+          "src": "assets/headers/unresolved-v1-960.webp",
+          "upscaled": false,
+          "width": 960
+        },
+        {
+          "bytes": 187010,
+          "height": 960,
+          "sha256": "9d44eff86eb5d1d9b75ef9a17aff958fa0cfd7324ee3ccfb58abf78b0e4ef89c",
+          "src": "assets/headers/unresolved-v1-1440.webp",
+          "upscaled": false,
+          "width": 1440
+        }
+      ]
+    },
+    "venus-v1": {
+      "options": {
+        "method": 6,
+        "pillow": "13.0.0",
+        "quality": 86,
+        "resampling": "LANCZOS",
+        "widths": [
+          480,
+          960,
+          1440
+        ]
+      },
+      "source_height": 1024,
+      "source_name": "venus-v1.png",
+      "source_sha256": "6d7e26ee538e2c451dfb017d4b3de0d0e0dad3b77106720c9764ec56ee2c06cf",
+      "source_width": 1536,
+      "variants": [
+        {
+          "bytes": 16138,
+          "height": 320,
+          "sha256": "798f1cb83bb8f0b6e3d35453d94bad1172b2de5d5da1e3f455b885c063c38a69",
+          "src": "assets/headers/venus-v1-480.webp",
+          "upscaled": false,
+          "width": 480
+        },
+        {
+          "bytes": 68344,
+          "height": 640,
+          "sha256": "ecb91a88adf3dc189498dc9d7d0f5579da9b7ea078c616490a5b13dba42fb438",
+          "src": "assets/headers/venus-v1-960.webp",
+          "upscaled": false,
+          "width": 960
+        },
+        {
+          "bytes": 147656,
+          "height": 960,
+          "sha256": "fe0a9d02ef0720b7f6f77e2a8802e3c92359022e285991cd1d350f44e51e7d7a",
+          "src": "assets/headers/venus-v1-1440.webp",
+          "upscaled": false,
+          "width": 1440
+        }
+      ]
+    },
+    "world-v2": {
+      "options": {
+        "method": 6,
+        "pillow": "13.0.0",
+        "quality": 86,
+        "resampling": "LANCZOS",
+        "widths": [
+          480,
+          960,
+          1440
+        ]
+      },
+      "source_height": 1024,
+      "source_name": "world-v2.png",
+      "source_sha256": "a5d682f1aa7211bf4a604381dde536b29dc9db337810293a28cc1d12a366faf3",
+      "source_width": 1536,
+      "variants": [
+        {
+          "bytes": 24582,
+          "height": 320,
+          "sha256": "3465002918190cb164567b324e1bc482abe821a04619dda49f42abdccd3eeb48",
+          "src": "assets/headers/world-v2-480.webp",
+          "upscaled": false,
+          "width": 480
+        },
+        {
+          "bytes": 96940,
+          "height": 640,
+          "sha256": "345aba2430c6d1bf9e65b824ea6e6cfe710303cf17df6ab64df59a24caae99a6",
+          "src": "assets/headers/world-v2-960.webp",
+          "upscaled": false,
+          "width": 960
+        },
+        {
+          "bytes": 208662,
+          "height": 960,
+          "sha256": "9a1848f8ddd94fc7f97f989d0a49d988d581e1f5b61bfc672f2223534408494c",
+          "src": "assets/headers/world-v2-1440.webp",
+          "upscaled": false,
+          "width": 1440
+        }
+      ]
+    }
+  },
+  "version": 1
+}

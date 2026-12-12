@@ -13,7 +13,7 @@
 - 記事共通ヘッダーは既存の土偶マークとサイト名。ロゴから教科書トップ、MINAから[編集元のサイト](https://djnaoyaman.github.io/)へ移動できます。
 - フッターは `Since 1989 ©️ MINA`。全ページからMINAへリンクします。
 
-ローンチパックの実施状況と未確認事項は [公開チェック記録](docs/LAUNCH_PACKAGE.md)、制作状態は [STATE.json](docs/STATE.json)、引き継ぎは [NEXT.md](docs/NEXT.md) を参照してください。自動制作・追加挿絵は停止中です。
+ローンチパックの実施状況と未確認事項は [公開チェック記録](docs/LAUNCH_PACKAGE.md)、制作状態は [STATE.json](docs/STATE.json)、引き継ぎは [NEXT.md](docs/NEXT.md) を参照してください。追加挿絵は2026年12月12日の指示で制作・公開を再開しました。仕様と更新手順は [ヘッダー画像の制作記録](docs/HEADER_IMAGES.md) にまとめています。以前の自動制作タスクは停止を維持しています。
 
 ## 更新時の手順
 

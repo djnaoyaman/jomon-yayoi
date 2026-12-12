@@ -1,2 +1,6 @@
 __pycache__/
 *.py[cod]
+
+# Image-generation originals are retained with the generation outputs.
+# Publish responsive WebP derivatives and exact SVG diagrams.
+/assets/headers/*-v*.png

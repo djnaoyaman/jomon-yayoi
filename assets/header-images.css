@@ -1,0 +1,178 @@
+/* Only pages with an approved, managed illustration load this stylesheet. */
+.hero.header-image-hero {
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, .8fr);
+  align-items: center;
+  gap: 36px;
+}
+
+.header-image-hero > .header-image-copy,
+.header-image-hero > .header-illustration {
+  min-width: 0;
+}
+
+.header-image-copy h1,
+.header-image-copy p,
+.header-image-copy small {
+  overflow-wrap: anywhere;
+}
+
+.header-image-copy .header-image-intro {
+  margin: 1rem 0;
+  font-size: 1rem;
+  line-height: 1.9;
+}
+
+.header-image-jump {
+  margin: 1rem 0 0;
+}
+
+.header-image-jump a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  max-width: 100%;
+  padding: .4em 0;
+  color: #930066;
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 1.6;
+  text-underline-offset: .25em;
+  overflow-wrap: anywhere;
+}
+
+.hero.header-image-hero > .header-illustration {
+  width: 100%;
+  margin: 0;
+  color: #333;
+}
+
+.header-image-media {
+  display: grid;
+  place-items: center;
+  width: 100%;
+  max-width: 495px;
+  aspect-ratio: 3 / 2;
+  margin-inline: auto;
+  background: #fff;
+}
+
+.hero.header-image-hero .header-image-main {
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-width: 100%;
+  max-height: none;
+  object-fit: contain;
+}
+
+/* A separate signature keeps the original artwork and photo credit intact. */
+.header-image-signature {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: .5rem;
+  margin-top: .4rem;
+}
+
+.header-image-signature:empty {
+  display: none;
+}
+
+.header-image-signature a {
+  display: inline-flex;
+  align-items: center;
+  gap: .35rem;
+  min-height: 44px;
+  max-width: 100%;
+  color: #444;
+  font-size: .6875rem;
+  font-weight: 700;
+  line-height: 1.4;
+  letter-spacing: .08em;
+  text-decoration: none;
+}
+
+.header-image-signature a:hover {
+  color: #930066;
+}
+
+.hero.header-image-hero .header-image-signature img,
+.header-image-signature svg {
+  flex: 0 0 24px;
+  width: 24px;
+  height: 24px;
+  max-width: 24px;
+  max-height: 24px;
+  object-fit: contain;
+}
+
+.header-illustration figcaption {
+  margin-top: .75rem;
+  color: #444;
+  font-size: .8125rem;
+  line-height: 1.8;
+  overflow-wrap: anywhere;
+}
+
+.header-image-caption {
+  margin: 0;
+}
+
+.header-image-sources {
+  margin-top: .4rem;
+}
+
+.header-image-sources summary {
+  width: fit-content;
+  max-width: 100%;
+  min-height: 44px;
+  padding-block: .5rem;
+  cursor: pointer;
+  color: #555;
+}
+
+.header-image-sources ul {
+  margin: .2rem 0 0;
+  padding-left: 1.4em;
+}
+
+.header-image-sources li + li {
+  margin-top: .4em;
+}
+
+.header-image-sources a,
+.header-image-sources summary {
+  overflow-wrap: anywhere;
+}
+
+.header-image-sources summary:focus-visible {
+  outline: 3px solid #a90074;
+  outline-offset: 3px;
+}
+
+#chapter-articles {
+  scroll-margin-top: 1rem;
+}
+
+@media (max-width: 650px) {
+  .hero.header-image-hero {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 20px;
+    padding-block: 28px;
+  }
+
+  .header-image-media {
+    /* A 220px-high 3:2 frame at most; full figures remain visible inside it. */
+    max-width: 330px;
+  }
+
+  .header-image-jump {
+    margin-top: .65rem;
+  }
+}
+
+@media print {
+  .header-image-jump {
+    display: none;
+  }
+}

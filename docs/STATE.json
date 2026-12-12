@@ -89,7 +89,7 @@
   "ruby_v82_reviewed_articles": 20,
   "ruby_v82_verified_published_articles": 20,
   "source_passage_recheck_v82": 3,
-  "illustration_paused": true,
+  "illustration_paused": false,
   "ruby_v83_reviewed_local": 40,
   "ruby_v83_changed_local": 37,
   "ruby_v83_added_local": 145,
@@ -332,5 +332,19 @@
     },
     "brand_reciprocal_report": "docs/brand-reciprocal-update.json"
   },
-  "updated_at_jst": "2026-12-12T18:41:25+09:00"
+  "updated_at_jst": "2026-12-12T18:41:25+09:00",
+  "header_images": {
+    "authorization": "2026-12-12 ユーザーが承認済み設計に基づく実装とデプロイを指示",
+    "baseline_commit": "0d85a81475fc8230fac087a4d4abc9a92756dbb8",
+    "target_pages": 520,
+    "baseline_existing_pages": 5,
+    "baseline_missing_pages": 515,
+    "ready_pages": 14,
+    "published_new_pages": 0,
+    "local_unique_images": 12,
+    "publication_status": "prepared",
+    "manifest": "data/header-images.json",
+    "specification": "docs/HEADER_IMAGES.md",
+    "automation_restarted": false
+  }
 }

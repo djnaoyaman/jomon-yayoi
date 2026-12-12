@@ -1,0 +1,384 @@
+{
+  "version": 1,
+  "project": "縄文・弥生の教科書 ヘッダー画像",
+  "baseline_commit": "0d85a81475fc8230fac087a4d4abc9a92756dbb8",
+  "target_pages": 520,
+  "baseline_missing_pages": 515,
+  "entries": [
+    {
+      "page": "history/index.html",
+      "src": "assets/headers/history-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "海辺の舟、森の集落、水田をつないだ風景。",
+      "caption": "海・森・集落・水田を組み合わせた、列島の歴史をたどるイメージ。",
+      "kind": "symbolic",
+      "sources": [],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/history-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/history-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/history-v1-1440.webp",
+          "width": 1440
+        }
+      ],
+      "intro": "人々の暮らしと環境の変化から、縄文・弥生の長い時間をたどります。"
+    },
+    {
+      "page": "news/index.html",
+      "src": "assets/headers/news-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "手に持った土器片をルーペで観察し、記録する研究の手元。",
+      "caption": "土器片の観察と記録を表したイラスト。",
+      "kind": "symbolic",
+      "sources": [],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/news-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/news-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/news-v1-1440.webp",
+          "width": 1440
+        }
+      ],
+      "intro": "新しい発見を、何が分かったのか、何がまだ分からないのかに分けて読みます。"
+    },
+    {
+      "page": "sites/index.html",
+      "src": "assets/headers/sites-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "丘陵の地形の中に、地面を掘り下げた調査区と穴の跡が見える。",
+      "caption": "地形と地面に残る痕跡に目を向ける、遺跡案内のイメージ。",
+      "kind": "symbolic",
+      "sources": [],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/sites-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/sites-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/sites-v1-1440.webp",
+          "width": 1440
+        }
+      ],
+      "intro": "土地に残る痕跡から、その場所で営まれた暮らしを探ります。"
+    },
+    {
+      "page": "objects/index.html",
+      "src": "assets/headers/venus-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "縄文のビーナスの丸い腰、張り出した腹、短い腕と二つの脚。",
+      "caption": "棚畑遺跡出土「縄文のビーナス」。茅野市の公開資料を参照したイラスト。",
+      "kind": "artifact-illustration",
+      "sources": [
+        {
+          "label": "茅野市尖石縄文考古館",
+          "url": "https://www.city.chino.lg.jp/site/togariishi/1755.html"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/venus-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/venus-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/venus-v1-1440.webp",
+          "width": 1440
+        }
+      ],
+      "intro": "形、素材、見つかった場所から、一つひとつの出土品を読み解きます。"
+    },
+    {
+      "page": "themes/index.html",
+      "src": "assets/headers/themes-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "植物の繊維を交互に通し、かごを編んでいく両手。",
+      "caption": "手仕事の動きと材料に注目する、編みかごづくりのイメージ。",
+      "kind": "symbolic",
+      "sources": [],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/themes-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/themes-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/themes-v1-1440.webp",
+          "width": 1440
+        }
+      ],
+      "intro": "食べ物、道具、手仕事、研究の方法から、昔の暮らしを深く考えます。"
+    },
+    {
+      "page": "researchers/index.html",
+      "src": "assets/headers/researchers-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "発掘区の土や遺物を観察し、ノートに記録する研究者の後ろ姿。",
+      "caption": "観察と記録を重ねる研究のイメージ。特定の人物の肖像ではありません。",
+      "kind": "symbolic",
+      "sources": [],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/researchers-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/researchers-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/researchers-v1-1440.webp",
+          "width": 1440
+        }
+      ],
+      "intro": "研究者が見つめた資料と問いから、考古学の歩みをたどります。"
+    },
+    {
+      "page": "museums/index.html",
+      "src": "assets/headers/museums-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "展示ケースに並ぶ土器と土偶を、来館者が静かに見ている。",
+      "caption": "実物と向き合う博物館のイメージ。特定の館や展示の再現ではありません。",
+      "kind": "symbolic",
+      "sources": [],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/museums-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/museums-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/museums-v1-1440.webp",
+          "width": 1440
+        }
+      ],
+      "intro": "展示室で何を見つけるか。各館の特徴と、観察の手がかりを紹介します。"
+    },
+    {
+      "page": "terms/index.html",
+      "src": "assets/headers/terms-v1.svg",
+      "width": 1440,
+      "height": 960,
+      "alt": "土の重なりと、掘られた穴の中の土器片。右上の円に同じ小片を拡大して示す。",
+      "caption": "土層・遺構・遺物を見分けるための模式図。円の中は小片の拡大です。",
+      "kind": "schematic",
+      "sources": [
+        {
+          "label": "岩手県埋蔵文化財センター「発掘調査」",
+          "url": "https://www.iwate-maibun.jp/work"
+        }
+      ],
+      "status": "ready",
+      "intro": "形や仕組みを見ながら、考古学の言葉を一つずつ確かめます。"
+    },
+    {
+      "page": "unresolved/index.html",
+      "src": "assets/headers/unresolved-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "三つの土器片と、その上に点線で描いた未完成の器の輪郭。",
+      "caption": "残る断片と、まだ分からない部分を考えるためのイメージ。",
+      "kind": "symbolic",
+      "sources": [],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/unresolved-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/unresolved-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/unresolved-v1-1440.webp",
+          "width": 1440
+        }
+      ],
+      "intro": "確かめられた証拠を出発点に、答えの定まっていない問いを考えます。"
+    },
+    {
+      "page": "world/index.html",
+      "src": "assets/headers/world-v2-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "左にストーンヘンジの立石と横石、右に大湯環状列石の一部の組石を並べた比較。",
+      "caption": "ストーンヘンジと大湯環状列石の比較イラスト。右は日時計状組石の一部を示し、左右の縮尺は別々です。",
+      "kind": "comparison",
+      "sources": [
+        {
+          "label": "English Heritage「Description of Stonehenge」",
+          "url": "https://www.english-heritage.org.uk/visit/places/stonehenge/history-and-stories/history/description/"
+        },
+        {
+          "label": "北海道・北東北の縄文遺跡群「大湯環状列石」",
+          "url": "https://jomon-japan.jp/learn/jomon-sites/oyu"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/world-v2-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/world-v2-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/world-v2-1440.webp",
+          "width": 1440
+        }
+      ],
+      "intro": "世界の遺跡や暮らしと見比べて、列島の歴史を別の角度から読みます。"
+    },
+    {
+      "page": "objects/object-001.html",
+      "src": "assets/headers/venus-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "縄文のビーナスの丸い腰、張り出した腹、短い腕と二つの脚。",
+      "caption": "茅野市の公開資料を参照した「縄文のビーナス」のイラスト。",
+      "kind": "artifact-illustration",
+      "sources": [
+        {
+          "label": "茅野市尖石縄文考古館",
+          "url": "https://www.city.chino.lg.jp/site/togariishi/1755.html"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/venus-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/venus-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/venus-v1-1440.webp",
+          "width": 1440
+        }
+      ]
+    },
+    {
+      "page": "terms/term-005.html",
+      "src": "assets/headers/soil-layers-v1.svg",
+      "width": 1440,
+      "height": 960,
+      "alt": "模様の異なる四つの土層と、上の三つの層に切り込む穴の埋土。",
+      "caption": "土の重なりと、後から掘って埋められた穴を示す模式図。ピンクの部分が穴の埋土です。",
+      "kind": "schematic",
+      "sources": [
+        {
+          "label": "岩手県埋蔵文化財センター「発掘調査」",
+          "url": "https://www.iwate-maibun.jp/work"
+        }
+      ],
+      "status": "ready"
+    },
+    {
+      "page": "world/world-002.html",
+      "src": "assets/headers/world-v2-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "左にストーンヘンジの立石と横石、右に大湯環状列石の一部の組石を並べた比較。",
+      "caption": "ストーンヘンジと大湯環状列石の比較イラスト。右は日時計状組石の一部を示し、左右の縮尺は別々です。",
+      "kind": "comparison",
+      "sources": [
+        {
+          "label": "English Heritage「Description of Stonehenge」",
+          "url": "https://www.english-heritage.org.uk/visit/places/stonehenge/history-and-stories/history/description/"
+        },
+        {
+          "label": "北海道・北東北の縄文遺跡群「大湯環状列石」",
+          "url": "https://jomon-japan.jp/learn/jomon-sites/oyu"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/world-v2-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/world-v2-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/world-v2-1440.webp",
+          "width": 1440
+        }
+      ]
+    },
+    {
+      "page": "history/h-22.html",
+      "src": "assets/headers/rice-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "畦で区切られた浅い水田と水路、苗を植える手。水路の一部をピンクで示す。",
+      "caption": "畦や水路で水を扱う農耕のイメージ。特定の時点の集落全体を復元した図ではありません。",
+      "kind": "conceptual-scene",
+      "sources": [
+        {
+          "label": "静岡市立登呂博物館「登呂遺跡とは」",
+          "url": "https://www.shizuoka-toromuseum.jp/toro-site/about-torosite/"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/rice-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/rice-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/rice-v1-1440.webp",
+          "width": 1440
+        }
+      ]
+    }
+  ]
+}
