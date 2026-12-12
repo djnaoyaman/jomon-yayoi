@@ -1,7 +1,7 @@
 {
-  "version": "0.93",
+  "version": "0.94",
   "date": "2026-12-12",
-  "base_commit": "ca856325e64df5c396c35cad876b7c7f91d5d065",
+  "base_commit": "7b5b6c02d2c76c828024e2eb184218dae5cdc331",
   "verified_prior_drafts": 570,
   "new_drafts": 0,
   "cumulative_drafts": 570,
@@ -36,7 +36,7 @@
     "world_comparison": 20,
     "news": 20
   },
-  "deployment": "v0.93 Pages結果は別途確認",
+  "deployment": "v0.94 デプロイ結果は実行後に確認",
   "next": "docs/NEXT.md",
   "baseline_zip_sha256": "948f29d3ca4b7e7e9696b0c3fad99a409276f8b4675102a2d0793f799c4ac542",
   "baseline_zip_kind": "v0.92 external SHA256 verified",
@@ -156,8 +156,9 @@
   "illustration_formal_verified_v92": 0,
   "illustration_launch_required": false,
   "launch_target_date_jst": "2026-12-12",
-  "launch_status": "公開仕上げ中・実用公開判定未完",
-  "launch_practical_passed": null,
+  "launch_status": "実用公開版・日次改善へ移行準備",
+  "launch_practical_passed": 570,
   "launch_major_remaining": null,
-  "reader_status_pages_updated": 4
+  "reader_status_pages_updated": 581,
+  "launch_practical_scope": "既存570件レビュー・オフライン検査を再利用、全570件のID・索引・見出し・三層・出典と内部参照7430件のローカル検査。個別史実・外部リンク・本番HTTPの厳密検査は未完。"
 }
