@@ -41,4 +41,21 @@ python3 tools/check_launch.py --live
 
 GitHub Pagesのプロジェクト配下の `robots.txt` は、ホスト直下の設定を置き換えません。各ページのrobotsメタと、正規URLのみを掲載するsitemapを併用します。専用GA4測定IDとSearch Consoleの確認結果は公開チェック記録に明記し、未確認の受信・登録を完了扱いにしません。
 
+### GA4の有効化
+
+既存のGitHub用GA4プロパティに、本サイトのウェブストリームを追加します。ストリーム名は「縄文・弥生の教科書 MINA」、URLは `https://djnaoyaman.github.io/jomon-yayoi/`。新しいプロパティは作成しません。
+
+設定元は `tools/launch-config.json` の `ga4_measurement_id` です。現在は `null` のため計測は無効で、Googleタグを読み込みません。ストリームで実際に発行された測定IDを設定し、次の順に再生成します。共通の計測scriptを各HTMLへ1回だけ設定し、CSPも設定値に合わせます。
+
+```sh
+python3 tools/prepare_launch.py
+python3 tools/finalize_launch.py
+python3 tools/prepare_launch.py --check
+python3 tools/check_launch.py
+```
+
+有効時のイベントは初回の `page_view`、共有完了の `share`、コピー成功の `copy_link`、検索場所と結果件数だけの `site_search` です。検索語は送信しません。共有キャンセルや手動コピー欄の表示は成功に含めません。広告パーソナライズとGoogle Signalsはタグ側で無効にします。
+
+有効化時には利用案内へアクセス解析の説明を追加し、公開HTMLの測定ID・重複・CSPを確認したうえで、本サイトのストリームに絞ったGA4のリアルタイム受信を確認します。既存プロパティ内の別サイトの受信を、本サイトの確認結果に数えません。静的検査やイベントの送信キューへの追加だけでは、受信確認は完了しません。
+
 Since 1989 ©️ MINA

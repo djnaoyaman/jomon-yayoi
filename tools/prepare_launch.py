@@ -25,6 +25,8 @@ BASE_URL = "https://djnaoyaman.github.io/jomon-yayoi/"
 BASE_PATH = "/jomon-yayoi/"
 SITE_NAME = "縄文・弥生の教科書 MINA"
 INVENTORY_PATH = "docs/launch-url-inventory.json"
+ANALYTICS_CONFIG_PATH = "tools/launch-config.json"
+MEASUREMENT_ID_RE = re.compile(r"G-[A-Z0-9]{10}\Z")
 HEAD_RE = re.compile(r"(<head\b[^>]*>)([\s\S]*?)(</head>)", re.I)
 SCRIPT_RE = re.compile(r"<script\b([^>]*)>[\s\S]*?</script>", re.I)
 COLLECTIONS = {
@@ -49,6 +51,33 @@ MANAGED_RELS = {
     "canonical", "icon", "apple-touch-icon", "apple-touch-icon-precomposed",
     "mask-icon", "manifest",
 }
+
+
+def load_analytics_id(root: Path) -> str | None:
+    """Read the public, non-secret stream ID; null keeps all analytics disabled."""
+    config = json.loads((root / ANALYTICS_CONFIG_PATH).read_text(encoding="utf-8"))
+    if (not isinstance(config, dict) or set(config) != {"schema_version", "ga4_measurement_id"}
+            or type(config["schema_version"]) is not int or config["schema_version"] != 1):
+        raise ValueError("Invalid launch-config.json schema")
+    measurement_id = config["ga4_measurement_id"]
+    if measurement_id is not None and (
+        not isinstance(measurement_id, str) or not MEASUREMENT_ID_RE.fullmatch(measurement_id)
+        or measurement_id in {"G-XXXXXXXXXX", "G-0000000000", "G-YYYYYYYYYY"}
+    ):
+        raise ValueError("ga4_measurement_id must be null or an issued G-XXXXXXXXXX measurement ID")
+    return measurement_id
+
+
+def analytics_csp_sources(measurement_id: str | None) -> dict[str, list[str]]:
+    # Google's documented configuration without Ads features. No ad networks.
+    # https://developers.google.com/tag-platform/security/guides/csp
+    if measurement_id is None:
+        return {"script-src": [], "img-src": [], "connect-src": []}
+    return {
+        "script-src": ["https://www.googletagmanager.com"],
+        "img-src": ["https://www.googletagmanager.com", "https://*.google-analytics.com"],
+        "connect-src": ["https://www.googletagmanager.com", "https://*.google-analytics.com", "https://*.google.com"],
+    }
 
 
 def clean_text(value: str) -> str:
@@ -251,7 +280,8 @@ def clean_head(head: str) -> str:
     def script(match: re.Match) -> str:
         attrs = attributes("<script " + match.group(1) + ">")
         managed = (attrs.get("type", "").lower() == "application/ld+json"
-                   or is_launch_asset(attrs.get("src", ""), "launch.js"))
+                   or any(is_launch_asset(attrs.get("src", ""), name)
+                          for name in ("launch.js", "analytics.js")))
         return "" if managed else match.group()
 
     head = re.sub(r"<meta\b[^>]*>", meta, head, flags=re.I)
@@ -259,7 +289,8 @@ def clean_head(head: str) -> str:
     return SCRIPT_RE.sub(script, head).strip()
 
 
-def make_head(page: dict, old_head: str, category_urls: dict[str, str]) -> str:
+def make_head(page: dict, old_head: str, category_urls: dict[str, str],
+              measurement_id: str | None = None) -> str:
     esc = lambda value: html.escape(str(value), quote=True)
     robots = "index,follow,max-image-preview:large" if page["indexable"] else "noindex,follow"
     title, description, url, image = (esc(page[key]) for key in ("title", "description", "url", "image"))
@@ -309,7 +340,9 @@ def make_head(page: dict, old_head: str, category_urls: dict[str, str]) -> str:
     ]
     schema = json.dumps(schema_graph(page, category_urls), ensure_ascii=False, separators=(",", ":"))
     schema = schema.replace("<", "\\u003c").replace("\u2028", "\\u2028").replace("\u2029", "\\u2029")
+    analytics_attribute = f' data-measurement-id="{esc(measurement_id)}"' if measurement_id else ""
     shared += [f'<script type="application/ld+json">{schema}</script>',
+               f'<script src="{BASE_PATH}assets/analytics.js"{analytics_attribute} defer></script>',
                f'<script src="{BASE_PATH}assets/launch.js" defer></script>']
     unchanged = clean_head(old_head)
     return "\n" + "\n".join(metadata) + ("\n" + unchanged if unchanged else "") + "\n" + "\n".join(shared) + "\n"
@@ -321,6 +354,7 @@ def main() -> None:
     parser.add_argument("--check", action="store_true", help="Report stale generated output without writing it")
     args = parser.parse_args()
     root = args.root.resolve()
+    measurement_id = load_analytics_id(root)
     with (root / "docs/production-ledger.csv").open(encoding="utf-8-sig", newline="") as handle:
         rows = list(csv.DictReader(handle))
     ledger = {row["公開URL相対パス"]: row for row in rows}
@@ -380,7 +414,7 @@ def main() -> None:
     inventory_pages = []
     for page in pages:
         source, match = page["source"], page["head_match"]
-        replacement = make_head(page, match.group(2), category_urls)
+        replacement = make_head(page, match.group(2), category_urls, measurement_id)
         updated = source[:match.start(2)] + replacement + source[match.end(2):]
         # Keep the entire body and every character outside the head unchanged.
         assert updated[:match.start(2)] == source[:match.start(2)]

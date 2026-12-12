@@ -30,14 +30,15 @@ from urllib.error import HTTPError, URLError
 from urllib.parse import unquote, urljoin, urlsplit
 from urllib.request import Request, urlopen
 import xml.etree.ElementTree as ET
+from prepare_launch import analytics_csp_sources, load_analytics_id
 
 
 ROOT = Path(__file__).resolve().parents[1]
 LIMITATIONS = [
     "スマートフォン実機での表示・操作は、この自動検査では未確認。",
     "SNS各社の実際のカードプレビュー・キャッシュ更新は未確認。",
-    "GA4は専用測定IDが未作成のため今回の公開版では未設定。イベント受信は未確認。",
-    "Google Search Consoleの登録・インデックス状況は未確認。",
+    "GA4の実受信はこの静的・HTTP監査の対象外。測定IDがnullの場合は外部計測を無効化しています。",
+    "Google Search Consoleの設定・取得・登録は、この静的・HTTP監査の対象外。確認結果はlaunch-google-audit.jsonに記録。",
     "歴史記述・出典内容・ルビの専門的な正確性は、この公開監査の対象外。",
     "外部出典サイトの到達性・内容とホストルートのrobots.txtの管理状態は対象外。",
 ]
@@ -252,6 +253,7 @@ class Audit:
         self.fragment_count = 0
         self.duplicates: dict[str, list[dict]] = {}
         self.started_at = stamp()
+        self.analytics_id = load_analytics_id(root)
 
     def issue(self, code: str, path: str, message: str, details=None, severity="error") -> None:
         item = {"severity": severity, "code": code, "path": path, "message": message}
@@ -390,7 +392,13 @@ class Audit:
         if "'unsafe-inline'" in allowed or "'unsafe-eval'" in allowed:
             self.issue("csp_unsafe_script", path, "scriptポリシーがunsafe-inlineまたはunsafe-evalを許可しています。")
         for script in parsed.scripts:
-            if script["attrs"].get("src"):
+            source = script["attrs"].get("src")
+            if source:
+                absolute = urlsplit(urljoin(self.base, source))
+                origin = f"{absolute.scheme}://{absolute.netloc}"
+                same_origin = absolute.netloc == self.base_parts.netloc and absolute.scheme == self.base_parts.scheme
+                if not ((same_origin and "'self'" in allowed) or origin in allowed):
+                    self.issue("csp_external_script", path, "scriptの読み込み元がCSPで許可されていません。", source)
                 continue
             value = "'sha256-" + base64.b64encode(hashlib.sha256(script["text"].encode("utf-8")).digest()).decode("ascii") + "'"
             if value not in allowed:
@@ -399,6 +407,39 @@ class Audit:
             self.issue("csp_inline_handlers", path, "inlineイベント属性は現在のCSPで実行できません。", parsed.inline_handlers)
         if parsed.base_tags:
             self.issue("csp_base_tag", path, "baseタグが残っています。", parsed.base_tags)
+        expected_sources = analytics_csp_sources(self.analytics_id)
+        for directive in ("script-src", "img-src", "connect-src"):
+            values = allowed if directive == "script-src" else directives.get(directive, directives.get("default-src", []))
+            external = {value for value in values if not value.startswith("'") and value != "data:"}
+            if external != set(expected_sources[directive]):
+                self.issue("analytics_csp", path, "計測設定とCSPの外部許可先が一致しません。", {
+                    "directive": directive, "actual": sorted(external), "expected": expected_sources[directive]})
+
+    def analytics_check(self, path: str, parsed: Page) -> None:
+        expected_src = self.base_parts.path + "assets/analytics.js"
+        runtimes = [script for script in parsed.scripts
+                    if urlsplit(script["attrs"].get("src", "")).path.endswith("/assets/analytics.js")]
+        if len(runtimes) != 1:
+            self.issue("analytics_runtime_count", path, "共通計測scriptが1件ではありません。", len(runtimes))
+        else:
+            runtime = runtimes[0]
+            attrs = runtime["attrs"]
+            if attrs.get("src") != expected_src or "defer" not in attrs or "async" in attrs or not runtime["in_head"]:
+                self.issue("analytics_runtime_tag", path, "計測scriptのパス・defer・head配置が不正です。", attrs)
+            if attrs.get("data-measurement-id", "") != (self.analytics_id or ""):
+                self.issue("analytics_measurement_id", path, "測定IDが設定ファイルと一致しません。", attrs.get("data-measurement-id"))
+            launch = [script for script in parsed.scripts
+                      if urlsplit(script["attrs"].get("src", "")).path.endswith("/assets/launch.js")]
+            if len(launch) != 1 or parsed.scripts.index(runtime) >= parsed.scripts.index(launch[0]):
+                self.issue("analytics_runtime_order", path, "計測scriptが共通UI scriptより前に1回だけ読み込まれていません。")
+        for script in parsed.scripts:
+            attrs = script["attrs"]
+            host = urlsplit(urljoin(self.base, attrs.get("src", ""))).hostname or ""
+            if host.endswith(("googletagmanager.com", "google-analytics.com")):
+                self.issue("analytics_duplicate_tag", path, "共通計測script以外のGoogleタグが残っています。", attrs.get("src"))
+            if (not attrs.get("src") and attrs.get("type", "").lower() != "application/ld+json"
+                    and re.search(r"\b(?:gtag\s*\(|dataLayer\b)", script["text"])):
+                self.issue("analytics_duplicate_init", path, "共通計測script以外のGoogleタグ初期化が残っています。")
 
     def references_check(self, path: str, expected: dict, parsed: Page) -> None:
         for reference in parsed.references:
@@ -557,6 +598,7 @@ class Audit:
                 self.issue("duplicate_ids", path, "HTML内のidが重複しています。", repeated_ids)
             self.json_ld(path, expected, parsed)
             self.csp_check(path, parsed)
+            self.analytics_check(path, parsed)
             self.references_check(path, expected, parsed)
             for link in parsed.links:
                 roles = link.get("rel", "").lower().split()
@@ -618,7 +660,10 @@ class Audit:
                       "unique_assets": len(self.resources)},
             "summary": summary(self.issues), "issues": self.issues, "duplicates": self.duplicates,
             "sitemap": sitemap, "pages": self.page_results, "social_images": self.image_results,
-            "icons": self.icon_results, "limitations": LIMITATIONS,
+            "icons": self.icon_results,
+            "analytics": {"configured": self.analytics_id is not None,
+                          "measurement_id": self.analytics_id, "receipt_verified": False},
+            "limitations": LIMITATIONS,
         }
 
 

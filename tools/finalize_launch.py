@@ -13,23 +13,25 @@ from urllib.parse import urlsplit
 from xml.sax.saxutils import escape
 
 from PIL import Image
+from prepare_launch import analytics_csp_sources, load_analytics_id
 
 ROOT = Path(__file__).resolve().parents[1]
 BASE = "https://djnaoyaman.github.io/jomon-yayoi/"
 
 
-def security(text: str) -> str:
+def security(text: str, measurement_id: str | None = None) -> str:
     hashes = []
     for match in re.finditer(r"<script\b([^>]*)>(.*?)</script\s*>", text, re.S | re.I):
         if re.search(r"\bsrc\s*=", match[1], re.I):
             continue
         digest = base64.b64encode(hashlib.sha256(match[2].encode()).digest()).decode()
         hashes.append("'sha256-" + digest + "'")
+    analytics = analytics_csp_sources(measurement_id)
     policy = "; ".join([
         "default-src 'self'", "base-uri 'none'", "object-src 'none'",
-        "script-src 'self' " + " ".join(sorted(set(hashes))),
-        "style-src 'self' 'unsafe-inline'", "img-src 'self' data:",
-        "font-src 'self'", "connect-src 'self'", "manifest-src 'self'",
+        "script-src 'self' " + " ".join(sorted(set(hashes)) + analytics["script-src"]),
+        "style-src 'self' 'unsafe-inline'", " ".join(["img-src 'self' data:"] + analytics["img-src"]),
+        "font-src 'self'", " ".join(["connect-src 'self'"] + analytics["connect-src"]), "manifest-src 'self'",
         "form-action 'self'", "upgrade-insecure-requests",
     ])
     text = re.sub(r'<meta\b(?=[^>]*(?:http-equiv\s*=\s*[\"\']Content-Security-Policy[\"\']|name\s*=\s*[\"\']referrer[\"\']))[^>]*>\s*', '', text, flags=re.I)
@@ -74,13 +76,14 @@ def optimize_images(text: str, page: Path, changes: list[dict]) -> str:
 
 
 def main() -> None:
+    measurement_id = load_analytics_id(ROOT)
     changes = []
     for page in sorted(ROOT.rglob('*.html')):
         if '.git' in page.parts:
             continue
         text = page.read_text()
         updated = optimize_images(text, page, changes)
-        updated = security(updated)
+        updated = security(updated, measurement_id)
         if updated != text:
             page.write_text(updated)
     if changes:
