@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "mode": "static",
-  "started_at": "2026-12-12T14:25:01+00:00",
-  "finished_at": "2026-12-12T14:25:03+00:00",
+  "started_at": "2026-12-12T14:34:53+00:00",
+  "finished_at": "2026-12-12T14:34:55+00:00",
   "base_url": "https://djnaoyaman.github.io/jomon-yayoi/",
-  "source_commit": "7022f32d126c6ba42346b40b2ddf99711cdb7328",
+  "source_commit": "b4c9509412e627595d8027e129753b0897d33c14",
   "scope": {
     "inventory_pages": 586,
     "html_files": 586,
@@ -305,7 +305,7 @@
       "url": "https://djnaoyaman.github.io/jomon-yayoi/chapters/02-02.html",
       "indexable": true,
       "kind": "article",
-      "sha256": "df69975ea2af3b4154c260f22c0d62708121ba66fb4b2e3be465b9ab28d7e8bb",
+      "sha256": "d295f34770198bf9737eb73e958f97eaec93bbbbd30efc0173c6864bb5e497bf",
       "title": "年代（ねんだい）をどう決めるか | 縄文・弥生の教科書 MINA",
       "h1": [
         "年代（ねんだい）をどう決めるか"
@@ -797,7 +797,7 @@
       "url": "https://djnaoyaman.github.io/jomon-yayoi/features/yamatai.html",
       "indexable": true,
       "kind": "article",
-      "sha256": "e6cbae1877f8d3c5e15aa3600f253b84b3ab612192c2bcef7991aa874789ca9e",
+      "sha256": "5d1ef653867563a9f325e9e7a3964288b1d537511d2837602765393a0b3b1c00",
       "title": "邪馬台国はどこにあったのか？ | 縄文・弥生の教科書 MINA",
       "h1": [
         "邪馬台国はどこにあったのか？"
@@ -1229,7 +1229,7 @@
       "url": "https://djnaoyaman.github.io/jomon-yayoi/museums/museum-002.html",
       "indexable": true,
       "kind": "article",
-      "sha256": "c4b3b903bc16ae46c7c4757724a84df0aceae6ee22390d47848a91960d13863a",
+      "sha256": "a04b49df9029f8d190623789e202db0104f3befe17b50e62e850f84b8cc7eead",
       "title": "函館市縄文文化交流センター | 縄文・弥生の教科書 MINA",
       "h1": [
         "函館市縄文文化交流センター"
@@ -1469,7 +1469,7 @@
       "url": "https://djnaoyaman.github.io/jomon-yayoi/museums/museum-022.html",
       "indexable": true,
       "kind": "article",
-      "sha256": "cbcee1b893860594f616cebd3a681fdebfe641709e3004c50b5e65b633db65ca",
+      "sha256": "779c5984ce71cebb1606b42a14a967d400fc598a2eb0ed18a850f9313fbb00ea",
       "title": "糸島市立伊都国歴史博物館 | 縄文・弥生の教科書 MINA",
       "h1": [
         "糸島市立伊都国歴史博物館"
@@ -1481,7 +1481,7 @@
       "url": "https://djnaoyaman.github.io/jomon-yayoi/museums/museum-023.html",
       "indexable": true,
       "kind": "article",
-      "sha256": "4e01b96461e2d81b28c1088dde0c287dbe29c5abcdf5bae26ca208ed67ac8332",
+      "sha256": "f6e9a00ef7c8caba0f0a5d81689f167db37d7723d74223774315276b0ba8b2fb",
       "title": "下関市立考古博物館 | 縄文・弥生の教科書 MINA",
       "h1": [
         "下関市立考古博物館"
@@ -1505,7 +1505,7 @@
       "url": "https://djnaoyaman.github.io/jomon-yayoi/museums/museum-025.html",
       "indexable": true,
       "kind": "article",
-      "sha256": "ea31d23947415db2dc6ae1afee2c8d40f22828391f7db33563b9adf7f8072206",
+      "sha256": "3db641c8feff59d93008e834e70fadee7b0af3b04148e805250c0740feec4a36",
       "title": "長野県立歴史館 | 縄文・弥生の教科書 MINA",
       "h1": [
         "長野県立歴史館"
@@ -1553,7 +1553,7 @@
       "url": "https://djnaoyaman.github.io/jomon-yayoi/museums/museum-029.html",
       "indexable": true,
       "kind": "article",
-      "sha256": "640c607041318c0486c5cd9af3574c08a75c69c8ea57fa5c8d923370ade09286",
+      "sha256": "19bcddf1acbf57bd152c7e5ff3ed4e8cc4d8f04aac3d4945a100edded46ee60a",
       "title": "栃木県立博物館 | 縄文・弥生の教科書 MINA",
       "h1": [
         "栃木県立博物館"
@@ -1565,7 +1565,7 @@
       "url": "https://djnaoyaman.github.io/jomon-yayoi/museums/museum-030.html",
       "indexable": true,
       "kind": "article",
-      "sha256": "c3ccb588f31c6678df7bafb32b3da348669be865962bb84c8ebe07e6dc628dd3",
+      "sha256": "c52198ea17eb78c9cc91835677733930aeb10026db2169e3cdf459971c94ad7f",
       "title": "鳥取県立むきばんだ史跡公園・弥生の館むきばんだ | 縄文・弥生の教科書 MINA",
       "h1": [
         "鳥取県立むきばんだ史跡公園・弥生の館むきばんだ"
@@ -1589,7 +1589,7 @@
       "url": "https://djnaoyaman.github.io/jomon-yayoi/museums/museum-032.html",
       "indexable": true,
       "kind": "article",
-      "sha256": "cb87c57de8e6f8de222cec8874f24a27a688f0ad8cf57cbb2c61eccf7ae68a81",
+      "sha256": "fa5982a024c5aca3e567829c698f97e5fc1c9bfa50ea46bb83698b1827b2560e",
       "title": "岩手県立博物館 | 縄文・弥生の教科書 MINA",
       "h1": [
         "岩手県立博物館"
@@ -2177,7 +2177,7 @@
       "url": "https://djnaoyaman.github.io/jomon-yayoi/objects/object-010.html",
       "indexable": true,
       "kind": "article",
-      "sha256": "5de1e9c2fdf650dc5734daedebd67cff1231a32c6b04119dcd5f35fb622b846d",
+      "sha256": "16304a450345a6444bae1b4ba36cf5b429a6b0a8c9b06749acad1275bc6b0d48",
       "title": "遮光器土偶（亀ヶ岡出土） | 縄文・弥生の教科書 MINA",
       "h1": [
         "遮光器土偶（亀ヶ岡出土）"
@@ -2429,7 +2429,7 @@
       "url": "https://djnaoyaman.github.io/jomon-yayoi/objects/object-031.html",
       "indexable": true,
       "kind": "article",
-      "sha256": "7cc503a41d74eb63d3242928247b145683acb3d9cd47ae8f2ded3f80f49b2a43",
+      "sha256": "e2648abf3cc465847c96d9867a3efc68f47d99ae976a53f3777a5aa649d75891",
       "title": "銅鐸（西本庄出土） | 縄文・弥生の教科書 MINA",
       "h1": [
         "銅鐸（西本庄出土）"
@@ -2549,7 +2549,7 @@
       "url": "https://djnaoyaman.github.io/jomon-yayoi/objects/object-041.html",
       "indexable": true,
       "kind": "article",
-      "sha256": "da3a5e90b1da9af38b038d4d92980cd5d726ab125f734dc73bf84495a17b7ec6",
+      "sha256": "692469b571e380a03474ddb538c645e8253972a5c5c49f114141624b7ca1afe4",
       "title": "入江貝塚出土骨角牙貝製品 | 縄文・弥生の教科書 MINA",
       "h1": [
         "入江貝塚出土骨角牙貝製品"
@@ -2849,7 +2849,7 @@
       "url": "https://djnaoyaman.github.io/jomon-yayoi/objects/object-066.html",
       "indexable": true,
       "kind": "article",
-      "sha256": "7a5900cff1e7aa48433df0358151a21444c9c8129e5c751c8c4d039e8cc51a2a",
+      "sha256": "c5abfa3344ab2a61c886505fa2f2ac83260ea6c12ee238896ea740b19f28c0f8",
       "title": "蒔前遺跡出土品 | 縄文・弥生の教科書 MINA",
       "h1": [
         "蒔前遺跡出土品"
@@ -2873,7 +2873,7 @@
       "url": "https://djnaoyaman.github.io/jomon-yayoi/objects/object-068.html",
       "indexable": true,
       "kind": "article",
-      "sha256": "597a2941c98ad79a6062bafca03d292efc3ff59027bf94257db186983c633439",
+      "sha256": "e370ce52a74dd1ff588d9295f97acb025bd8f35da3ecbf45cee147c8c2659a3b",
       "title": "荒神谷遺跡出土青銅器群 | 縄文・弥生の教科書 MINA",
       "h1": [
         "荒神谷遺跡出土青銅器群"
@@ -2885,7 +2885,7 @@
       "url": "https://djnaoyaman.github.io/jomon-yayoi/objects/object-069.html",
       "indexable": true,
       "kind": "article",
-      "sha256": "d21de57f7983c390a3f52ac08fb4f6df7b1ada696c14927a14dd840e89b222b5",
+      "sha256": "bc9fc3e8ed3188f5cf7152b5ecee7813080e4b409d0f0eebdd0bf7c2e6c29e5d",
       "title": "流水文銅鐸（気比溝谷出土） | 縄文・弥生の教科書 MINA",
       "h1": [
         "流水文銅鐸（気比溝谷出土）"
@@ -2957,7 +2957,7 @@
       "url": "https://djnaoyaman.github.io/jomon-yayoi/objects/object-075.html",
       "indexable": true,
       "kind": "article",
-      "sha256": "6c416dc1a8651d3567d05c13008921cfd5506a883642837e259d96bf7b066de0",
+      "sha256": "246f60909f2e929e20d4f6d3addb8f5ee581b520b4c1347a3641fba485a2a437",
       "title": "伊場遺跡群出土木甲・関連資料 | 縄文・弥生の教科書 MINA",
       "h1": [
         "伊場遺跡群出土木甲・関連資料"

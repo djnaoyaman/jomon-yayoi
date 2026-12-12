@@ -1,0 +1,34 @@
+{
+  "checked_at_jst": "2026-12-12T23:33:11.179242+09:00",
+  "commit": "a3a154fdf010ba08390f2fbb74c959de869cca5b",
+  "browser": "Cloud Chrome",
+  "viewport": [
+    1363,
+    936
+  ],
+  "pages": [
+    "objects/object-010.html",
+    "terms/term-012.html",
+    "museums/museum-002.html"
+  ],
+  "all_header_images_and_mina_signatures_loaded": true,
+  "horizontal_overflow": false,
+  "visual_overlap": false,
+  "captions_visible": true,
+  "diagram_burial_inside_mound_visible": true,
+  "mobile_or_tablet_hardware_tested": false,
+  "mobile_390_rendered": false,
+  "text_200_percent_rendered": false,
+  "heading_ruby_followup": {
+    "observed_issue": "長いh1全体に付いたrubyが途中で折り返し、読みと対象語の位置が離れた。",
+    "corrected_pages": [
+      "objects/object-010.html",
+      "museums/museum-002.html"
+    ],
+    "correction": "遮光器土偶のrubyを対象語だけへ限定し、括弧の出土地は別行へ。函館市・縄文文化・交流のrubyを語ごとに分割し、カタカナのセンターは本文字だけにした。",
+    "article_body_changed": false,
+    "same_header_artwork": true,
+    "scope": "画像追加後の公開画面で検出したh1の組版だけを修正。修正版の本番再確認はこの事前観測記録とは別。",
+    "concurrent_main_preserved": "b4c9509412e627595d8027e129753b0897d33c14"
+  }
+}

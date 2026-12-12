@@ -340,16 +340,28 @@
     "baseline_existing_pages": 5,
     "baseline_missing_pages": 515,
     "ready_pages": 42,
-    "published_new_pages": 14,
+    "published_new_pages": 42,
     "local_unique_images": 29,
     "publication_status": "published_verified",
     "manifest": "data/header-images.json",
     "specification": "docs/HEADER_IMAGES.md",
     "automation_restarted": false,
-    "published_commit": "7022f32d126c6ba42346b40b2ddf99711cdb7328",
-    "pages_run_id": 48984560784,
-    "remaining_missing_pages": 501,
-    "release_record": "docs/header-release-01.json",
-    "pending_publication_pages": 28
+    "published_commit": "a3a154fdf010ba08390f2fbb74c959de869cca5b",
+    "pages_run_id": 48985573158,
+    "remaining_missing_pages": 473,
+    "release_record": "docs/header-release-02.json",
+    "pending_publication_pages": 0,
+    "published_new_article_pages": 32,
+    "published_chapter_indexes": 10,
+    "published_unique_images": 29,
+    "total_target_pages_with_images": 47,
+    "published_commit_scope": "第2回の画像追加公開。後続のh1組版・記録更新は別。",
+    "release_records": [
+      "docs/header-release-01.json",
+      "docs/header-release-02.json"
+    ],
+    "http_verified_unique_urls": 111,
+    "desktop_reviewed_pages": 8,
+    "mobile_hardware_verified": false
   }
 }
