@@ -2695,6 +2695,186 @@
           "width": 1440
         }
       ]
+    },
+    {
+      "page": "objects/object-086.html",
+      "src": "assets/headers/object-086-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "法正尻遺跡の深鉢。細長い胴に幅広い口縁が載り、正面に大きな開口が見える挿絵",
+      "caption": "縦筋が走る胴の上に、開口と起伏のある口縁をもつ深鉢。文化遺産オンラインの掲載写真に基づく挿絵。",
+      "kind": "artifact-reference",
+      "sources": [
+        {
+          "label": "文化遺産オンライン：この資料の写真と解説",
+          "url": "https://online.bunka.go.jp/heritages/detail/96020"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/object-086-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/object-086-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/object-086-v1-1440.webp",
+          "width": 1440
+        }
+      ]
+    },
+    {
+      "page": "objects/object-087.html",
+      "src": "assets/headers/object-087-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "軽米町出土の深鉢形土器。口の小さな突起、くびれ、胴に残る格子状の文様を描いた挿絵",
+      "caption": "口縁の小さな突起や、胴をめぐる格子状の文様に注目。東京国立博物館の掲載写真に基づく挿絵。",
+      "kind": "artifact-reference",
+      "sources": [
+        {
+          "label": "文化遺産オンライン：この資料の写真と解説",
+          "url": "https://online.bunka.go.jp/heritages/detail/572853"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/object-087-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/object-087-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/object-087-v1-1440.webp",
+          "width": 1440
+        }
+      ]
+    },
+    {
+      "page": "objects/object-094.html",
+      "src": "assets/headers/object-094-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "横浜市折本町出土の土製紡錘車。ほぼ円い薄い円盤の中央に穴がある挿絵",
+      "caption": "ほぼ円い土製品を正面から見たところ。中央の孔と縁のわずかな凹凸を、東京国立博物館の公開写真から描いた挿絵。",
+      "kind": "artifact-reference",
+      "sources": [
+        {
+          "label": "文化遺産オンライン：この資料の写真と解説",
+          "url": "https://online.bunka.go.jp/heritages/detail/473061"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/object-094-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/object-094-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/object-094-v1-1440.webp",
+          "width": 1440
+        }
+      ]
+    },
+    {
+      "page": "objects/object-097.html",
+      "src": "assets/headers/object-097-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "春日市岡本出土と伝わる丹塗磨研甕。球に近い胴と、口のすぐ下の帯を描いた挿絵",
+      "caption": "丸く張り出した胴と、口元をめぐる帯。丹塗の色を墨の濃淡に置き換え、九州国立博物館の公開写真から描いた挿絵。",
+      "kind": "artifact-reference",
+      "sources": [
+        {
+          "label": "文化遺産オンライン：この資料の写真と解説",
+          "url": "https://online.bunka.go.jp/heritages/detail/578692"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/object-097-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/object-097-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/object-097-v1-1440.webp",
+          "width": 1440
+        }
+      ]
+    },
+    {
+      "page": "objects/object-093.html",
+      "src": "assets/headers/object-093-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "刺突文のある紡錘車。中央の穴と、その周りに広がる小さなくぼみを描いた挿絵",
+      "caption": "中央に一つの孔があり、周囲には細かな刺突が残る。収蔵資料の公開写真に基づく挿絵。",
+      "kind": "artifact-reference",
+      "sources": [
+        {
+          "label": "文化遺産オンライン：この資料の写真と解説",
+          "url": "https://online.bunka.go.jp/heritages/detail/593979"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/object-093-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/object-093-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/object-093-v1-1440.webp",
+          "width": 1440
+        }
+      ]
+    },
+    {
+      "page": "objects/object-091.html",
+      "src": "assets/headers/object-091-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "大窪・浦野沢石持出土の玦状耳飾の断片二点。輪郭の大きさと欠け方の違いを描いた挿絵",
+      "caption": "二点の残った部分を並べ、欠けた輪郭を補わずに描いた。九州国立博物館の掲載写真に基づく挿絵。",
+      "kind": "artifact-reference",
+      "sources": [
+        {
+          "label": "文化遺産オンライン：この資料の写真と解説",
+          "url": "https://online.bunka.go.jp/heritages/detail/549118"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/object-091-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/object-091-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/object-091-v1-1440.webp",
+          "width": 1440
+        }
+      ]
     }
   ]
 }
