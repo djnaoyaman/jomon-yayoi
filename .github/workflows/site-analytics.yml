@@ -1,0 +1,18 @@
+name: Verify site-wide analytics
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  every-page:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Require the configured tag on every HTML page
+        run: python3 tools/apply_site_analytics.py --check

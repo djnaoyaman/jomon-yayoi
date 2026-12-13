@@ -30,7 +30,8 @@ from urllib.error import HTTPError, URLError
 from urllib.parse import unquote, urljoin, urlsplit
 from urllib.request import Request, urlopen
 import xml.etree.ElementTree as ET
-from prepare_launch import analytics_csp_sources, load_analytics_id
+from prepare_launch import analytics_csp_sources, load_analytics_id, load_gtm_id
+from gtm_shared import GTM_VERSION
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -254,6 +255,7 @@ class Audit:
         self.duplicates: dict[str, list[dict]] = {}
         self.started_at = stamp()
         self.analytics_id = load_analytics_id(root)
+        self.gtm_id = load_gtm_id(root)
 
     def issue(self, code: str, path: str, message: str, details=None, severity="error") -> None:
         item = {"severity": severity, "code": code, "path": path, "message": message}
@@ -418,8 +420,8 @@ class Audit:
             self.issue("csp_inline_handlers", path, "inlineイベント属性は現在のCSPで実行できません。", parsed.inline_handlers)
         if parsed.base_tags:
             self.issue("csp_base_tag", path, "baseタグが残っています。", parsed.base_tags)
-        expected_sources = analytics_csp_sources(self.analytics_id)
-        for directive in ("script-src", "img-src", "connect-src"):
+        expected_sources = analytics_csp_sources(self.analytics_id, self.gtm_id)
+        for directive in ("script-src", "img-src", "connect-src", "frame-src"):
             values = allowed if directive == "script-src" else directives.get(directive, directives.get("default-src", []))
             external = {value for value in values if not value.startswith("'") and value != "data:"}
             if external != set(expected_sources[directive]):
@@ -427,7 +429,7 @@ class Audit:
                     "directive": directive, "actual": sorted(external), "expected": expected_sources[directive]})
 
     def analytics_check(self, path: str, parsed: Page) -> None:
-        expected_src = self.base_parts.path + "assets/analytics.js"
+        expected_src = self.base_parts.path + "assets/analytics.js" + (f"?v={GTM_VERSION}" if self.gtm_id else "")
         runtimes = [script for script in parsed.scripts
                     if urlsplit(script["attrs"].get("src", "")).path.endswith("/assets/analytics.js")]
         if len(runtimes) != 1:
@@ -439,6 +441,8 @@ class Audit:
                 self.issue("analytics_runtime_tag", path, "計測scriptのパス・defer・head配置が不正です。", attrs)
             if attrs.get("data-measurement-id", "") != (self.analytics_id or ""):
                 self.issue("analytics_measurement_id", path, "測定IDが設定ファイルと一致しません。", attrs.get("data-measurement-id"))
+            if attrs.get("data-gtm-container-id", "") != (self.gtm_id or ""):
+                self.issue("analytics_gtm_id", path, "コンテナIDが設定ファイルと一致しません。", attrs.get("data-gtm-container-id"))
             launch = [script for script in parsed.scripts
                       if urlsplit(script["attrs"].get("src", "")).path.endswith("/assets/launch.js")]
             if len(launch) != 1 or parsed.scripts.index(runtime) >= parsed.scripts.index(launch[0]):
@@ -678,7 +682,8 @@ class Audit:
             "summary": summary(self.issues), "issues": self.issues, "duplicates": self.duplicates,
             "sitemap": sitemap, "pages": self.page_results, "social_images": self.image_results,
             "icons": self.icon_results,
-            "analytics": {"configured": self.analytics_id is not None,
+            "analytics": {"configured": self.analytics_id is not None or self.gtm_id is not None,
+                          "gtm_container_id": self.gtm_id,
                           "measurement_id": self.analytics_id, "receipt_verified": False},
             "limitations": LIMITATIONS,
         }

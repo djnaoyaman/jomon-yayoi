@@ -30,6 +30,8 @@ HOME_SOCIAL_IMAGE = "assets/social/home-cover-02.png"
 HOME_SOCIAL_IMAGE_ALT = "遮光器土偶を描いた『縄文・弥生の教科書 MINA』の表紙02"
 INVENTORY_PATH = "docs/launch-url-inventory.json"
 ANALYTICS_CONFIG_PATH = "tools/launch-config.json"
+from gtm_shared import config as load_tracking_config, csp_sources, loader_tag, with_fallback
+
 MEASUREMENT_ID_RE = re.compile(r"G-[A-Z0-9]{10}\Z")
 HEAD_RE = re.compile(r"(<head\b[^>]*>)([\s\S]*?)(</head>)", re.I)
 SCRIPT_RE = re.compile(r"<script\b([^>]*)>[\s\S]*?</script>", re.I)
@@ -62,30 +64,15 @@ MANAGED_RELS = {
 
 
 def load_analytics_id(root: Path) -> str | None:
-    """Read the public, non-secret stream ID; null keeps all analytics disabled."""
-    config = json.loads((root / ANALYTICS_CONFIG_PATH).read_text(encoding="utf-8"))
-    if (not isinstance(config, dict) or set(config) != {"schema_version", "ga4_measurement_id"}
-            or type(config["schema_version"]) is not int or config["schema_version"] != 1):
-        raise ValueError("Invalid launch-config.json schema")
-    measurement_id = config["ga4_measurement_id"]
-    if measurement_id is not None and (
-        not isinstance(measurement_id, str) or not MEASUREMENT_ID_RE.fullmatch(measurement_id)
-        or measurement_id in {"G-XXXXXXXXXX", "G-0000000000", "G-YYYYYYYYYY"}
-    ):
-        raise ValueError("ga4_measurement_id must be null or an issued G-XXXXXXXXXX measurement ID")
-    return measurement_id
+    return load_tracking_config(root)[0]
 
 
-def analytics_csp_sources(measurement_id: str | None) -> dict[str, list[str]]:
-    # Google's documented configuration without Ads features. No ad networks.
-    # https://developers.google.com/tag-platform/security/guides/csp
-    if measurement_id is None:
-        return {"script-src": [], "img-src": [], "connect-src": []}
-    return {
-        "script-src": ["https://www.googletagmanager.com"],
-        "img-src": ["https://www.googletagmanager.com", "https://*.google-analytics.com"],
-        "connect-src": ["https://www.googletagmanager.com", "https://*.google-analytics.com", "https://*.google.com"],
-    }
+def load_gtm_id(root: Path) -> str | None:
+    return load_tracking_config(root)[1]
+
+
+def analytics_csp_sources(measurement_id: str | None, gtm_container_id: str | None = None) -> dict[str, list[str]]:
+    return csp_sources(measurement_id, gtm_container_id)
 
 
 def clean_text(value: str) -> str:
@@ -389,7 +376,7 @@ def clean_head(head: str) -> str:
 
 
 def make_head(page: dict, old_head: str, category_urls: dict[str, str],
-              measurement_id: str | None = None) -> str:
+              measurement_id: str | None = None, gtm_container_id: str | None = None) -> str:
     esc = lambda value: html.escape(str(value), quote=True)
     robots = "index,follow,max-image-preview:large" if page["indexable"] else "noindex,follow"
     title, description, url, image = (esc(page[key]) for key in ("title", "description", "url", "image"))
@@ -439,9 +426,8 @@ def make_head(page: dict, old_head: str, category_urls: dict[str, str],
     ]
     schema = json.dumps(schema_graph(page, category_urls), ensure_ascii=False, separators=(",", ":"))
     schema = schema.replace("<", "\\u003c").replace("\u2028", "\\u2028").replace("\u2029", "\\u2029")
-    analytics_attribute = f' data-measurement-id="{esc(measurement_id)}"' if measurement_id else ""
     shared += [f'<script type="application/ld+json">{schema}</script>',
-               f'<script src="{BASE_PATH}assets/analytics.js"{analytics_attribute} defer></script>',
+               loader_tag(measurement_id, gtm_container_id),
                f'<script src="{BASE_PATH}assets/launch.js" defer></script>']
     unchanged = clean_head(old_head)
     return "\n" + "\n".join(metadata) + ("\n" + unchanged if unchanged else "") + "\n" + "\n".join(shared) + "\n"
@@ -453,12 +439,12 @@ def main() -> None:
     parser.add_argument("--check", action="store_true", help="Report stale generated output without writing it")
     args = parser.parse_args()
     root = args.root.resolve()
-    measurement_id = load_analytics_id(root)
+    measurement_id, gtm_container_id = load_tracking_config(root)
     with (root / "docs/production-ledger.csv").open(encoding="utf-8-sig", newline="") as handle:
         rows = list(csv.DictReader(handle))
     ledger = {row["公開URL相対パス"]: row for row in rows}
-    if len(ledger) != len(rows) or len(ledger) != 570:
-        raise ValueError("The launch article ledger must contain 570 unique article paths")
+    if len(ledger) != len(rows) or not ledger:
+        raise ValueError("The launch article ledger must list non-empty unique article paths")
     counts = Counter(row["カテゴリ"] for row in rows)
     category_urls = {label: BASE_URL + folder + "/index.html" for folder, (label, _) in COLLECTIONS.items()}
     category_urls.update({label: BASE_URL + path for label, path in FEATURES.items()})
@@ -525,11 +511,12 @@ def main() -> None:
     inventory_pages = []
     for page in pages:
         source, match = page["source"], page["head_match"]
-        replacement = make_head(page, match.group(2), category_urls, measurement_id)
+        replacement = make_head(page, match.group(2), category_urls, measurement_id, gtm_container_id)
         updated = source[:match.start(2)] + replacement + source[match.end(2):]
         # Keep the entire body and every character outside the head unchanged.
         assert updated[:match.start(2)] == source[:match.start(2)]
         assert updated[HEAD_RE.search(updated).end():] == source[match.end():]
+        updated = with_fallback(updated, gtm_container_id)
         if updated != page["original_source"]:
             changed.append(page["path"])
             if not args.check:

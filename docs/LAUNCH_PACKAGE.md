@@ -161,3 +161,20 @@ GA4は実際に発行された本サイト用測定IDを設定ファイルへ入
 
 - [Google — GA4のプロパティとデータストリーム](https://support.google.com/analytics/answer/9304153?hl=ja)
 - [Google — Search Consoleのプロパティ追加](https://support.google.com/webmasters/answer/34592?hl=ja)
+
+## 2026-12-13 — 現行の計測設定
+本サイト用の Google タグマネージャー コンテナは `GTM-TW9GDS3L`。
+「GA4測定IDはnull」のまま、既存の共通起動ファイルでこのコンテナだけを1回起動します。
+GA4へのイベント送信先・ページビューはGTM側で設定し、サイトから直接二重送信しません。
+既存の操作イベント（シェア・リンクコピー・検索結果件数）は、入力語を送らずにデータレイヤーへ置きます。
+
+今後も生成・校正後、公開前に以下を実行します。新規ページもHTML全件検査の対象です。
+
+```sh
+python3 tools/apply_site_analytics.py
+python3 tools/apply_site_analytics.py --check
+```
+
+標準のローンチ生成にも組み込み、GitHubの公開候補検査でタグ漏れ・重複・CSP不一致を検出します。
+コンテナの配信確認と、Google Analytics側でイベントを受信する確認は別です。
+上記以前の「nullで無通信」の記載は当時の検査記録です。

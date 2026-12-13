@@ -1,10 +1,11 @@
-/* Optional first-party bootstrap. No Google request is made without an issued ID. */
+/* One site-wide tracking bootstrap: GTM or direct GA4, never both. */
 (() => {
   'use strict';
   if (window.minaAnalytics) return;
 
   const script = document.currentScript;
   const measurementId = script ? script.getAttribute('data-measurement-id') : null;
+  const containerId = script ? script.getAttribute('data-gtm-container-id') : null;
   const origin = 'https://djnaoyaman.github.io';
   const path = '/jomon-yayoi/';
   let enabled = false;
@@ -25,11 +26,28 @@
       return false;
     }
     // Keep routing and URL selection internal. Never forward arbitrary input text.
-    window.gtag('event', name, { ...values, send_to: measurementId, page_location: pageLocation });
+    if (containerId) window.dataLayer.push({ event: name, ...values });
+    else window.gtag('event', name, { ...values, send_to: measurementId, page_location: pageLocation });
     return true;
   }
 
   window.minaAnalytics = Object.freeze({ track, get enabled() { return enabled; } });
+  if (location.origin !== origin || !location.pathname.startsWith(path)) return;
+  if (containerId) {
+    if (measurementId || !/^GTM-[A-Z0-9]{6,10}$/.test(containerId)) return;
+    if (document.querySelector('script[src*="googletagmanager.com/gtm.js"], script[src*="googletagmanager.com/gtag/js"]')) return;
+    if (window.dataLayer !== undefined && !Array.isArray(window.dataLayer)) return;
+    window.dataLayer = window.dataLayer || [];
+    window.dataLayer.push({ 'gtm.start': Date.now(), event: 'gtm.js' });
+    const loader = document.createElement('script');
+    loader.async = true;
+    loader.src = `https://www.googletagmanager.com/gtm.js?id=${encodeURIComponent(containerId)}`;
+    loader.onerror = () => { enabled = false; };
+    enabled = true;
+    document.head.append(loader);
+    return;
+  }
+
   if (!/^G-[A-Z0-9]{10}$/.test(measurementId || '')
       || ['G-XXXXXXXXXX', 'G-0000000000', 'G-YYYYYYYYYY'].includes(measurementId)
       || location.origin !== origin || !location.pathname.startsWith(path)) return;

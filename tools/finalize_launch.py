@@ -13,26 +13,28 @@ from urllib.parse import urlsplit
 from xml.sax.saxutils import escape
 
 from PIL import Image
-from prepare_launch import analytics_csp_sources, load_analytics_id
+from gtm_shared import config as load_tracking_config, with_fallback
+from prepare_launch import analytics_csp_sources
 
 ROOT = Path(__file__).resolve().parents[1]
 BASE = "https://djnaoyaman.github.io/jomon-yayoi/"
 
 
-def security(text: str, measurement_id: str | None = None) -> str:
+def security(text: str, measurement_id: str | None = None, gtm_container_id: str | None = None) -> str:
     hashes = []
     for match in re.finditer(r"<script\b([^>]*)>(.*?)</script\s*>", text, re.S | re.I):
         if re.search(r"\bsrc\s*=", match[1], re.I):
             continue
         digest = base64.b64encode(hashlib.sha256(match[2].encode()).digest()).decode()
         hashes.append("'sha256-" + digest + "'")
-    analytics = analytics_csp_sources(measurement_id)
+    analytics = analytics_csp_sources(measurement_id, gtm_container_id)
     policy = "; ".join([
         "default-src 'self'", "base-uri 'none'", "object-src 'none'",
         "script-src 'self' " + " ".join(sorted(set(hashes)) + analytics["script-src"]),
         "style-src 'self' 'unsafe-inline'", " ".join(["img-src 'self' data:"] + analytics["img-src"]),
         "font-src 'self'", " ".join(["connect-src 'self'"] + analytics["connect-src"]), "manifest-src 'self'",
         "form-action 'self'", "upgrade-insecure-requests",
+        *(["frame-src " + " ".join(analytics["frame-src"])] if analytics["frame-src"] else []),
     ])
     text = re.sub(r'<meta\b(?=[^>]*(?:http-equiv\s*=\s*[\"\']Content-Security-Policy[\"\']|name\s*=\s*[\"\']referrer[\"\']))[^>]*>\s*', '', text, flags=re.I)
     tags = ('\n<meta http-equiv="Content-Security-Policy" content="' + html.escape(policy, quote=True) + '">'
@@ -42,7 +44,7 @@ def security(text: str, measurement_id: str | None = None) -> str:
         text = text[:charset.end()] + tags + text[charset.end():]
     else:
         text = text.replace('<head>', '<head>' + tags, 1)
-    return text
+    return with_fallback(text, gtm_container_id)
 
 
 def optimize_images(text: str, page: Path, changes: list[dict]) -> str:
@@ -76,14 +78,14 @@ def optimize_images(text: str, page: Path, changes: list[dict]) -> str:
 
 
 def main() -> None:
-    measurement_id = load_analytics_id(ROOT)
+    measurement_id, gtm_container_id = load_tracking_config(ROOT)
     changes = []
     for page in sorted(ROOT.rglob('*.html')):
         if '.git' in page.parts:
             continue
         text = page.read_text()
         updated = optimize_images(text, page, changes)
-        updated = security(updated, measurement_id)
+        updated = security(updated, measurement_id, gtm_container_id)
         if updated != text:
             page.write_text(updated)
     if changes:
