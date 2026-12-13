@@ -9,6 +9,13 @@ from urllib.parse import unquote, urlsplit
 ROOT = Path(__file__).resolve().parents[1]
 REGISTRY = "data/visual-brand-registry.json"
 YAMATAI = {"features/yamatai.html", *(f"chapters/01-{i:02}.html" for i in range(2,21))}
+TRANSITION = {"features/transition.html", *(f"chapters/02-{i:02}.html" for i in range(2,21))}
+EDITORIAL_FEATURES = YAMATAI | TRANSITION
+RETIRED_TRANSITION_PLATES = {
+    "2b8e9ab82facab0b0760.webp", "48da678f39d63d1258b8.webp", "315ae1570c549e4b50ca.webp",
+    "54b98cf4e56e30ce1c02.webp", "ee16b2d8f26407c07ce7.webp", "5b3fb91dcc0bb0b5db74.webp",
+    "63efe0ba2c66f791aed9.webp",
+}
 ACCEPTABLE_ROLES = {"mina-art", "evidence-diagram", "evidence-photo", "interface-mark"}
 COLOR_ATTRIBUTES = re.compile(r"(?:\bfill|\bstroke|\bstop-color)\s*=\s*['\"](#(?:[0-9a-f]{6}|[0-9a-f]{3}))['\"]", re.I)
 SVG = re.compile(r"<svg\b[^>]*>.*?</svg\s*>", re.S|re.I)
@@ -78,13 +85,15 @@ def inventory(root):
             key=f"{page}#{i}"
             raw=m.group()
             vectors[key]=hash_bytes(raw.encode())
-            if page in YAMATAI:
+            if page in EDITORIAL_FEATURES:
                 for color in COLOR_ATTRIBUTES.findall(raw):
                     if color.lower()!="#ff49c6" and not is_neutral(color):
                         issues.append((key,f"off-palette illustration colour {color}"))
         for url in h.urls:
             try:
                 asset=rel_asset(root,page,url)
+                if asset and page in TRANSITION and Path(asset).name in RETIRED_TRANSITION_PLATES:
+                    issues.append((page, f"retired placeholder plate ({asset})"))
                 if asset:paths.setdefault(asset,set()).add(page)
             except ValueError as e: issues.append((page,str(e)))
     for file in sorted((root/"assets").rglob("*.css")):

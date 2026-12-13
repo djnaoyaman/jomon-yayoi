@@ -1,0 +1,43 @@
+/* Feature 02 uses the same MINA evidence plates and typography as Feature 01. */
+.transition-feature .transition-entry {
+  padding-block: clamp(1.15rem, 3vw, 2.1rem) .85rem;
+  border-bottom: 1px solid #d8d8d8;
+}
+.transition-feature :is(#transition-first,#transition-details,#transition-chapters,#references) { scroll-margin-top: 1.25rem; }
+.transition-feature .transition-entry .yt-first-title { font-size: clamp(1.45rem, 3.6vw, 2.15rem); }
+.transition-feature .transition-plate { margin: 0 0 1.05rem; }
+.transition-feature .transition-plate figcaption {
+  margin-block-start: .42rem;
+  color: #4e404a;
+  font-size: .89rem;
+  line-height: 1.72;
+}
+.transition-feature .transition-hero-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .24rem .9rem;
+  margin-top: .55rem;
+}
+.transition-feature .transition-hero-nav a,
+.transition-feature .yt-next a {
+  display: inline-flex;
+  align-items: center;
+  min-block-size: 44px;
+  text-underline-offset: .22em;
+}
+.transition-feature .yt-next a { display: flex; width: fit-content; max-width: 100%; }
+.transition-feature .yt-next a+a { margin-inline-start: 0; }
+.transition-feature .comparison { min-width: 0; table-layout: fixed; }
+.transition-feature .comparison :is(th,td) { white-space: normal; overflow-wrap: anywhere; }
+.transition-feature .comparison :is(th,td):first-child { width: 18%; }
+.transition-feature .hero:not(:has(figure)) { padding-block: clamp(1rem, 4.2vw, 2.1rem) clamp(.8rem, 2.8vw, 1.45rem); }
+.transition-feature .hero:not(:has(figure)) .num { font-size: clamp(1.65rem, 4.1vw, 3.15rem); }
+@media (max-width: 620px) {
+  .transition-feature .transition-entry .yt-first-title { line-height: 1.5; }
+  .transition-feature #transition-chapters .yt-books { gap: .72rem; }
+}
+.transition-feature .hero:has(.transition-title-line) h1 { font-size: clamp(1.55rem, 6.25vw, 3.25rem); }
+.transition-feature .transition-title-line { display: block; }
+.transition-feature .transition-plate .yt-panel { padding-block: .65rem .8rem; }
+.transition-feature .transition-plate .yt-panel h3 { margin-block: .08rem .27rem; }
+.transition-feature .transition-plate .yt-panel > p { margin-block: 0 .22rem; }
