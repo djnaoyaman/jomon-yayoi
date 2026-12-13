@@ -2515,6 +2515,186 @@
           "width": 1440
         }
       ]
+    },
+    {
+      "page": "objects/object-077.html",
+      "src": "assets/headers/object-077-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "田名部二又・松山町出土の有脚石皿。楕円形に近い浅いくぼみと、縁の下に見える短い脚がある",
+      "caption": "田名部二又・松山町出土の有脚石皿。くぼんだ皿面と、参照写真で見える脚だけを描いた。",
+      "kind": "artifact-reference",
+      "sources": [
+        {
+          "label": "文化遺産オンライン「有脚石皿」",
+          "url": "https://online.bunka.go.jp/heritages/detail/550661"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/object-077-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/object-077-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/object-077-v1-1440.webp",
+          "width": 1440
+        }
+      ]
+    },
+    {
+      "page": "objects/object-079.html",
+      "src": "assets/headers/object-079-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "江刈五日市出土の動物形土製品。幅のある胴の中央に筋が通り、左右に小さな突起がある",
+      "caption": "江刈五日市出土の動物形土製品。胴の中央の隆起と、左右の突起を手がかりに描いた。表した動物の種類は決めていない。",
+      "kind": "artifact-reference",
+      "sources": [
+        {
+          "label": "文化遺産オンライン「動物形土製品」",
+          "url": "https://online.bunka.go.jp/heritages/detail/598070"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/object-079-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/object-079-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/object-079-v1-1440.webp",
+          "width": 1440
+        }
+      ]
+    },
+    {
+      "page": "objects/object-080.html",
+      "src": "assets/headers/object-080-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "十腰内出土の熊形土製品。丸い胴、右を向く小さな頭、胴から出る短い脚状の突起",
+      "caption": "十腰内出土の熊形土製品。胴の丸み、短い脚、表面に刻まれた曲線を、資料写真と同じ側から描いた。",
+      "kind": "artifact-reference",
+      "sources": [
+        {
+          "label": "文化遺産オンライン「熊形土製品」",
+          "url": "https://online.bunka.go.jp/heritages/detail/535386"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/object-080-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/object-080-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/object-080-v1-1440.webp",
+          "width": 1440
+        }
+      ]
+    },
+    {
+      "page": "objects/object-083.html",
+      "src": "assets/headers/object-083-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "荒木町伝出土の押型文鉢。上は広い口で、丸みを帯びた尖底に向かって細くなる",
+      "caption": "荒木町出土と伝わる押型文鉢形土器。底に向けて細まる器の形と、胴の表面に残る押型文を描いた。",
+      "kind": "artifact-reference",
+      "sources": [
+        {
+          "label": "文化遺産オンライン「押型文鉢形土器」",
+          "url": "https://online.bunka.go.jp/heritages/detail/567782"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/object-083-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/object-083-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/object-083-v1-1440.webp",
+          "width": 1440
+        }
+      ]
+    },
+    {
+      "page": "objects/object-084.html",
+      "src": "assets/headers/object-084-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "常呂川河口遺跡出土の平底押型文土器。やや開いた口縁の下に小さな刺突が並び、底は平ら",
+      "caption": "常呂川河口遺跡第XII層出土の平底押型文土器。口縁の隆帯と、その下に並ぶ小さな刺突、平らな底が見える。",
+      "kind": "artifact-reference",
+      "sources": [
+        {
+          "label": "文化遺産オンライン「平底押型文土器」",
+          "url": "https://online.bunka.go.jp/heritages/detail/553305"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/object-084-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/object-084-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/object-084-v1-1440.webp",
+          "width": 1440
+        }
+      ]
+    },
+    {
+      "page": "objects/object-089.html",
+      "src": "assets/headers/object-089-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "青森県東半出土の有孔円盤形土製品の一点。丸く整えた縁と、中央近くの小さな穴が見える",
+      "caption": "青森県東半出土の有孔円盤形土製品。資料写真の上段中央に写る一点を描いた。穴に紐が通っていたか、使い方は絵では決めていない。",
+      "kind": "artifact-reference",
+      "sources": [
+        {
+          "label": "文化遺産オンライン「有孔円盤形土製品」",
+          "url": "https://online.bunka.go.jp/heritages/detail/604419"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/object-089-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/object-089-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/object-089-v1-1440.webp",
+          "width": 1440
+        }
+      ]
     }
   ]
 }
