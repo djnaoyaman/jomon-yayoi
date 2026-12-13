@@ -1581,6 +1581,160 @@
           "width": 1440
         }
       ]
+    },
+    {
+      "page": "objects/object-022.html",
+      "src": "assets/headers/object-022-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "酒呑場遺跡出土土器群のうち、口縁の左側に輪状の突起、手前に穴のある突起を持つ台付き土器",
+      "caption": "酒呑場遺跡出土土器群のうち、参照写真の手前中央に置かれた一点。縁の突起と、胴に残る渦巻き状の部分が見える。",
+      "kind": "artifact-reference",
+      "sources": [
+        {
+          "label": "文化遺産オンライン「山梨県酒呑場遺跡出土品」",
+          "url": "https://online.bunka.go.jp/heritages/detail/280000"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/object-022-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/object-022-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/object-022-v1-1440.webp",
+          "width": 1440
+        }
+      ]
+    },
+    {
+      "page": "objects/object-023.html",
+      "src": "assets/headers/object-023-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "田結貝塚から出土した二つの貝輪。片方は細長く、もう一方は丸みと幅がある",
+      "caption": "文化遺産オンラインの資料写真をもとにした田結貝塚の貝輪二点。輪の形は同じではなく、縁の幅にも違いがある。",
+      "kind": "artifact-reference",
+      "sources": [
+        {
+          "label": "文化遺産オンライン「田結貝塚出土貝輪」",
+          "url": "https://online.bunka.go.jp/heritages/detail/623049"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/object-023-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/object-023-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/object-023-v1-1440.webp",
+          "width": 1440
+        }
+      ]
+    },
+    {
+      "page": "objects/object-025.html",
+      "src": "assets/headers/object-025-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "下月隈出土の未完成の石包丁。丸い上辺と平らに近い下辺を持つ穴のない石板",
+      "caption": "下月隈から出土した石包丁の未完成品。実物写真と同じ側から見た姿で、穴を開けていない面と、粗さが残る縁に注目したい。",
+      "kind": "artifact-reference",
+      "sources": [
+        {
+          "label": "文化遺産オンライン「石包丁未完成品」",
+          "url": "https://online.bunka.go.jp/heritages/detail/425545"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/object-025-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/object-025-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/object-025-v1-1440.webp",
+          "width": 1440
+        }
+      ]
+    },
+    {
+      "page": "objects/object-053.html",
+      "src": "assets/headers/object-053-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "女方遺跡出土の瓢形壺。小さなふくらみと大きな胴の間が長くくびれている",
+      "caption": "女方遺跡出土の瓢形壺。上下のふくらみのあいだが細く、細長い器にも文様の痕跡が残る。",
+      "kind": "artifact-reference",
+      "sources": [
+        {
+          "label": "文化遺産オンライン「瓢形壺」",
+          "url": "https://online.bunka.go.jp/heritages/detail/460833"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/object-053-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/object-053-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/object-053-v1-1440.webp",
+          "width": 1440
+        }
+      ]
+    },
+    {
+      "page": "objects/object-082.html",
+      "src": "assets/headers/object-082-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "是川中居遺跡で見つかった籃胎漆器の内面。輪の一部が二つの弧状の破片として残る",
+      "caption": "是川中居遺跡の籃胎漆器一点（資料ID345）。紀要の内面写真をもとに、残る二つの弧を描いた。欠けた箇所は描き足していない。",
+      "kind": "artifact-reference",
+      "sources": [
+        {
+          "label": "是川縄文館『研究紀要 第14号』図版10",
+          "url": "https://www.korekawa-jomon.jp/wp-content/uploads/2025/04/%E6%98%AF%E5%B7%9D%E7%B8%84%E6%96%87%E9%A4%A8%E7%A0%94%E7%A9%B6%E7%B4%80%E8%A6%8114.pdf#page=19"
+        },
+        {
+          "label": "是川縄文館『研究紀要 第14号』実測図（図版14）",
+          "url": "https://www.korekawa-jomon.jp/wp-content/uploads/2025/04/%E6%98%AF%E5%B7%9D%E7%B8%84%E6%96%87%E9%A4%A8%E7%A0%94%E7%A9%B6%E7%B4%80%E8%A6%8114.pdf#page=23"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/object-082-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/object-082-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/object-082-v1-1440.webp",
+          "width": 1440
+        }
+      ]
     }
   ]
 }
