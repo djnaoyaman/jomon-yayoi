@@ -579,6 +579,36 @@
    "sha256":"58527dea32bd035f9443ebd8655570cf7efb9bd152a3da2f446a47e0e828cbea",
    "review_basis":"特集の史料・位置・調査範囲を読む図。色と役割、出典との対応を確認。"
   },
+  "chapters/02-02.html#1":{
+   "sha256":"7a333e15e34389bd7f4f6d86c79658d588ac9aae662be24b7533a384bd81463a",
+   "role":"evidence-diagram",
+   "review_basis":"同じ木が育つ・切られる・使われる。歴博 坂本稔の研究報告を照合。一般模式図。。白・黒・ショッキングピンク。PCとスマホで見た目を確認。"
+  },
+  "chapters/02-02.html#2":{
+   "sha256":"0fe6d492b452703d1e3d7d04b8b0e1c411ff7c04ef732c7b8d55d55525ca5e87",
+   "role":"evidence-diagram",
+   "review_basis":"同じ木が育つ・切られる・使われる。歴博 坂本稔の研究報告を照合。一般模式図。。白・黒・ショッキングピンク。PCとスマホで見た目を確認。"
+  },
+  "chapters/02-02.html#3":{
+   "sha256":"6c94329345f78c9274c414c48ae67514344def6261e2a5626d7dc1b714d47e6c",
+   "role":"evidence-diagram",
+   "review_basis":"同じ木が育つ・切られる・使われる。歴博 坂本稔の研究報告を照合。一般模式図。。白・黒・ショッキングピンク。PCとスマホで見た目を確認。"
+  },
+  "chapters/02-05.html#1":{
+   "sha256":"afd11f5cba83e551ac7ea652483a1f178e80b63cc62a23f9c8924ab2a2b36cc6",
+   "role":"evidence-diagram",
+   "review_basis":"清水が丘遺跡の土器の表面7圧痕。共同研究発表 図1・本文で確認した関係だけを一般化。実物の復元ではない。。白・黒・ショッキングピンク。PCとスマホで見た目を確認。"
+  },
+  "chapters/02-06.html#1":{
+   "sha256":"221301ff43f7e32f26227e68fa6ce4f8a27bfa4236691789ae74e2a7bdff706d",
+   "role":"evidence-diagram",
+   "review_basis":"米粒と登呂遺跡の田の区画・水路の異なる証拠。静岡市立登呂博物館の発掘解説に基づく一般模式図。。白・黒・ショッキングピンク。PCとスマホで見た目を確認。"
+  },
+  "chapters/02-06.html#2":{
+   "sha256":"9306ab87234da8fdc9797f9dac0a93b3f288bfcfa7322fab1803ecc4ea5e1f44",
+   "role":"evidence-diagram",
+   "review_basis":"米粒と登呂遺跡の田の区画・水路の異なる証拠。静岡市立登呂博物館の発掘解説に基づく一般模式図。。白・黒・ショッキングピンク。PCとスマホで見た目を確認。"
+  },
   "index.html#1":{
    "role":"interface-mark",
    "sha256":"d92092f5856c209d8f4d26774b30b99fbcb86bf6af5605862609872824df244b",
