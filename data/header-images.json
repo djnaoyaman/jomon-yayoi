@@ -1251,6 +1251,156 @@
           "width": 1440
         }
       ]
+    },
+    {
+      "page": "objects/object-012.html",
+      "src": "assets/headers/object-012-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "荒谷遺跡の土版。丸みのある板に、中央の縦溝へ向かって重なる四組の弧を描いた絵。",
+      "caption": "九州国立博物館の公開写真を参照し、八戸市・荒谷遺跡の土版の形と模様を描いた挿絵。模様の意味は分かっていません。",
+      "kind": "artifact-reference",
+      "sources": [
+        {
+          "label": "九州国立博物館・文化遺産オンライン「土版」",
+          "url": "https://online.bunka.go.jp/heritages/detail/515004"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/object-012-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/object-012-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/object-012-v1-1440.webp",
+          "width": 1440
+        }
+      ]
+    },
+    {
+      "page": "objects/object-013.html",
+      "src": "assets/headers/object-013-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "福田貝塚の土版。上部に二つの丸い穴、中央に横帯、下端にかけて斜めの割れがある。",
+      "caption": "東京国立博物館の公開写真を参照した、茨城県稲敷市・福田貝塚の土版の片面を描く挿絵。裏面の文様は描いていません。",
+      "kind": "artifact-reference",
+      "sources": [
+        {
+          "label": "東京国立博物館・文化遺産オンライン「土版」",
+          "url": "https://online.bunka.go.jp/heritages/detail/454941"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/object-013-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/object-013-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/object-013-v1-1440.webp",
+          "width": 1440
+        }
+      ]
+    },
+    {
+      "page": "objects/object-015.html",
+      "src": "assets/headers/object-015-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "東日本出土の石冠。丸みのある上端から中ほどがくびれ、底に向かって広がる石製品の絵。",
+      "caption": "九州国立博物館の公開写真を参照した石冠の挿絵。この角度で見えない底面のくぼみや、使い方は描いていません。",
+      "kind": "artifact-reference",
+      "sources": [
+        {
+          "label": "九州国立博物館・文化遺産オンライン「石冠」",
+          "url": "https://online.bunka.go.jp/heritages/detail/542808"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/object-015-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/object-015-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/object-015-v1-1440.webp",
+          "width": 1440
+        }
+      ]
+    },
+    {
+      "page": "objects/object-016.html",
+      "src": "assets/headers/object-016-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "弘前市・十腰内出土の石匙。片側につまみが張り出し、反対側に薄い刃がのびる。",
+      "caption": "東京国立博物館の公開写真を参照した石匙の挿絵。つまみの形と打ち欠いた縁を描き、ひもは補っていません。",
+      "kind": "artifact-reference",
+      "sources": [
+        {
+          "label": "東京国立博物館・文化遺産オンライン「石匙」",
+          "url": "https://online.bunka.go.jp/heritages/detail/440701"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/object-016-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/object-016-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/object-016-v1-1440.webp",
+          "width": 1440
+        }
+      ]
+    },
+    {
+      "page": "objects/object-017.html",
+      "src": "assets/headers/object-017-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "真福寺貝塚の土製耳飾。丸い輪郭の表面に、中央と周縁の摩耗した突起が残る。",
+      "caption": "東京国立博物館の公開写真を参照した、さいたま市・真福寺貝塚の土製耳飾の挿絵。耳への着け方は描いていません。",
+      "kind": "artifact-reference",
+      "sources": [
+        {
+          "label": "東京国立博物館・文化遺産オンライン「土製耳飾」",
+          "url": "https://online.bunka.go.jp/heritages/detail/497097"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/object-017-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/object-017-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/object-017-v1-1440.webp",
+          "width": 1440
+        }
+      ]
     }
   ]
 }
