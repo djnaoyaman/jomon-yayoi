@@ -3781,6 +3781,40 @@
           "width": 1440
         }
       ]
+    },
+    {
+      "page": "objects/object-095.html",
+      "src": "assets/headers/object-095-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "佐賀県出土の小児用甕棺 J-36759 のうち下側の甕一点。張り出した口のふちと、底へ向かって細くなる胴の挿絵",
+      "caption": "東京国立博物館の小児用甕棺（J-36759）のうち、展示写真で下側に置かれた甕一点の挿絵。上側の甕と展示用の支えは描いていません。",
+      "kind": "artifact-reference",
+      "sources": [
+        {
+          "label": "東京国立博物館：小児用甕棺 J-36759 の展示目録",
+          "url": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=5502&lang=ja"
+        },
+        {
+          "label": "Lana-Peace：下側の甕の展示写真（写真1・図像の参照）",
+          "url": "https://www.lana-peace.com/2/2-4-072.html"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/object-095-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/object-095-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/object-095-v1-1440.webp",
+          "width": 1440
+        }
+      ]
     }
   ]
 }

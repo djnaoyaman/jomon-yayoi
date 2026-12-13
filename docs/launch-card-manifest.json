@@ -5727,17 +5727,17 @@
       "path": "assets/social/objects--object-095.png",
       "width": 1200,
       "height": 630,
-      "bytes": 17798,
-      "sha256": "20901a0547b465f0f2a6f999c752f53f28e3c7fe2f5c482d7609212f4083ff17",
+      "bytes": 15350,
+      "sha256": "ee01943691ba6d88186ee9444cb95b5d948ccc49de9060e00779033f935612c6",
       "font_size": 78,
       "lines": [
-        "大型甕棺群（佐賀県出土）"
+        "甕棺（佐賀県出土）"
       ],
       "title_bounds": [
         [
           78,
           339,
-          1014,
+          780,
           419
         ]
       ]
