@@ -1,0 +1,54 @@
+/* Feature chapters 03 / 13 / 18: primary observation before the explanatory layers. */
+.yme-chapter .hero {
+  display: block;
+  padding: clamp(26px, 6vw, 53px) 0 clamp(17px, 3.8vw, 30px);
+  border-bottom: 1px solid #d7cbd2;
+}
+.yme-chapter .hero .num {
+  margin-top: .7rem;
+  color: #8f1555;
+  font: 750 clamp(1.15rem, 2.3vw, 1.5rem)/1.15 system-ui, sans-serif;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: .15em;
+}
+.yme-chapter .hero h1 { margin: .18em 0 .1em; }
+.yme-chapter .hero small { display: inline-block; margin-top: .2em; }
+.yme-chapter .source-jump { margin: 0 0 1.15rem; }
+.yme-opening {
+  --yme-ink: #252027;
+  --yme-muted: #4e404a;
+  --yme-rose: #98135c;
+  --yme-rule: #dacad4;
+  padding: clamp(14px, 3vw, 29px) 0 1.35rem;
+  color: var(--yme-ink);
+  border-bottom: 1px solid var(--yme-rule);
+}
+.yme-opening h2 { font-size: clamp(1.45rem, 3.6vw, 2.3rem); margin: .27rem 0 .38rem; line-height: 1.45; text-wrap: balance; }
+.yme-opening p { margin: 0; }
+.yme-label { font: 760 .82rem/1.5 system-ui, sans-serif; letter-spacing: .07em; color: var(--yme-rose); }
+.yme-question { font-size: 1rem; line-height: 1.65; }
+.yme-figure { margin: 1rem 0 .85rem; }
+.yme-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: .9rem; }
+.yme-card { min-width: 0; background: #fbf6f7; border: 1px solid var(--yme-rule); border-top: 3px solid #2f242d; padding: clamp(.7rem,2vw,1rem); }
+.yme-card svg { display: block; width: 100%; height: auto; margin: .35rem 0 0; }
+.yme-card .yme-figure-note, .yme-type p:not(.yme-label) { margin-top: .15rem; font-size: .89rem; line-height: 1.65; }
+.yme-type .yme-line { font: 700 clamp(1.2rem,3.8vw,2.2rem)/1.8 "Noto Serif CJK JP","Yu Mincho","Hiragino Mincho ProN",serif; display: block; color: var(--yme-ink); margin: .5rem 0 .4rem; }
+.yme-type mark { color: #85114f; background: #f8d8ec; padding: 0 .07em; border-bottom: 2px solid #9f1e62; }
+.yme-figure figcaption { margin-top: .65rem; color: var(--yme-muted); line-height: 1.65; font-size: .86rem; }
+.yme-opening a { color: #82134e; text-underline-offset: .22em; }
+.yme-source { display: inline-block; margin-top: .45rem; font-size: .8rem; }
+.yme-legend { list-style: none; display: grid; margin: .1rem 0 0; padding: 0; gap: .16rem; font-size: .84rem; line-height: 1.5; }
+.yme-key { display: inline-block; width: .95rem; vertical-align: .16em; margin-right: .38em; }
+.yme-solid { border-bottom: .22rem solid #4c3544; }
+.yme-dash { border-bottom: .12rem dashed #4c3544; }
+.yme-hatch { height: .6em; border: 1px solid #4c3544; background: repeating-linear-gradient(45deg,transparent 0 2px,#89717f 3px 4px); }
+.yme-observation { font-size: 1rem; line-height: 1.8; }
+.yme-opening .yme-deep { margin: 1em 0 0; border: 1px solid var(--yme-rule); padding: .65rem .85rem; }
+.yme-deep summary { color: #82134e; cursor: pointer; font-weight: 750; line-height: 1.6; }
+.yme-deep p { margin-top: .62em; font-size: .94rem; }
+.yme-opening :is(a,summary):focus-visible { outline: 2px solid #82134e; outline-offset: 2px; }
+@media (max-width: 570px) {
+ .yme-grid { grid-template-columns: 1fr; gap: .7rem; }
+ .yme-card svg { max-height: 193px; }
+ .yme-type .yme-line { font-size: clamp(1.1rem, 6vw, 1.85rem); }
+}
