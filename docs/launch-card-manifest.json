@@ -5747,18 +5747,25 @@
       "path": "assets/social/objects--object-096.png",
       "width": 1200,
       "height": 630,
-      "bytes": 17128,
-      "sha256": "cb08c6c5b2ecd2bb0f3b3c78e4cf582987437de47d6f176fc16b2e78314b8176",
+      "bytes": 24125,
+      "sha256": "75bf976da42176704c44bd07e79541cf96d7dc21d464d1ff66cd8f5e63002731",
       "font_size": 78,
       "lines": [
-        "甕棺（美濃山井ノ本出土）"
+        "弧文のある甕棺（吉",
+        "武高木遺跡104号）"
       ],
       "title_bounds": [
         [
           78,
-          339,
-          1014,
-          415
+          283,
+          780,
+          359
+        ],
+        [
+          78,
+          395,
+          753,
+          473
         ]
       ]
     },

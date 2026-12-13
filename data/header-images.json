@@ -3815,6 +3815,66 @@
           "width": 1440
         }
       ]
+    },
+    {
+      "page": "objects/object-045.html",
+      "src": "assets/headers/object-045-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "伝会津若松市大町出土の翡翠製大珠 J660。細長い丸みのある石に中央付近の穴が一つ開いた様子を描いた挿絵",
+      "caption": "九州国立博物館所蔵の翡翠製大珠（J660）。収蔵品の写真を資料に、細長い輪郭と中央近くの穴一つを描いた挿絵です。",
+      "kind": "artifact-reference",
+      "sources": [
+        {
+          "label": "九州国立博物館 収蔵品ギャラリー：大珠（J660）の実物写真",
+          "url": "https://collection.kyuhaku.jp/gallery/42597.html"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/object-045-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/object-045-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/object-045-v1-1440.webp",
+          "width": 1440
+        }
+      ]
+    },
+    {
+      "page": "objects/object-096.html",
+      "src": "assets/headers/object-096-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "福岡市の吉武高木遺跡104号甕棺。上下で対になる弧の模様が首に付いた壺形の土器を描いた挿絵",
+      "caption": "吉武高木遺跡104号甕棺。福岡市が公開した形の図と弧文の部分写真を参照した挿絵です。実測図ではありません。",
+      "kind": "artifact-reference",
+      "sources": [
+        {
+          "label": "福岡市：高木地区104号甕棺の全体図と弧文の部分写真",
+          "url": "https://bunkazai.city.fukuoka.lg.jp/yoshitaketakagi/know/chapter01-06.html"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/object-096-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/object-096-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/object-096-v1-1440.webp",
+          "width": 1440
+        }
+      ]
     }
   ]
 }
