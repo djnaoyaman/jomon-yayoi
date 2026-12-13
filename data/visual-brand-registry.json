@@ -187,8 +187,8 @@
   },
   "assets/headers/mina-logo.svg": {
    "role": "interface-mark",
-   "sha256": "58522d8d99cd58f7e02eae3aa4a1e2f480c5eb215bfeb46ee55c3a8e777c9dce",
-   "review_basis": "既存のMINA署名・シンボル。挿絵に転用しない。"
+   "sha256": "d3647549f75316ae6e89c3c933f7b5d455f7734112f9f5a25d6b3280912896e1",
+   "review_basis": "正式なMINA署名ロゴセットの王冠シンボル。原画の線はそのまま、背景のみ透明。ワードマークと組み、挿絵に転用しない。"
   },
   "assets/headers/museums-v1-1440.webp": {
    "role": "mina-art",

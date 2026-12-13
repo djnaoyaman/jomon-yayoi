@@ -84,16 +84,21 @@
   gap: .35rem;
   min-height: 44px;
   max-width: 100%;
-  color: #444;
+  background: transparent;
+  color: #282823;
+  font-family: Arial, "Noto Sans", sans-serif;
   font-size: .6875rem;
-  font-weight: 700;
+  font-weight: 500;
   line-height: 1.4;
-  letter-spacing: .08em;
+  letter-spacing: .095em;
+  white-space: nowrap;
   text-decoration: none;
 }
 
 .header-image-signature a:hover {
-  color: #930066;
+  color: #282823;
+  text-decoration: underline;
+  text-underline-offset: .2em;
 }
 
 .hero.header-image-hero .header-image-signature img,
