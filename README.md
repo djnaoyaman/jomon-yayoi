@@ -54,6 +54,8 @@ python3 tools/check_launch.py --live
 
 GitHub Pagesのプロジェクト配下の `robots.txt` は、ホスト直下の設定を置き換えません。各ページのrobotsメタと、正規URLのみを掲載するsitemapを併用します。専用GA4測定IDとSearch Consoleの確認結果は公開チェック記録に明記し、未確認の受信・登録を完了扱いにしません。
 
+公開日を推定せず、本文に表示した更新日を `dateModified` とサイトマップの `lastmod` に再利用します。記事の導入にある「出典・調査資料へ」リンクはJavaScriptなしでも利用でき、表示中の出典リンクは構造化データにも反映します。確認範囲が書誌・探索だけのリンクは本文の出典欄に残し、citationには含めません。`llms.txt` は分野別の補助索引です。検索エンジンへの登録や生成AIでの掲載を保証するものではありません。
+
 ### GA4の有効化
 
 既存のGitHub用GA4プロパティに、本サイトのウェブストリームを追加します。ストリーム名は「縄文・弥生の教科書 MINA」、URLは `https://djnaoyaman.github.io/jomon-yayoi/`。新しいプロパティは作成しません。

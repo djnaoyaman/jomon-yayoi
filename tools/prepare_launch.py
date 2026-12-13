@@ -16,6 +16,7 @@ import html
 import json
 import re
 from collections import Counter
+from datetime import date
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import urlsplit
@@ -24,6 +25,7 @@ from urllib.parse import urlsplit
 BASE_URL = "https://djnaoyaman.github.io/jomon-yayoi/"
 BASE_PATH = "/jomon-yayoi/"
 SITE_NAME = "縄文・弥生の教科書 MINA"
+PUBLISHER_URL = "https://djnaoyaman.github.io/"
 HOME_SOCIAL_IMAGE = "assets/social/home-cover-02.png"
 HOME_SOCIAL_IMAGE_ALT = "遮光器土偶を描いた『縄文・弥生の教科書 MINA』の表紙02"
 INVENTORY_PATH = "docs/launch-url-inventory.json"
@@ -31,6 +33,10 @@ ANALYTICS_CONFIG_PATH = "tools/launch-config.json"
 MEASUREMENT_ID_RE = re.compile(r"G-[A-Z0-9]{10}\Z")
 HEAD_RE = re.compile(r"(<head\b[^>]*>)([\s\S]*?)(</head>)", re.I)
 SCRIPT_RE = re.compile(r"<script\b([^>]*)>[\s\S]*?</script>", re.I)
+DATE_RE = re.compile(r'<span class="page-updated">更新日 <time datetime="(\d{4}-\d{2}-\d{2})">')
+SOURCES_RE = re.compile(r'<h2\b([^>]*)>(出典・調査資料|出典)</h2>')
+LEAD_RE = re.compile(r'<p class="lead">[\s\S]*?</p>')
+SOURCE_LINK = '<p class="source-jump"><a href="#references">出典・調査資料へ</a></p>'
 COLLECTIONS = {
     "history": ("通史", "縄文から弥生への歩みを、年代順にたどります。"),
     "news": ("考古学ニュース", "発掘や研究、博物館に関する公表資料を読み解きます。"),
@@ -155,6 +161,78 @@ def bounded_description(text: str) -> str:
     return text[:stop + 1] if stop >= 0 else text[:159].rstrip() + "…"
 
 
+def plain_markup(markup: str) -> str:
+    markup = re.sub(r'<(?:rt|rp)\b[^>]*>[\s\S]*?</(?:rt|rp)>', '', markup)
+    markup = re.sub(r'<(?:small|span)\b(?=[^>]*(?:class="kind"|>\s*(?:事実・公開資料|事実・調査資料|資料の解釈・留意点)))[^>]*>[\s\S]*?</(?:small|span)>', '', markup)
+    return clean_text(re.sub(r'<[^>]+>', '', markup))
+
+
+def enhance_sources(body: str, *, add_jump: bool) -> tuple[str, list[dict[str, str]]]:
+    """Link to visible references, keeping original labels, URLs and caveats."""
+    matches = list(SOURCES_RE.finditer(body))
+    if len(matches) != 1:
+        if add_jump:
+            raise ValueError("Article must have exactly one reference heading")
+        return body, []
+    h = matches[0]
+    if 'id="references"' not in h[1]:
+        assert not re.search(r'\bid\s*=', h[1]) and 'id="references"' not in body
+        body = body[:h.start()] + '<h2 id="references"' + h[1] + '>' + h[2] + '</h2>' + body[h.end():]
+    if add_jump and SOURCE_LINK not in body:
+        body, count = LEAD_RE.subn(lambda m: m[0] + SOURCE_LINK, body, count=1)
+        assert count == 1
+    match = SOURCES_RE.search(body)
+    assert match is not None
+    section = body[match.end():].split("</section>", 1)[0]
+    excluded = re.compile(r'書誌のみ|研究文献の探索用|原典への探索リンク|現物未確認|本文未確認|図版所在の探索')
+    citations = []
+    seen = set()
+    chunks = re.findall(r'<li\b[^>]*>[\s\S]*?</li>', section) or [section]
+    for chunk in chunks:
+        if excluded.search(plain_markup(chunk)):
+            continue
+        for link in re.finditer(r'(<a\b[^>]*>)([\s\S]*?)</a>', chunk, re.I):
+            url = attributes(link[1]).get("href", "")
+            name = plain_markup(link[2])
+            parsed = urlsplit(url)
+            if parsed.scheme == "https" and parsed.hostname and parsed.hostname != "djnaoyaman.github.io" and not parsed.username and not parsed.password and name and url not in seen:
+                seen.add(url)
+                citations.append({"@type": "CreativeWork", "name": name, "url": url})
+    return body, citations
+
+
+def article_description(body: str, heading: str) -> str:
+    lead_match = LEAD_RE.search(body)
+    lead = plain_markup(lead_match[0]) if lead_match else ""
+    facts = re.search(r'<h2\b[^>]*>知る</h2>([\s\S]*?)(?:</section>|<h2\b)', body)
+    paragraphs = re.findall(r'<p(?:\s[^>]*)?>([\s\S]*?)</p>', facts[1]) if facts else []
+    forbidden = re.compile(r'初稿|制作日|後工程|次工程|再点検|確認日|原典未閲覧と明記')
+    def sentences(text: str) -> list[str]:
+        return [s.strip() for s in re.findall(r'[^。！？]+(?:[。！？]+|$)', text) if s.strip()]
+    prefix = sentence(heading)
+    for p in paragraphs:
+        if re.fullmatch(r"\s*<small\b[^>]*>[\s\S]*?</small>\s*", p):
+            continue
+        v = clean_text(re.sub(r'\[\d+(?:[–,-]\d+)*\]', '', plain_markup(p)))
+        if len(v) < 23 or forbidden.search(v) or "…" in v:
+            continue
+        if v.startswith(("出典", "資料の確認", "MINAの学習提案")):
+            continue
+        # Quoting the whole first paragraph preserves its caveats and limits.
+        if len(prefix + v) <= 142 and v not in lead:
+            return bounded_description(prefix + sentence(v))
+        ss = sentences(v)
+        if ss and len(ss[0]) >= 32 and len(prefix + ss[0]) <= 142:
+            if any(re.search(r'^(?:ただし|一方|しかし|なお|現在も)|とは限|未確定|可能性|断定', x) for x in ss[1:]):
+                continue
+            if not ss[0].startswith(("これ", "その", "このこと", "ここで")):
+                extra = ''
+                if len(ss[0]) < 66 and len(ss) > 1 and len(prefix + ss[0]+ss[1]) <= 142:
+                    extra = ss[1]
+                return bounded_description(prefix + sentence(ss[0]) + sentence(extra))
+    return bounded_description(prefix + sentence(lead))
+
+
 def classify(path: str, ledger: dict[str, dict[str, str]]) -> tuple[str, str, bool]:
     if path in ledger:
         return "article", ledger[path]["カテゴリ"], True
@@ -194,7 +272,14 @@ def make_description(page: dict, counts: Counter, duplicate_descriptions: set[st
     if kind == "collection":
         category, intro = COLLECTIONS[path.split("/", 1)[0]]
         return f"{category}{counts[category]}記事の一覧。{intro}縄文・弥生の教科書 MINA の各記事と出典へ進めます。"
-    summary = existing
+    featured = {
+        "features/yamatai.html": "邪馬台国はどこにあったのか？ 魏志倭人伝の方角・距離・日数を読み、九州説と畿内説を比較。卑弥呼、吉野ヶ里遺跡、纒向遺跡を手がかりに、所在地を決めきれない理由を出典とともにたどります。",
+        "features/transition.html": "縄文時代と弥生時代は何が違う？ 採集・漁労・狩猟と水田稲作を、食事、住まい、働き方から比較します。列島のどこでも一斉に暮らしが変わったわけではありません。",
+        "features/thought.html": "縄文の人々の考えを、土偶、墓、環状列石からどこまで読み取れるか。岡本太郎による縄文土器の再発見もたどり、古代からの連続を示す証拠と、現代の受け止め方を分けて考えます。",
+    }
+    if path in featured:
+        return featured[path]
+    summary = page.get("article_description") or existing
     if not summary or summary in duplicate_descriptions:
         candidates = [
             item["text"] for item in page["paragraphs"]
@@ -211,14 +296,15 @@ def make_description(page: dict, counts: Counter, duplicate_descriptions: set[st
 
 
 def social_image_alt(page: dict) -> str:
-    return HOME_SOCIAL_IMAGE_ALT if page["path"] == "index.html" else page["heading"] + " | " + SITE_NAME
+    return HOME_SOCIAL_IMAGE_ALT if page["path"] == "index.html" else f"『{page['heading']}』の題名を組んだ縄文・弥生の教科書 MINA の共有カード"
 
 
 def schema_graph(page: dict, category_urls: dict[str, str]) -> dict:
     url, image, kind = page["url"], page["image"], page["kind"]
     publisher_id, site_id = BASE_URL + "#publisher", BASE_URL + "#website"
     graph = [
-        {"@type": "Organization", "@id": publisher_id, "name": "MINA", "url": BASE_URL},
+        {"@type": "Organization", "@id": publisher_id, "name": "MINA", "url": PUBLISHER_URL,
+         "logo": BASE_URL + "assets/icons/mina-dogu.svg"},
         {"@type": "WebSite", "@id": site_id, "url": BASE_URL, "name": SITE_NAME,
          "inLanguage": "ja", "publisher": {"@id": publisher_id}},
         {"@type": "ImageObject", "@id": image, "url": image, "width": 1200,
@@ -230,6 +316,8 @@ def schema_graph(page: dict, category_urls: dict[str, str]) -> dict:
         "name": page["title"], "description": page["description"], "inLanguage": "ja",
         "isPartOf": {"@id": site_id}, "primaryImageOfPage": {"@id": image},
     }
+    if page.get("date_modified") and page["indexable"]:
+        webpage["dateModified"] = page["date_modified"]
     if kind != "home":
         crumbs = [(SITE_NAME, BASE_URL)]
         parent_url = category_urls.get(page["category"])
@@ -245,13 +333,18 @@ def schema_graph(page: dict, category_urls: dict[str, str]) -> dict:
     if kind == "article":
         article_id = url + "#article"
         webpage["mainEntity"] = {"@id": article_id}
-        graph.append({
+        entry = {
             "@type": "Article", "@id": article_id, "url": url,
             "headline": page["heading"], "description": page["description"],
             "inLanguage": "ja", "articleSection": page["category"], "image": image,
             "author": {"@id": publisher_id}, "publisher": {"@id": publisher_id},
             "mainEntityOfPage": {"@id": url + "#webpage"},
-        })
+        }
+        if page.get("date_modified"):
+            entry["dateModified"] = page["date_modified"]
+        if page.get("citations"):
+            entry["citation"] = page["citations"]
+        graph.append(entry)
     graph.append(webpage)
     return {"@context": "https://schema.org", "@graph": graph}
 
@@ -389,20 +482,31 @@ def main() -> None:
                       + "</head>" + source[body_tag.start():])
             head = HEAD_RE.search(source)
             assert head is not None
+        kind, category, indexable = classify(path, ledger)
+        body = source[head.end():]
+        body, citations = enhance_sources(body, add_jump=kind == "article")
+        source = source[:head.end()] + body
+        dates = DATE_RE.findall(body)
+        if len(dates) != 1:
+            raise ValueError(f"Expected one reader-visible update date: {path}: {dates}")
+        modified = date.fromisoformat(dates[0]).isoformat()
         visible = PageText()
-        visible.feed(source[head.end():])
+        visible.feed(body)
         if len(visible.headings) != 1 or not visible.headings[0]:
             raise ValueError(f"Expected one visible h1: {path}: {visible.headings}")
-        kind, category, indexable = classify(path, ledger)
         heading = visible.headings[0]
         image_path = (HOME_SOCIAL_IMAGE if path == "index.html"
                       else "assets/social/" + path.removesuffix(".html").replace("/", "--") + ".png")
         pages.append({
             "path": path, "url": BASE_URL if path == "index.html" else BASE_URL + path,
-            "title": heading + " | " + SITE_NAME, "heading": heading,
+            "title": (SITE_NAME + " | " + heading if kind == "home" else heading + " | " + SITE_NAME),
+            "heading": heading,
             "description": "", "category": category, "indexable": indexable,
             "kind": kind, "image": BASE_URL + image_path,
             "existing_description": read_description(head.group(2)),
+            "article_description": article_description(body, heading) if kind == "article" else "",
+            "date_modified": modified, "citations": citations if kind == "article" else [],
+            "sources_url": (BASE_URL + path + "#references") if 'id="references"' in body else "",
             "paragraphs": visible.paragraphs, "source": source,
             "original_source": original_source, "head_match": head,
         })
@@ -431,7 +535,8 @@ def main() -> None:
             if not args.check:
                 (root / page["path"]).write_text(updated, encoding="utf-8")
         inventory_pages.append({key: page[key] for key in (
-            "path", "url", "title", "heading", "description", "category", "indexable", "kind", "image"
+            "path", "url", "title", "heading", "description", "category", "indexable", "kind", "image",
+            "date_modified", "sources_url"
         )})
     inventory = {"schema_version": 2, "base_url": BASE_URL, "site_name": SITE_NAME, "pages": inventory_pages}
     encoded = json.dumps(inventory, ensure_ascii=False, indent=2) + "\n"

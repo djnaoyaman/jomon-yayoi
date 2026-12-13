@@ -357,3 +357,8 @@ body {
     display: none !important;
   }
 }
+
+/* Stable editorial reference links work even with JavaScript disabled. */
+.source-jump { margin-block: .65rem 0; font-size: .9rem; }
+.source-jump a { text-underline-offset: .18em; }
+#references { scroll-margin-top: 5rem; }

@@ -351,6 +351,17 @@ class Audit:
                                    "description": expected["description"], "image": expected["image"]}.items():
                     if item.get(key) != value:
                         self.issue("jsonld_article_value", path, f"Article.{key}が台帳と異なります。")
+                expected_date = expected.get("date_modified")
+                if expected_date and (item.get("dateModified") != expected_date or primary and primary[0].get("dateModified") != expected_date):
+                    self.issue("jsonld_modified", path, "記事とページのdateModifiedが台帳と一致しません。")
+                citations = item.get("citation", [])
+                visible_links = {r["value"] for r in parsed.references if r["tag"] == "a"}
+                if not isinstance(citations, list) or any(not isinstance(x, dict) or x.get("@type") != "CreativeWork" or not x.get("name") or x.get("url") not in visible_links for x in citations):
+                    self.issue("jsonld_citation", path, "記事に表示される出典リンクとcitationが一致しません。")
+                if expected.get("sources_url") and (
+                    parsed.ids.count("references") != 1 or "#references" not in visible_links
+                ):
+                    self.issue("sources_anchor", path, "出典への本文リンク・安定したアンカーがありません。")
                 target = item.get("mainEntityOfPage", {})
                 target_id = target.get("@id") if isinstance(target, dict) else target
                 if target_id != expected["url"] + "#webpage":
@@ -530,7 +541,13 @@ class Audit:
         expected = {p["url"] for p in self.pages if p.get("indexable")}
         try:
             tree = ET.fromstring(path.read_bytes())
-            urls = [node.text.strip() for node in tree.iter() if node.tag.rsplit("}", 1)[-1] == "loc" and node.text]
+            ns = {"s": "http://www.sitemaps.org/schemas/sitemap/0.9"}
+            nodes = tree.findall("s:url", ns)
+            lastmods = {n.findtext("s:loc", namespaces=ns): n.findtext("s:lastmod", namespaces=ns) for n in nodes}
+            urls = [n.findtext("s:loc", namespaces=ns) for n in nodes]
+            for p in self.pages:
+                if p.get("indexable") and p.get("date_modified") and lastmods.get(p["url"]) != p["date_modified"]:
+                    self.issue("sitemap_lastmod", "sitemap.xml", "更新日が記事台帳と一致しません。", p["url"])
         except (OSError, ET.ParseError) as error:
             self.issue("sitemap_read", "sitemap.xml", str(error))
             return {"expected": len(expected), "actual": None}

@@ -95,7 +95,12 @@ def main() -> None:
     inventory = json.loads((ROOT / 'docs/launch-url-inventory.json').read_text())
     indexable = [p for p in inventory['pages'] if p['indexable']]
     xml = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
-    xml += ''.join(f'  <url><loc>{escape(p["url"])}</loc></url>\n' for p in indexable)
+    # Last-modification dates come from each page's visible, editor-set update
+    # date, not the clock when the sitemap happens to be regenerated.
+    for page in indexable:
+        lastmod = page.get("date_modified")
+        date_tag = f"<lastmod>{escape(lastmod)}</lastmod>" if lastmod else ""
+        xml += f'  <url><loc>{escape(page["url"])}</loc>{date_tag}</url>\n'
     xml += '</urlset>\n'
     (ROOT / 'sitemap.xml').write_text(xml)
     # This project-path copy is an explicit handoff, not a host-root robots policy.
@@ -104,23 +109,34 @@ def main() -> None:
         '# Public-page inclusion is controlled by each page robots meta tag.\n'
         'User-agent: *\nAllow: /jomon-yayoi/\n'
         f'Sitemap: {BASE}sitemap.xml\n')
+    by_path = {page["path"]: page for page in indexable}
     lines = [
         '# 縄文・弥生の教科書 MINA', '',
-        '> 文字のない時代を、読む。縄文・弥生の570記事を公開する編集プロジェクト。', '',
-        '史実・定説・学説・仮説・編集者の考察を区別して読むための資料です。'
-        '出典は各記事に記載しています。全件の原報告照合が完了した専門事典ではありません。', '',
-        '## 正規URL', '',
-        f'- [トップ]({BASE})',
+        '> MINAが編集する日本語の縄文・弥生学習サイト。570記事で、遺跡・出土品・史料と研究を読み解きます。', '',
+        '本文では、史料・出土品から分かること、学説や仮説、MINAの考察を区別しています。'
+        '個々の記事の「出典・調査資料」で、参照した公開資料と確認範囲を確かめられます。', '',
+        '## まず読む', '',
+        f'- [教科書のトップ]({BASE})',
         f'- [全記事検索]({BASE}library.html)',
-        f'- [サイトマップ]({BASE}sitemap.xml)', '',
-        '## 記事と索引', '',
     ]
-    lines.extend(f'- [{p["heading"]}]({p["url"]}): {p["description"]}'
-                 for p in indexable if p['kind'] != 'home')
-    lines.extend(['', '## 編集上の注意', '',
-        '- 遺跡図鑑100件と、北の縄文の位置索引17件は別集計です。',
-        '- 共有カードは記事タイトルを示す組版です。史料や出土品の復元図ではありません。',
-        '- 研究内容を引用する際は、記事が挙げる原典・発掘報告・論文も確認してください。', ''])
+    for path in ("features/yamatai.html", "features/transition.html", "features/thought.html", "atlas.html"):
+        page = by_path[path]
+        lines.append(f'- [{page["heading"]}]({page["url"]}): {page["description"]}')
+    lines += [f'- [正規URLのサイトマップ]({BASE}sitemap.xml)', '',
+              '## 引用と出典', '',
+              '- 引用には記事名・編集「MINA」・記事の正規URLを記載し、必要に応じてページの更新日を添えてください。',
+              '- 本文の番号付き出典リンクと「出典・調査資料」へ進めます。記事は原史料や発掘報告そのものではありません。',
+              '- 専門的な判断には原典・原報告を確認してください。共有カードや挿絵は史料そのものではありません。', '',
+              '## 分野別の索引', '']
+    for page in indexable:
+        if page["kind"] == "collection" and page["path"] != "atlas.html":
+            lines.append(f'- [{page["heading"]}]({page["url"]}): {page["description"]}')
+    lines += ['', '## 記事', '']
+    for category in dict.fromkeys(p["category"] for p in indexable if p["kind"] == "article"):
+        lines += [f'### {category}', '']
+        lines.extend(f'- [{p["heading"]}]({p["url"]}): {p["description"]}'
+                     for p in indexable if p["kind"] == "article" and p["category"] == category)
+        lines.append('')
     (ROOT / 'llms.txt').write_text('\n'.join(lines))
     print(json.dumps({'pages': len(inventory['pages']), 'sitemap_urls': len(indexable),
                       'images_externalized_this_run': len(changes)}, ensure_ascii=False))
