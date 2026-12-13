@@ -1401,6 +1401,186 @@
           "width": 1440
         }
       ]
+    },
+    {
+      "page": "objects/object-014.html",
+      "src": "assets/headers/object-014-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "緑川東遺跡出土の四本の石棒。端をそろえ、先端の段や下端の形を見比べられるように並べた絵。",
+      "caption": "くにたち郷土文化館の企画展図録を参照し、緑川東遺跡の四本を図録の1〜4の順に描いた挿絵。実測図ではなく、発掘時とは異なる並べ方です。",
+      "kind": "artifact-reference",
+      "sources": [
+        {
+          "label": "くにたち郷土文化館『国指定重要文化財 緑川東遺跡出土 石棒展』5ページ",
+          "url": "https://kuzaidan.or.jp/province/wp-content/uploads/sites/4/2019/09/%E2%91%A0%E7%9F%B3%E6%A3%92%E5%B1%95%E5%86%8A%E5%AD%90.pdf#page=4"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/object-014-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/object-014-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/object-014-v1-1440.webp",
+          "width": 1440
+        }
+      ]
+    },
+    {
+      "page": "objects/object-018.html",
+      "src": "assets/headers/object-018-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "柏木B遺跡の漆塗り櫛の残片。右上の尖りと曲線の透かし模様が残り、櫛の歯はない。",
+      "caption": "恵庭市の公開写真を参照した柏木B遺跡の漆塗り櫛の挿絵。木の歯は失われているため描かず、赤漆の残る部分を白黒で示しています。",
+      "kind": "artifact-reference",
+      "sources": [
+        {
+          "label": "恵庭市「柏木B遺跡出土品」個品解説",
+          "url": "https://www.city.eniwa.hokkaido.jp/material/files/group/52/kashiwagi.pdf#page=1"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/object-018-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/object-018-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/object-018-v1-1440.webp",
+          "width": 1440
+        }
+      ]
+    },
+    {
+      "page": "objects/object-019.html",
+      "src": "assets/headers/object-019-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "カリンバ遺跡123号墓-242の漆塗り櫛。左右の尖りに挟まれた弧と、曲線の透かしが見える。",
+      "caption": "恵庭市の公開写真を参照した、カリンバ遺跡の漆製装身具のうち123号墓-242の漆塗り櫛の挿絵。赤漆の色ではなく、残る形が見えるように白黒で描きました。",
+      "kind": "artifact-reference",
+      "sources": [
+        {
+          "label": "恵庭市「カリンバ遺跡出土品」",
+          "url": "https://www.city.eniwa.hokkaido.jp/kurashi/kosodate_kyoiku/eniwashikyodoshiryokan/shisekikarimbaiseki/5230.html"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/object-019-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/object-019-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/object-019-v1-1440.webp",
+          "width": 1440
+        }
+      ]
+    },
+    {
+      "page": "objects/object-050.html",
+      "src": "assets/headers/object-050-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "角江遺跡出土の木製臼。厚い口縁と、木の側面を縦長に透かした形が見える。",
+      "caption": "静岡県埋蔵文化財センターの公開写真を参照した角江遺跡の木製臼の挿絵。一方向で見える形を描き、裏側や使用場面は描いていません。",
+      "kind": "artifact-reference",
+      "sources": [
+        {
+          "label": "静岡県埋蔵文化財センター「臼」",
+          "url": "https://www.smaibun.jp/exhibition/digitalmuseum/period/yayoi/467/"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/object-050-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/object-050-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/object-050-v1-1440.webp",
+          "width": 1440
+        }
+      ]
+    },
+    {
+      "page": "objects/object-073.html",
+      "src": "assets/headers/object-073-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "東小田峰出土の内行花文鏡の背面。円い縁、中央の小さな突起と、腐食した表面の絵。",
+      "caption": "東京国立博物館の公開写真を参照した、福岡県・東小田峰出土の内行花文鏡の挿絵。腐食で不鮮明な文様を描き足していません。",
+      "kind": "artifact-reference",
+      "sources": [
+        {
+          "label": "東京国立博物館・文化遺産オンライン「内行花文鏡」",
+          "url": "https://online.bunka.go.jp/heritages/detail/430825"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/object-073-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/object-073-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/object-073-v1-1440.webp",
+          "width": 1440
+        }
+      ]
+    },
+    {
+      "page": "objects/object-098.html",
+      "src": "assets/headers/object-098-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "田能遺跡の砂岩製の鋳型片。斜めに欠けた上端と、表面のくぼみが見える。",
+      "caption": "尼崎市の公開写真を参照した、田能遺跡の鋳型片の挿絵。残る石の形だけを示し、欠けた部分は補っていません。",
+      "kind": "artifact-reference",
+      "sources": [
+        {
+          "label": "尼崎市・文化遺産オンライン「田能遺跡出土銅剣鋳型」",
+          "url": "https://online.bunka.go.jp/heritages/detail/134778"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/object-098-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/object-098-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/object-098-v1-1440.webp",
+          "width": 1440
+        }
+      ]
     }
   ]
 }
