@@ -2065,6 +2065,96 @@
           "width": 1440
         }
       ]
+    },
+    {
+      "page": "objects/object-037.html",
+      "src": "assets/headers/object-037-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "東久留米出土の連弧文深鉢。広い口の下に三条ずつの弧状の線が二段並ぶ",
+      "caption": "東久留米出土の連弧文深鉢。二段の弧は上部に残る。下の滑らかな部分は資料写真のように無地にして、模様は描き足していない。",
+      "kind": "artifact-reference",
+      "sources": [
+        {
+          "label": "文化遺産オンライン「深鉢形土器」",
+          "url": "https://online.bunka.go.jp/heritages/detail/483952"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/object-037-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/object-037-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/object-037-v1-1440.webp",
+          "width": 1440
+        }
+      ]
+    },
+    {
+      "page": "objects/object-043.html",
+      "src": "assets/headers/object-043-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "東久留米出土の磨製石斧三点。丸みのある幅広いもの、角ばった濃い色のもの、細長いものが並ぶ",
+      "caption": "東久留米出土の磨製石斧三点を、所蔵館の写真の並びで描いた。丸み、縁の形、幅の違いを見比べられる。",
+      "kind": "artifact-reference",
+      "sources": [
+        {
+          "label": "文化遺産オンライン「磨製石斧」",
+          "url": "https://online.bunka.go.jp/heritages/detail/534852"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/object-043-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/object-043-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/object-043-v1-1440.webp",
+          "width": 1440
+        }
+      ]
+    },
+    {
+      "page": "objects/object-046.html",
+      "src": "assets/headers/object-046-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "切谷内タキヤ出土の緒締形大珠の破片。丸みに沿って残る外側と右側の不規則な破断面",
+      "caption": "球形に近い緒締形大珠の一部。切谷内タキヤから出土した破片の外側の丸みと欠けを描き、元の球形には戻していない。",
+      "kind": "artifact-reference",
+      "sources": [
+        {
+          "label": "文化遺産オンライン「緒締形大珠の破片」",
+          "url": "https://online.bunka.go.jp/heritages/detail/587003"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/object-046-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/object-046-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/object-046-v1-1440.webp",
+          "width": 1440
+        }
+      ]
     }
   ]
 }

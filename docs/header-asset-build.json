@@ -1462,6 +1462,135 @@
         }
       ]
     },
+    "object-037-v1": {
+      "options": {
+        "method": 6,
+        "pillow": "13.0.0",
+        "quality": 88,
+        "resampling": "LANCZOS",
+        "widths": [
+          480,
+          960,
+          1440
+        ]
+      },
+      "source_height": 1024,
+      "source_name": "exec-5230e9a3-13f8-4e49-b99f-123c872307f7.png",
+      "source_sha256": "813fbf99de5cddb74ff6f9164bef1b4a8b9ede7b924e40b4b8eea7aa92bdae93",
+      "source_width": 1536,
+      "variants": [
+        {
+          "bytes": 21376,
+          "height": 320,
+          "sha256": "018046c56b21426a7b1ed00b4b3308144ecf94d15f27e658af4102970b7d41d2",
+          "src": "assets/headers/object-037-v1-480.webp",
+          "upscaled": false,
+          "width": 480
+        },
+        {
+          "bytes": 94726,
+          "height": 640,
+          "sha256": "9e8d045755485dcfa8970f93576d9b03b5e318d20cc117c7304f9785f05ab00f",
+          "src": "assets/headers/object-037-v1-960.webp",
+          "upscaled": false,
+          "width": 960
+        },
+        {
+          "bytes": 216226,
+          "height": 960,
+          "sha256": "4ead3d74b7f19853fa8220af22663ca0016bccefddc051c113a56d09c312f168",
+          "src": "assets/headers/object-037-v1-1440.webp",
+          "upscaled": false,
+          "width": 1440
+        }
+      ]
+    },
+    "object-043-v1": {
+      "options": {
+        "method": 6,
+        "pillow": "13.0.0",
+        "quality": 88,
+        "resampling": "LANCZOS",
+        "widths": [
+          480,
+          960,
+          1440
+        ]
+      },
+      "source_height": 1024,
+      "source_name": "exec-8851261a-bcfc-4fc1-940d-89e6dbf65947.png",
+      "source_sha256": "e4b41521563a310471f632e009f996fbfe679f814862ebea01848965d93a4024",
+      "source_width": 1536,
+      "variants": [
+        {
+          "bytes": 21518,
+          "height": 320,
+          "sha256": "d809b2c14dbe5c823753a2892aec05170c890a244aca472ac408397ecf2a2720",
+          "src": "assets/headers/object-043-v1-480.webp",
+          "upscaled": false,
+          "width": 480
+        },
+        {
+          "bytes": 87912,
+          "height": 640,
+          "sha256": "de6f37f7652d38ca2e438dfe3645d7e9967b2f81f3271be7d8d414d0ff1ee8ba",
+          "src": "assets/headers/object-043-v1-960.webp",
+          "upscaled": false,
+          "width": 960
+        },
+        {
+          "bytes": 198574,
+          "height": 960,
+          "sha256": "58e0e2329f982831bff72bba1150f0be7499d55b836218eee911db2aa6eb384a",
+          "src": "assets/headers/object-043-v1-1440.webp",
+          "upscaled": false,
+          "width": 1440
+        }
+      ]
+    },
+    "object-046-v1": {
+      "options": {
+        "method": 6,
+        "pillow": "13.0.0",
+        "quality": 88,
+        "resampling": "LANCZOS",
+        "widths": [
+          480,
+          960,
+          1440
+        ]
+      },
+      "source_height": 1024,
+      "source_name": "exec-6f534bf6-c46b-4383-9279-f51628c748e0.png",
+      "source_sha256": "8c58a91c49166636bcf4c04334d7fdfb468c09960da300f0e3366522ab12e27b",
+      "source_width": 1536,
+      "variants": [
+        {
+          "bytes": 19082,
+          "height": 320,
+          "sha256": "09b2eed868dbbae42a0c3d26edb2b16e46f25b9678f19ba55ede90172ea2982a",
+          "src": "assets/headers/object-046-v1-480.webp",
+          "upscaled": false,
+          "width": 480
+        },
+        {
+          "bytes": 75530,
+          "height": 640,
+          "sha256": "d2ca7cddcc924b27dff7edaff06fd3ea54af806c8e2de02104faf4aa308af84d",
+          "src": "assets/headers/object-046-v1-960.webp",
+          "upscaled": false,
+          "width": 960
+        },
+        {
+          "bytes": 165766,
+          "height": 960,
+          "sha256": "0c9da5666082d393e5343d2fe14a35e01d196ab847e6c5f66c6dc8a10e8bccbf",
+          "src": "assets/headers/object-046-v1-1440.webp",
+          "upscaled": false,
+          "width": 1440
+        }
+      ]
+    },
     "object-048-v1": {
       "options": {
         "method": 6,
