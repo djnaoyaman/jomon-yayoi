@@ -32,7 +32,7 @@ RETIRED_DRAFT_ARTWORK = {
     "d08d458a8159f0f83f63.webp",
     "f350657ad165e07e1332.webp",
 }
-ACCEPTABLE_ROLES = {"mina-art", "evidence-diagram", "evidence-photo", "interface-mark"}
+ACCEPTABLE_ROLES = {"mina-art", "evidence-diagram", "evidence-photo", "book-cover", "interface-mark"}
 COLOR_ATTRIBUTES = re.compile(r"(?:\bfill|\bstroke|\bstop-color)\s*=\s*['\"](#(?:[0-9a-f]{6}|[0-9a-f]{3}))['\"]", re.I)
 SVG = re.compile(r"<svg\b[^>]*>.*?</svg\s*>", re.S|re.I)
 URLS = re.compile(r"""url\(\s*(?:"([^"]+)"|'([^']+)'|([^\s)]+))\s*\)""", re.I)
@@ -143,6 +143,9 @@ def check(root):
         if not known:issues.append((label,f"unreviewed artwork: {src}"))
         elif not path.is_file() or hash_bytes(path.read_bytes())!=known.get("sha256"):
             issues.append((label,f"missing or changed reviewed artwork: {src}"))
+        elif known.get("role") == "book-cover":
+            if pages != {known.get("page")} or not known.get("source_url", "").startswith("https://"):
+                issues.append((label, f"book cover is limited to its reviewed article and requires a source: {src}"))
     for key,digest in vectors.items():
         known=expected["inline_svg"].get(key)
         if not known or digest!=known.get("sha256"):

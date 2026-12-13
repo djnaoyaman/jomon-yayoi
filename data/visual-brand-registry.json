@@ -2,6 +2,14 @@
  "version": 1,
  "reviewed_on": "2026-12-13",
  "assets": {
+  "assets/book-covers/eureka-jomon-9784791703265.jpg": {
+   "role": "book-cover",
+   "page": "chapters/03-18.html",
+   "source_url": "https://www.seidosha.co.jp/up/images/book-cover/9784791703265.jpg",
+   "sha256": "f3b25ea4afb01bb28fc3d2f82220d108cf5001d29298b9430f5560efeda9fcd9",
+   "review_basis": "青土社公式の掲載画像を改変せず、特定の号を紹介する記事内の書誌資料として掲載。キャプションに誌名・号・特集名・出版社・ISBNと版元へのリンクを表示。一般の制作挿絵やSNS画像への転用はしない。",
+   "basis_reference_url": "https://www.bunka.go.jp/seisaku/chosakuken/seidokaisetsu/seminar/2022/pdf/93718401_01.pdf#page=10"
+  },
   "assets/covers/landscape-01.webp": {
    "role": "mina-art",
    "sha256": "0f0f35961a9802ead8b143a08b4de52c24c3d55a5a3a3b29fa46ec9b711ba879",

@@ -6,3 +6,15 @@
 .mina-engraving small { display: block; color: #4c4c4c; font-size: .83rem; }
 .mina-engraving a { display: inline-flex; align-items: center; min-height: 44px; color: #1e1e1e; text-decoration: underline; text-decoration-color: #a8196d; text-underline-offset: .2em; }
 .mina-engraving a:focus-visible { outline: 2px solid #1e1e1e; outline-offset: 3px; }
+
+/* Keep a cited, portrait-format book cover intact and separate from the prose. */
+.body .mina-engraving--book-cover {
+  display: grid;
+  grid-template-columns: minmax(0, 8rem) minmax(0, 1fr);
+  gap: .8rem 1.4rem;
+  align-items: center;
+}
+.mina-engraving--book-cover img { width: min(100%, 100px); margin-inline: auto; }
+@media (max-width: 480px) {
+  .body .mina-engraving--book-cover { grid-template-columns: minmax(0, 1fr); }
+}
