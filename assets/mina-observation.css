@@ -1,0 +1,8 @@
+/* MINA: in-article editorial observation plates. */
+.body .mina-engraving { margin: 1.35rem 0 1.7rem; scroll-margin-top: 4.5rem; }
+.mina-engraving img { display: block; width: 100%; height: auto; background: #fff; }
+.mina-engraving figcaption { border-top: 1px solid #242424; padding-top: .7rem; color: #252525; font-size: .96rem; line-height: 1.75; overflow-wrap: anywhere; }
+.mina-engraving figcaption b { display: block; font-size: 1.05rem; line-height: 1.5; margin-bottom: .24em; }
+.mina-engraving small { display: block; color: #4c4c4c; font-size: .83rem; }
+.mina-engraving a { display: inline-flex; align-items: center; min-height: 44px; color: #1e1e1e; text-decoration: underline; text-decoration-color: #a8196d; text-underline-offset: .2em; }
+.mina-engraving a:focus-visible { outline: 2px solid #1e1e1e; outline-offset: 3px; }

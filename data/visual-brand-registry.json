@@ -1,608 +1,638 @@
 {
- "version":1,
- "reviewed_on":"2026-12-13",
- "assets":{
-  "assets/covers/landscape-01.webp":{
-   "role":"mina-art",
-   "sha256":"0f0f35961a9802ead8b143a08b4de52c24c3d55a5a3a3b29fa46ec9b711ba879",
-   "review_basis":"公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
-  },
-  "assets/covers/landscape-02.webp":{
-   "role":"mina-art",
-   "sha256":"2a67f590aa1cfb7cce7b3e5735a8a877a2c4acf2dbcad4a20e42b2eaadb8996f",
-   "review_basis":"公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
-  },
-  "assets/covers/landscape-03.webp":{
-   "role":"mina-art",
-   "sha256":"214c6c9749a199611c374a0f5973d899820819a15ed71e140d1f8b331660372d",
-   "review_basis":"公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
-  },
-  "assets/covers/landscape-04.webp":{
-   "role":"mina-art",
-   "sha256":"490603bf41066c41d29dc8e61a38ba1cd39f4c27f2255c81e217ae8a02ca508f",
-   "review_basis":"公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
-  },
-  "assets/covers/landscape-05.webp":{
-   "role":"mina-art",
-   "sha256":"be03275e0e204147199bc9a6c7372db0f1e73b196753000f233b285c3deb3715",
-   "review_basis":"公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
-  },
-  "assets/covers/portrait-01.webp":{
-   "role":"mina-art",
-   "sha256":"b6b57e0c8ba0021cfde96a854970c937baf972afb074ed69e042bbf5abf9689c",
-   "review_basis":"公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
-  },
-  "assets/covers/portrait-02.webp":{
-   "role":"mina-art",
-   "sha256":"08ed9820793c0dad80ca0e0e9495b74b145c8c7686b1651f805d92259a3a3de7",
-   "review_basis":"公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
-  },
-  "assets/covers/portrait-03.webp":{
-   "role":"mina-art",
-   "sha256":"119d84430baae99a3815d1cb6e9e5b1ea68d8ac1bdca35fba6808583c1fc3599",
-   "review_basis":"公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
-  },
-  "assets/covers/portrait-04.webp":{
-   "role":"mina-art",
-   "sha256":"bd26c22f5e34ad2a631244632c5e6dddc625d9c235601be862d79ef67810b4f6",
-   "review_basis":"公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
-  },
-  "assets/covers/portrait-05.webp":{
-   "role":"mina-art",
-   "sha256":"0f410e3e8696d0fd8276e69bc716e1e40432cd1768e09c2c8c1624ec87cc1272",
-   "review_basis":"公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
-  },
-  "assets/features/transition-clay-ridge-engraving-v1.webp":{
-   "role":"mina-art",
-   "sha256":"08775e6527a37e7c49b28f5d1be82cf2e7e905e01c838f0e64f08530f993c20b",
-   "review_basis":"特集01の扉、特集02の稲穂・土器の絵と比較し、粘土の細密な線、白の余白と読む位置を囲む一点のピンクを確認。原資料は研究班の図1に分離。"
-  },
-  "assets/features/transition-paddy-traces-engraving-v1.webp":{
-   "role":"mina-art",
-   "sha256":"18871a97975e18eaf3575cbc13cfebf62e6611b3e336ea31623c5ba74ad952c6",
-   "review_basis":"特集01の扉、特集02の稲穂と比較し、粒の陰影と田面の細線、水の通り道の一点のピンク、実測図・縮尺ではないことの明示を確認。"
-  },
-  "assets/features/transition-timber-engraving-v1.webp":{
-   "role":"mina-art",
-   "sha256":"60336f8d53c4716fed8e112300609398147ea9e3e2f28e7aee4d8b8faf0a0ffb",
-   "review_basis":"基準画と比較し、木口の年輪と木肌の別々の黒線、白地、読む輪を示す一点のピンク、資料と明確に区別した説明を確認。"
-  },
-  "assets/features/yamatai-mirror-j5800.webp":{
-   "role":"evidence-photo",
-   "sha256":"98f227f1e1da4c3f7fd383d2d8c43a08833cc4a5ce8571a831c7585594546ad5",
-   "review_basis":"東京国立博物館 J-5800。権利・原典を表示した既存実物写真。無着色。"
-  },
-  "assets/features/yamatai-open-v1.webp":{
-   "role":"mina-art",
-   "sha256":"d1a99ee0d3d73e3b6b34518d5bd1114235ee4e9d07c334334a23bcaa7eb3c677",
-   "review_basis":"公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
-  },
-  "assets/headers/history-v1-1440.webp":{
-   "role":"mina-art",
-   "sha256":"4088cc3251d017d8898759d6a7254b32a2986412f96883c50769d9ba08b90637",
-   "review_basis":"公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
-  },
-  "assets/headers/history-v1-480.webp":{
-   "role":"mina-art",
-   "sha256":"8108736270eba1d801d1c2172b97073030f2b4ec391c8762759e659dbe8cba71",
-   "review_basis":"公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
-  },
-  "assets/headers/history-v1-960.webp":{
-   "role":"mina-art",
-   "sha256":"3a2cfbd3554e19ae1b2af380f44baa78dfbe5c603e5eb383006ad97efa3d48fa",
-   "review_basis":"公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
-  },
-  "assets/headers/mina-logo.svg":{
-   "role":"interface-mark",
-   "sha256":"58522d8d99cd58f7e02eae3aa4a1e2f480c5eb215bfeb46ee55c3a8e777c9dce",
-   "review_basis":"既存のMINA署名・シンボル。挿絵に転用しない。"
-  },
-  "assets/headers/museums-v1-1440.webp":{
-   "role":"mina-art",
-   "sha256":"a6f8bb71fde72d44700b3784ee4d7e096c2f7b42c496d3c1e9a3f0e0d23669a3",
-   "review_basis":"公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
-  },
-  "assets/headers/museums-v1-480.webp":{
-   "role":"mina-art",
-   "sha256":"1138b7c8794ba9e887a334f97a050948ed2660c5a0030ca6c505aa15d8938efb",
-   "review_basis":"公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
-  },
-  "assets/headers/museums-v1-960.webp":{
-   "role":"mina-art",
-   "sha256":"83a7556043c116c0475e82bfa691319f256caa14d9373fe866e2eda992d59aad",
-   "review_basis":"公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
-  },
-  "assets/headers/news-v1-1440.webp":{
-   "role":"mina-art",
-   "sha256":"33e2279b15efd27cc87dfb1c0cd227faaf817ba1a371cff3aca71b4ef6df5589",
-   "review_basis":"公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
-  },
-  "assets/headers/news-v1-480.webp":{
-   "role":"mina-art",
-   "sha256":"58571b3a23e58adea429ab0e4fb90e16cdc9cee5a719cfa85077a7e8efc0ae26",
-   "review_basis":"公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
-  },
-  "assets/headers/news-v1-960.webp":{
-   "role":"mina-art",
-   "sha256":"148cc7bfd9dec7943b0fffe9660183efb0a0e3090b0c83946935e5ee163f36bd",
-   "review_basis":"公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
-  },
-  "assets/headers/object-002-v1-1440.webp":{
-   "role":"mina-art",
-   "sha256":"22957da8e0e4a297aad839beea2ec235b51aece89ea01fd915b17dcf17527b21",
-   "review_basis":"公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
-  },
-  "assets/headers/object-002-v1-480.webp":{
-   "role":"mina-art",
-   "sha256":"9e8a4deb41bee1b3bfd2e71787e062e2ab101f5dc2754089eb39a65593696d28",
-   "review_basis":"公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
-  },
-  "assets/headers/object-002-v1-960.webp":{
-   "role":"mina-art",
-   "sha256":"c933657b173d07249d64e2f38add49c7dd4208da713e95555251496d7e982c19",
-   "review_basis":"公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
-  },
-  "assets/headers/object-003-v1-1440.webp":{
-   "role":"mina-art",
-   "sha256":"ab1ab50cdc2648c816ad3e4c29b2e20ae9e2810f96569830ddbe0cc7eaa8872e",
-   "review_basis":"公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
-  },
-  "assets/headers/object-003-v1-480.webp":{
-   "role":"mina-art",
-   "sha256":"cdb3c483018b55c045303870b514b3a1ee7311762545a0af9af9314f7ab47f1a",
-   "review_basis":"公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
-  },
-  "assets/headers/object-003-v1-960.webp":{
-   "role":"mina-art",
-   "sha256":"f2e17849e8a9db4fecceda4a042f94eb2158f7b747b4848465a093a62b6f7185",
-   "review_basis":"公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
-  },
-  "assets/headers/object-004-v1-1440.webp":{
-   "role":"mina-art",
-   "sha256":"36b45c2867ba608356123688f1061736ce9e05abc7fd7f4aa38039cf914a756d",
-   "review_basis":"公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
-  },
-  "assets/headers/object-004-v1-480.webp":{
-   "role":"mina-art",
-   "sha256":"89554b61a4419f73f4059db38e48da594c4ab686ede32ced6134dfaa939673f7",
-   "review_basis":"公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
-  },
-  "assets/headers/object-004-v1-960.webp":{
-   "role":"mina-art",
-   "sha256":"99feb84d7b1b1e732c2b65820abfb40e4ec9980c368c8f2ab8e34030c0f54a6e",
-   "review_basis":"公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
-  },
-  "assets/headers/object-005-v1-1440.webp":{
-   "role":"mina-art",
-   "sha256":"4f55b5a6dffa63428e77710c5940f0e0fb4d7d94f69f0026cbe2df9103c92d55",
-   "review_basis":"公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
-  },
-  "assets/headers/object-005-v1-480.webp":{
-   "role":"mina-art",
-   "sha256":"79305966568ce6fdf8d399d804f640765df92f8b8a7f4852c113917de221fad6",
-   "review_basis":"公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
-  },
-  "assets/headers/object-005-v1-960.webp":{
-   "role":"mina-art",
-   "sha256":"44b8cd2b83e39c105f53f394df309014041b4682e4f1a4e7a03c390b26eb846a",
-   "review_basis":"公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
-  },
-  "assets/headers/object-006-v1-1440.webp":{
-   "role":"mina-art",
-   "sha256":"eb7c02ccb05e8260598deed02546016a65b11db6b4e9ee8cc13d86cb72875a84",
-   "review_basis":"公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
-  },
-  "assets/headers/object-006-v1-480.webp":{
-   "role":"mina-art",
-   "sha256":"0c35af8573e90360f810abcdfc14c442678fc3820c12e4bd0c1e367f6b4e6bde",
-   "review_basis":"公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
-  },
-  "assets/headers/object-006-v1-960.webp":{
-   "role":"mina-art",
-   "sha256":"bf417ca74fc2e12f76debcd1078594c49f2f2c87aa498fd16d6e79d40ea8acd0",
-   "review_basis":"公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
-  },
-  "assets/headers/object-007-v1-1440.webp":{
-   "role":"mina-art",
-   "sha256":"1bceeeff219efd24cff3eb6848bf18efd0d0eba31e6479d240895e2cb5e94548",
-   "review_basis":"公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
-  },
-  "assets/headers/object-007-v1-480.webp":{
-   "role":"mina-art",
-   "sha256":"52295a411d05c01c501025bc89276b91ce6db7fb626f56c9aa982b8d8c1fa904",
-   "review_basis":"公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
-  },
-  "assets/headers/object-007-v1-960.webp":{
-   "role":"mina-art",
-   "sha256":"1caa74767416f458d2d362b2fefc20f51911c6a09ac482b423af64402d2fcf34",
-   "review_basis":"公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
-  },
-  "assets/headers/object-008-v1-1440.webp":{
-   "role":"mina-art",
-   "sha256":"e93ab772180faed846a5faae9c1ea9a3e4e24a3c7b22256d53f1994963c8dbfb",
-   "review_basis":"公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
-  },
-  "assets/headers/object-008-v1-480.webp":{
-   "role":"mina-art",
-   "sha256":"b1dc96b67c8e072a9c06c94b0f320ece878b94799ac8bfb7238048d16db6d350",
-   "review_basis":"公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
-  },
-  "assets/headers/object-008-v1-960.webp":{
-   "role":"mina-art",
-   "sha256":"cf43d9962858e521570272126d9bc69ce40ea8e85f5dc859e3132e64a5cc65ea",
-   "review_basis":"公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
-  },
-  "assets/headers/object-009-v1-1440.webp":{
-   "role":"mina-art",
-   "sha256":"66596356ccd48118857d5195bce39b49a475ad67f56459417ab3257032aaa7a0",
-   "review_basis":"公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
-  },
-  "assets/headers/object-009-v1-480.webp":{
-   "role":"mina-art",
-   "sha256":"3a0b16c67112f0ca83ac346b44692323d37da013391e724558ba37f83186047e",
-   "review_basis":"公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
-  },
-  "assets/headers/object-009-v1-960.webp":{
-   "role":"mina-art",
-   "sha256":"a851bc8aaee99463a4ce77dc495e053cbc3c1867a82f434c097f009e0f4b8c7a",
-   "review_basis":"公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
-  },
-  "assets/headers/object-010-v1-1440.webp":{
-   "role":"mina-art",
-   "sha256":"176588b211058ae560255495acd10f2cbcede2ff34d02357c4a032aaba95f505",
-   "review_basis":"公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
-  },
-  "assets/headers/object-010-v1-480.webp":{
-   "role":"mina-art",
-   "sha256":"f9107411428eab0d1c083efbe2eb499492c61ef8fb5ef1723eafb94a7fc80037",
-   "review_basis":"公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
-  },
-  "assets/headers/object-010-v1-960.webp":{
-   "role":"mina-art",
-   "sha256":"42c21dc0c6fe0d34d71032fbff49ee30e3a1905e80b030af5dac2e49523ab8a9",
-   "review_basis":"公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
-  },
-  "assets/headers/researchers-v1-1440.webp":{
-   "role":"mina-art",
-   "sha256":"128768a8eac3193448ac885671f0aa9726131814e0fc268702036b59d3e45f81",
-   "review_basis":"公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
-  },
-  "assets/headers/researchers-v1-480.webp":{
-   "role":"mina-art",
-   "sha256":"25e8544d6de99049dbac3e3bb2bba81fced0f2a08269f4adc548ea40b3975871",
-   "review_basis":"公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
-  },
-  "assets/headers/researchers-v1-960.webp":{
-   "role":"mina-art",
-   "sha256":"890af9621ca1737d50b2ca55ad9b183d8aa2fafc9ca93b2726a4680edde22dc7",
-   "review_basis":"公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
-  },
-  "assets/headers/rice-v1-1440.webp":{
-   "role":"mina-art",
-   "sha256":"d81e1b45b662fb6707c5bd9edb3700dcf6321a652ddcf92c357b6549900c20bf",
-   "review_basis":"公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
-  },
-  "assets/headers/rice-v1-480.webp":{
-   "role":"mina-art",
-   "sha256":"4a8e7b4480b3a273b3f27b96601d34f5c6d0c9b48c27976e41caad75c2264c4b",
-   "review_basis":"公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
-  },
-  "assets/headers/rice-v1-960.webp":{
-   "role":"mina-art",
-   "sha256":"1eb9a53e7c294fe67fd4f581600738b4b23b4989a91dd709e4e97c1a06c84763",
-   "review_basis":"公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
-  },
-  "assets/headers/sites-v1-1440.webp":{
-   "role":"mina-art",
-   "sha256":"0e3a9bde8766b07fb8f2ca71ca3f72d934ed51a0c7a1882b7c11f7ece254b7d0",
-   "review_basis":"公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
-  },
-  "assets/headers/sites-v1-480.webp":{
-   "role":"mina-art",
-   "sha256":"1710f16e6c303ec854f06b58ea1651476be97bc76882b8dc58f8ff5bb65dd6f6",
-   "review_basis":"公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
-  },
-  "assets/headers/sites-v1-960.webp":{
-   "role":"mina-art",
-   "sha256":"0da9d00d19499950fd0d2a942618d2bebe914f2c54b16d45efe217ca251f813d",
-   "review_basis":"公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
-  },
-  "assets/headers/soil-layers-v1.svg":{
-   "role":"evidence-diagram",
-   "sha256":"6146a3f6ee2bc44267a8bd8add12ef7d37fe9192763875c6071e6af777429b7e",
-   "review_basis":"ヘッダー図版台帳と目視。黒線とショッキングピンクを基調にした資料の関係図。"
-  },
-  "assets/headers/term-006-v1.svg":{
-   "role":"evidence-diagram",
-   "sha256":"a764012419806adae42154c10dfba8edc317d541a8c98053a35603706917c98b",
-   "review_basis":"ヘッダー図版台帳と目視。黒線とショッキングピンクを基調にした資料の関係図。"
-  },
-  "assets/headers/term-007-v1.svg":{
-   "role":"evidence-diagram",
-   "sha256":"21a908337af9bd3cd48ab331f2a9b5439d17b2a73588157b895feec435d786fb",
-   "review_basis":"ヘッダー図版台帳と目視。黒線とショッキングピンクを基調にした資料の関係図。"
-  },
-  "assets/headers/term-008-v1.svg":{
-   "role":"evidence-diagram",
-   "sha256":"fcab7502b3bd0fd2099d45d894bcb7fe68148ceaa9f90de3d443b5a75b9e12c2",
-   "review_basis":"ヘッダー図版台帳と目視。黒線とショッキングピンクを基調にした資料の関係図。"
-  },
-  "assets/headers/term-009-v1.svg":{
-   "role":"evidence-diagram",
-   "sha256":"646520628472136d6b208de8463af88a7efb04f53f638309ad25dc9eba17c73c",
-   "review_basis":"ヘッダー図版台帳と目視。黒線とショッキングピンクを基調にした資料の関係図。"
-  },
-  "assets/headers/term-010-v1.svg":{
-   "role":"evidence-diagram",
-   "sha256":"43f9219f66b1f572585e83892f539b2434e0ff30779187277d6cfabe9ca8e4a0",
-   "review_basis":"ヘッダー図版台帳と目視。黒線とショッキングピンクを基調にした資料の関係図。"
-  },
-  "assets/headers/term-011-v1.svg":{
-   "role":"evidence-diagram",
-   "sha256":"47011cff0bbf51e139117cd468133ff6f9a19816e7d7362203e19540aec739e0",
-   "review_basis":"ヘッダー図版台帳と目視。黒線とショッキングピンクを基調にした資料の関係図。"
-  },
-  "assets/headers/term-012-v1.svg":{
-   "role":"evidence-diagram",
-   "sha256":"54a9983fa02746ae514b863cdf015fb70959fccbf35c6b86bafa5f3c8a34d293",
-   "review_basis":"ヘッダー図版台帳と目視。黒線とショッキングピンクを基調にした資料の関係図。"
-  },
-  "assets/headers/term-013-v1.svg":{
-   "role":"evidence-diagram",
-   "sha256":"e4338c9f97f34abf5ec3ae8b967e5e9f6ab63a294e87fb710b1d0dfb103e356e",
-   "review_basis":"ヘッダー図版台帳と目視。黒線とショッキングピンクを基調にした資料の関係図。"
-  },
-  "assets/headers/terms-v1.svg":{
-   "role":"evidence-diagram",
-   "sha256":"df5deab634f7a5b271955d56a0f5da82a748f05eaac653901e66dae9577b234f",
-   "review_basis":"ヘッダー図版台帳と目視。黒線とショッキングピンクを基調にした資料の関係図。"
-  },
-  "assets/headers/themes-v1-1440.webp":{
-   "role":"mina-art",
-   "sha256":"6a2940badb34f584fc0c01f30be38d2e5b589b574dd78b634e66686ccdba5d44",
-   "review_basis":"公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
-  },
-  "assets/headers/themes-v1-480.webp":{
-   "role":"mina-art",
-   "sha256":"832a199b4343e71f07943a5519839db2a1560e780fa36a39ac3ad48405c190d8",
-   "review_basis":"公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
-  },
-  "assets/headers/themes-v1-960.webp":{
-   "role":"mina-art",
-   "sha256":"9450d76c98c3ad68635f08bf5683e3dd7bebb385be0d2d4ea0a36cee6248acc9",
-   "review_basis":"公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
-  },
-  "assets/headers/unresolved-v1-1440.webp":{
-   "role":"mina-art",
-   "sha256":"9d44eff86eb5d1d9b75ef9a17aff958fa0cfd7324ee3ccfb58abf78b0e4ef89c",
-   "review_basis":"公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
-  },
-  "assets/headers/unresolved-v1-480.webp":{
-   "role":"mina-art",
-   "sha256":"8d41fbe35e9587a15b3dd64398b340209bdb331d8e85ac45ff28bc44dd44f797",
-   "review_basis":"公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
-  },
-  "assets/headers/unresolved-v1-960.webp":{
-   "role":"mina-art",
-   "sha256":"f5a3aae3afa79420c2a952ddf84271b3d2e0f7943509290850d38f6024425c74",
-   "review_basis":"公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
-  },
-  "assets/headers/venus-v1-1440.webp":{
-   "role":"mina-art",
-   "sha256":"fe0a9d02ef0720b7f6f77e2a8802e3c92359022e285991cd1d350f44e51e7d7a",
-   "review_basis":"公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
-  },
-  "assets/headers/venus-v1-480.webp":{
-   "role":"mina-art",
-   "sha256":"798f1cb83bb8f0b6e3d35453d94bad1172b2de5d5da1e3f455b885c063c38a69",
-   "review_basis":"公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
-  },
-  "assets/headers/venus-v1-960.webp":{
-   "role":"mina-art",
-   "sha256":"ecb91a88adf3dc189498dc9d7d0f5579da9b7ea078c616490a5b13dba42fb438",
-   "review_basis":"公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
-  },
-  "assets/headers/world-v2-1440.webp":{
-   "role":"mina-art",
-   "sha256":"9a1848f8ddd94fc7f97f989d0a49d988d581e1f5b61bfc672f2223534408494c",
-   "review_basis":"公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
-  },
-  "assets/headers/world-v2-480.webp":{
-   "role":"mina-art",
-   "sha256":"3465002918190cb164567b324e1bc482abe821a04619dda49f42abdccd3eeb48",
-   "review_basis":"公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
-  },
-  "assets/headers/world-v2-960.webp":{
-   "role":"mina-art",
-   "sha256":"345aba2430c6d1bf9e65b824ea6e6cfe710303cf17df6ab64df59a24caae99a6",
-   "review_basis":"公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
-  },
-  "assets/icons/mina-dogu.svg":{
-   "role":"interface-mark",
-   "sha256":"ce9835a372c0959ae4c6f4a385e2525cc1ef053eba6d01a3806187fbb18c9fde",
-   "review_basis":"既存のMINA署名・シンボル。挿絵に転用しない。"
-  },
-  "assets/illustrations/014ce4f75dc97369145b.webp":{
-   "role":"mina-art",
-   "sha256":"014ce4f75dc97369145bd240f6f3da1db539533511722f45dd06adf5116436e7",
-   "review_basis":"公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
-  },
-  "assets/illustrations/1b9ebca7713bd816bfa4.webp":{
-   "role":"mina-art",
-   "sha256":"1b9ebca7713bd816bfa454a580ecb136f1dbe2665de94bd8d6f6c5d820f5a5e9",
-   "review_basis":"公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
-  },
-  "assets/illustrations/1f654dc83aa902cca639.webp":{
-   "role":"mina-art",
-   "sha256":"1f654dc83aa902cca6393d3c5a5436ff8725559328676fa87398158cec0749c2",
-   "review_basis":"公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
-  },
-  "assets/illustrations/2b8e9ab82facab0b0760.webp":{
-   "role":"mina-art",
-   "sha256":"2b8e9ab82facab0b0760022c2e81e6b42429ba60df2b61d2988799d68df6a7c2",
-   "review_basis":"公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
-  },
-  "assets/illustrations/315ae1570c549e4b50ca.webp":{
-   "role":"mina-art",
-   "sha256":"315ae1570c549e4b50ca2e3f54f4a15a2b58272f0f1e2ca9e8b7d0a2fcceb9e2",
-   "review_basis":"公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
-  },
-  "assets/illustrations/31bb4e4294d2c2f23aa9.webp":{
-   "role":"mina-art",
-   "sha256":"31bb4e4294d2c2f23aa9f4e062cace99458f60b14af0f871c12154e50d0d67e1",
-   "review_basis":"公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
-  },
-  "assets/illustrations/31c4ab05c56b2877a641.webp":{
-   "role":"mina-art",
-   "sha256":"31c4ab05c56b2877a64128e52c823f9a811e09b7bbd3b100ad09f57a735cd217",
-   "review_basis":"公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
-  },
-  "assets/illustrations/392bb1e3fe2ba4a2f06b.webp":{
-   "role":"mina-art",
-   "sha256":"392bb1e3fe2ba4a2f06bcd9bdb7940655902a6ebc8b77b00762f5db1e08fb801",
-   "review_basis":"公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
-  },
-  "assets/illustrations/39a1896d6adcb77194fc.webp":{
-   "role":"mina-art",
-   "sha256":"39a1896d6adcb77194fc4f5005375341d512c597387fed573458a53468386eb4",
-   "review_basis":"公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
-  },
-  "assets/illustrations/3ba483b36fbcb93ccaf9.webp":{
-   "role":"mina-art",
-   "sha256":"3ba483b36fbcb93ccaf9ab401449d1395e06bd7b7c5909105170727593d247c0",
-   "review_basis":"公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
-  },
-  "assets/illustrations/48da678f39d63d1258b8.webp":{
-   "role":"mina-art",
-   "sha256":"48da678f39d63d1258b8d594736bbcbd01aa3a502e8ce989e2d8cd8f81415b7b",
-   "review_basis":"公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
-  },
-  "assets/illustrations/54b98cf4e56e30ce1c02.webp":{
-   "role":"mina-art",
-   "sha256":"54b98cf4e56e30ce1c02626a0c7807a1389aa096ad3676d1095a5a32c29eb739",
-   "review_basis":"公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
-  },
-  "assets/illustrations/5b3fb91dcc0bb0b5db74.webp":{
-   "role":"mina-art",
-   "sha256":"5b3fb91dcc0bb0b5db7488aae74b0bfd144a464acd92f93a7e1c1e9bede0a8c2",
-   "review_basis":"公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
-  },
-  "assets/illustrations/63efe0ba2c66f791aed9.webp":{
-   "role":"mina-art",
-   "sha256":"63efe0ba2c66f791aed976f8dfd16c9301957ca1b7e3b6c2c799b9f50c9dcda3",
-   "review_basis":"公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
-  },
-  "assets/illustrations/6d1fffca850883d30a1e.webp":{
-   "role":"mina-art",
-   "sha256":"6d1fffca850883d30a1ef89a32ed1a50cf3b01d7781f6c9314feb68126effef0",
-   "review_basis":"公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
-  },
-  "assets/illustrations/9b6f2eea410b1fb7217f.webp":{
-   "role":"mina-art",
-   "sha256":"9b6f2eea410b1fb7217f64e9dfbadb773a5ee0b92332a1a2b8d5c2b84b39983d",
-   "review_basis":"公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
-  },
-  "assets/illustrations/b161f7492bea4b840b08.webp":{
-   "role":"mina-art",
-   "sha256":"b161f7492bea4b840b08393042274dbba6d4f3d86177ce603bd9e3f3cc47ac65",
-   "review_basis":"公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
-  },
-  "assets/illustrations/bc59a14506468f36045b.webp":{
-   "role":"mina-art",
-   "sha256":"bc59a14506468f36045bafcdd767020bf6434ec12e55ab42eab14bafcc0512a8",
-   "review_basis":"公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
-  },
-  "assets/illustrations/c191cb3752ce0b748800.webp":{
-   "role":"mina-art",
-   "sha256":"c191cb3752ce0b748800c849896ff0592a7fc471fc9f9a487d55fe69fbc258b0",
-   "review_basis":"公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
-  },
-  "assets/illustrations/c9a7325d6d873b87ef25.webp":{
-   "role":"mina-art",
-   "sha256":"c9a7325d6d873b87ef258bc44932196f2fee8112001d8fd2a6651ef9a1e6b07a",
-   "review_basis":"公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
-  },
-  "assets/illustrations/d08d458a8159f0f83f63.webp":{
-   "role":"mina-art",
-   "sha256":"d08d458a8159f0f83f63851df53b80b9e3e6be107b1704669a94903583e9bd04",
-   "review_basis":"公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
-  },
-  "assets/illustrations/ee16b2d8f26407c07ce7.webp":{
-   "role":"mina-art",
-   "sha256":"ee16b2d8f26407c07ce74893341cacb2717d15a9c5f39617f459c1e646b81c43",
-   "review_basis":"公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
-  },
-  "assets/illustrations/f350657ad165e07e1332.webp":{
-   "role":"mina-art",
-   "sha256":"f350657ad165e07e133277525aa26fbf2d6ea164bb4fabc4516994f6baf47fcf",
-   "review_basis":"公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
-  },
-  "assets/illustrations/fd2283cb27fbbbb4e97e.webp":{
-   "role":"mina-art",
-   "sha256":"fd2283cb27fbbbb4e97ed8e52ca148972d98f876b918e9dfe17d0c1256aba469",
-   "review_basis":"公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
+ "version": 1,
+ "reviewed_on": "2026-12-13",
+ "assets": {
+  "assets/covers/landscape-01.webp": {
+   "role": "mina-art",
+   "sha256": "0f0f35961a9802ead8b143a08b4de52c24c3d55a5a3a3b29fa46ec9b711ba879",
+   "review_basis": "公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
+  },
+  "assets/covers/landscape-02.webp": {
+   "role": "mina-art",
+   "sha256": "2a67f590aa1cfb7cce7b3e5735a8a877a2c4acf2dbcad4a20e42b2eaadb8996f",
+   "review_basis": "公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
+  },
+  "assets/covers/landscape-03.webp": {
+   "role": "mina-art",
+   "sha256": "214c6c9749a199611c374a0f5973d899820819a15ed71e140d1f8b331660372d",
+   "review_basis": "公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
+  },
+  "assets/covers/landscape-04.webp": {
+   "role": "mina-art",
+   "sha256": "490603bf41066c41d29dc8e61a38ba1cd39f4c27f2255c81e217ae8a02ca508f",
+   "review_basis": "公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
+  },
+  "assets/covers/landscape-05.webp": {
+   "role": "mina-art",
+   "sha256": "be03275e0e204147199bc9a6c7372db0f1e73b196753000f233b285c3deb3715",
+   "review_basis": "公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
+  },
+  "assets/covers/portrait-01.webp": {
+   "role": "mina-art",
+   "sha256": "b6b57e0c8ba0021cfde96a854970c937baf972afb074ed69e042bbf5abf9689c",
+   "review_basis": "公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
+  },
+  "assets/covers/portrait-02.webp": {
+   "role": "mina-art",
+   "sha256": "08ed9820793c0dad80ca0e0e9495b74b145c8c7686b1651f805d92259a3a3de7",
+   "review_basis": "公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
+  },
+  "assets/covers/portrait-03.webp": {
+   "role": "mina-art",
+   "sha256": "119d84430baae99a3815d1cb6e9e5b1ea68d8ac1bdca35fba6808583c1fc3599",
+   "review_basis": "公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
+  },
+  "assets/covers/portrait-04.webp": {
+   "role": "mina-art",
+   "sha256": "bd26c22f5e34ad2a631244632c5e6dddc625d9c235601be862d79ef67810b4f6",
+   "review_basis": "公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
+  },
+  "assets/covers/portrait-05.webp": {
+   "role": "mina-art",
+   "sha256": "0f410e3e8696d0fd8276e69bc716e1e40432cd1768e09c2c8c1624ec87cc1272",
+   "review_basis": "公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
+  },
+  "assets/features/transition-clay-ridge-engraving-v1.webp": {
+   "role": "mina-art",
+   "sha256": "08775e6527a37e7c49b28f5d1be82cf2e7e905e01c838f0e64f08530f993c20b",
+   "review_basis": "特集01の扉、特集02の稲穂・土器の絵と比較し、粘土の細密な線、白の余白と読む位置を囲む一点のピンクを確認。原資料は研究班の図1に分離。"
+  },
+  "assets/features/transition-paddy-traces-engraving-v1.webp": {
+   "role": "mina-art",
+   "sha256": "18871a97975e18eaf3575cbc13cfebf62e6611b3e336ea31623c5ba74ad952c6",
+   "review_basis": "特集01の扉、特集02の稲穂と比較し、粒の陰影と田面の細線、水の通り道の一点のピンク、実測図・縮尺ではないことの明示を確認。"
+  },
+  "assets/features/transition-timber-engraving-v1.webp": {
+   "role": "mina-art",
+   "sha256": "60336f8d53c4716fed8e112300609398147ea9e3e2f28e7aee4d8b8faf0a0ffb",
+   "review_basis": "基準画と比較し、木口の年輪と木肌の別々の黒線、白地、読む輪を示す一点のピンク、資料と明確に区別した説明を確認。"
+  },
+  "assets/features/yamatai-mirror-j5800.webp": {
+   "role": "evidence-photo",
+   "sha256": "98f227f1e1da4c3f7fd383d2d8c43a08833cc4a5ce8571a831c7585594546ad5",
+   "review_basis": "東京国立博物館 J-5800。権利・原典を表示した既存実物写真。無着色。"
+  },
+  "assets/features/yamatai-open-v1.webp": {
+   "role": "mina-art",
+   "sha256": "d1a99ee0d3d73e3b6b34518d5bd1114235ee4e9d07c334334a23bcaa7eb3c677",
+   "review_basis": "公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
+  },
+  "assets/headers/history-v1-1440.webp": {
+   "role": "mina-art",
+   "sha256": "4088cc3251d017d8898759d6a7254b32a2986412f96883c50769d9ba08b90637",
+   "review_basis": "公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
+  },
+  "assets/headers/history-v1-480.webp": {
+   "role": "mina-art",
+   "sha256": "8108736270eba1d801d1c2172b97073030f2b4ec391c8762759e659dbe8cba71",
+   "review_basis": "公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
+  },
+  "assets/headers/history-v1-960.webp": {
+   "role": "mina-art",
+   "sha256": "3a2cfbd3554e19ae1b2af380f44baa78dfbe5c603e5eb383006ad97efa3d48fa",
+   "review_basis": "公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
+  },
+  "assets/headers/mina-logo.svg": {
+   "role": "interface-mark",
+   "sha256": "58522d8d99cd58f7e02eae3aa4a1e2f480c5eb215bfeb46ee55c3a8e777c9dce",
+   "review_basis": "既存のMINA署名・シンボル。挿絵に転用しない。"
+  },
+  "assets/headers/museums-v1-1440.webp": {
+   "role": "mina-art",
+   "sha256": "a6f8bb71fde72d44700b3784ee4d7e096c2f7b42c496d3c1e9a3f0e0d23669a3",
+   "review_basis": "公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
+  },
+  "assets/headers/museums-v1-480.webp": {
+   "role": "mina-art",
+   "sha256": "1138b7c8794ba9e887a334f97a050948ed2660c5a0030ca6c505aa15d8938efb",
+   "review_basis": "公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
+  },
+  "assets/headers/museums-v1-960.webp": {
+   "role": "mina-art",
+   "sha256": "83a7556043c116c0475e82bfa691319f256caa14d9373fe866e2eda992d59aad",
+   "review_basis": "公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
+  },
+  "assets/headers/news-v1-1440.webp": {
+   "role": "mina-art",
+   "sha256": "33e2279b15efd27cc87dfb1c0cd227faaf817ba1a371cff3aca71b4ef6df5589",
+   "review_basis": "公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
+  },
+  "assets/headers/news-v1-480.webp": {
+   "role": "mina-art",
+   "sha256": "58571b3a23e58adea429ab0e4fb90e16cdc9cee5a719cfa85077a7e8efc0ae26",
+   "review_basis": "公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
+  },
+  "assets/headers/news-v1-960.webp": {
+   "role": "mina-art",
+   "sha256": "148cc7bfd9dec7943b0fffe9660183efb0a0e3090b0c83946935e5ee163f36bd",
+   "review_basis": "公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
+  },
+  "assets/headers/object-002-v1-1440.webp": {
+   "role": "mina-art",
+   "sha256": "22957da8e0e4a297aad839beea2ec235b51aece89ea01fd915b17dcf17527b21",
+   "review_basis": "公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
+  },
+  "assets/headers/object-002-v1-480.webp": {
+   "role": "mina-art",
+   "sha256": "9e8a4deb41bee1b3bfd2e71787e062e2ab101f5dc2754089eb39a65593696d28",
+   "review_basis": "公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
+  },
+  "assets/headers/object-002-v1-960.webp": {
+   "role": "mina-art",
+   "sha256": "c933657b173d07249d64e2f38add49c7dd4208da713e95555251496d7e982c19",
+   "review_basis": "公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
+  },
+  "assets/headers/object-003-v1-1440.webp": {
+   "role": "mina-art",
+   "sha256": "ab1ab50cdc2648c816ad3e4c29b2e20ae9e2810f96569830ddbe0cc7eaa8872e",
+   "review_basis": "公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
+  },
+  "assets/headers/object-003-v1-480.webp": {
+   "role": "mina-art",
+   "sha256": "cdb3c483018b55c045303870b514b3a1ee7311762545a0af9af9314f7ab47f1a",
+   "review_basis": "公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
+  },
+  "assets/headers/object-003-v1-960.webp": {
+   "role": "mina-art",
+   "sha256": "f2e17849e8a9db4fecceda4a042f94eb2158f7b747b4848465a093a62b6f7185",
+   "review_basis": "公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
+  },
+  "assets/headers/object-004-v1-1440.webp": {
+   "role": "mina-art",
+   "sha256": "36b45c2867ba608356123688f1061736ce9e05abc7fd7f4aa38039cf914a756d",
+   "review_basis": "公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
+  },
+  "assets/headers/object-004-v1-480.webp": {
+   "role": "mina-art",
+   "sha256": "89554b61a4419f73f4059db38e48da594c4ab686ede32ced6134dfaa939673f7",
+   "review_basis": "公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
+  },
+  "assets/headers/object-004-v1-960.webp": {
+   "role": "mina-art",
+   "sha256": "99feb84d7b1b1e732c2b65820abfb40e4ec9980c368c8f2ab8e34030c0f54a6e",
+   "review_basis": "公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
+  },
+  "assets/headers/object-005-v1-1440.webp": {
+   "role": "mina-art",
+   "sha256": "4f55b5a6dffa63428e77710c5940f0e0fb4d7d94f69f0026cbe2df9103c92d55",
+   "review_basis": "公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
+  },
+  "assets/headers/object-005-v1-480.webp": {
+   "role": "mina-art",
+   "sha256": "79305966568ce6fdf8d399d804f640765df92f8b8a7f4852c113917de221fad6",
+   "review_basis": "公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
+  },
+  "assets/headers/object-005-v1-960.webp": {
+   "role": "mina-art",
+   "sha256": "44b8cd2b83e39c105f53f394df309014041b4682e4f1a4e7a03c390b26eb846a",
+   "review_basis": "公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
+  },
+  "assets/headers/object-006-v1-1440.webp": {
+   "role": "mina-art",
+   "sha256": "eb7c02ccb05e8260598deed02546016a65b11db6b4e9ee8cc13d86cb72875a84",
+   "review_basis": "公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
+  },
+  "assets/headers/object-006-v1-480.webp": {
+   "role": "mina-art",
+   "sha256": "0c35af8573e90360f810abcdfc14c442678fc3820c12e4bd0c1e367f6b4e6bde",
+   "review_basis": "公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
+  },
+  "assets/headers/object-006-v1-960.webp": {
+   "role": "mina-art",
+   "sha256": "bf417ca74fc2e12f76debcd1078594c49f2f2c87aa498fd16d6e79d40ea8acd0",
+   "review_basis": "公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
+  },
+  "assets/headers/object-007-v1-1440.webp": {
+   "role": "mina-art",
+   "sha256": "1bceeeff219efd24cff3eb6848bf18efd0d0eba31e6479d240895e2cb5e94548",
+   "review_basis": "公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
+  },
+  "assets/headers/object-007-v1-480.webp": {
+   "role": "mina-art",
+   "sha256": "52295a411d05c01c501025bc89276b91ce6db7fb626f56c9aa982b8d8c1fa904",
+   "review_basis": "公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
+  },
+  "assets/headers/object-007-v1-960.webp": {
+   "role": "mina-art",
+   "sha256": "1caa74767416f458d2d362b2fefc20f51911c6a09ac482b423af64402d2fcf34",
+   "review_basis": "公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
+  },
+  "assets/headers/object-008-v1-1440.webp": {
+   "role": "mina-art",
+   "sha256": "e93ab772180faed846a5faae9c1ea9a3e4e24a3c7b22256d53f1994963c8dbfb",
+   "review_basis": "公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
+  },
+  "assets/headers/object-008-v1-480.webp": {
+   "role": "mina-art",
+   "sha256": "b1dc96b67c8e072a9c06c94b0f320ece878b94799ac8bfb7238048d16db6d350",
+   "review_basis": "公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
+  },
+  "assets/headers/object-008-v1-960.webp": {
+   "role": "mina-art",
+   "sha256": "cf43d9962858e521570272126d9bc69ce40ea8e85f5dc859e3132e64a5cc65ea",
+   "review_basis": "公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
+  },
+  "assets/headers/object-009-v1-1440.webp": {
+   "role": "mina-art",
+   "sha256": "66596356ccd48118857d5195bce39b49a475ad67f56459417ab3257032aaa7a0",
+   "review_basis": "公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
+  },
+  "assets/headers/object-009-v1-480.webp": {
+   "role": "mina-art",
+   "sha256": "3a0b16c67112f0ca83ac346b44692323d37da013391e724558ba37f83186047e",
+   "review_basis": "公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
+  },
+  "assets/headers/object-009-v1-960.webp": {
+   "role": "mina-art",
+   "sha256": "a851bc8aaee99463a4ce77dc495e053cbc3c1867a82f434c097f009e0f4b8c7a",
+   "review_basis": "公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
+  },
+  "assets/headers/object-010-v1-1440.webp": {
+   "role": "mina-art",
+   "sha256": "176588b211058ae560255495acd10f2cbcede2ff34d02357c4a032aaba95f505",
+   "review_basis": "公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
+  },
+  "assets/headers/object-010-v1-480.webp": {
+   "role": "mina-art",
+   "sha256": "f9107411428eab0d1c083efbe2eb499492c61ef8fb5ef1723eafb94a7fc80037",
+   "review_basis": "公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
+  },
+  "assets/headers/object-010-v1-960.webp": {
+   "role": "mina-art",
+   "sha256": "42c21dc0c6fe0d34d71032fbff49ee30e3a1905e80b030af5dac2e49523ab8a9",
+   "review_basis": "公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
+  },
+  "assets/headers/researchers-v1-1440.webp": {
+   "role": "mina-art",
+   "sha256": "128768a8eac3193448ac885671f0aa9726131814e0fc268702036b59d3e45f81",
+   "review_basis": "公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
+  },
+  "assets/headers/researchers-v1-480.webp": {
+   "role": "mina-art",
+   "sha256": "25e8544d6de99049dbac3e3bb2bba81fced0f2a08269f4adc548ea40b3975871",
+   "review_basis": "公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
+  },
+  "assets/headers/researchers-v1-960.webp": {
+   "role": "mina-art",
+   "sha256": "890af9621ca1737d50b2ca55ad9b183d8aa2fafc9ca93b2726a4680edde22dc7",
+   "review_basis": "公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
+  },
+  "assets/headers/rice-v1-1440.webp": {
+   "role": "mina-art",
+   "sha256": "d81e1b45b662fb6707c5bd9edb3700dcf6321a652ddcf92c357b6549900c20bf",
+   "review_basis": "公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
+  },
+  "assets/headers/rice-v1-480.webp": {
+   "role": "mina-art",
+   "sha256": "4a8e7b4480b3a273b3f27b96601d34f5c6d0c9b48c27976e41caad75c2264c4b",
+   "review_basis": "公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
+  },
+  "assets/headers/rice-v1-960.webp": {
+   "role": "mina-art",
+   "sha256": "1eb9a53e7c294fe67fd4f581600738b4b23b4989a91dd709e4e97c1a06c84763",
+   "review_basis": "公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
+  },
+  "assets/headers/sites-v1-1440.webp": {
+   "role": "mina-art",
+   "sha256": "0e3a9bde8766b07fb8f2ca71ca3f72d934ed51a0c7a1882b7c11f7ece254b7d0",
+   "review_basis": "公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
+  },
+  "assets/headers/sites-v1-480.webp": {
+   "role": "mina-art",
+   "sha256": "1710f16e6c303ec854f06b58ea1651476be97bc76882b8dc58f8ff5bb65dd6f6",
+   "review_basis": "公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
+  },
+  "assets/headers/sites-v1-960.webp": {
+   "role": "mina-art",
+   "sha256": "0da9d00d19499950fd0d2a942618d2bebe914f2c54b16d45efe217ca251f813d",
+   "review_basis": "公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
+  },
+  "assets/headers/soil-layers-v1.svg": {
+   "role": "evidence-diagram",
+   "sha256": "6146a3f6ee2bc44267a8bd8add12ef7d37fe9192763875c6071e6af777429b7e",
+   "review_basis": "ヘッダー図版台帳と目視。黒線とショッキングピンクを基調にした資料の関係図。"
+  },
+  "assets/headers/term-006-v1.svg": {
+   "role": "evidence-diagram",
+   "sha256": "a764012419806adae42154c10dfba8edc317d541a8c98053a35603706917c98b",
+   "review_basis": "ヘッダー図版台帳と目視。黒線とショッキングピンクを基調にした資料の関係図。"
+  },
+  "assets/headers/term-007-v1.svg": {
+   "role": "evidence-diagram",
+   "sha256": "21a908337af9bd3cd48ab331f2a9b5439d17b2a73588157b895feec435d786fb",
+   "review_basis": "ヘッダー図版台帳と目視。黒線とショッキングピンクを基調にした資料の関係図。"
+  },
+  "assets/headers/term-008-v1.svg": {
+   "role": "evidence-diagram",
+   "sha256": "fcab7502b3bd0fd2099d45d894bcb7fe68148ceaa9f90de3d443b5a75b9e12c2",
+   "review_basis": "ヘッダー図版台帳と目視。黒線とショッキングピンクを基調にした資料の関係図。"
+  },
+  "assets/headers/term-009-v1.svg": {
+   "role": "evidence-diagram",
+   "sha256": "646520628472136d6b208de8463af88a7efb04f53f638309ad25dc9eba17c73c",
+   "review_basis": "ヘッダー図版台帳と目視。黒線とショッキングピンクを基調にした資料の関係図。"
+  },
+  "assets/headers/term-010-v1.svg": {
+   "role": "evidence-diagram",
+   "sha256": "43f9219f66b1f572585e83892f539b2434e0ff30779187277d6cfabe9ca8e4a0",
+   "review_basis": "ヘッダー図版台帳と目視。黒線とショッキングピンクを基調にした資料の関係図。"
+  },
+  "assets/headers/term-011-v1.svg": {
+   "role": "evidence-diagram",
+   "sha256": "47011cff0bbf51e139117cd468133ff6f9a19816e7d7362203e19540aec739e0",
+   "review_basis": "ヘッダー図版台帳と目視。黒線とショッキングピンクを基調にした資料の関係図。"
+  },
+  "assets/headers/term-012-v1.svg": {
+   "role": "evidence-diagram",
+   "sha256": "54a9983fa02746ae514b863cdf015fb70959fccbf35c6b86bafa5f3c8a34d293",
+   "review_basis": "ヘッダー図版台帳と目視。黒線とショッキングピンクを基調にした資料の関係図。"
+  },
+  "assets/headers/term-013-v1.svg": {
+   "role": "evidence-diagram",
+   "sha256": "e4338c9f97f34abf5ec3ae8b967e5e9f6ab63a294e87fb710b1d0dfb103e356e",
+   "review_basis": "ヘッダー図版台帳と目視。黒線とショッキングピンクを基調にした資料の関係図。"
+  },
+  "assets/headers/terms-v1.svg": {
+   "role": "evidence-diagram",
+   "sha256": "df5deab634f7a5b271955d56a0f5da82a748f05eaac653901e66dae9577b234f",
+   "review_basis": "ヘッダー図版台帳と目視。黒線とショッキングピンクを基調にした資料の関係図。"
+  },
+  "assets/headers/themes-v1-1440.webp": {
+   "role": "mina-art",
+   "sha256": "6a2940badb34f584fc0c01f30be38d2e5b589b574dd78b634e66686ccdba5d44",
+   "review_basis": "公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
+  },
+  "assets/headers/themes-v1-480.webp": {
+   "role": "mina-art",
+   "sha256": "832a199b4343e71f07943a5519839db2a1560e780fa36a39ac3ad48405c190d8",
+   "review_basis": "公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
+  },
+  "assets/headers/themes-v1-960.webp": {
+   "role": "mina-art",
+   "sha256": "9450d76c98c3ad68635f08bf5683e3dd7bebb385be0d2d4ea0a36cee6248acc9",
+   "review_basis": "公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
+  },
+  "assets/headers/unresolved-v1-1440.webp": {
+   "role": "mina-art",
+   "sha256": "9d44eff86eb5d1d9b75ef9a17aff958fa0cfd7324ee3ccfb58abf78b0e4ef89c",
+   "review_basis": "公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
+  },
+  "assets/headers/unresolved-v1-480.webp": {
+   "role": "mina-art",
+   "sha256": "8d41fbe35e9587a15b3dd64398b340209bdb331d8e85ac45ff28bc44dd44f797",
+   "review_basis": "公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
+  },
+  "assets/headers/unresolved-v1-960.webp": {
+   "role": "mina-art",
+   "sha256": "f5a3aae3afa79420c2a952ddf84271b3d2e0f7943509290850d38f6024425c74",
+   "review_basis": "公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
+  },
+  "assets/headers/venus-v1-1440.webp": {
+   "role": "mina-art",
+   "sha256": "fe0a9d02ef0720b7f6f77e2a8802e3c92359022e285991cd1d350f44e51e7d7a",
+   "review_basis": "公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
+  },
+  "assets/headers/venus-v1-480.webp": {
+   "role": "mina-art",
+   "sha256": "798f1cb83bb8f0b6e3d35453d94bad1172b2de5d5da1e3f455b885c063c38a69",
+   "review_basis": "公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
+  },
+  "assets/headers/venus-v1-960.webp": {
+   "role": "mina-art",
+   "sha256": "ecb91a88adf3dc189498dc9d7d0f5579da9b7ea078c616490a5b13dba42fb438",
+   "review_basis": "公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
+  },
+  "assets/headers/world-v2-1440.webp": {
+   "role": "mina-art",
+   "sha256": "9a1848f8ddd94fc7f97f989d0a49d988d581e1f5b61bfc672f2223534408494c",
+   "review_basis": "公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
+  },
+  "assets/headers/world-v2-480.webp": {
+   "role": "mina-art",
+   "sha256": "3465002918190cb164567b324e1bc482abe821a04619dda49f42abdccd3eeb48",
+   "review_basis": "公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
+  },
+  "assets/headers/world-v2-960.webp": {
+   "role": "mina-art",
+   "sha256": "345aba2430c6d1bf9e65b824ea6e6cfe710303cf17df6ab64df59a24caae99a6",
+   "review_basis": "公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
+  },
+  "assets/icons/mina-dogu.svg": {
+   "role": "interface-mark",
+   "sha256": "ce9835a372c0959ae4c6f4a385e2525cc1ef053eba6d01a3806187fbb18c9fde",
+   "review_basis": "既存のMINA署名・シンボル。挿絵に転用しない。"
+  },
+  "assets/illustrations/014ce4f75dc97369145b.webp": {
+   "role": "mina-art",
+   "sha256": "014ce4f75dc97369145bd240f6f3da1db539533511722f45dd06adf5116436e7",
+   "review_basis": "公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
+  },
+  "assets/illustrations/1b9ebca7713bd816bfa4.webp": {
+   "role": "mina-art",
+   "sha256": "1b9ebca7713bd816bfa454a580ecb136f1dbe2665de94bd8d6f6c5d820f5a5e9",
+   "review_basis": "公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
+  },
+  "assets/illustrations/1f654dc83aa902cca639.webp": {
+   "role": "mina-art",
+   "sha256": "1f654dc83aa902cca6393d3c5a5436ff8725559328676fa87398158cec0749c2",
+   "review_basis": "公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
+  },
+  "assets/illustrations/2b8e9ab82facab0b0760.webp": {
+   "role": "mina-art",
+   "sha256": "2b8e9ab82facab0b0760022c2e81e6b42429ba60df2b61d2988799d68df6a7c2",
+   "review_basis": "公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
+  },
+  "assets/illustrations/315ae1570c549e4b50ca.webp": {
+   "role": "mina-art",
+   "sha256": "315ae1570c549e4b50ca2e3f54f4a15a2b58272f0f1e2ca9e8b7d0a2fcceb9e2",
+   "review_basis": "公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
+  },
+  "assets/illustrations/31bb4e4294d2c2f23aa9.webp": {
+   "role": "mina-art",
+   "sha256": "31bb4e4294d2c2f23aa9f4e062cace99458f60b14af0f871c12154e50d0d67e1",
+   "review_basis": "公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
+  },
+  "assets/illustrations/31c4ab05c56b2877a641.webp": {
+   "role": "mina-art",
+   "sha256": "31c4ab05c56b2877a64128e52c823f9a811e09b7bbd3b100ad09f57a735cd217",
+   "review_basis": "公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
+  },
+  "assets/illustrations/392bb1e3fe2ba4a2f06b.webp": {
+   "role": "mina-art",
+   "sha256": "392bb1e3fe2ba4a2f06bcd9bdb7940655902a6ebc8b77b00762f5db1e08fb801",
+   "review_basis": "公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
+  },
+  "assets/illustrations/39a1896d6adcb77194fc.webp": {
+   "role": "mina-art",
+   "sha256": "39a1896d6adcb77194fc4f5005375341d512c597387fed573458a53468386eb4",
+   "review_basis": "公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
+  },
+  "assets/illustrations/3ba483b36fbcb93ccaf9.webp": {
+   "role": "mina-art",
+   "sha256": "3ba483b36fbcb93ccaf9ab401449d1395e06bd7b7c5909105170727593d247c0",
+   "review_basis": "公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
+  },
+  "assets/illustrations/48da678f39d63d1258b8.webp": {
+   "role": "mina-art",
+   "sha256": "48da678f39d63d1258b8d594736bbcbd01aa3a502e8ce989e2d8cd8f81415b7b",
+   "review_basis": "公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
+  },
+  "assets/illustrations/54b98cf4e56e30ce1c02.webp": {
+   "role": "mina-art",
+   "sha256": "54b98cf4e56e30ce1c02626a0c7807a1389aa096ad3676d1095a5a32c29eb739",
+   "review_basis": "公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
+  },
+  "assets/illustrations/5b3fb91dcc0bb0b5db74.webp": {
+   "role": "mina-art",
+   "sha256": "5b3fb91dcc0bb0b5db7488aae74b0bfd144a464acd92f93a7e1c1e9bede0a8c2",
+   "review_basis": "公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
+  },
+  "assets/illustrations/63efe0ba2c66f791aed9.webp": {
+   "role": "mina-art",
+   "sha256": "63efe0ba2c66f791aed976f8dfd16c9301957ca1b7e3b6c2c799b9f50c9dcda3",
+   "review_basis": "公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
+  },
+  "assets/illustrations/6d1fffca850883d30a1e.webp": {
+   "role": "mina-art",
+   "sha256": "6d1fffca850883d30a1ef89a32ed1a50cf3b01d7781f6c9314feb68126effef0",
+   "review_basis": "公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
+  },
+  "assets/illustrations/9b6f2eea410b1fb7217f.webp": {
+   "role": "mina-art",
+   "sha256": "9b6f2eea410b1fb7217f64e9dfbadb773a5ee0b92332a1a2b8d5c2b84b39983d",
+   "review_basis": "公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
+  },
+  "assets/illustrations/b161f7492bea4b840b08.webp": {
+   "role": "mina-art",
+   "sha256": "b161f7492bea4b840b08393042274dbba6d4f3d86177ce603bd9e3f3cc47ac65",
+   "review_basis": "公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
+  },
+  "assets/illustrations/bc59a14506468f36045b.webp": {
+   "role": "mina-art",
+   "sha256": "bc59a14506468f36045bafcdd767020bf6434ec12e55ab42eab14bafcc0512a8",
+   "review_basis": "公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
+  },
+  "assets/illustrations/c191cb3752ce0b748800.webp": {
+   "role": "mina-art",
+   "sha256": "c191cb3752ce0b748800c849896ff0592a7fc471fc9f9a487d55fe69fbc258b0",
+   "review_basis": "公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
+  },
+  "assets/illustrations/c9a7325d6d873b87ef25.webp": {
+   "role": "mina-art",
+   "sha256": "c9a7325d6d873b87ef258bc44932196f2fee8112001d8fd2a6651ef9a1e6b07a",
+   "review_basis": "公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
+  },
+  "assets/illustrations/d08d458a8159f0f83f63.webp": {
+   "role": "mina-art",
+   "sha256": "d08d458a8159f0f83f63851df53b80b9e3e6be107b1704669a94903583e9bd04",
+   "review_basis": "公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
+  },
+  "assets/illustrations/ee16b2d8f26407c07ce7.webp": {
+   "role": "mina-art",
+   "sha256": "ee16b2d8f26407c07ce74893341cacb2717d15a9c5f39617f459c1e646b81c43",
+   "review_basis": "公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
+  },
+  "assets/illustrations/f350657ad165e07e1332.webp": {
+   "role": "mina-art",
+   "sha256": "f350657ad165e07e133277525aa26fbf2d6ea164bb4fabc4516994f6baf47fcf",
+   "review_basis": "公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
+  },
+  "assets/illustrations/fd2283cb27fbbbb4e97e.webp": {
+   "role": "mina-art",
+   "sha256": "fd2283cb27fbbbb4e97ed8e52ca148972d98f876b918e9dfe17d0c1256aba469",
+   "review_basis": "公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
+  },
+  "assets/illustrations/observation/03-02-footprint-v1.webp": {
+   "role": "mina-art",
+   "sha256": "16b81c2fb7da50f36afa09845e9eb4e0496f3a7e590d006205cc489cf9e0b40a",
+   "review_basis": "特集2の承認済み挿絵と比較した観察画。土の板に残った足うら。黒い線で素材の質感を描き、ショッキングピンクを一つの観察点に限定。原資料と分けて掲載。"
+  },
+  "assets/illustrations/observation/03-03-worked-wood-v1.webp": {
+   "role": "mina-art",
+   "sha256": "3312d2bc20fd899957b8779fcb42583b29a893ec2b62baa1ea250f03686ccc85",
+   "review_basis": "特集2の承認済み挿絵と比較した観察画。木目と削り跡。黒い線で素材の質感を描き、ショッキングピンクを一つの観察点に限定。原資料と分けて掲載。"
+  },
+  "assets/illustrations/observation/03-06-soil-cut-v1.webp": {
+   "role": "mina-art",
+   "sha256": "ed94f89bc651252c67e945ce4e8c6ddb7ca7d5bdb26179145ac694d1eb31f21c",
+   "review_basis": "特集2の承認済み挿絵と比較した観察画。土に残る穴の輪郭。黒い線で素材の質感を描き、ショッキングピンクを一つの観察点に限定。原資料と分けて掲載。"
+  },
+  "assets/illustrations/observation/03-07-stone-arc-v1.webp": {
+   "role": "mina-art",
+   "sha256": "5ac0c3eae8f24c65be46a17a9c5a7afb1f4f0c9f9f765d5196b6dd2bcece4520",
+   "review_basis": "特集2の承認済み挿絵と比較した観察画。石が描くカーブ。黒い線で素材の質感を描き、ショッキングピンクを一つの観察点に限定。原資料と分けて掲載。"
+  },
+  "assets/illustrations/observation/03-08-clay-fracture-v1.webp": {
+   "role": "mina-art",
+   "sha256": "73c811f977aebd81c3fa2a784055dd9e9800a8644e3e0d9a36ca0eca9469732a",
+   "review_basis": "特集2の承認済み挿絵と比較した観察画。土偶の割れ口。黒い線で素材の質感を描き、ショッキングピンクを一つの観察点に限定。原資料と分けて掲載。"
+  },
+  "assets/illustrations/observation/03-09-plain-and-cord-v1.webp": {
+   "role": "mina-art",
+   "sha256": "0fcd924e749225e37604feacad9e8671ae34652dd86f9889a2e24caf23e3ad97",
+   "review_basis": "特集2の承認済み挿絵と比較した観察画。模様があるもの、ないもの。黒い線で素材の質感を描き、ショッキングピンクを一つの観察点に限定。原資料と分けて掲載。"
   }
  },
- "inline_svg":{
-  "atlas.html#1":{
-   "role":"evidence-diagram",
-   "sha256":"5836ade9e5933a9f2450a03b027f1b7a38449d2e91cf5db263995d7afe2031ba",
-   "review_basis":"既存の座標による遺跡地図。"
+ "inline_svg": {
+  "atlas.html#1": {
+   "role": "evidence-diagram",
+   "sha256": "5836ade9e5933a9f2450a03b027f1b7a38449d2e91cf5db263995d7afe2031ba",
+   "review_basis": "既存の座標による遺跡地図。"
   },
-  "chapters/01-07.html#1":{
-   "role":"evidence-diagram",
-   "sha256":"772f322290a6c93623872cb5b79d7405e31401ec0a3bd0bb0d571cb8a53ad2b0",
-   "review_basis":"特集の史料・位置・調査範囲を読む図。色と役割、出典との対応を確認。"
+  "chapters/01-07.html#1": {
+   "role": "evidence-diagram",
+   "sha256": "772f322290a6c93623872cb5b79d7405e31401ec0a3bd0bb0d571cb8a53ad2b0",
+   "review_basis": "特集の史料・位置・調査範囲を読む図。色と役割、出典との対応を確認。"
   },
-  "chapters/01-07.html#2":{
-   "role":"evidence-diagram",
-   "sha256":"4fb6816b606e89612ff718d46a926ec852344179dff7cc9231917731e401424b",
-   "review_basis":"特集の史料・位置・調査範囲を読む図。色と役割、出典との対応を確認。"
+  "chapters/01-07.html#2": {
+   "role": "evidence-diagram",
+   "sha256": "4fb6816b606e89612ff718d46a926ec852344179dff7cc9231917731e401424b",
+   "review_basis": "特集の史料・位置・調査範囲を読む図。色と役割、出典との対応を確認。"
   },
-  "chapters/01-08.html#1":{
-   "role":"evidence-diagram",
-   "sha256":"c9182bc1b24e1499b5bbb689eeb36760339b95320e353cf1d3bb0c0b156d2172",
-   "review_basis":"特集の史料・位置・調査範囲を読む図。色と役割、出典との対応を確認。"
+  "chapters/01-08.html#1": {
+   "role": "evidence-diagram",
+   "sha256": "c9182bc1b24e1499b5bbb689eeb36760339b95320e353cf1d3bb0c0b156d2172",
+   "review_basis": "特集の史料・位置・調査範囲を読む図。色と役割、出典との対応を確認。"
   },
-  "chapters/01-08.html#2":{
-   "role":"evidence-diagram",
-   "sha256":"9cc2a5d998997a4165e796f4a1c3dc8502950969a7165681c420e7abb77a75b1",
-   "review_basis":"特集の史料・位置・調査範囲を読む図。色と役割、出典との対応を確認。"
+  "chapters/01-08.html#2": {
+   "role": "evidence-diagram",
+   "sha256": "9cc2a5d998997a4165e796f4a1c3dc8502950969a7165681c420e7abb77a75b1",
+   "review_basis": "特集の史料・位置・調査範囲を読む図。色と役割、出典との対応を確認。"
   },
-  "chapters/01-08.html#3":{
-   "role":"evidence-diagram",
-   "sha256":"5759a7995f63c97ca63d889de479353f87a2b9a60cd482064c901177c4f60cd1",
-   "review_basis":"特集の史料・位置・調査範囲を読む図。色と役割、出典との対応を確認。"
+  "chapters/01-08.html#3": {
+   "role": "evidence-diagram",
+   "sha256": "5759a7995f63c97ca63d889de479353f87a2b9a60cd482064c901177c4f60cd1",
+   "review_basis": "特集の史料・位置・調査範囲を読む図。色と役割、出典との対応を確認。"
   },
-  "chapters/01-09.html#1":{
-   "role":"evidence-diagram",
-   "sha256":"d3f92ebe4df190d4abd15af726b18b3614e1a2d279dea4cf52dae18007b94256",
-   "review_basis":"特集の史料・位置・調査範囲を読む図。色と役割、出典との対応を確認。"
+  "chapters/01-09.html#1": {
+   "role": "evidence-diagram",
+   "sha256": "d3f92ebe4df190d4abd15af726b18b3614e1a2d279dea4cf52dae18007b94256",
+   "review_basis": "特集の史料・位置・調査範囲を読む図。色と役割、出典との対応を確認。"
   },
-  "chapters/01-13.html#1":{
-   "role":"evidence-diagram",
-   "sha256":"388d1b24049a3f4bc24d7fc4452a068bad5087697fa60977163dceb3dd9eda5d",
-   "review_basis":"特集の史料・位置・調査範囲を読む図。色と役割、出典との対応を確認。"
+  "chapters/01-13.html#1": {
+   "role": "evidence-diagram",
+   "sha256": "388d1b24049a3f4bc24d7fc4452a068bad5087697fa60977163dceb3dd9eda5d",
+   "review_basis": "特集の史料・位置・調査範囲を読む図。色と役割、出典との対応を確認。"
   },
-  "chapters/01-18.html#1":{
-   "role":"evidence-diagram",
-   "sha256":"8cac27194823c804adaefe17b82ca788caad2a093a7635a7a617711739114c40",
-   "review_basis":"特集の史料・位置・調査範囲を読む図。色と役割、出典との対応を確認。"
+  "chapters/01-18.html#1": {
+   "role": "evidence-diagram",
+   "sha256": "8cac27194823c804adaefe17b82ca788caad2a093a7635a7a617711739114c40",
+   "review_basis": "特集の史料・位置・調査範囲を読む図。色と役割、出典との対応を確認。"
   },
-  "chapters/01-18.html#2":{
-   "role":"evidence-diagram",
-   "sha256":"58527dea32bd035f9443ebd8655570cf7efb9bd152a3da2f446a47e0e828cbea",
-   "review_basis":"特集の史料・位置・調査範囲を読む図。色と役割、出典との対応を確認。"
+  "chapters/01-18.html#2": {
+   "role": "evidence-diagram",
+   "sha256": "58527dea32bd035f9443ebd8655570cf7efb9bd152a3da2f446a47e0e828cbea",
+   "review_basis": "特集の史料・位置・調査範囲を読む図。色と役割、出典との対応を確認。"
   },
-  "index.html#1":{
-   "role":"interface-mark",
-   "sha256":"d92092f5856c209d8f4d26774b30b99fbcb86bf6af5605862609872824df244b",
-   "review_basis":"既存のスライド操作用矢印。挿絵ではない。"
+  "index.html#1": {
+   "role": "interface-mark",
+   "sha256": "d92092f5856c209d8f4d26774b30b99fbcb86bf6af5605862609872824df244b",
+   "review_basis": "既存のスライド操作用矢印。挿絵ではない。"
   },
-  "index.html#2":{
-   "role":"interface-mark",
-   "sha256":"f613481eee7b18d21d0cd1c45aebdb16d974511170ee9cdf8a94346ae70cb7c4",
-   "review_basis":"既存のスライド操作用矢印。挿絵ではない。"
+  "index.html#2": {
+   "role": "interface-mark",
+   "sha256": "f613481eee7b18d21d0cd1c45aebdb16d974511170ee9cdf8a94346ae70cb7c4",
+   "review_basis": "既存のスライド操作用矢印。挿絵ではない。"
   }
  }
 }
