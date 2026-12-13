@@ -1885,6 +1885,186 @@
           "width": 1440
         }
       ]
+    },
+    {
+      "page": "objects/object-020.html",
+      "src": "assets/headers/object-020-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "常呂川河口遺跡の墓坑から出土したヒスイ製の玉二点。穴があり、片端が曲がる形の大きさが異なる",
+      "caption": "北見市の資料写真で手前に並ぶ、ヒスイ製の曲がった玉二点。奥の丸い玉や右の漆塗りの櫛とは分けて描いた。",
+      "kind": "artifact-reference",
+      "sources": [
+        {
+          "label": "北見市「常呂川河口遺跡墓坑出土品」代表的な資料",
+          "url": "https://www.city.kitami.lg.jp/administration/education/detail.php?content=11438"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/object-020-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/object-020-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/object-020-v1-1440.webp",
+          "width": 1440
+        }
+      ]
+    },
+    {
+      "page": "objects/object-027.html",
+      "src": "assets/headers/object-027-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "朝日遺跡出土の円窓付土器。丸く張った胴の上側に大きな円窓があり、下に台がつく",
+      "caption": "朝日遺跡の円窓付土器のうち、所蔵館の写真で左端に写る一点。胴の円い窓と、短く開いた台の位置を見比べたい。",
+      "kind": "artifact-reference",
+      "sources": [
+        {
+          "label": "あいち朝日遺跡ミュージアム「円窓付土器」",
+          "url": "https://aichi-asahi.jp/collection/191/"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/object-027-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/object-027-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/object-027-v1-1440.webp",
+          "width": 1440
+        }
+      ]
+    },
+    {
+      "page": "objects/object-030.html",
+      "src": "assets/headers/object-030-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "名柄出土の多鈕細文鏡の背面。二つの小さな鈕、外周の輪、下側に伸びるひび",
+      "caption": "名柄出土の多鈕細文鏡の背面。二つの小さな鈕と外周の輪が見える側を示し、表の反射面とは区別した。",
+      "kind": "artifact-reference",
+      "sources": [
+        {
+          "label": "文化遺産オンライン「多鈕細文鏡」",
+          "url": "https://online.bunka.go.jp/heritages/detail/553660"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/object-030-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/object-030-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/object-030-v1-1440.webp",
+          "width": 1440
+        }
+      ]
+    },
+    {
+      "page": "objects/object-031.html",
+      "src": "assets/headers/object-031-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "西本庄出土の大型銅鐸。上端に対の突起を持つ鈕、左右のひれに複数の丸い突起がある",
+      "caption": "西本庄出土の大型銅鐸。上の輪と左右のひれに並ぶ突起を、所蔵館の正面写真と照合した。",
+      "kind": "artifact-reference",
+      "sources": [
+        {
+          "label": "文化遺産オンライン「銅鐸」",
+          "url": "https://online.bunka.go.jp/heritages/detail/490370"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/object-031-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/object-031-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/object-031-v1-1440.webp",
+          "width": 1440
+        }
+      ]
+    },
+    {
+      "page": "objects/object-034.html",
+      "src": "assets/headers/object-034-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "楢原町出土の深鉢。広い口縁に突起があり、胴には左右に曲がる盛り上がった文様が残る",
+      "caption": "楢原町出土の深鉢形土器。突起のある口の縁と、胴の曲線や縦筋を描き、薄れた文様は補いすぎていない。",
+      "kind": "artifact-reference",
+      "sources": [
+        {
+          "label": "文化遺産オンライン「深鉢形土器」",
+          "url": "https://online.bunka.go.jp/heritages/detail/534546"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/object-034-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/object-034-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/object-034-v1-1440.webp",
+          "width": 1440
+        }
+      ]
+    },
+    {
+      "page": "objects/object-035.html",
+      "src": "assets/headers/object-035-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "宮ノ前出土の深鉢。口の手前に対の突起があり、胴に縄状の盛り上がりと渦巻きがある",
+      "caption": "宮ノ前出土の深鉢形土器。口縁の対になる突起、胴の渦巻き、下部の曲線を確認できる向きで描いた。底は補っていない。",
+      "kind": "artifact-reference",
+      "sources": [
+        {
+          "label": "文化遺産オンライン「深鉢形土器」",
+          "url": "https://online.bunka.go.jp/heritages/detail/480371"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/object-035-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/object-035-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/object-035-v1-1440.webp",
+          "width": 1440
+        }
+      ]
     }
   ]
 }

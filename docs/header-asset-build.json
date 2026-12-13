@@ -903,6 +903,49 @@
         }
       ]
     },
+    "object-020-v1": {
+      "options": {
+        "method": 6,
+        "pillow": "13.0.0",
+        "quality": 88,
+        "resampling": "LANCZOS",
+        "widths": [
+          480,
+          960,
+          1440
+        ]
+      },
+      "source_height": 1024,
+      "source_name": "exec-3b112332-24f0-432f-b7dd-0642381ea9b4.png",
+      "source_sha256": "399189e36b992e209991759b790961f72bd3d10b497f4eff9fbce22470fc3160",
+      "source_width": 1536,
+      "variants": [
+        {
+          "bytes": 14772,
+          "height": 320,
+          "sha256": "25cb46adaca900e26c5034d4d5a3f877b76c45ed4130ba5f5b9656355abfc923",
+          "src": "assets/headers/object-020-v1-480.webp",
+          "upscaled": false,
+          "width": 480
+        },
+        {
+          "bytes": 56076,
+          "height": 640,
+          "sha256": "a06a5a4152210e6cb8ff2e3485ed91dbe94548f683f5a2aa115bafe0c56bca98",
+          "src": "assets/headers/object-020-v1-960.webp",
+          "upscaled": false,
+          "width": 960
+        },
+        {
+          "bytes": 118796,
+          "height": 960,
+          "sha256": "783ba949fc672cc6e565ace5a577eb25fce153315e43d990875353e49a399d0c",
+          "src": "assets/headers/object-020-v1-1440.webp",
+          "upscaled": false,
+          "width": 1440
+        }
+      ]
+    },
     "object-022-v1": {
       "options": {
         "method": 6,
@@ -1118,6 +1161,49 @@
         }
       ]
     },
+    "object-027-v1": {
+      "options": {
+        "method": 6,
+        "pillow": "13.0.0",
+        "quality": 88,
+        "resampling": "LANCZOS",
+        "widths": [
+          480,
+          960,
+          1440
+        ]
+      },
+      "source_height": 1024,
+      "source_name": "proof-027.png",
+      "source_sha256": "abb1852d29909b28667742db000b8bbc78cbf8187c06d52895f54624d3d95e37",
+      "source_width": 1536,
+      "variants": [
+        {
+          "bytes": 18362,
+          "height": 320,
+          "sha256": "ea5f9a432505c329e6db46cf3784ff835c1df071f3befeb0eec90165c5b61ad4",
+          "src": "assets/headers/object-027-v1-480.webp",
+          "upscaled": false,
+          "width": 480
+        },
+        {
+          "bytes": 69556,
+          "height": 640,
+          "sha256": "c9612726cedb7db4dbd64c7b4ca7f4633297309d07567feb5d44a2a3b9a569c3",
+          "src": "assets/headers/object-027-v1-960.webp",
+          "upscaled": false,
+          "width": 960
+        },
+        {
+          "bytes": 140022,
+          "height": 960,
+          "sha256": "49db3a4277e908b55107557acc310f1dab02bc0160e22bdd436be740b8536ebc",
+          "src": "assets/headers/object-027-v1-1440.webp",
+          "upscaled": false,
+          "width": 1440
+        }
+      ]
+    },
     "object-028-v1": {
       "options": {
         "method": 6,
@@ -1199,6 +1285,178 @@
           "height": 960,
           "sha256": "b778de88e9e91131f260e92ae2c5484d2180067b282951d101b64059359d11a6",
           "src": "assets/headers/object-029-v1-1440.webp",
+          "upscaled": false,
+          "width": 1440
+        }
+      ]
+    },
+    "object-030-v1": {
+      "options": {
+        "method": 6,
+        "pillow": "13.0.0",
+        "quality": 88,
+        "resampling": "LANCZOS",
+        "widths": [
+          480,
+          960,
+          1440
+        ]
+      },
+      "source_height": 1024,
+      "source_name": "exec-55fd61e8-88e6-4a92-bb74-81eb13cf2897.png",
+      "source_sha256": "9c0b8484991527864200662cb5cbccbb25bfb4b2cb27ba3a60179f7ba4fbf05b",
+      "source_width": 1536,
+      "variants": [
+        {
+          "bytes": 21056,
+          "height": 320,
+          "sha256": "eeaf43df625142152108f03967f375876bf95869d223adf27b8667c532f00566",
+          "src": "assets/headers/object-030-v1-480.webp",
+          "upscaled": false,
+          "width": 480
+        },
+        {
+          "bytes": 96122,
+          "height": 640,
+          "sha256": "3453b8ae16acdabab5f0d01fa0fceffaaf64bb2baa7683ec2eb9498c85513542",
+          "src": "assets/headers/object-030-v1-960.webp",
+          "upscaled": false,
+          "width": 960
+        },
+        {
+          "bytes": 228020,
+          "height": 960,
+          "sha256": "e0d7e01af44db3321737f9b9fa6d439b0cd8f9602a5eccf2a81368051586cf1c",
+          "src": "assets/headers/object-030-v1-1440.webp",
+          "upscaled": false,
+          "width": 1440
+        }
+      ]
+    },
+    "object-031-v1": {
+      "options": {
+        "method": 6,
+        "pillow": "13.0.0",
+        "quality": 88,
+        "resampling": "LANCZOS",
+        "widths": [
+          480,
+          960,
+          1440
+        ]
+      },
+      "source_height": 1024,
+      "source_name": "exec-5a720cea-4ca0-4928-aee9-623c3c17c817.png",
+      "source_sha256": "2ced40c36ba253c6ffaa5d3c28ae333ea34c084a161f137cd6097200284d7406",
+      "source_width": 1536,
+      "variants": [
+        {
+          "bytes": 18198,
+          "height": 320,
+          "sha256": "1990edcf3b6b7da06351675deeb568aaf217a1e7e4477515ee3624144cf0779d",
+          "src": "assets/headers/object-031-v1-480.webp",
+          "upscaled": false,
+          "width": 480
+        },
+        {
+          "bytes": 76196,
+          "height": 640,
+          "sha256": "5f28fa7ad54f10e18e930619a38acccf46e4f8ffdf35d8c4b6c910348e45e366",
+          "src": "assets/headers/object-031-v1-960.webp",
+          "upscaled": false,
+          "width": 960
+        },
+        {
+          "bytes": 166178,
+          "height": 960,
+          "sha256": "97aa79f77477e5e9b19917b48d5001cf930cf178d69b9a5db7d96349ad4c1230",
+          "src": "assets/headers/object-031-v1-1440.webp",
+          "upscaled": false,
+          "width": 1440
+        }
+      ]
+    },
+    "object-034-v1": {
+      "options": {
+        "method": 6,
+        "pillow": "13.0.0",
+        "quality": 88,
+        "resampling": "LANCZOS",
+        "widths": [
+          480,
+          960,
+          1440
+        ]
+      },
+      "source_height": 1024,
+      "source_name": "exec-1c6753cd-25e3-454c-87c7-2405673a163d.png",
+      "source_sha256": "fbf0eed6ccd71eec426dae6f011c8c245f2ca5028faec36beea8b56983ab5195",
+      "source_width": 1536,
+      "variants": [
+        {
+          "bytes": 24754,
+          "height": 320,
+          "sha256": "28e20897c5786e873d384a3b568c1d6a9f1017435bcbfb3ca46222be29f8748b",
+          "src": "assets/headers/object-034-v1-480.webp",
+          "upscaled": false,
+          "width": 480
+        },
+        {
+          "bytes": 101436,
+          "height": 640,
+          "sha256": "0e68c03d731ad9aa5170f74deb09d6c557650d4e96794ced0297d0b8d775efa7",
+          "src": "assets/headers/object-034-v1-960.webp",
+          "upscaled": false,
+          "width": 960
+        },
+        {
+          "bytes": 220442,
+          "height": 960,
+          "sha256": "c23a7e5b04668453eab18eec9d56453909c23773be7a0060f9980b4c44996cb6",
+          "src": "assets/headers/object-034-v1-1440.webp",
+          "upscaled": false,
+          "width": 1440
+        }
+      ]
+    },
+    "object-035-v1": {
+      "options": {
+        "method": 6,
+        "pillow": "13.0.0",
+        "quality": 88,
+        "resampling": "LANCZOS",
+        "widths": [
+          480,
+          960,
+          1440
+        ]
+      },
+      "source_height": 1024,
+      "source_name": "exec-31382e5e-778d-4f29-9e3d-80651a272684.png",
+      "source_sha256": "f1c6e3db9b301950cd20b2bc14c6e00bdcb4e736ae2cd9c7d77976b71b46e169",
+      "source_width": 1536,
+      "variants": [
+        {
+          "bytes": 25710,
+          "height": 320,
+          "sha256": "744e64a728050ad987d6ffba09a78bbd851195726a1736a5bb2bff8796262fa6",
+          "src": "assets/headers/object-035-v1-480.webp",
+          "upscaled": false,
+          "width": 480
+        },
+        {
+          "bytes": 101398,
+          "height": 640,
+          "sha256": "e884f6b96763fdadf0f35bf6d5a62ff5764da301af7a43429adfec7588a52786",
+          "src": "assets/headers/object-035-v1-960.webp",
+          "upscaled": false,
+          "width": 960
+        },
+        {
+          "bytes": 220034,
+          "height": 960,
+          "sha256": "7866a1a66a1636505b6a47f60e0b22774f9b13167c0e1a5e597f974427c49e53",
+          "src": "assets/headers/object-035-v1-1440.webp",
           "upscaled": false,
           "width": 1440
         }
