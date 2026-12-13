@@ -1,0 +1,136 @@
+#!/usr/bin/env python3
+"""Reject unreviewed artwork and changed visual bytes before publishing MINA."""
+from __future__ import annotations
+import argparse, hashlib, json, re
+from html.parser import HTMLParser
+from pathlib import Path
+from urllib.parse import unquote, urlsplit
+
+ROOT = Path(__file__).resolve().parents[1]
+REGISTRY = "data/visual-brand-registry.json"
+YAMATAI = {"features/yamatai.html", *(f"chapters/01-{i:02}.html" for i in range(2,21))}
+ACCEPTABLE_ROLES = {"mina-art", "evidence-diagram", "evidence-photo", "interface-mark"}
+COLOR_ATTRIBUTES = re.compile(r"(?:\bfill|\bstroke|\bstop-color)\s*=\s*['\"](#(?:[0-9a-f]{6}|[0-9a-f]{3}))['\"]", re.I)
+SVG = re.compile(r"<svg\b[^>]*>.*?</svg\s*>", re.S|re.I)
+URLS = re.compile(r"""url\(\s*(?:"([^"]+)"|'([^']+)'|([^\s)]+))\s*\)""", re.I)
+IMAGE = re.compile(r"\.(?:png|jpe?g|gif|svg|webp|avif|ico|bmp|tiff?)$",re.I)
+
+def hash_bytes(data):
+    return hashlib.sha256(data).hexdigest()
+
+def css_urls(text):
+    return [next(i for i in m.groups() if i is not None) for m in URLS.finditer(text)]
+
+class Images(HTMLParser):
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.urls = []
+        self.errors = []
+    def handle_starttag(self, tag, pairs):
+        attrs = dict(pairs)
+        if tag in {"img","source","image","use","video","input"}:
+            keys = {"img":("src","data-src","srcset","data-srcset"),
+                    "source":("srcset","data-srcset"),
+                    "image":("href","xlink:href"), "use":("href","xlink:href"),
+                    "video":("poster",), "input":("src",)}[tag]
+            for key in keys:
+                value = attrs.get(key)
+                if not value: continue
+                if key.endswith("srcset"):
+                    if "data:" in value.lower(): self.errors.append("data: srcset is not a reviewed asset")
+                    self.urls.extend(item.strip().split()[0] for item in value.split(",") if item.strip())
+                else: self.urls.append(value)
+        if tag in {"object","canvas","embed"}:
+            self.errors.append(f"unreviewed visual container <{tag}>")
+        if attrs.get("style"): self.urls.extend(css_urls(attrs["style"]))
+
+def rel_asset(root, page, value):
+    if value.startswith("#"): return None
+    u = urlsplit(value)
+    if u.netloc or u.scheme:
+        raise ValueError(f"unreviewed remote or embedded visual {value[:120]}")
+    src = unquote(u.path)
+    if not src: return None
+    if src.startswith("/jomon-yayoi/"):
+        target = root / src.removeprefix("/jomon-yayoi/")
+    elif src.startswith("/"):
+        raise ValueError(f"image outside the site: {src}")
+    else:
+        target = (root/page).parent / src
+    return target.resolve().relative_to(root).as_posix()
+
+def is_neutral(color):
+    raw = color.lower().lstrip("#")
+    if len(raw)==3: raw="".join(c+c for c in raw)
+    return raw[:2]==raw[2:4]==raw[4:6]
+
+def inventory(root):
+    paths, vectors, issues = {}, {}, []
+    pages = sorted(p for p in root.rglob("*.html") if ".git" not in p.relative_to(root).parts)
+    for file in pages:
+        page=file.relative_to(root).as_posix()
+        s=file.read_text()
+        h=Images();h.feed(s)
+        for block in re.findall(r"<style\b[^>]*>(.*?)</style>",s,re.S|re.I):h.urls.extend(css_urls(block))
+        issues.extend((page,error) for error in h.errors)
+        if re.search(r"""class\s*=\s*['\"][^'\"]*\byt-object(?:\s|['\"])""",s):issues.append((page,"retired decorative pictogram (.yt-object)"))
+        for i,m in enumerate(SVG.finditer(s),1):
+            key=f"{page}#{i}"
+            raw=m.group()
+            vectors[key]=hash_bytes(raw.encode())
+            if page in YAMATAI:
+                for color in COLOR_ATTRIBUTES.findall(raw):
+                    if color.lower()!="#ff49c6" and not is_neutral(color):
+                        issues.append((key,f"off-palette illustration colour {color}"))
+        for url in h.urls:
+            try:
+                asset=rel_asset(root,page,url)
+                if asset:paths.setdefault(asset,set()).add(page)
+            except ValueError as e: issues.append((page,str(e)))
+    for file in sorted((root/"assets").rglob("*.css")):
+        page=file.relative_to(root).as_posix()
+        for value in css_urls(file.read_text()):
+            if not value.startswith(("http:","https:","//","data:")) and not IMAGE.search(urlsplit(value).path):
+                continue
+            try:
+                asset=rel_asset(root,page,value)
+                if asset:paths.setdefault(asset,set()).add(page)
+            except ValueError as e: issues.append((page,str(e)))
+    return paths,vectors,issues,len(pages)
+
+def check(root):
+    expected=json.loads((root / REGISTRY).read_text())
+    if expected.get("version")!=1: raise ValueError("Unsupported visual registry version")
+    contents,vectors,issues,n=inventory(root)
+    for maps in (expected["assets"],expected["inline_svg"]):
+        for key,value in maps.items():
+            if value.get("role") not in ACCEPTABLE_ROLES or not value.get("review_basis"):
+                issues.append((key,"visual role and review basis are required"))
+    for src, pages in contents.items():
+        path=root/src; label=", ".join(sorted(pages)[:3])
+        known=expected["assets"].get(src)
+        if not known:issues.append((label,f"unreviewed artwork: {src}"))
+        elif not path.is_file() or hash_bytes(path.read_bytes())!=known.get("sha256"):
+            issues.append((label,f"missing or changed reviewed artwork: {src}"))
+    for key,digest in vectors.items():
+        known=expected["inline_svg"].get(key)
+        if not known or digest!=known.get("sha256"):
+            issues.append((key,"new or changed inline SVG needs visual review"))
+    return issues, n, len(contents), len(vectors)
+
+def main():
+    parser=argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--root",type=Path,default=ROOT)
+    parser.add_argument("--inventory",action="store_true",help="Print candidate assets for review without approving them")
+    args=parser.parse_args()
+    root=args.root.resolve()
+    if args.inventory:
+        a,b,issues,n=inventory(root)
+        for k,v in a.items():print(k,sorted(v))
+        for k,v in b.items():print(k,v)
+    else:
+        issues,n,assets,svgs=check(root)
+        print(f"MINA visual review gate: {n} HTML pages, {assets} image assets, {svgs} inline SVG; {len(issues)} error(s).")
+    for where,error in issues:print(f"{where}: {error}")
+    return int(bool(issues))
+if __name__=="__main__":raise SystemExit(main())

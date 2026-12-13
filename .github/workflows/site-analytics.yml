@@ -1,4 +1,4 @@
-name: Verify site-wide analytics
+name: Verify site-wide analytics and visual brand
 
 on:
   push:
@@ -16,3 +16,5 @@ jobs:
       - uses: actions/checkout@v4
       - name: Require the configured tag on every HTML page
         run: python3 tools/apply_site_analytics.py --check
+      - name: Reject unreviewed visual assets and off-brand feature drawings
+        run: python3 tools/check_visual_brand.py

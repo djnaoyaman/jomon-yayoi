@@ -11,7 +11,6 @@
 .yt-panel { border-top: 3px solid #352c31; }
 .yt-panel h3,.yt-track h3 { margin: .22rem 0 .25rem; font-size: clamp(1.05rem,2.4vw,1.32rem); line-height: 1.4; }
 .yt-panel p:not(.yme-label),.yt-track p,.yt-mode p:not(.yme-label),.yt-rubbing p { font-size: .93rem; line-height: 1.6; }
-.yt-object { display: block; width: 5.5rem; height: 4.5rem; max-width: 100%; margin-bottom: .12rem; }
 .yt-timeline { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); list-style: none; padding: 0; margin: 0; column-gap: .65rem; }
 .yt-timeline li { border-top: 2px solid #6d5b67; padding: .55rem .35rem .48rem; background: #fcf6f9; line-height: 1.6; }
 .yt-timeline span { color: #94105c; display: block; font-size: .85rem; letter-spacing: .08em; font-weight: 760; }
@@ -41,7 +40,6 @@
 .yt-sea { background: #fcf6f9; border: 1px solid #ddced7; padding: .75rem clamp(.75rem,3vw,1.5rem); }
 .yt-sea svg { max-width: 600px; margin: auto; }
 .yt-sea p { font-size: .9rem; }
-.yt-fork>.yt-object { margin: auto; }
 .yt-fork>.yme-label { text-align: center; margin: .1rem 0 .65rem; }
 .yt-mirror { display: grid; grid-template-columns: minmax(0,1.27fr) minmax(0,.73fr); gap: .9rem; margin: 1rem 0 .8rem; align-items: center; }
 .yt-mirror figure { margin: 0; min-width: 0; }
@@ -68,4 +66,82 @@
  .yt-timeline { grid-template-columns: repeat(2,minmax(0,1fr)); gap: .55rem; }
  .yt-line-keys div { display: block; }
  .yt-next a+a { margin-inline-start: 0; display: block; margin-top: .25rem; }
+}
+
+/* MINA evidence plates: editorial typography, no ornamental pictograms. */
+.yt-grid { gap:clamp(.8rem,2.6vw,1.6rem); }
+.yt-grid .yt-panel {
+  position:relative;
+  background:#fff;
+  color:#171717;
+  border:0;
+  border-top:2px solid #171717;
+  padding:clamp(.65rem,2.2vw,1.1rem) .12rem .6rem;
+}
+.yt-grid .yt-panel::before {
+  position:absolute;
+  top:-2px; left:0;
+  inline-size:2.4rem; block-size:3px;
+  background:#ff49c6;
+  content:"";
+}
+.yt-grid .yt-panel .yme-label { color:#171717; }
+.yt-grid .yt-panel h3 { font-size:clamp(1.06rem,2.15vw,1.32rem); line-height:1.58; }
+.yt-grid .yt-panel p { line-height:1.75; }
+.yt-paper,.yt-letters,.yt-track,.yt-mode,.yt-rubbing,.yt-sea,.yt-timeline li,.yt-book {
+  background:#fff;
+  border-color:#d8d8d8;
+}
+.yt-paper mark,.yt-letters mark,.yme-type mark {
+  color:#171717;
+  background:#fff;
+  text-decoration:underline solid #ff49c6 3px;
+  text-underline-offset:.18em;
+}
+.yt-mode-buttons button[aria-pressed=true] {
+  color:#171717;
+  background:#ff49c6;
+  border-color:#171717;
+}
+.yt-timeline li,.yt-book { border-top-color:#ff49c6; }
+.yt-sea b { text-decoration:underline solid #ff49c6 2px; text-underline-offset:.18em; }
+.yt-evidence-count {
+  display:flex;
+  gap:.32em;
+  align-items:baseline;
+  color:#171717;
+  padding:.2em 0 .35em;
+  font-weight:640;
+  line-height:1.2;
+}
+.yt-evidence-count strong {
+  font-size:clamp(2rem,6vw,3rem);
+  font-variant-numeric:tabular-nums;
+  border-bottom:3px solid #ff49c6;
+}
+.yme-grid .yme-card { background:#fff; border-color:#d8d8d8; border-top-color:#171717; }
+.yt-fork > .yme-label { text-align:start; color:#171717; margin:0 0 .8rem; }
+body .yt-first p.yt-look { background:#fff; border-color:#ff49c6; color:#171717; }
+.yt-first .yt-look b { color:#171717; }
+.yt-first .yt-first-findings div { background:#fff; border-top-color:#171717; }
+.yt-first .yt-first-findings dt { color:#171717; }
+.yt-first .yt-first-findings dt::before {
+  content:""; display:inline-block; vertical-align:.24em;
+  inline-size:.62em; block-size:3px; margin-inline-end:.42em; background:#ff49c6;
+}
+.yt-first .yt-first-findings div+div dt::before { background:#171717; }
+.yt-plate-no {
+  display:inline-block;
+  margin-inline-end:.62rem;
+  font-size:.9em;
+  font-feature-settings:"tnum";
+  letter-spacing:.1em;
+  background:linear-gradient(transparent 62%,#ff49c6 62%);
+}
+.yt-proof-line {
+  margin:.55rem 0 .72rem;
+  color:#171717;
+  font:700 clamp(1.22rem,3.2vw,1.7rem)/1.62 "Noto Serif CJK JP","Yu Mincho",serif;
+  letter-spacing:.045em;
+  text-wrap:balance;
 }
