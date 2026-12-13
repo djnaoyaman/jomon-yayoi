@@ -1,23 +1,63 @@
-/* Authored evidence plates for Feature 02. Site palette: white, neutral ink and MINA pink. */
-.transition-feature .mina-evidence{--ep-ink:#171717;--ep-pink:#ff49c6;display:grid;gap:.65rem;margin:.75rem 0 1.15rem;padding:clamp(.65rem,2.3vw,1.1rem);border:1px solid #d8d8d8;border-top:3px solid var(--ep-ink);background:#fff;color:var(--ep-ink);min-width:0}
-.transition-feature .mina-evidence-label{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;column-gap:1rem;row-gap:.15rem;font-size:.74rem;font-weight:760;letter-spacing:.105em;line-height:1.35}
-.transition-feature .mina-evidence-label span:first-child{border-bottom:3px solid var(--ep-pink);padding-bottom:.12rem}
-.transition-feature .mina-evidence-art{display:block;width:100%;height:auto;max-width:100%;border:1px solid #e1e1e1}
-.transition-feature .mina-evidence--trace > .mina-evidence-art{max-width:650px;margin-inline:auto}
-.transition-feature .mina-evidence-grid{display:grid;gap:.65rem;min-width:0;margin:0;padding:0;list-style:none}
-.transition-feature .mina-evidence-grid.cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}
-.transition-feature .mina-evidence-grid.cols-3{grid-template-columns:repeat(3,minmax(0,1fr))}
-.transition-feature .mina-evidence-cell{display:flex;flex-direction:column;gap:.4rem;min-width:0;margin:0;padding:0}
-.transition-feature .mina-evidence .mina-evidence-cell h3{font-size:clamp(.87rem,2.5vw,1.08rem);line-height:1.45;margin:0;overflow-wrap:anywhere}
-.transition-feature .mina-evidence-cell h3 span{margin-right:.27em;font-size:.71em;display:inline-block;border-bottom:2px solid var(--ep-pink)}
-.transition-feature .mina-evidence .mina-evidence-cell > p{font-size:.88rem;line-height:1.5;margin:0;overflow-wrap:anywhere}
-.transition-feature .mina-evidence .mina-evidence-answer{min-width:0;width:100%;margin:0;border:1px solid #bdbdbd;background:#fff;color:var(--ep-ink);border-inline-start:4px solid var(--ep-pink)}
-.transition-feature .mina-evidence .mina-evidence-answer summary{cursor:pointer;padding:.55rem .65rem;min-block-size:44px;font-size:.92rem;font-weight:760;line-height:1.55}
-.transition-feature .mina-evidence .mina-evidence-answer[open] summary{border-bottom:1px solid #d8d8d8}
-.transition-feature .mina-evidence .mina-evidence-answer summary:focus-visible{outline:2px solid var(--ep-ink);outline-offset:3px}
-.transition-feature .mina-evidence .mina-evidence-answer p{padding:.6rem .65rem;margin:0;font-size:.9rem;line-height:1.72}
-.transition-feature .mina-evidence--trace:has(details[open]) .mina-evidence-ridge{stroke:#ff49c6}
-.transition-feature .mina-evidence--trace:has(details[open]) .mina-evidence-marks{fill:#ff49c6}
-.transition-feature .mina-evidence figcaption{font-size:.86rem;line-height:1.63;margin:0;overflow-wrap:anywhere}
-.transition-feature .mina-evidence figcaption a{text-underline-offset:.16em}
-@media(max-width:410px){.transition-feature .mina-evidence-grid.cols-3{gap:.4rem}.transition-feature .mina-evidence-grid.cols-2 .mina-evidence-cell h3{min-block-size:2.9em}}
+/* Evidence readings, set as editorial typography rather than illustration placeholders. */
+.transition-feature .mina-evidence {
+  --reading-ink: #181818;
+  --reading-spot: #ff49c6;
+  color: var(--reading-ink);
+  margin: 1.3rem 0 1.5rem;
+  border-block: 1px solid currentColor;
+  padding: 1.05rem 0 1.2rem;
+  scroll-margin-top: 1rem;
+}
+.mina-evidence .mina-evidence-kicker {
+  width: fit-content;
+  color: #141414;
+  background: var(--reading-spot);
+  padding: .12em .5em;
+  margin: 0 0 .5rem;
+  font-size: .875rem;
+  font-weight: 730;
+  letter-spacing: .12em;
+}
+.mina-evidence > h3 {
+  font-size: clamp(1.3rem, 4.3vw, 1.9rem);
+  margin: 0 0 .65rem;
+  line-height: 1.45;
+}
+.mina-evidence .mina-evidence-sequence { display: block; padding: 0; margin: .35rem 0 1rem; }
+.mina-evidence-sequence > li {
+  display: grid;
+  grid-template-columns: 4.25rem minmax(0,1fr);
+  align-items: baseline;
+  gap: .65rem;
+  list-style: none;
+  border-bottom: 1px solid #dedede;
+  margin: 0;
+  padding: .54rem 0;
+}
+.mina-evidence .mina-evidence-answer { border-bottom: 1px solid #dedede; }
+.mina-evidence-answer > summary {
+  display: list-item;
+  align-content: center;
+  min-block-size: 44px;
+  cursor: pointer;
+  margin: 0;
+  padding-block: .25rem;
+  font-weight: 700;
+  line-height: 1.5;
+}
+.mina-evidence-answer > summary:focus-visible,
+.mina-evidence-source a:focus-visible { outline: 2px solid #191919; outline-offset: 3px; }
+.mina-evidence-answer > p { margin: .15rem 0 .75rem; }
+.mina-evidence .mina-evidence-source { margin: .55rem 0 0; line-height: 1.65; }
+.mina-evidence-source a {
+  display: inline-flex;
+  align-items: center;
+  min-block-size: 44px;
+  color: var(--reading-ink);
+  text-decoration: underline;
+  text-decoration-color: #a8196d;
+  text-underline-offset: .23em;
+}
+.mina-evidence .mina-observation-plate { margin: .8rem 0; }
+.mina-observation-plate img { display: block; width: 100%; height: auto; }
+.mina-observation-plate figcaption { margin-top: .35rem; color: #424242; font-size: .9rem; line-height: 1.65; }

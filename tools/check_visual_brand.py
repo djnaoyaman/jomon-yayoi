@@ -16,6 +16,22 @@ RETIRED_TRANSITION_PLATES = {
     "54b98cf4e56e30ce1c02.webp", "ee16b2d8f26407c07ce7.webp", "5b3fb91dcc0bb0b5db74.webp",
     "63efe0ba2c66f791aed9.webp",
 }
+RETIRED_DRAFT_ARTWORK = {
+    "1b9ebca7713bd816bfa4.webp",
+    "1f654dc83aa902cca639.webp",
+    "31bb4e4294d2c2f23aa9.webp",
+    "31c4ab05c56b2877a641.webp",
+    "392bb1e3fe2ba4a2f06b.webp",
+    "39a1896d6adcb77194fc.webp",
+    "3ba483b36fbcb93ccaf9.webp",
+    "6d1fffca850883d30a1e.webp",
+    "9b6f2eea410b1fb7217f.webp",
+    "bc59a14506468f36045b.webp",
+    "c191cb3752ce0b748800.webp",
+    "c9a7325d6d873b87ef25.webp",
+    "d08d458a8159f0f83f63.webp",
+    "f350657ad165e07e1332.webp",
+}
 ACCEPTABLE_ROLES = {"mina-art", "evidence-diagram", "evidence-photo", "interface-mark"}
 COLOR_ATTRIBUTES = re.compile(r"(?:\bfill|\bstroke|\bstop-color)\s*=\s*['\"](#(?:[0-9a-f]{6}|[0-9a-f]{3}))['\"]", re.I)
 SVG = re.compile(r"<svg\b[^>]*>.*?</svg\s*>", re.S|re.I)
@@ -77,6 +93,8 @@ def inventory(root):
     for file in pages:
         page=file.relative_to(root).as_posix()
         s=file.read_text()
+        if re.search(r"図解試作|正式挿絵の考証は未完了|画風見本",s):
+            issues.append((page,"public placeholder or draft visual caption"))
         h=Images();h.feed(s)
         for block in re.findall(r"<style\b[^>]*>(.*?)</style>",s,re.S|re.I):h.urls.extend(css_urls(block))
         issues.extend((page,error) for error in h.errors)
@@ -94,6 +112,8 @@ def inventory(root):
                 asset=rel_asset(root,page,url)
                 if asset and page in TRANSITION and Path(asset).name in RETIRED_TRANSITION_PLATES:
                     issues.append((page, f"retired placeholder plate ({asset})"))
+                if asset and Path(asset).name in RETIRED_DRAFT_ARTWORK:
+                    issues.append((page,f"retired draft art ({asset})"))
                 if asset:paths.setdefault(asset,set()).add(page)
             except ValueError as e: issues.append((page,str(e)))
     for file in sorted((root/"assets").rglob("*.css")):
@@ -103,6 +123,8 @@ def inventory(root):
                 continue
             try:
                 asset=rel_asset(root,page,value)
+                if asset and Path(asset).name in RETIRED_DRAFT_ARTWORK:
+                    issues.append((page,f"retired draft art ({asset})"))
                 if asset:paths.setdefault(asset,set()).add(page)
             except ValueError as e: issues.append((page,str(e)))
     return paths,vectors,issues,len(pages)

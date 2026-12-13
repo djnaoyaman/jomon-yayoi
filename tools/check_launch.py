@@ -49,7 +49,7 @@ REQUIRED_META = (
     "twitter:card", "twitter:title", "twitter:description", "twitter:image",
     "twitter:image:alt",
 )
-PAGE_TYPES = {"WebPage", "CollectionPage", "SearchResultsPage", "AboutPage"}
+PAGE_TYPES = {"WebPage", "CollectionPage", "SearchResultsPage", "AboutPage", "ProfilePage"}
 
 
 def stamp() -> str:

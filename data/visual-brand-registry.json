@@ -52,6 +52,21 @@
    "sha256":"0f410e3e8696d0fd8276e69bc716e1e40432cd1768e09c2c8c1624ec87cc1272",
    "review_basis":"公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
   },
+  "assets/features/transition-clay-ridge-engraving-v1.webp":{
+   "role":"mina-art",
+   "sha256":"08775e6527a37e7c49b28f5d1be82cf2e7e905e01c838f0e64f08530f993c20b",
+   "review_basis":"特集01の扉、特集02の稲穂・土器の絵と比較し、粘土の細密な線、白の余白と読む位置を囲む一点のピンクを確認。原資料は研究班の図1に分離。"
+  },
+  "assets/features/transition-paddy-traces-engraving-v1.webp":{
+   "role":"mina-art",
+   "sha256":"18871a97975e18eaf3575cbc13cfebf62e6611b3e336ea31623c5ba74ad952c6",
+   "review_basis":"特集01の扉、特集02の稲穂と比較し、粒の陰影と田面の細線、水の通り道の一点のピンク、実測図・縮尺ではないことの明示を確認。"
+  },
+  "assets/features/transition-timber-engraving-v1.webp":{
+   "role":"mina-art",
+   "sha256":"60336f8d53c4716fed8e112300609398147ea9e3e2f28e7aee4d8b8faf0a0ffb",
+   "review_basis":"基準画と比較し、木口の年輪と木肌の別々の黒線、白地、読む輪を示す一点のピンク、資料と明確に区別した説明を確認。"
+  },
   "assets/features/yamatai-mirror-j5800.webp":{
    "role":"evidence-photo",
    "sha256":"98f227f1e1da4c3f7fd383d2d8c43a08833cc4a5ce8571a831c7585594546ad5",
@@ -578,36 +593,6 @@
    "role":"evidence-diagram",
    "sha256":"58527dea32bd035f9443ebd8655570cf7efb9bd152a3da2f446a47e0e828cbea",
    "review_basis":"特集の史料・位置・調査範囲を読む図。色と役割、出典との対応を確認。"
-  },
-  "chapters/02-02.html#1":{
-   "sha256":"7a333e15e34389bd7f4f6d86c79658d588ac9aae662be24b7533a384bd81463a",
-   "role":"evidence-diagram",
-   "review_basis":"同じ木が育つ・切られる・使われる。歴博 坂本稔の研究報告を照合。一般模式図。。白・黒・ショッキングピンク。PCとスマホで見た目を確認。"
-  },
-  "chapters/02-02.html#2":{
-   "sha256":"0fe6d492b452703d1e3d7d04b8b0e1c411ff7c04ef732c7b8d55d55525ca5e87",
-   "role":"evidence-diagram",
-   "review_basis":"同じ木が育つ・切られる・使われる。歴博 坂本稔の研究報告を照合。一般模式図。。白・黒・ショッキングピンク。PCとスマホで見た目を確認。"
-  },
-  "chapters/02-02.html#3":{
-   "sha256":"6c94329345f78c9274c414c48ae67514344def6261e2a5626d7dc1b714d47e6c",
-   "role":"evidence-diagram",
-   "review_basis":"同じ木が育つ・切られる・使われる。歴博 坂本稔の研究報告を照合。一般模式図。。白・黒・ショッキングピンク。PCとスマホで見た目を確認。"
-  },
-  "chapters/02-05.html#1":{
-   "sha256":"afd11f5cba83e551ac7ea652483a1f178e80b63cc62a23f9c8924ab2a2b36cc6",
-   "role":"evidence-diagram",
-   "review_basis":"清水が丘遺跡の土器の表面7圧痕。共同研究発表 図1・本文で確認した関係だけを一般化。実物の復元ではない。。白・黒・ショッキングピンク。PCとスマホで見た目を確認。"
-  },
-  "chapters/02-06.html#1":{
-   "sha256":"221301ff43f7e32f26227e68fa6ce4f8a27bfa4236691789ae74e2a7bdff706d",
-   "role":"evidence-diagram",
-   "review_basis":"米粒と登呂遺跡の田の区画・水路の異なる証拠。静岡市立登呂博物館の発掘解説に基づく一般模式図。。白・黒・ショッキングピンク。PCとスマホで見た目を確認。"
-  },
-  "chapters/02-06.html#2":{
-   "sha256":"9306ab87234da8fdc9797f9dac0a93b3f288bfcfa7322fab1803ecc4ea5e1f44",
-   "role":"evidence-diagram",
-   "review_basis":"米粒と登呂遺跡の田の区画・水路の異なる証拠。静岡市立登呂博物館の発掘解説に基づく一般模式図。。白・黒・ショッキングピンク。PCとスマホで見た目を確認。"
   },
   "index.html#1":{
    "role":"interface-mark",
