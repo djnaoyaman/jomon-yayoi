@@ -3221,6 +3221,198 @@
           "width": 1440
         }
       ]
+    },
+    {
+      "page": "objects/object-036.html",
+      "src": "assets/headers/object-036-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "菅生字中出土の深鉢形土器。厚く内に返る口縁と、縦長の胴を走る縄目の文様を描いた挿絵",
+      "caption": "厚い口縁の下に細い縄目が続く深鉢。東京都あきる野市菅生字中出土の資料写真に基づく挿絵。",
+      "kind": "artifact-reference",
+      "sources": [
+        {
+          "label": "文化遺産オンライン：資料写真と解説",
+          "url": "https://api.online.bunka.go.jp/heritages/detail/484486"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/object-036-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/object-036-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/object-036-v1-1440.webp",
+          "width": 1440
+        }
+      ]
+    },
+    {
+      "page": "objects/object-038.html",
+      "src": "assets/headers/object-038-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "田柄貝塚の釣針の関連資料。形の異なる五つの鹿角の資料を横に並べた挿絵",
+      "caption": "田柄貝塚から出土した鹿角の資料を、掲載写真と同じ向きと並びで示す挿絵。現地の出土配置を示したものではない。",
+      "kind": "artifact-reference",
+      "sources": [
+        {
+          "label": "文化遺産オンライン：資料写真と解説",
+          "url": "https://online.bunka.go.jp/heritages/detail/90859"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/object-038-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/object-038-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/object-038-v1-1440.webp",
+          "width": 1440
+        }
+      ]
+    },
+    {
+      "page": "objects/object-051.html",
+      "src": "assets/headers/object-051-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "登呂遺跡で見つかった田下駄の板。両端が丸く中央に四つの細い孔がある木製品の挿絵",
+      "caption": "登呂遺跡の田下駄の板を一枚選んで描いた。國學院大學公開の発掘写真2729に写る上側の資料で、現代の復元品ではない。",
+      "kind": "artifact-reference",
+      "sources": [
+        {
+          "label": "國學院大學：登呂遺跡編 写真番号2729（PDF）",
+          "url": "https://www2.kokugakuin.ac.jp/frontier/publication/ob1.pdf#page=323"
+        },
+        {
+          "label": "文化遺産オンライン：登呂遺跡出土品（一括）",
+          "url": "https://online.bunka.go.jp/heritages/detail/274692"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/object-051-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/object-051-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/object-051-v1-1440.webp",
+          "width": 1440
+        }
+      ]
+    },
+    {
+      "page": "objects/object-056.html",
+      "src": "assets/headers/object-056-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "比丘尼屋敷墳墓出土のガラス製勾玉。弧を描く五点を、形や大きさの違いが分かるよう並べた挿絵",
+      "caption": "比丘尼屋敷墳墓の装身具のうち、ガラス製勾玉五点に絞った挿絵。もとの埋葬時の並びではなく、公開写真に基づいている。",
+      "kind": "artifact-reference",
+      "sources": [
+        {
+          "label": "文化遺産オンライン：資料写真と解説",
+          "url": "https://online.bunka.go.jp/heritages/detail/519592"
+        },
+        {
+          "label": "文化遺産オンライン：同じ墳墓の管玉",
+          "url": "https://online.bunka.go.jp/heritages/detail/545269"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/object-056-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/object-056-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/object-056-v1-1440.webp",
+          "width": 1440
+        }
+      ]
+    },
+    {
+      "page": "objects/object-071.html",
+      "src": "assets/headers/object-071-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "桜馬場遺跡の2007年度出土品の一つ。縁に沿う細い線と中央寄りの盛り上がりが残る銅鏡片の挿絵",
+      "caption": "桜馬場遺跡の資料集合写真から、弧状の銅鏡片を一つ選んだ。欠けた部分は復元していない。",
+      "kind": "artifact-reference",
+      "sources": [
+        {
+          "label": "文化遺産オンライン：資料写真と解説",
+          "url": "https://online.bunka.go.jp/heritages/detail/400695"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/object-071-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/object-071-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/object-071-v1-1440.webp",
+          "width": 1440
+        }
+      ]
+    },
+    {
+      "page": "objects/object-076.html",
+      "src": "assets/headers/object-076-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "平原1号墓から出た内行花文鏡の10号鏡。中央の盛り上がり、残る円環、割れた痕を描いた挿絵",
+      "caption": "平原1号墓の出土品から、糸島市の公開写真に載る内行花文鏡10号を選んだ挿絵。失われた模様は補っていない。",
+      "kind": "artifact-reference",
+      "sources": [
+        {
+          "label": "糸島市：平原1号墓の内行花文鏡10号",
+          "url": "https://www.city.itoshima.lg.jp/s033/010/020/010/010/240/20180620110227.html"
+        },
+        {
+          "label": "文化遺産オンライン：平原方形周溝墓出土品",
+          "url": "https://online.bunka.go.jp/heritages/detail/188462"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/object-076-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/object-076-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/object-076-v1-1440.webp",
+          "width": 1440
+        }
+      ]
     }
   ]
 }
