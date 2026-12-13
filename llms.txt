@@ -8,6 +8,7 @@
 
 - [教科書のトップ](https://djnaoyaman.github.io/jomon-yayoi/)
 - [全記事検索](https://djnaoyaman.github.io/jomon-yayoi/library.html)
+- [編者について](https://djnaoyaman.github.io/jomon-yayoi/about/editor.html): 宮崎直哉が教科書をつくった背景と、本人のnoteに掲載した4本のエッセイ。
 - [邪馬台国はどこにあったのか？](https://djnaoyaman.github.io/jomon-yayoi/features/yamatai.html): 邪馬台国はどこにあったのか？ 魏志倭人伝の方角・距離・日数を読み、九州説と畿内説を比較。卑弥呼、吉野ヶ里遺跡、纒向遺跡を手がかりに、所在地を決めきれない理由を出典とともにたどります。
 - [縄文時代と弥生時代の決定的な違い。](https://djnaoyaman.github.io/jomon-yayoi/features/transition.html): 縄文時代と弥生時代は何が違う？ 採集・漁労・狩猟と水田稲作を、食事、住まい、働き方から比較します。列島のどこでも一斉に暮らしが変わったわけではありません。
 - [現代にも受け継がれる縄文思想。](https://djnaoyaman.github.io/jomon-yayoi/features/thought.html): 縄文の人々の考えを、土偶、墓、環状列石からどこまで読み取れるか。岡本太郎による縄文土器の再発見もたどり、古代からの連続を示す証拠と、現代の受け止め方を分けて考えます。
