@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1400" height="1140" viewBox="0 0 1400 1140" lang="ja" role="img" aria-label="登呂遺跡で確認された居住域と水田域の境の水路、大区画の中の小区画、畦と水路の断面を模式化。">
+ <style>
+ text{font-family:"Noto Sans CJK JP","Hiragino Sans","Yu Gothic",sans-serif}
+ .serif{font-family:"Noto Serif CJK JP","Hiragino Mincho ProN","Yu Mincho",serif}
+ .caps{font-family:Arial,"Noto Sans CJK JP",sans-serif;font-weight:750;letter-spacing:3px}
+ </style>
+ <title>畦は、だれの境目？</title><desc>登呂遺跡で確認された居住域と水田域の境の水路、大区画の中の小区画、畦と水路の断面を模式化。</desc>
+ <rect width="1400" height="1140" fill="#fff"/>
+ <rect x="98" y="68" width="15" height="15" fill="#ff49c6"/>
+ <text x="132" y="84" font-size="23" class="caps" fill="#20191e">MINA / OPEN QUESTIONS</text>
+ <text x="1300" y="84" text-anchor="end" font-size="23" class="caps" fill="#20191e">NO. 020</text>
+ <line x1="100" x2="1300" y1="110" y2="110" stroke="#211a1d" stroke-width="1.4"/>
+ <text x="97" y="208" class="serif" font-size="84" font-weight="800" fill="#191619">畦は、だれの境目？</text>
+ <text x="102" y="269" font-size="30" font-weight="500" fill="#2e252b">静岡・登呂遺跡の水路と水田区画</text>
+ <text x="100" y="368" font-size="22" font-weight="750" fill="#211b20">01　水田を上から見る</text>
+ <text x="955" y="368" font-size="22" font-weight="750" fill="#211b20">02　畦と水路を比べる</text>
+ <g transform="translate(142 399)"><circle cx='368' cy='222' r='179' fill='#ff49c6'/><path d='M146 111Q280 94 408 113T611 125M144 133Q280 115 407 134T608 146' stroke='#191719' stroke-width='4' fill='none'/><g fill='#fff' stroke='#191719' stroke-width='4'><path d='M172 161L394 171L386 330L165 321Z'/><path d='M402 172L573 181L560 339L395 331Z'/></g><path d='M241 164L235 324M318 167L313 327M170 211L392 220M168 264L389 273M466 175L458 333M519 178L509 336M399 221L568 231M398 278L564 287' stroke='#191719' stroke-width='1.6'/><path d='M145 117H80M563 284H618' stroke='#191719' stroke-width='1.5'/><text x='74' y='99' font-size='20'>水路</text><text x='589' y='311' font-size='19'>小区画</text><text x='175' y='361' font-size='19'>大区画の中を、さらに小さく分ける</text></g>
+ <line x1="928" x2="928" y1="402" y2="840" stroke="#e5d6df" stroke-width="1.5"/>
+ <g transform="translate(949 399)"><path d='M24 249H95Q113 249 125 215Q141 187 155 215L177 248H209Q230 248 238 275Q255 306 280 276L299 249H329V339H24Z' fill='#191719'/><path d='M236 276H280Q256 307 236 276Z' fill='#ff49c6'/><path d='M137 204V121M258 278V121' stroke='#191719' stroke-width='1.7'/><text x='124' y='105' font-size='19'>畦</text><text x='240' y='105' font-size='19'>水路</text></g>
+ <line x1="100" x2="1300" y1="896" y2="896" stroke="#211a1d" stroke-width="1.4"/>
+ <text x="99" y="970" class="serif" font-size="31" font-weight="750" fill="#211b20">水田を区切った跡は残る。誰が管理したかは、畦だけでは分からない。</text>
+ <text x="100" y="1036" font-size="21" fill="#4b4046">資料をもとに描いた模式図</text>
+ <text x="1300" y="1036" text-anchor="end" font-size="21" class="caps" fill="#861456">MINA / FIG. 020</text>
+ </svg>

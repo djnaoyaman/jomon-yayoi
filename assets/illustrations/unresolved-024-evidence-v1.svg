@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1400" height="1140" viewBox="0 0 1400 1140" lang="ja" role="img" aria-label="匝瑳の細長い舟と同時出土の櫂、舞鶴の浦入遺跡の丸木舟の残存部を示す模式図。">
+ <style>
+ text{font-family:"Noto Sans CJK JP","Hiragino Sans","Yu Gothic",sans-serif}
+ .serif{font-family:"Noto Serif CJK JP","Hiragino Mincho ProN","Yu Mincho",serif}
+ .caps{font-family:Arial,"Noto Sans CJK JP",sans-serif;font-weight:750;letter-spacing:3px}
+ </style>
+ <title>舟は残る。航路は？</title><desc>匝瑳の細長い舟と同時出土の櫂、舞鶴の浦入遺跡の丸木舟の残存部を示す模式図。</desc>
+ <rect width="1400" height="1140" fill="#fff"/>
+ <rect x="98" y="68" width="15" height="15" fill="#ff49c6"/>
+ <text x="132" y="84" font-size="23" class="caps" fill="#20191e">MINA / OPEN QUESTIONS</text>
+ <text x="1300" y="84" text-anchor="end" font-size="23" class="caps" fill="#20191e">NO. 024</text>
+ <line x1="100" x2="1300" y1="110" y2="110" stroke="#211a1d" stroke-width="1.4"/>
+ <text x="97" y="208" class="serif" font-size="84" font-weight="800" fill="#191619">舟は残る。航路は？</text>
+ <text x="102" y="269" font-size="30" font-weight="500" fill="#2e252b">千葉・匝瑳と京都・舞鶴の丸木舟</text>
+ <text x="100" y="368" font-size="22" font-weight="750" fill="#211b20">01　千葉・匝瑳の縄文後期の舟</text>
+ <text x="955" y="368" font-size="22" font-weight="750" fill="#211b20">02　京都・舞鶴の縄文中期の舟</text>
+ <g transform="translate(142 399)"><circle cx='367' cy='218' r='176' fill='#ff49c6'/><path d='M87 221Q159 182 365 179Q581 177 653 221Q578 256 360 255Q164 253 87 221Z' fill='#191719'/><path d='M122 220Q195 193 366 193Q543 193 614 219Q529 239 361 240Q194 239 122 220Z' fill='none' stroke='#fff' stroke-width='3'/><path d='M100 285H638M100 276V294M638 276V294' stroke='#191719' stroke-width='1.5'/><text x='369' y='315' font-size='22' text-anchor='middle'>長さ 4.35 m ／ 幅 43 cm</text><path d='M410 354l170 -24 7 8 -171 27Q386 388 350 378l-5 -8q21 -16 65 -16z' fill='#191719'/><text x='239' y='386' font-size='18'>出土した櫂</text></g>
+ <line x1="928" x2="928" y1="402" y2="840" stroke="#e5d6df" stroke-width="1.5"/>
+ <g transform="translate(949 399)"><circle cx='184' cy='200' r='110' fill='#ff49c6'/><path d='M38 210Q90 173 155 175L177 186L203 177L215 191L246 182L271 196L298 193L290 217L302 229L271 237Q192 233 147 240Q83 240 38 210Z' fill='#191719'/><path d='M59 210Q101 186 142 188M66 220Q110 209 153 215M110 226Q145 226 185 218' stroke='#fff' stroke-width='2.6' fill='none' opacity='.7'/><text x='183' y='328' text-anchor='middle' font-size='19'>推定全長 7 m 以上</text><text x='183' y='361' text-anchor='middle' font-size='16'>全体は補っていない</text></g>
+ <line x1="100" x2="1300" y1="896" y2="896" stroke="#211a1d" stroke-width="1.4"/>
+ <text x="99" y="970" class="serif" font-size="31" font-weight="750" fill="#211b20">形と寸法は比べられる。どこへ漕いだかは、舟だけでは分からない。</text>
+ <text x="100" y="1036" font-size="21" fill="#4b4046">資料をもとに描いた模式図</text>
+ <text x="1300" y="1036" text-anchor="end" font-size="21" class="caps" fill="#861456">MINA / FIG. 024</text>
+ </svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1400" height="1140" viewBox="0 0 1400 1140" lang="ja" role="img" aria-label="三内丸山の集落年代約5900〜4200年前と、陸奥湾の海面水温が低い値を示した約4100年前を同じ時間軸に置く図">
+ <style>
+ text{font-family:"Noto Sans CJK JP","Hiragino Sans","Yu Gothic",sans-serif}
+ .serif{font-family:"Noto Serif CJK JP","Hiragino Mincho ProN","Yu Mincho",serif}
+ .caps{font-family:Arial,"Noto Sans CJK JP",sans-serif;font-weight:750;letter-spacing:3px}
+ </style>
+ <title>二つの変化を、同じ向きに並べる。</title><desc>三内丸山の集落年代約5900〜4200年前と、陸奥湾の海面水温が低い値を示した約4100年前を同じ時間軸に置く図</desc>
+ <rect width="1400" height="1140" fill="#fff"/>
+ <rect x="98" y="68" width="15" height="15" fill="#ff49c6"/>
+ <text x="132" y="84" font-size="23" class="caps" fill="#20191e">MINA / OPEN QUESTIONS</text>
+ <text x="1300" y="84" text-anchor="end" font-size="23" class="caps" fill="#20191e">NO. 003</text>
+ <line x1="100" x2="1300" y1="110" y2="110" stroke="#211a1d" stroke-width="1.4"/>
+ <text x="97" y="208" class="serif" font-size="71" font-weight="800" fill="#191619">二つの変化を、同じ向きに並べる。</text>
+ <text x="102" y="269" font-size="30" font-weight="500" fill="#2e252b">三内丸山の集落の記録と、過去の気候の研究</text>
+ <text x="100" y="368" font-size="22" font-weight="750" fill="#211b20">01　01　二段の時間軸</text>
+ <text x="955" y="368" font-size="22" font-weight="750" fill="#211b20">02　02　時期と原因</text>
+ <g transform="translate(142 399)"><g font-family="Noto Sans CJK JP,sans-serif" fill="#231e21" font-size="23" font-weight="650"><text x="57" y="97">遺跡の記録</text><text x="57" y="255">陸奥湾の海面水温の推定</text><text x="185" y="188">集落の年代：約5900〜4200年前</text><text x="674" y="353" text-anchor="end">低い値：約4100年前</text></g><path d="M140 131H642M140 288H642M140 389H642" fill="none" stroke="#b5a8af" stroke-width="1.5"/><path d="M165 131H589" stroke="#231e21" stroke-width="9"/><path d="M589 116V146M615 273V303" stroke="#ff49c6" stroke-width="5"/><path d="M165 382V397M589 382V397M615 382V397" stroke="#231e21" stroke-width="2"/><path d="M589 151V375M615 306V374" stroke="#9a8e94" stroke-width="1.5" stroke-dasharray="4 6"/><g fill="#231e21" font-family="Noto Sans CJK JP,sans-serif" font-size="18"><text x="165" y="423" text-anchor="middle">5900</text><text x="555" y="423" text-anchor="middle">4200</text><text x="650" y="423" text-anchor="middle">4100年前</text></g></g>
+ <line x1="928" x2="928" y1="402" y2="840" stroke="#e5d6df" stroke-width="1.5"/>
+ <g transform="translate(949 399)"><path d="M51 100H298M51 208H298" fill="none" stroke="#b7abb0" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="218" cy="100" r="7" fill="#231e21"/><circle cx="218" cy="208" r="7" fill="#231e21"/><path d="M218 112V196" stroke="#ff49c6" stroke-width="2" stroke-dasharray="4 8"/><text x="73" y="154" font-family="Noto Sans CJK JP, sans-serif" font-size="26" font-weight="650" fill="#231e21" text-anchor="start">時期が近い</text><text x="174" y="315" font-family="Noto Sans CJK JP, sans-serif" font-size="28" font-weight="650" fill="#231e21" text-anchor="middle">＝原因と決まる？</text><text x="174" y="386" font-family="Noto Sans CJK JP, sans-serif" font-size="20" font-weight="650" fill="#231e21" text-anchor="middle">証拠は別々に読む</text></g>
+ <line x1="100" x2="1300" y1="896" y2="896" stroke="#211a1d" stroke-width="1.4"/>
+ <text x="99" y="970" class="serif" font-size="31" font-weight="750" fill="#211b20">変化の時期を照らし合わせることと、寒冷化だけが原因だったと決めることは別。</text>
+ <text x="100" y="1036" font-size="21" fill="#4b4046">資料をもとに描いた模式図</text>
+ <text x="1300" y="1036" text-anchor="end" font-size="21" class="caps" fill="#861456">MINA / FIG. 003</text>
+ </svg>

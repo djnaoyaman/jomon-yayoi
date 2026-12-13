@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1400" height="1140" viewBox="0 0 1400 1140" lang="ja" role="img" aria-label="東の諸磯b式と西の北白川下層IIc式を、隆線文などの共通する施文要素で比較する模式図。">
+ <style>
+ text{font-family:"Noto Sans CJK JP","Hiragino Sans","Yu Gothic",sans-serif}
+ .serif{font-family:"Noto Serif CJK JP","Hiragino Mincho ProN","Yu Mincho",serif}
+ .caps{font-family:Arial,"Noto Sans CJK JP",sans-serif;font-weight:750;letter-spacing:3px}
+ </style>
+ <title>似た文様。人も移った？</title><desc>東の諸磯b式と西の北白川下層IIc式を、隆線文などの共通する施文要素で比較する模式図。</desc>
+ <rect width="1400" height="1140" fill="#fff"/>
+ <rect x="98" y="68" width="15" height="15" fill="#ff49c6"/>
+ <text x="132" y="84" font-size="23" class="caps" fill="#20191e">MINA / OPEN QUESTIONS</text>
+ <text x="1300" y="84" text-anchor="end" font-size="23" class="caps" fill="#20191e">NO. 019</text>
+ <line x1="100" x2="1300" y1="110" y2="110" stroke="#211a1d" stroke-width="1.4"/>
+ <text x="97" y="208" class="serif" font-size="84" font-weight="800" fill="#191619">似た文様。人も移った？</text>
+ <text x="102" y="269" font-size="30" font-weight="500" fill="#2e252b">縄文前期後葉・諸磯b式期の東西の土器</text>
+ <text x="100" y="368" font-size="22" font-weight="750" fill="#211b20">01　東と西の文様を比べる</text>
+ <text x="955" y="368" font-size="22" font-weight="750" fill="#211b20">02　盛り上がる線とへこむ線</text>
+ <g transform="translate(142 399)"><circle cx='370' cy='222' r='180' fill='#ff49c6'/><g fill='#191719'><path d='M74 119Q190 141 318 108L305 169L278 197L281 232L252 247L237 310L145 320L131 277L102 263L108 226L92 199Z'/><path d='M427 119Q544 136 659 107L636 183L646 213L619 236L605 295L564 312L523 297L487 306L471 267L455 244L457 210L436 173Z'/></g><path d='M108 198Q134 167 167 182Q186 192 169 208Q148 226 134 212M175 232Q224 270 273 213M459 210Q495 167 529 190Q560 210 526 227Q503 240 491 221M527 243Q579 278 622 217' fill='none' stroke='#ff49c6' stroke-width='6' stroke-linecap='round'/><path d='M119 153Q183 167 285 142M126 163Q183 177 284 152M458 153Q536 173 639 141M465 163Q536 183 635 151' fill='none' stroke='#fff' stroke-width='2'/><g fill='#191719' font-size='19' text-anchor='middle'><text x='197' y='359'>東：諸磯b式</text><text x='548' y='359'>西：北白川下層IIc式</text></g></g>
+ <line x1="928" x2="928" y1="402" y2="840" stroke="#e5d6df" stroke-width="1.5"/>
+ <g transform="translate(949 399)"><path d='M32 136H109Q135 99 166 99Q200 99 224 136H318V175H32Z M32 271H114L139 297H180L206 271H318V331H32Z' fill='#191719'/><path d='M107 135Q135 99 166 99Q201 99 224 135M115 270L139 297H180L205 270' fill='none' stroke='#ff49c6' stroke-width='5'/><g fill='#191719' font-size='18'><text x='41' y='77'>隆線文：盛り上がる線</text><text x='40' y='241'>沈線文：へこむ線</text></g></g>
+ <line x1="100" x2="1300" y1="896" y2="896" stroke="#211a1d" stroke-width="1.4"/>
+ <text x="99" y="970" class="serif" font-size="31" font-weight="750" fill="#211b20">似た文様だけでは、土器・技術・人のどれが動いたか分からない。</text>
+ <text x="100" y="1036" font-size="21" fill="#4b4046">資料をもとに描いた模式図</text>
+ <text x="1300" y="1036" text-anchor="end" font-size="21" class="caps" fill="#861456">MINA / FIG. 019</text>
+ </svg>

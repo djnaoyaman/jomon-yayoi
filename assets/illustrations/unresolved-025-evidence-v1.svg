@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1400" height="1140" viewBox="0 0 1400 1140" lang="ja" role="img" aria-label="石棒の棒状の破片と磨かれた面、割れた端を示す模式図。儀礼の場面は描いていない。">
+ <style>
+ text{font-family:"Noto Sans CJK JP","Hiragino Sans","Yu Gothic",sans-serif}
+ .serif{font-family:"Noto Serif CJK JP","Hiragino Mincho ProN","Yu Mincho",serif}
+ .caps{font-family:Arial,"Noto Sans CJK JP",sans-serif;font-weight:750;letter-spacing:3px}
+ </style>
+ <title>石の棒は、何をした？</title><desc>石棒の棒状の破片と磨かれた面、割れた端を示す模式図。儀礼の場面は描いていない。</desc>
+ <rect width="1400" height="1140" fill="#fff"/>
+ <rect x="98" y="68" width="15" height="15" fill="#ff49c6"/>
+ <text x="132" y="84" font-size="23" class="caps" fill="#20191e">MINA / OPEN QUESTIONS</text>
+ <text x="1300" y="84" text-anchor="end" font-size="23" class="caps" fill="#20191e">NO. 025</text>
+ <line x1="100" x2="1300" y1="110" y2="110" stroke="#211a1d" stroke-width="1.4"/>
+ <text x="97" y="208" class="serif" font-size="84" font-weight="800" fill="#191619">石の棒は、何をした？</text>
+ <text x="102" y="269" font-size="30" font-weight="500" fill="#2e252b">青森・三内丸山遺跡の石棒</text>
+ <text x="100" y="368" font-size="22" font-weight="750" fill="#211b20">01　棒のかたちを見る</text>
+ <text x="955" y="368" font-size="22" font-weight="750" fill="#211b20">02　端を見比べる</text>
+ <g transform="translate(142 399)"><circle cx="365" cy="228" r="173" fill="#ff49c6"/><path d="M194 270Q190 249 215 239L511 141Q548 127 562 149L571 179Q576 195 556 208L381 268L357 259L342 283L320 290L306 281L298 302L247 317Q214 329 204 305Z" fill="#252124"/><path d="M215 256Q251 250 306 226L505 161M226 282Q276 272 338 240L530 172M241 300Q291 286 339 266L540 190" stroke="#b3a3ae" stroke-width="2" fill="none" opacity=".72"/><path d="M316 214L254 111H161" fill="none" stroke="#211a1e" stroke-width="1.8"/><text x="155" y="94" font-size="22">棒に沿う磨き面</text><path d="M375 273L477 344H573" stroke="#211a1e" stroke-width="1.7" fill="none"/><text x="481" y="371" font-size="20">割れた端</text></g>
+ <line x1="928" x2="928" y1="402" y2="840" stroke="#e5d6df" stroke-width="1.5"/>
+ <g transform="translate(949 399)"><circle cx="175" cy="204" r="107" fill="#ff49c6"/><path d="M60 138Q91 121 216 129L251 143L250 169Q183 182 65 168Z" fill="#221b1e"/><path d="M58 250H176L190 243L206 260L227 250L243 276L222 292H58Z" fill="#221b1e"/><path d="M68 147Q134 135 229 151M67 159Q143 151 222 160" fill="none" stroke="#e9e0e5" opacity=".72" stroke-width="2"/><text x="62" y="111" font-size="21">磨いた面</text><text x="62" y="325" font-size="21">欠けた縁</text></g>
+ <line x1="100" x2="1300" y1="896" y2="896" stroke="#211a1d" stroke-width="1.4"/>
+ <text x="99" y="970" class="serif" font-size="31" font-weight="750" fill="#211b20">磨かれた表面や割れた端は残る。まつりの手順は、石だけでは読めない。</text>
+ <text x="100" y="1036" font-size="21" fill="#4b4046">資料をもとに描いた模式図</text>
+ <text x="1300" y="1036" text-anchor="end" font-size="21" class="caps" fill="#861456">MINA / FIG. 025</text>
+ </svg>

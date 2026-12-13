@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1400" height="1140" viewBox="0 0 1400 1140" lang="ja" role="img" aria-label="吉野ヶ里で少女の人骨と見つかった貝製腕輪九点を、三点ずつ三列に数だけ示した模式図。発掘配置ではない。">
+ <style>
+ text{font-family:"Noto Sans CJK JP","Hiragino Sans","Yu Gothic",sans-serif}
+ .serif{font-family:"Noto Serif CJK JP","Hiragino Mincho ProN","Yu Mincho",serif}
+ .caps{font-family:Arial,"Noto Sans CJK JP",sans-serif;font-weight:750;letter-spacing:3px}
+ </style>
+ <title>九つの腕輪。誰の何を語る？</title><desc>吉野ヶ里で少女の人骨と見つかった貝製腕輪九点を、三点ずつ三列に数だけ示した模式図。発掘配置ではない。</desc>
+ <rect width="1400" height="1140" fill="#fff"/>
+ <rect x="98" y="68" width="15" height="15" fill="#ff49c6"/>
+ <text x="132" y="84" font-size="23" class="caps" fill="#20191e">MINA / OPEN QUESTIONS</text>
+ <text x="1300" y="84" text-anchor="end" font-size="23" class="caps" fill="#20191e">NO. 029</text>
+ <line x1="100" x2="1300" y1="110" y2="110" stroke="#211a1d" stroke-width="1.4"/>
+ <text x="97" y="208" class="serif" font-size="84" font-weight="800" fill="#191619">九つの腕輪。誰の何を語る？</text>
+ <text x="102" y="269" font-size="30" font-weight="500" fill="#2e252b">佐賀・吉野ヶ里遺跡の貝製腕輪</text>
+ <text x="100" y="368" font-size="22" font-weight="750" fill="#211b20">01　九点を数える</text>
+ <text x="955" y="368" font-size="22" font-weight="750" fill="#211b20">02　同じ墓列にも別の資料</text>
+ <g transform="translate(142 399)"><defs><g id="mine29ring"><path d="M-28 5Q-33 -17 -15 -28Q4 -35 23 -17Q34 -5 24 17Q17 31 -5 29Q-24 23 -28 5ZM-17 3Q-15 17 0 18Q15 17 17 2Q20 -11 6 -16Q-9 -23 -16 -9Z" fill="#261d23" fill-rule="evenodd"/><path d="M-25 -5Q-20 -23 2 -29M-12 24Q10 32 24 12" fill="none" stroke="#a07890" stroke-width="2"/></g></defs><circle cx="366" cy="225" r="171" fill="#ff49c6"/><use href="#mine29ring" transform="translate(276 136) rotate(-32)"/><use href="#mine29ring" transform="translate(366 136) rotate(-5)"/><use href="#mine29ring" transform="translate(456 136) rotate(22)"/><use href="#mine29ring" transform="translate(276 226) rotate(49)"/><use href="#mine29ring" transform="translate(366 226) rotate(76)"/><use href="#mine29ring" transform="translate(456 226) rotate(103)"/><use href="#mine29ring" transform="translate(276 316) rotate(130)"/><use href="#mine29ring" transform="translate(366 316) rotate(157)"/><use href="#mine29ring" transform="translate(456 316) rotate(184)"/><text x="174" y="377" font-size="20">数を比べるための並べ方。出土配置ではない。</text></g>
+ <line x1="928" x2="928" y1="402" y2="840" stroke="#e5d6df" stroke-width="1.5"/>
+ <g transform="translate(949 399)"><path d="M40 126H304M40 278H304" stroke="#c5afbd" stroke-width="1.5"/><path d="M78 196Q74 174 99 168Q120 170 128 192Q123 217 101 222Q79 218 78 196Z" fill="#241a20"/><circle cx="101" cy="193" r="6" fill="#fff"/><path d="M199 166L264 179L275 215L204 225Z" fill="#241a20"/><path d="M205 176l7 47m6 -48 9 44m6 -42 8 40m6 -37 8 35M200 186l71 12m-68 0 70 12m-68 0 55 8" fill="none" stroke="#ff49c6" stroke-width="1.2"/><text x="86" y="253" font-size="22">玉</text><text x="205" y="253" font-size="22">布の断片</text><text x="48" y="318" font-size="19">同一人物の持ち物ではない</text></g>
+ <line x1="100" x2="1300" y1="896" y2="896" stroke="#211a1d" stroke-width="1.4"/>
+ <text x="99" y="970" class="serif" font-size="31" font-weight="750" fill="#211b20">九つという数は分かる。その人の身分や、つけた理由までは決められない。</text>
+ <text x="100" y="1036" font-size="21" fill="#4b4046">資料をもとに描いた模式図</text>
+ <text x="1300" y="1036" text-anchor="end" font-size="21" class="caps" fill="#861456">MINA / FIG. 029</text>
+ </svg>

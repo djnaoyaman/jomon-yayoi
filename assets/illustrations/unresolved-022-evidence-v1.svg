@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1400" height="1140" viewBox="0 0 1400 1140" lang="ja" role="img" aria-label="不動寺遺跡の破鏡を参照した模式図。湾曲した元の縁と磨かれた破断面、資料写真で錆がある穿孔箇所を表示する。">
+ <style>
+ text{font-family:"Noto Sans CJK JP","Hiragino Sans","Yu Gothic",sans-serif}
+ .serif{font-family:"Noto Serif CJK JP","Hiragino Mincho ProN","Yu Mincho",serif}
+ .caps{font-family:Arial,"Noto Sans CJK JP",sans-serif;font-weight:750;letter-spacing:3px}
+ </style>
+ <title>鏡は割れて、そのあとに。</title><desc>不動寺遺跡の破鏡を参照した模式図。湾曲した元の縁と磨かれた破断面、資料写真で錆がある穿孔箇所を表示する。</desc>
+ <rect width="1400" height="1140" fill="#fff"/>
+ <rect x="98" y="68" width="15" height="15" fill="#ff49c6"/>
+ <text x="132" y="84" font-size="23" class="caps" fill="#20191e">MINA / OPEN QUESTIONS</text>
+ <text x="1300" y="84" text-anchor="end" font-size="23" class="caps" fill="#20191e">NO. 022</text>
+ <line x1="100" x2="1300" y1="110" y2="110" stroke="#211a1d" stroke-width="1.4"/>
+ <text x="97" y="208" class="serif" font-size="84" font-weight="800" fill="#191619">鏡は割れて、そのあとに。</text>
+ <text x="102" y="269" font-size="30" font-weight="500" fill="#2e252b">鹿児島・不動寺遺跡の破鏡</text>
+ <text x="100" y="368" font-size="22" font-weight="750" fill="#211b20">01　破片を見る</text>
+ <text x="955" y="368" font-size="22" font-weight="750" fill="#211b20">02　破断面と穴</text>
+ <g transform="translate(142 399)"><circle cx='370' cy='224' r='183' fill='#ff49c6'/><path d='M427 89Q348 101 306 146Q261 194 253 266Q250 292 273 312L309 340Q323 353 348 344L433 310Q461 301 467 274L498 156Q503 139 481 121Z' fill='#191719' stroke='#191719' stroke-width='7'/><path d='M421 108Q307 134 270 258M433 124Q351 137 306 195M441 148Q365 153 327 199' fill='none' stroke='#f7f4ef' stroke-width='3'/><path d='M308 340Q325 353 349 344L435 309Q460 300 467 273' stroke='#fff' stroke-width='4' fill='none'/><circle cx='354' cy='312' r='14' fill='none' stroke='#fff' stroke-width='2' stroke-dasharray='3 3'/><circle cx='354' cy='312' r='5' fill='#ff49c6'/><path d='M290 188H119M450 303L589 344H630' fill='none' stroke='#191719' stroke-width='1.7'/><text x='115' y='175' font-size='19'>元の縁</text><text x='558' y='371' font-size='19'>磨かれた面</text></g>
+ <line x1="928" x2="928" y1="402" y2="840" stroke="#e5d6df" stroke-width="1.5"/>
+ <g transform="translate(949 399)"><circle cx='179' cy='190' r='111' fill='#ff49c6'/><path d='M79 222Q156 174 238 156L277 170L259 202Q167 223 97 267Z' fill='#191719'/><path d='M96 267Q162 226 259 202' stroke='#fff' fill='none' stroke-width='4'/><circle cx='165' cy='211' r='14' stroke='#fff' stroke-dasharray='3 3' stroke-width='2' fill='#191719'/><circle cx='165' cy='211' r='5' fill='#ff49c6'/><path d='M165 190V109H91M227 215V331H278' stroke='#191719' fill='none' stroke-width='1.5'/><text x='67' y='95' font-size='18'>穿孔の箇所</text><text x='166' y='359' font-size='18'>破断面の研磨</text></g>
+ <line x1="100" x2="1300" y1="896" y2="896" stroke="#211a1d" stroke-width="1.4"/>
+ <text x="99" y="970" class="serif" font-size="31" font-weight="750" fill="#211b20">割れた面の研磨と、穴。使い方は、そこから先の問い。</text>
+ <text x="100" y="1036" font-size="21" fill="#4b4046">資料をもとに描いた模式図</text>
+ <text x="1300" y="1036" text-anchor="end" font-size="21" class="caps" fill="#861456">MINA / FIG. 022</text>
+ </svg>

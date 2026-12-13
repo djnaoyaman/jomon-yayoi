@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1400" height="1140" viewBox="0 0 1400 1140" lang="ja" role="img" aria-label="水田に残る足跡の観察と、足跡の重なりだけでは人数を決められないことを示す模式図。">
+ <style>
+ text{font-family:"Noto Sans CJK JP","Hiragino Sans","Yu Gothic",sans-serif}
+ .serif{font-family:"Noto Serif CJK JP","Hiragino Mincho ProN","Yu Mincho",serif}
+ .caps{font-family:Arial,"Noto Sans CJK JP",sans-serif;font-weight:750;letter-spacing:3px}
+ </style>
+ <title>足跡の数と、人の数。</title><desc>水田に残る足跡の観察と、足跡の重なりだけでは人数を決められないことを示す模式図。</desc>
+ <rect width="1400" height="1140" fill="#fff"/>
+ <rect x="98" y="68" width="15" height="15" fill="#ff49c6"/>
+ <text x="132" y="84" font-size="23" class="caps" fill="#20191e">MINA / OPEN QUESTIONS</text>
+ <text x="1300" y="84" text-anchor="end" font-size="23" class="caps" fill="#20191e">NO. 028</text>
+ <line x1="100" x2="1300" y1="110" y2="110" stroke="#211a1d" stroke-width="1.4"/>
+ <text x="97" y="208" class="serif" font-size="84" font-weight="800" fill="#191619">足跡の数と、人の数。</text>
+ <text x="102" y="269" font-size="30" font-weight="500" fill="#2e252b">福岡・板付遺跡の水田面</text>
+ <text x="100" y="368" font-size="22" font-weight="750" fill="#211b20">01　水田の面を読む</text>
+ <text x="955" y="368" font-size="22" font-weight="750" fill="#211b20">02　跡が重なると？</text>
+ <g transform="translate(142 399)"><defs><g id="uq28foot"><path d="M-25 34Q-36 3 -26 -28Q-16 -45 4 -41Q28 -35 23 -7Q15 7 13 30Q5 48 -10 46Q-19 45 -25 34Z"/><circle cx="-14" cy="-53" r="7"/><circle cx="1" cy="-56" r="8"/><circle cx="17" cy="-52" r="7"/><circle cx="28" cy="-45" r="5"/></g></defs><circle cx="371" cy="220" r="177" fill="#ff49c6"/><path d="M180 170Q263 111 383 138T557 213Q574 267 523 306T351 341Q227 322 170 272T180 170Z" fill="#2b2328"/><path d="M194 191Q277 147 363 158M203 279Q310 322 403 311M368 166Q469 170 528 210" fill="none" stroke="#725f6c" stroke-width="2"/><use href="#uq28foot" fill="#fbebf4" transform="translate(334 220) rotate(-20) scale(.86)"/><use href="#uq28foot" fill="#c48aab" transform="translate(391 255) rotate(21) scale(.72)"/><path d="M329 206L259 93H150" stroke="#20191d" stroke-width="1.8" fill="none"/><text x="147" y="77" font-size="22">残ったへこみ</text><text x="205" y="375" font-size="19">足形と位置は読み取り方の模式</text></g>
+ <line x1="928" x2="928" y1="402" y2="840" stroke="#e5d6df" stroke-width="1.5"/>
+ <g transform="translate(949 399)"><circle cx="171" cy="208" r="113" fill="#ff49c6"/><use href="#uq28foot" fill="#221c20" transform="translate(145 188) rotate(-18)"/><use href="#uq28foot" fill="none" stroke="#221c20" stroke-dasharray="5 5" stroke-width="2" transform="translate(191 224) rotate(20)"/><text x="72" y="354" font-size="22">重なり・向き・深さ</text><text x="64" y="390" font-size="18">足跡の数だけでは数えない</text></g>
+ <line x1="100" x2="1300" y1="896" y2="896" stroke="#211a1d" stroke-width="1.4"/>
+ <text x="99" y="970" class="serif" font-size="30" font-weight="750" fill="#211b20">足跡は人が通った手がかり。同じ人が何度歩いたかは、跡の数だけでは分からない。</text>
+ <text x="100" y="1036" font-size="21" fill="#4b4046">資料をもとに描いた模式図</text>
+ <text x="1300" y="1036" text-anchor="end" font-size="21" class="caps" fill="#861456">MINA / FIG. 028</text>
+ </svg>

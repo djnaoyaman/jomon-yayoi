@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1400" height="1140" viewBox="0 0 1400 1140" lang="ja" role="img" aria-label="縄文の三内丸山で確認された土坑墓と子どもの土器棺を、弥生の吉野ヶ里の甕棺と分けて示す模式図。">
+ <style>
+ text{font-family:"Noto Sans CJK JP","Hiragino Sans","Yu Gothic",sans-serif}
+ .serif{font-family:"Noto Serif CJK JP","Hiragino Mincho ProN","Yu Mincho",serif}
+ .caps{font-family:Arial,"Noto Sans CJK JP",sans-serif;font-weight:750;letter-spacing:3px}
+ </style>
+ <title>墓のかたちは、一つではない。</title><desc>縄文の三内丸山で確認された土坑墓と子どもの土器棺を、弥生の吉野ヶ里の甕棺と分けて示す模式図。</desc>
+ <rect width="1400" height="1140" fill="#fff"/>
+ <rect x="98" y="68" width="15" height="15" fill="#ff49c6"/>
+ <text x="132" y="84" font-size="23" class="caps" fill="#20191e">MINA / OPEN QUESTIONS</text>
+ <text x="1300" y="84" text-anchor="end" font-size="23" class="caps" fill="#20191e">NO. 027</text>
+ <line x1="100" x2="1300" y1="110" y2="110" stroke="#211a1d" stroke-width="1.4"/>
+ <text x="97" y="208" class="serif" font-size="82" font-weight="800" fill="#191619">墓のかたちは、一つではない。</text>
+ <text x="102" y="269" font-size="30" font-weight="500" fill="#2e252b">三内丸山の土坑・土器棺と吉野ヶ里の甕棺</text>
+ <text x="100" y="368" font-size="22" font-weight="750" fill="#211b20">01　青森・三内丸山（縄文）</text>
+ <text x="955" y="368" font-size="22" font-weight="750" fill="#211b20">02　佐賀・吉野ヶ里（弥生）</text>
+ <g transform="translate(142 399)"><circle cx="366" cy="221" r="173" fill="#ff49c6"/><path d="M62 204H102Q120 212 128 253Q137 283 170 283H272Q304 283 316 250Q327 214 349 204H373M398 204H683" stroke="#241c21" stroke-width="5" fill="none"/><path d="M474 165Q537 144 600 166L595 187Q628 230 610 278Q590 312 538 314Q485 312 463 280Q446 235 477 187Z" fill="#2a2227"/><path d="M478 187Q537 197 595 187M467 230Q537 244 610 230M474 260Q533 271 599 259" fill="none" stroke="#e7dce2" stroke-width="2.2"/><text x="119" y="334" font-size="24">土の穴を掘る</text><text x="474" y="353" font-size="24">土器に納める</text><text x="112" y="372" font-size="18">大人の土坑墓の例</text><text x="461" y="390" font-size="18">子どもの土器棺の例</text></g>
+ <line x1="928" x2="928" y1="402" y2="840" stroke="#e5d6df" stroke-width="1.5"/>
+ <g transform="translate(949 399)"><circle cx="178" cy="194" r="111" fill="#ff49c6"/><path d="M137 148Q88 120 45 154Q20 183 36 223Q64 269 135 243L167 220L167 175ZM169 174L211 146Q288 110 320 149Q345 187 319 233Q280 274 212 251L169 221Z" fill="#241b21"/><path d="M146 154L146 240M181 167L184 229M75 154Q121 158 149 179M212 168Q276 149 307 160" fill="none" stroke="#eadce4" stroke-width="2.25"/><text x="71" y="331" font-size="24">大人の甕棺の例</text><text x="78" y="363" font-size="17">三内丸山とは別の時代</text></g>
+ <line x1="100" x2="1300" y1="896" y2="896" stroke="#211a1d" stroke-width="1.4"/>
+ <text x="99" y="970" class="serif" font-size="30" font-weight="750" fill="#211b20">時代と場所が変わると、墓のかたちも違う。土器の大きさだけで年齢は分からない。</text>
+ <text x="100" y="1036" font-size="21" fill="#4b4046">資料をもとに描いた模式図</text>
+ <text x="1300" y="1036" text-anchor="end" font-size="21" class="caps" fill="#861456">MINA / FIG. 027</text>
+ </svg>

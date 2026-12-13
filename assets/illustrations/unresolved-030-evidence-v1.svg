@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1400" height="1140" viewBox="0 0 1400 1140" lang="ja" role="img" aria-label="三内丸山遺跡の南盛土を参考に重なる土の断面を模式化。右に土器片とヒスイ大珠の種類を示し、出土位置や層序は復元していない。">
+ <style>
+ text{font-family:"Noto Sans CJK JP","Hiragino Sans","Yu Gothic",sans-serif}
+ .serif{font-family:"Noto Serif CJK JP","Hiragino Mincho ProN","Yu Mincho",serif}
+ .caps{font-family:Arial,"Noto Sans CJK JP",sans-serif;font-weight:750;letter-spacing:3px}
+ </style>
+ <title>土の層は、一度にできた？</title><desc>三内丸山遺跡の南盛土を参考に重なる土の断面を模式化。右に土器片とヒスイ大珠の種類を示し、出土位置や層序は復元していない。</desc>
+ <rect width="1400" height="1140" fill="#fff"/>
+ <rect x="98" y="68" width="15" height="15" fill="#ff49c6"/>
+ <text x="132" y="84" font-size="23" class="caps" fill="#20191e">MINA / OPEN QUESTIONS</text>
+ <text x="1300" y="84" text-anchor="end" font-size="23" class="caps" fill="#20191e">NO. 030</text>
+ <line x1="100" x2="1300" y1="110" y2="110" stroke="#211a1d" stroke-width="1.4"/>
+ <text x="97" y="208" class="serif" font-size="84" font-weight="800" fill="#191619">土の層は、一度にできた？</text>
+ <text x="102" y="269" font-size="30" font-weight="500" fill="#2e252b">青森・三内丸山遺跡の南盛土</text>
+ <text x="100" y="368" font-size="22" font-weight="750" fill="#211b20">01　横から見た土の重なり</text>
+ <text x="955" y="368" font-size="22" font-weight="750" fill="#211b20">02　土の中から見つかったもの</text>
+ <g transform="translate(142 399)"><defs><clipPath id="uq30cut"><path d="M102 154Q188 140 265 151Q395 134 526 154L639 146V310Q542 346 419 315Q229 344 102 315Z"/></clipPath></defs><circle cx="370" cy="232" r="177" fill="#ff49c6"/><g clip-path="url(#uq30cut)"><rect x="83" y="116" width="568" height="244" fill="#31252d"/><path d="M95 150Q237 181 378 156T649 166V187Q490 214 348 191T94 198Z" fill="#e7dbe2"/><path d="M97 206Q229 197 380 225T645 216V242Q540 268 382 241T97 241Z" fill="#9c7c91"/><path d="M98 246Q205 228 359 259T642 256V276Q494 319 367 278T95 287Z" fill="#f7e8f1"/><path d="M97 298Q226 297 352 303T642 292V320Q532 346 393 328T95 336Z" fill="#806176"/></g><path d="M102 154Q188 140 265 151Q395 134 526 154L639 146V310Q542 346 419 315Q229 344 102 315Z" fill="none" stroke="#251b21" stroke-width="2.2"/><path d="M615 222L658 117H689" fill="none" stroke="#221a1f" stroke-width="1.7"/><text x="509" y="94" font-size="21">層ごとに見比べる</text><text x="182" y="365" font-size="19">層の数・厚さは模式</text></g>
+ <line x1="928" x2="928" y1="402" y2="840" stroke="#e5d6df" stroke-width="1.5"/>
+ <g transform="translate(949 399)"><circle cx="177" cy="214" r="112" fill="#ff49c6"/><path d="M56 166Q110 185 134 161L128 258L74 270Z" fill="#2a1d26"/><path d="M59 178Q104 197 129 175M65 194Q106 210 128 189" stroke="#e4cbda" stroke-width="2" fill="none"/><path d="M210 179Q222 156 249 171Q277 185 273 230Q266 266 242 277Q218 266 207 230Q200 207 210 179Z" fill="#30232e"/><circle cx="241" cy="187" r="7" fill="#fff"/><text x="68" y="331" font-size="22">土器片</text><text x="194" y="331" font-size="22">ヒスイ大珠</text><text x="55" y="376" font-size="18">位置や層は再現していない</text></g>
+ <line x1="100" x2="1300" y1="896" y2="896" stroke="#211a1d" stroke-width="1.4"/>
+ <text x="99" y="970" class="serif" font-size="31" font-weight="750" fill="#211b20">土や灰、物の破片が積み重なる。層の中身を比べて、場所の使われ方を考える。</text>
+ <text x="100" y="1036" font-size="21" fill="#4b4046">資料をもとに描いた模式図</text>
+ <text x="1300" y="1036" text-anchor="end" font-size="21" class="caps" fill="#861456">MINA / FIG. 030</text>
+ </svg>

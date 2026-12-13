@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1400" height="1140" viewBox="0 0 1400 1140" lang="ja" role="img" aria-label="吉野ヶ里の南内郭周辺で確認された曲がる環濠を模式化。右にＶ字と逆台形の溝の断面を示す。">
+ <style>
+ text{font-family:"Noto Sans CJK JP","Hiragino Sans","Yu Gothic",sans-serif}
+ .serif{font-family:"Noto Serif CJK JP","Hiragino Mincho ProN","Yu Mincho",serif}
+ .caps{font-family:Arial,"Noto Sans CJK JP",sans-serif;font-weight:750;letter-spacing:3px}
+ </style>
+ <title>溝の形で、戦は分かる？</title><desc>吉野ヶ里の南内郭周辺で確認された曲がる環濠を模式化。右にＶ字と逆台形の溝の断面を示す。</desc>
+ <rect width="1400" height="1140" fill="#fff"/>
+ <rect x="98" y="68" width="15" height="15" fill="#ff49c6"/>
+ <text x="132" y="84" font-size="23" class="caps" fill="#20191e">MINA / OPEN QUESTIONS</text>
+ <text x="1300" y="84" text-anchor="end" font-size="23" class="caps" fill="#20191e">NO. 021</text>
+ <line x1="100" x2="1300" y1="110" y2="110" stroke="#211a1d" stroke-width="1.4"/>
+ <text x="97" y="208" class="serif" font-size="84" font-weight="800" fill="#191619">溝の形で、戦は分かる？</text>
+ <text x="102" y="269" font-size="30" font-weight="500" fill="#2e252b">佐賀・吉野ヶ里遺跡で確認された環濠</text>
+ <text x="100" y="368" font-size="22" font-weight="750" fill="#211b20">01　曲がる溝を上から</text>
+ <text x="955" y="368" font-size="22" font-weight="750" fill="#211b20">02　溝を横から見る</text>
+ <g transform="translate(142 399)"><circle cx='363' cy='223' r='178' fill='#ff49c6'/><path d='M138 133Q250 84 359 119Q428 139 474 186Q494 206 495 229Q490 249 526 266L604 306' stroke='#191719' stroke-width='29' fill='none'/><path d='M138 133Q250 84 359 119Q428 139 474 186Q494 206 495 229Q490 249 526 266L604 306' stroke='#fff' stroke-width='2' fill='none' stroke-dasharray='9 11'/><path d='M474 186L577 156H641' stroke='#191719' stroke-width='1.7' fill='none'/><circle cx='474' cy='186' r='5' fill='#fff'/><text x='550' y='142' font-size='20'>曲がり</text><text x='222' y='347' font-size='19'>周辺の一部を示す模式図</text></g>
+ <line x1="928" x2="928" y1="402" y2="840" stroke="#e5d6df" stroke-width="1.5"/>
+ <g transform="translate(949 399)"><path d='M32 111H102L164 185L229 111H317V218H32Z M32 265H101L131 331H206L241 265H317V359H32Z' fill='#191719'/><path d='M102 111L164 185L229 111M101 265L131 331H206L241 265' stroke='#ff49c6' stroke-width='5' fill='none'/><text x='121' y='83' font-size='19'>Ｖ字形</text><text x='118' y='240' font-size='19'>逆台形</text></g>
+ <line x1="100" x2="1300" y1="896" y2="896" stroke="#211a1d" stroke-width="1.4"/>
+ <text x="99" y="970" class="serif" font-size="31" font-weight="750" fill="#211b20">掘られた溝は残る。その用途は、立地や周りの遺構と合わせて考える。</text>
+ <text x="100" y="1036" font-size="21" fill="#4b4046">資料をもとに描いた模式図</text>
+ <text x="1300" y="1036" text-anchor="end" font-size="21" class="caps" fill="#861456">MINA / FIG. 021</text>
+ </svg>
