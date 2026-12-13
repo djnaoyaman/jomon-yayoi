@@ -1214,6 +1214,96 @@
    "role": "mina-art",
    "sha256": "0c9da5666082d393e5343d2fe14a35e01d196ab847e6c5f66c6dc8a10e8bccbf",
    "review_basis": "所蔵機関の該当資料と形・欠損・模様を照合。白地・黒線・ショッキングピンクの統一と３対２を確認。"
+  },
+  "assets/headers/object-052-v1-480.webp": {
+   "role": "mina-art",
+   "sha256": "8290bcb710156dd379c4bd30bc5a88f8f22b01e268d4c5bc1838afe941e11699",
+   "review_basis": "所蔵機関の該当資料と形・欠損・模様を照合。白地・黒線・ショッキングピンクの統一と３対２を確認。"
+  },
+  "assets/headers/object-052-v1-960.webp": {
+   "role": "mina-art",
+   "sha256": "1dd96c37609f913a0ed2266a6af1782bd911e16f629a1c03b5c420a28d4f48c5",
+   "review_basis": "所蔵機関の該当資料と形・欠損・模様を照合。白地・黒線・ショッキングピンクの統一と３対２を確認。"
+  },
+  "assets/headers/object-052-v1-1440.webp": {
+   "role": "mina-art",
+   "sha256": "17568570b3c7dd7947047d432fc1402cd16415471db855a60007cb41a6c60ae4",
+   "review_basis": "所蔵機関の該当資料と形・欠損・模様を照合。白地・黒線・ショッキングピンクの統一と３対２を確認。"
+  },
+  "assets/headers/object-054-v1-480.webp": {
+   "role": "mina-art",
+   "sha256": "5cb1086fb122da5ab34d21b9acf5f9a982adbcab81908a5978f4d6d532709390",
+   "review_basis": "所蔵機関の該当資料と形・欠損・模様を照合。白地・黒線・ショッキングピンクの統一と３対２を確認。"
+  },
+  "assets/headers/object-054-v1-960.webp": {
+   "role": "mina-art",
+   "sha256": "4ee5c0686d80d013343bbab48015b1155b1e62173ba51a6325f39cc4320ba5ff",
+   "review_basis": "所蔵機関の該当資料と形・欠損・模様を照合。白地・黒線・ショッキングピンクの統一と３対２を確認。"
+  },
+  "assets/headers/object-054-v1-1440.webp": {
+   "role": "mina-art",
+   "sha256": "776694dab933ff96e575397bf6b103233f9a145a0e4901335e4fcae3079677b7",
+   "review_basis": "所蔵機関の該当資料と形・欠損・模様を照合。白地・黒線・ショッキングピンクの統一と３対２を確認。"
+  },
+  "assets/headers/object-058-v1-480.webp": {
+   "role": "mina-art",
+   "sha256": "2d80680a73bd131c2e704b82f761426a2b63fb9a59378b18979f3d3ea2e0bc29",
+   "review_basis": "所蔵機関の該当資料と形・欠損・模様を照合。白地・黒線・ショッキングピンクの統一と３対２を確認。"
+  },
+  "assets/headers/object-058-v1-960.webp": {
+   "role": "mina-art",
+   "sha256": "d14d2d84126ca664bc204d4fe4548ddad4cdf4337ce491aee0873df7b8186a0a",
+   "review_basis": "所蔵機関の該当資料と形・欠損・模様を照合。白地・黒線・ショッキングピンクの統一と３対２を確認。"
+  },
+  "assets/headers/object-058-v1-1440.webp": {
+   "role": "mina-art",
+   "sha256": "ef833db7beb7206d57d65f0440ecabff4dff1068c86e6cf65cad71bfb741d6c7",
+   "review_basis": "所蔵機関の該当資料と形・欠損・模様を照合。白地・黒線・ショッキングピンクの統一と３対２を確認。"
+  },
+  "assets/headers/object-059-v1-480.webp": {
+   "role": "mina-art",
+   "sha256": "b989883f8ce0a57269d47c2b8ae3d93c7fdc8019f6d0471c81b59aa56e3a94ef",
+   "review_basis": "所蔵機関の該当資料と形・欠損・模様を照合。白地・黒線・ショッキングピンクの統一と３対２を確認。"
+  },
+  "assets/headers/object-059-v1-960.webp": {
+   "role": "mina-art",
+   "sha256": "68949ff7df94fa2ac0ac21a64bb69bed9fc481659b6f946e838ab705017e2404",
+   "review_basis": "所蔵機関の該当資料と形・欠損・模様を照合。白地・黒線・ショッキングピンクの統一と３対２を確認。"
+  },
+  "assets/headers/object-059-v1-1440.webp": {
+   "role": "mina-art",
+   "sha256": "b6c8033a60156f4742602f25bdf59b867dab7cd5b5cc90b747873453c76329ea",
+   "review_basis": "所蔵機関の該当資料と形・欠損・模様を照合。白地・黒線・ショッキングピンクの統一と３対２を確認。"
+  },
+  "assets/headers/object-060-v1-480.webp": {
+   "role": "mina-art",
+   "sha256": "a24e80b762df8b8e0ad97375b4eed1915db38b6b4afcd1112ae809f5e97a8c19",
+   "review_basis": "所蔵機関の該当資料と形・欠損・模様を照合。白地・黒線・ショッキングピンクの統一と３対２を確認。"
+  },
+  "assets/headers/object-060-v1-960.webp": {
+   "role": "mina-art",
+   "sha256": "f744e2cac5468a766d9d333033cc03b9ab3f065ae8bc3843127871f590eb6557",
+   "review_basis": "所蔵機関の該当資料と形・欠損・模様を照合。白地・黒線・ショッキングピンクの統一と３対２を確認。"
+  },
+  "assets/headers/object-060-v1-1440.webp": {
+   "role": "mina-art",
+   "sha256": "059295c8ce162f0a1a8033980e3b81af22fc4070d3b3d7f29719fc04abb54d04",
+   "review_basis": "所蔵機関の該当資料と形・欠損・模様を照合。白地・黒線・ショッキングピンクの統一と３対２を確認。"
+  },
+  "assets/headers/object-062-v1-480.webp": {
+   "role": "mina-art",
+   "sha256": "6b0e61527a6f94ab47a4f44038c8d2395335bc0f9378a61b38edc66cb2766a20",
+   "review_basis": "所蔵機関の該当資料と形・欠損・模様を照合。白地・黒線・ショッキングピンクの統一と３対２を確認。"
+  },
+  "assets/headers/object-062-v1-960.webp": {
+   "role": "mina-art",
+   "sha256": "e29ef86850bbf349136f2a33c11108b72db012d4c246724c361a6eb1c4bcfe10",
+   "review_basis": "所蔵機関の該当資料と形・欠損・模様を照合。白地・黒線・ショッキングピンクの統一と３対２を確認。"
+  },
+  "assets/headers/object-062-v1-1440.webp": {
+   "role": "mina-art",
+   "sha256": "5782d9c5dbd7f777076671fc8f5579a002b541ce6b85e9db7b27b87b351556ed",
+   "review_basis": "所蔵機関の該当資料と形・欠損・模様を照合。白地・黒線・ショッキングピンクの統一と３対２を確認。"
   }
  },
  "inline_svg": {

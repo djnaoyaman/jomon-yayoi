@@ -2155,6 +2155,186 @@
           "width": 1440
         }
       ]
+    },
+    {
+      "page": "objects/object-052.html",
+      "src": "assets/headers/object-052-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "金剛坂出土の赤彩壺。丸い胴、短く細い首、その上に平たく開いた口の縁",
+      "caption": "金剛坂出土の赤彩壺。丸い胴と平たく開く口を描いた。下半の赤彩は白黒の絵では色をつけず、実物写真へのリンクで確認できる。",
+      "kind": "artifact-reference",
+      "sources": [
+        {
+          "label": "文化遺産オンライン「壺」",
+          "url": "https://online.bunka.go.jp/heritages/detail/465680"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/object-052-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/object-052-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/object-052-v1-1440.webp",
+          "width": 1440
+        }
+      ]
+    },
+    {
+      "page": "objects/object-054.html",
+      "src": "assets/headers/object-054-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "菖蒲川出土の大型壺。胴の上がふくらみ、下に向かって細くなる。表面に濃淡がある",
+      "caption": "菖蒲川から出土した大型の壺。胴の上半の張り出し、縁で残る欠け、表面の濃淡を参照写真と見比べられる。",
+      "kind": "artifact-reference",
+      "sources": [
+        {
+          "label": "文化遺産オンライン「縄文系大型壺形土器」",
+          "url": "https://online.bunka.go.jp/heritages/detail/607953"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/object-054-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/object-054-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/object-054-v1-1440.webp",
+          "width": 1440
+        }
+      ]
+    },
+    {
+      "page": "objects/object-058.html",
+      "src": "assets/headers/object-058-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "余山貝塚出土の異形台付土器。胴から左右に短く張り出し、筒状の台には複数の丸い穴がある",
+      "caption": "余山貝塚出土の異形台付土器。左右に張り出す胴と、台や首の透かしを、参照写真に写る側から描いた。",
+      "kind": "artifact-reference",
+      "sources": [
+        {
+          "label": "文化遺産オンライン「異形台付土器」",
+          "url": "https://online.bunka.go.jp/heritages/detail/561373"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/object-058-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/object-058-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/object-058-v1-1440.webp",
+          "width": 1440
+        }
+      ]
+    },
+    {
+      "page": "objects/object-059.html",
+      "src": "assets/headers/object-059-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "内野第1遺跡出土の人面付土版。上半に丸い顔の盛り上がり、下半に縦線と斜めの線がある",
+      "caption": "内野第1遺跡の人面付土版。丸い盛り上がりに残る目元の模様と、下へ伸びる線を描いた。人物の姿を補ってはいない。",
+      "kind": "artifact-reference",
+      "sources": [
+        {
+          "label": "文化遺産オンライン「人面付土版」",
+          "url": "https://online.bunka.go.jp/heritages/detail/174177"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/object-059-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/object-059-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/object-059-v1-1440.webp",
+          "width": 1440
+        }
+      ]
+    },
+    {
+      "page": "objects/object-060.html",
+      "src": "assets/headers/object-060-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "日向南遺跡出土の小型注口土器。丸い胴の上に短い注ぎ口、口縁と両肩に小さな突起がある",
+      "caption": "日向南遺跡出土の小型注口土器。口縁と両肩の突起、丸い胴から出る短い注ぎ口を、実物にある形のまま描いた。",
+      "kind": "artifact-reference",
+      "sources": [
+        {
+          "label": "文化遺産オンライン「小型注口土器」",
+          "url": "https://online.bunka.go.jp/heritages/detail/96030"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/object-060-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/object-060-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/object-060-v1-1440.webp",
+          "width": 1440
+        }
+      ]
+    },
+    {
+      "page": "objects/object-062.html",
+      "src": "assets/headers/object-062-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "茂辺地出土の人形装飾付異形注口土器。首の下が二股で、胴の手前に小さな穴がある",
+      "caption": "茂辺地出土の異形注口土器。二股の首と胴の間に三角形の空間があり、付け根には人形の装飾がある。失われた注口は描き足していない。",
+      "kind": "artifact-reference",
+      "sources": [
+        {
+          "label": "文化遺産オンライン「人形装飾付異形注口土器」",
+          "url": "https://online.bunka.go.jp/heritages/detail/506451"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/object-062-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/object-062-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/object-062-v1-1440.webp",
+          "width": 1440
+        }
+      ]
     }
   ]
 }
