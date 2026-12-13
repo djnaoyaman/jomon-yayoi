@@ -1131,6 +1131,126 @@
         }
       ],
       "status": "ready"
+    },
+    {
+      "page": "objects/object-011.html",
+      "src": "assets/headers/object-011-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "亀ヶ岡出土の土面。大きな目、丸く盛り上がった鼻と、額や頬の曲線を描いた正面の絵。",
+      "caption": "東京国立博物館の公開資料を参照した亀ヶ岡出土の土面の挿絵。実物写真ではありません。",
+      "kind": "artifact-reference",
+      "sources": [
+        {
+          "label": "文化遺産オンライン・東京国立博物館「土面」",
+          "url": "https://online.bunka.go.jp/heritages/detail/534539"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/object-011-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/object-011-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/object-011-v1-1440.webp",
+          "width": 1440
+        }
+      ]
+    },
+    {
+      "page": "objects/object-048.html",
+      "src": "assets/headers/object-048-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "匝瑳市出土の細長い丸木舟。一本の木をくり抜いた内側と、縁に残る傷みを示す絵。",
+      "caption": "千葉県教育委員会の公開写真と寸法を参照し、匝瑳市出土の丸木舟の細長い輪郭とくり抜いた内側を描いた挿絵。実測図ではなく、櫂は描いていません。",
+      "kind": "artifact-reference",
+      "sources": [
+        {
+          "label": "千葉県教育委員会「丸木舟」",
+          "url": "https://www.pref.chiba.lg.jp/kyouiku/bunkazai/bunkazai/p181-001.html"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/object-048-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/object-048-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/object-048-v1-1440.webp",
+          "width": 1440
+        }
+      ]
+    },
+    {
+      "page": "objects/object-049.html",
+      "src": "assets/headers/object-049-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "瀬名遺跡の田下駄の形を示す絵。木の板を並べ、中央の板にひもを通す四つの穴を描く。",
+      "caption": "静岡県埋蔵文化財センターの写真と解説を参照した瀬名遺跡の田下駄の挿絵。板の形とひもを通す四つの穴の見どころを示し、個々の欠損や出土時の配置を再現した図ではありません。",
+      "kind": "artifact-reference",
+      "sources": [
+        {
+          "label": "静岡県埋蔵文化財センター「田下駄」",
+          "url": "https://www.smaibun.jp/exhibition/digitalmuseum/period/yayoi/463/"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/object-049-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/object-049-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/object-049-v1-1440.webp",
+          "width": 1440
+        }
+      ]
+    },
+    {
+      "page": "objects/object-074.html",
+      "src": "assets/headers/object-074-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "尼ヶ城遺跡の加工銅鏡片。弧を描く縁、割れた上辺に近い二つの穴、並ぶ三角形の文様。",
+      "caption": "大分市教育委員会が公開した資料を参照した尼ヶ城遺跡の加工銅鏡片の挿絵。欠けた部分は補っていません。",
+      "kind": "artifact-reference",
+      "sources": [
+        {
+          "label": "文化遺産オンライン・大分市教育委員会「銅鏡片」",
+          "url": "https://online.bunka.go.jp/heritages/detail/86656"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/object-074-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/object-074-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/object-074-v1-1440.webp",
+          "width": 1440
+        }
+      ]
     }
   ]
 }
