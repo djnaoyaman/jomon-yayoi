@@ -2,6 +2,16 @@
  "version": 1,
  "reviewed_on": "2026-12-13",
  "assets": {
+  "assets/book-covers/eureka-jomon-9784791703265-hd.jpg": {
+   "role": "book-cover",
+   "page": "chapters/03-18.html",
+   "source_url": "https://m.media-amazon.com/images/I/91KsrZCETdL._SL1500_.jpg",
+   "sha256": "ed4155983ac9105273e2f6735b0abb2fb8531c9b3f4cee3439d67c5211e93a12",
+   "review_basis": "Amazonの該当ISBN書籍ページ掲載の高精細な書影を青土社公式の表紙と照合。表紙全体を加工・裁断せず、当該号を紹介する本文の資料としてのみ掲載。書誌と両出典への導線を保持。",
+   "basis_reference_url": "https://www.bunka.go.jp/seisaku/chosakuken/seidokaisetsu/seminar/2022/pdf/93718401_01.pdf#page=10",
+   "source_page_url": "https://www.amazon.co.jp/dp/479170326X",
+   "publisher_reference_url": "https://www.seidosha.co.jp/book/3019.html"
+  },
   "assets/book-covers/eureka-jomon-9784791703265.jpg": {
    "role": "book-cover",
    "page": "chapters/03-18.html",
