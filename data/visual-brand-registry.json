@@ -1994,6 +1994,21 @@
    "role": "mina-art",
    "sha256": "21d2c3b3c1c0fd0bba617fda57e5a24304d4a3f16f709bf7fd655a75365a8a62",
    "review_basis": "所蔵機関の該当資料と形・欠損・模様を照合。白地・黒線・ショッキングピンクの統一と３対２を確認。"
+  },
+  "assets/headers/object-042-v1-480.webp": {
+   "role": "mina-art",
+   "sha256": "fb81ad7d75c2ab5e6f316d1cfa474c791a200abc2263cc1c02d20a2629525d12",
+   "review_basis": "所蔵機関の該当資料と形・欠損・模様を照合。白地・黒線・ショッキングピンクの統一と３対２を確認。"
+  },
+  "assets/headers/object-042-v1-960.webp": {
+   "role": "mina-art",
+   "sha256": "37613aa2f67f5018325443bab4e586f6cf6e41b163c36ac5606c3ca11012e32b",
+   "review_basis": "所蔵機関の該当資料と形・欠損・模様を照合。白地・黒線・ショッキングピンクの統一と３対２を確認。"
+  },
+  "assets/headers/object-042-v1-1440.webp": {
+   "role": "mina-art",
+   "sha256": "8fc19692f90f66b01bfc966705c7e98410db2f03b6cccf35192af35917204469",
+   "review_basis": "所蔵機関の該当資料と形・欠損・模様を照合。白地・黒線・ショッキングピンクの統一と３対２を確認。"
   }
  },
  "inline_svg": {
