@@ -3563,6 +3563,194 @@
           "width": 1440
         }
       ]
+    },
+    {
+      "page": "objects/object-032.html",
+      "src": "assets/headers/object-032-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "瓦谷出土の中細形銅矛。縦長で細身の輪郭と、腐食した表面を描いた挿絵",
+      "caption": "瓦谷出土の中細形銅矛一点の挿絵。所蔵資料の写真に見える細身の輪郭と、表面のむらを描いた。",
+      "kind": "artifact-reference",
+      "sources": [
+        {
+          "label": "文化遺産オンライン：資料写真と解説",
+          "url": "https://api.online.bunka.go.jp/heritages/detail/468117"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/object-032-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/object-032-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/object-032-v1-1440.webp",
+          "width": 1440
+        }
+      ]
+    },
+    {
+      "page": "objects/object-033.html",
+      "src": "assets/headers/object-033-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "重留遺跡出土の広形銅矛。幅が広く端が丸みを帯びた青銅資料の挿絵",
+      "caption": "重留遺跡出土の広形銅矛。丸みのある輪郭と、表面の腐食が見える角度を選んだ挿絵。",
+      "kind": "artifact-reference",
+      "sources": [
+        {
+          "label": "文化遺産オンライン：資料写真と解説",
+          "url": "https://online.bunka.go.jp/heritages/detail/285606"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/object-033-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/object-033-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/object-033-v1-1440.webp",
+          "width": 1440
+        }
+      ]
+    },
+    {
+      "page": "objects/object-057.html",
+      "src": "assets/headers/object-057-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "桜ヶ丘で出土した銅戈のうち一点。丸みのある細長い青銅器を現存の形で描いた挿絵",
+      "caption": "桜ヶ丘から出た銅戈七点の公開写真から、中央右の一点を選んだ挿絵。柄などは補っていない。",
+      "kind": "artifact-reference",
+      "sources": [
+        {
+          "label": "文化遺産オンライン：資料写真と解説",
+          "url": "https://api.online.bunka.go.jp/heritages/detail/401441"
+        },
+        {
+          "label": "神戸市立博物館：桜ヶ丘銅戈",
+          "url": "https://www.kobecitymuseum.jp/collection/detail?heritage=365161"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/object-057-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/object-057-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/object-057-v1-1440.webp",
+          "width": 1440
+        }
+      ]
+    },
+    {
+      "page": "objects/object-068.html",
+      "src": "assets/headers/object-068-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "荒神谷遺跡出土の6号銅鐸。上端の大きな輪と、裾に向かってゆるく広がる輪郭の挿絵",
+      "caption": "荒神谷の青銅器群から、6号銅鐸を選んだ。島根県立古代出雲歴史博物館の公開写真に基づく挿絵。",
+      "kind": "artifact-reference",
+      "sources": [
+        {
+          "label": "島根県立古代出雲歴史博物館：荒神谷6号銅鐸",
+          "url": "https://www.izm.ed.jp/db/osusume.php"
+        },
+        {
+          "label": "文化遺産オンライン：島根県荒神谷遺跡出土品",
+          "url": "https://api.online.bunka.go.jp/heritages/detail/158038"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/object-068-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/object-068-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/object-068-v1-1440.webp",
+          "width": 1440
+        }
+      ]
+    },
+    {
+      "page": "objects/object-099.html",
+      "src": "assets/headers/object-099-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "光林寺裏山出土の鉄斧。四角い板の輪郭と表面のさびや剥がれを描いた挿絵",
+      "caption": "鉄斧の現存する面と、縁の小さな欠けを描いた。東京国立博物館の資料写真に基づく挿絵。",
+      "kind": "artifact-reference",
+      "sources": [
+        {
+          "label": "文化遺産オンライン：資料写真と解説",
+          "url": "https://api.online.bunka.go.jp/heritages/detail/417414"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/object-099-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/object-099-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/object-099-v1-1440.webp",
+          "width": 1440
+        }
+      ]
+    },
+    {
+      "page": "objects/object-100.html",
+      "src": "assets/headers/object-100-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "羽方西ノ谷出土の平形銅剣。細長い輪郭と、両側に残る小さな突起を描いた挿絵",
+      "caption": "羽方西ノ谷出土の平形銅剣。資料写真をもとに現存する輪郭だけを描き、欠けた部分や柄は補っていない挿絵。",
+      "kind": "artifact-reference",
+      "sources": [
+        {
+          "label": "文化遺産オンライン：資料写真と解説",
+          "url": "https://online.bunka.go.jp/heritages/detail/526029"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/object-100-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/object-100-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/object-100-v1-1440.webp",
+          "width": 1440
+        }
+      ]
     }
   ]
 }
