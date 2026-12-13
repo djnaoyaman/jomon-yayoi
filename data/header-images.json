@@ -3413,6 +3413,156 @@
           "width": 1440
         }
       ]
+    },
+    {
+      "page": "objects/object-040.html",
+      "src": "assets/headers/object-040-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "戸井貝塚出土の角偶。頭や胴に丸い孔があり、両脚の間が開いた人形の挿絵",
+      "caption": "戸井貝塚の骨角器から、エゾシカの角でつくられた人形の角偶を選んだ。文化遺産オンライン掲載写真に基づく挿絵。",
+      "kind": "artifact-reference",
+      "sources": [
+        {
+          "label": "文化遺産オンライン：資料写真と解説",
+          "url": "https://online.bunka.go.jp/heritages/detail/377854"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/object-040-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/object-040-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/object-040-v1-1440.webp",
+          "width": 1440
+        }
+      ]
+    },
+    {
+      "page": "objects/object-041.html",
+      "src": "assets/headers/object-041-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "入江貝塚出土品のうち、中央に孔のある丸い玉の五点を選んで描いた挿絵",
+      "caption": "入江貝塚の骨角牙貝製品から、集合写真の下段で中央に孔が見える玉の一部を選んで描いた挿絵。",
+      "kind": "artifact-reference",
+      "sources": [
+        {
+          "label": "文化遺産オンライン：資料写真と解説",
+          "url": "https://online.bunka.go.jp/heritages/detail/286299"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/object-041-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/object-041-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/object-041-v1-1440.webp",
+          "width": 1440
+        }
+      ]
+    },
+    {
+      "page": "objects/object-044.html",
+      "src": "assets/headers/object-044-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "青森県出土の磨製石斧のうち一点。細長い石の輪郭と面の中央に残る筋を描いた挿絵",
+      "caption": "写真の左端にある石斧一点を選んだ挿絵。縦に延びる筋と、幅が広い側の欠けを残して描いた。",
+      "kind": "artifact-reference",
+      "sources": [
+        {
+          "label": "文化遺産オンライン：資料写真と解説",
+          "url": "https://online.bunka.go.jp/heritages/detail/604389"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/object-044-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/object-044-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/object-044-v1-1440.webp",
+          "width": 1440
+        }
+      ]
+    },
+    {
+      "page": "objects/object-047.html",
+      "src": "assets/headers/object-047-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "堀米A遺跡出土の翡翠製大珠一点。細長く両端が丸い輪郭と中央より左の丸い孔を描いた挿絵",
+      "caption": "堀米A遺跡出土の大珠五点から、端が丸い細長い一点を選び、実物の掲載写真をもとに描いた挿絵。",
+      "kind": "artifact-reference",
+      "sources": [
+        {
+          "label": "文化遺産オンライン：資料写真と解説",
+          "url": "https://online.bunka.go.jp/heritages/detail/232938"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/object-047-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/object-047-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/object-047-v1-1440.webp",
+          "width": 1440
+        }
+      ]
+    },
+    {
+      "page": "objects/object-072.html",
+      "src": "assets/headers/object-072-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "三殿台遺跡出土の板状鉄斧。角や縁が欠け、表面に腐食が見える平たい鉄片を描いた挿絵",
+      "caption": "板の輪郭がわかる角度で描いた挿絵。錆びた表面と欠けを残し、木の柄は補っていない。",
+      "kind": "artifact-reference",
+      "sources": [
+        {
+          "label": "文化遺産オンライン：資料写真と解説",
+          "url": "https://online.bunka.go.jp/heritages/detail/658550"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/object-072-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/object-072-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/object-072-v1-1440.webp",
+          "width": 1440
+        }
+      ]
     }
   ]
 }
