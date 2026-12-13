@@ -1,0 +1,142 @@
+/* MINA: 出土品図鑑・未解決問題. 既存の挿絵、紙面色、記事の組版は維持。 */
+.mina-desk,
+.mina-start-pair {
+  --desk-ink:#171417;
+  --desk-muted:#514851;
+  --desk-line:#ded7de;
+  --desk-accent:#ff49c6;
+  --desk-action:#85005b;
+  --desk-serif:"Hiragino Mincho ProN","Yu Mincho","Noto Serif CJK JP",serif;
+  color:var(--desk-ink);
+  overflow-wrap:anywhere;
+  text-wrap:pretty;
+}
+.mina-desk { min-width:0; margin-block:clamp(1rem,3vw,2.6rem); }
+.mina-desk [id] { scroll-margin-top:1rem; }
+.mina-desk :where(.mina-desk-hero,.mina-desk-section,.mina-desk-card) { min-width:0; }
+.mina-desk :where(a),.mina-start-pair :where(a) { text-decoration-thickness:1px; text-underline-offset:.21em; }
+.mina-desk :where(a):hover,.mina-start-pair :where(a):hover { color:var(--desk-action); }
+.mina-desk :where(a):focus-visible,.mina-start-pair :where(a):focus-visible {
+  outline:2px solid var(--desk-action); outline-offset:4px;
+}
+.mina-desk .mina-desk-hero {
+  padding:clamp(1.25rem,3.9vw,3.4rem) 0;
+  border-top:1px solid var(--desk-ink);
+  border-bottom:1px solid var(--desk-ink);
+}
+.mina-desk .mina-desk-hero:has(> figure) {
+  display:grid;
+  grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr);
+  align-items:center;
+  gap:clamp(1rem,5vw,3.7rem);
+}
+.mina-desk .mina-desk-kicker,.mina-start-pair .mina-pair-kicker {
+  margin:0 0 .75rem;
+  color:var(--desk-muted);
+  font-size:.75rem;
+  line-height:1.55;
+  font-weight:800;
+  letter-spacing:.12em;
+}
+.mina-desk .mina-desk-kicker::before,.mina-start-pair .mina-pair-kicker::before {
+  display:inline-block; content:""; width:1.65em; height:.29em; vertical-align:.19em;
+  background:var(--desk-accent); margin-inline-end:.6em;
+}
+.mina-desk .mina-desk-hero :where(h1,h2) {
+  font:800 clamp(2rem,5.7vw,4.15rem)/1.25 var(--desk-serif);
+  margin:.22em 0 .34em; letter-spacing:.015em;
+}
+.mina-desk .mina-desk-lead {
+  max-width:34em; margin:.75em 0 1em; font-size:clamp(1.04rem,2.2vw,1.26rem); line-height:1.87;
+}
+.mina-desk .mina-desk-nav,.mina-desk .mina-desk-links {
+  display:flex; flex-wrap:wrap; align-items:center; gap:.15rem 1.2rem;
+  padding:0; margin:.8rem 0 0;
+}
+.mina-desk :where(.mina-desk-nav,.mina-desk-links) a {
+  display:inline-flex; align-items:center; min-height:44px;
+  color:var(--desk-action); font-weight:750; font-size:.93rem;
+}
+.mina-desk :where(.mina-desk-nav,.mina-desk-links) :where(ul,ol) {
+  list-style:none; display:flex; flex-wrap:wrap; gap:.1rem 1.2rem; margin:0; padding:0;
+}
+.mina-desk .mina-desk-section {
+  margin:clamp(1.6rem,5vw,4.15rem) 0 0;
+  padding-block-start:clamp(.9rem,2.8vw,1.7rem);
+  border-top:1px solid var(--desk-ink);
+}
+.mina-desk .mina-desk-section :where(h2,h3) {
+  font-family:var(--desk-serif); line-height:1.42; margin:0 0 .45em;
+}
+.mina-desk .mina-desk-section h2 { font-size:clamp(1.44rem,3.3vw,2.35rem); }
+.mina-desk .mina-desk-section > p { max-width:42em; margin:.6rem 0; }
+.mina-desk .mina-desk-grid {
+  list-style:none; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:0 1.65rem;
+  padding:0; margin:1rem 0 0;
+}
+.mina-desk .mina-desk-card {
+  display:block; border-top:1px solid var(--desk-line);
+  padding:1rem 0 1.1rem;
+  min-height:0; margin:0;
+}
+.mina-desk .mina-desk-card h3 { font:750 clamp(1.14rem,2.25vw,1.55rem)/1.47 var(--desk-serif); }
+.mina-desk .mina-desk-card p { margin:.15em 0 .5em; line-height:1.8; }
+.mina-desk .mina-desk-card :where(h3,b,strong) a { font-weight:800; }
+.mina-desk .mina-desk-evidence {
+  display:grid; grid-template-columns:repeat(auto-fit,minmax(min(12em,100%),1fr));
+  margin:1.05rem 0; border-block:1px solid var(--desk-line); gap:0 .8rem;
+  padding:.3rem 0;
+}
+.mina-desk .mina-desk-evidence > div { border-left:2px solid var(--desk-accent); padding:.2rem .8rem .3rem; margin:.65rem 0; min-width:0; }
+.mina-desk .mina-desk-evidence dt { font-weight:800; line-height:1.5; font-size:.88rem; }
+.mina-desk .mina-desk-evidence dd { margin:.42rem 0 .2rem; font-size:.95rem; line-height:1.8; }
+.mina-desk .mina-desk-figure { margin:0; min-width:0; }
+.mina-desk .mina-desk-figure img {
+  display:block; width:100%; max-height:min(34rem,58vh); height:auto; object-fit:contain; object-position:center;
+}
+.mina-desk .mina-desk-caption,.mina-desk .mina-desk-figure figcaption {
+  display:block; margin:.6rem 0 0; font-size:.8rem; line-height:1.65; color:var(--desk-muted);
+}
+/* Overview links supplement, not replace, the numbered list. */
+.mina-start-pair {
+  padding:clamp(1rem,3vw,2rem) 0;
+  border-block:1px solid var(--desk-ink);
+  margin:0 0 clamp(.7rem,2vw,1.35rem);
+}
+.mina-start-pair header {
+  display:block; position:static; padding:0; border:0; background:none;
+}
+.mina-start-pair h3 {
+  margin:0 0 .65rem; font:800 clamp(1.6rem,3vw,2.35rem)/1.3 var(--desk-serif);
+}
+.mina-start-pair .mina-pair-grid {
+  display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1rem clamp(1rem,5vw,4rem);
+}
+.mina-start-pair .mina-pair-card { display:block; min-width:0; line-height:1.65; text-decoration:none; }
+.mina-start-pair .mina-pair-card strong {
+  display:block; font:800 clamp(1.12rem,2vw,1.48rem)/1.5 var(--desk-serif); text-decoration:underline;
+}
+.mina-start-pair .mina-pair-card span { display:block; margin:.22rem 0 0; color:var(--desk-muted); font-size:.94rem; }
+.mina-start-pair .mina-pair-card + .mina-pair-card { border-inline-start:1px solid var(--desk-line); padding-inline-start:clamp(1rem,3vw,2rem); }
+@media(max-width:650px) {
+  .mina-desk .mina-desk-hero:has(> figure),
+  .mina-desk .mina-desk-grid,.mina-start-pair .mina-pair-grid { grid-template-columns:minmax(0,1fr); }
+  .mina-desk .mina-desk-evidence { grid-template-columns:1fr; }
+  .mina-start-pair .mina-pair-card + .mina-pair-card { border-inline:0; padding:.7rem 0 0; border-top:1px solid var(--desk-line); }
+  .mina-desk .mina-desk-hero :where(h1,h2) { font-size:clamp(1.85rem,8.9vw,2.75rem); }
+}
+.mina-start-pair .mina-pair-card .mina-pair-arrow { display:inline; color:inherit; font-size:inherit; }
+.mina-desk.mina-object-bridge {
+  margin:clamp(1.3rem,4vw,2.6rem) 0;
+  padding:clamp(.9rem,2.8vw,1.55rem) 0 0;
+  border-top:1px solid var(--desk-ink);
+}
+.mina-desk.mina-object-bridge h2 {
+  font:800 clamp(1.38rem,3.5vw,2.25rem)/1.39 var(--desk-serif);
+  margin:0 0 .45em;
+}
+.mina-desk.mina-object-bridge .mina-desk-lead {
+  max-width:42em; line-height:1.85; margin:0;
+}
+
+.mina-desk :where(ul.mina-desk-links,ol.mina-desk-links,ul.mina-desk-nav,ol.mina-desk-nav) { list-style:none; }
