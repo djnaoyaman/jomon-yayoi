@@ -1,5 +1,5 @@
 .object-swipe-initial{display:block;color:inherit;outline-offset:4px}
-.object-swipe-initial:focus-visible,.object-swipe-button:focus-visible{outline:2px solid #141414;outline-offset:4px}
+.object-swipe-initial:focus-visible,.object-swipe-title:focus-visible,.object-swipe-button:focus-visible{outline:2px solid #141414;outline-offset:4px}
 .object-swipe-window{position:relative;overflow:hidden;touch-action:pan-y pinch-zoom;user-select:none;cursor:grab}
 .object-swipe-window .object-swipe-initial:focus-visible{outline-offset:-4px;z-index:1}
 .object-swipe-window.is-dragging{cursor:grabbing}
@@ -12,6 +12,8 @@
 .object-swipe-row{display:flex;align-items:center;justify-content:space-between;gap:8px}
 .object-swipe-status{min-width:0;overflow-wrap:anywhere;font-weight:600;line-height:1.5;color:#171517}
 .object-swipe-number{font-family:system-ui,sans-serif;font-size:.75rem;font-weight:700;color:#5b4953;letter-spacing:.08em;font-variant-numeric:tabular-nums;margin-inline-end:.35rem}
+.object-swipe-title{color:inherit;text-decoration:underline;text-underline-offset:.17em}
+.object-swipe-title::after{content:' →';white-space:nowrap}
 .object-swipe-buttons{display:flex;gap:5px;flex-shrink:0}
 .object-swipe-button{display:grid;place-items:center;min-width:44px;min-height:44px;border:1px solid #91818b;background:#fff;color:#171517;font:inherit;cursor:pointer;padding:0}
 .object-swipe-button:hover{background:#fff0f9;border-color:#171517}
