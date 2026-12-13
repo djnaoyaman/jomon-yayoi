@@ -1,0 +1,46 @@
+/* Feature 03 only. White paper, fine rules and a single MINA accent. */
+.thought-edition :is(#thought-first,#thought-detail,#thought-index,#references) { scroll-margin-top: 1.3rem; }
+.thought-edition .hero:not(:has(figure)) { padding-block: clamp(1rem, 4vw, 2.4rem) clamp(.55rem, 2.4vw, 1.4rem); }
+.thought-edition .hero:not(:has(figure)) .num { font-size: clamp(1.7rem, 4.4vw, 3.3rem); }
+.thought-reading { color: #151515; background: #fff; padding: .9rem 0 1.45rem; margin-bottom: 1.65rem; border-bottom: 1px solid #111; }
+.thought-reading .thought-kicker { display: inline-block; margin: 0 0 .55rem; padding: 0 .55rem; background: #ff49c6; color: #191919; font-size: .82rem; letter-spacing: .13em; font-weight: 800; }
+.thought-reading > h2 { margin: 0 0 .65rem; font-size: clamp(1.48rem, 4.7vw, 2.2rem); line-height: 1.5; }
+.thought-lead { margin: 0 0 1rem; max-width: 41em; line-height: 1.95; }
+.thought-compare { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); border-block: 1px solid #111; }
+.thought-compare > section { min-width: 0; padding: .76rem .94rem 1rem; }
+.thought-compare > section + section { border-inline-start: 1px solid #111; }
+.thought-compare h3 { margin: .25rem 0 .38rem; font-size: 1.12rem; line-height: 1.6; }
+.thought-compare p { margin: 0; }
+.thought-tag { font-size: .78rem; color: #6e0c57; font-weight: 800; letter-spacing: .1em; }
+.thought-answer { margin: .85rem 0; border-bottom: 1px solid #6e6e6e; }
+.thought-answer summary { cursor: pointer; min-height: 44px; align-content: center; padding-block: .35rem; font-weight: 760; }
+.thought-answer[open] summary { text-decoration: underline; text-decoration-color: #a51173; text-underline-offset: .22em; }
+.thought-answer p { margin: .3rem 0 .75rem; }
+.thought-word { color: #333; font-size: .92rem; margin-block: .7rem .2rem; }
+.thought-word b { color: #111; }
+.thought-reading-links, .thought-hero-links, .thought-sequence { display: flex; flex-wrap: wrap; align-items: stretch; gap: .45rem 1rem; }
+.thought-hero-links { margin-top: .75rem; }
+.thought-reading-links a, .thought-hero-links a, .thought-sequence a { display: inline-flex; align-items: center; min-height: 44px; color: #1b1b1b; text-underline-offset: .26em; text-decoration-color: #a51173; }
+.thought-edition :is(.thought-answer summary,.thought-reading-links a,.thought-hero-links a,.thought-index a,.thought-sequence a):focus-visible { outline: 2px solid #171717; outline-offset: 2px; }
+.thought-sequence { margin: 1rem 0; padding: .62rem 0; border-block: 1px solid #111; }
+.thought-sequence > a { flex: 1 1 9rem; min-width: 0; align-items: flex-start; justify-content: center; flex-direction: column; font-size: .93rem; line-height: 1.5; overflow-wrap: anywhere; }
+.thought-sequence small { color: #710959; font-weight: 720; }
+.thought-groups { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 1.5rem 1.7rem; }
+.thought-group { border-top: 2px solid #111; padding-top: .6rem; min-width: 0; }
+.thought-group h3 { font-size: 1.18rem; margin: 0; line-height: 1.55; }
+.thought-group > p { margin: .28rem 0 .6rem; }
+.thought-range { color: #6e0c57; font-weight: 800; letter-spacing: .13em; }
+.thought-group ol { margin: 0; padding: 0; list-style: none; }
+.thought-group li { border-top: 1px solid #dedede; }
+.thought-group li a { display: grid; grid-template-columns: 2.65rem minmax(0,1fr); align-items: baseline; min-height: 44px; padding: .42rem 0 .5rem; line-height: 1.5; color: #111; text-decoration: none; }
+.thought-group li a:hover, .thought-group li a:focus-visible { text-decoration: underline; text-decoration-color: #a51173; }
+.thought-group li small { display: block; color: #3c3c3c; font-size: .84rem; margin-top: .16rem; }
+.thought-chapter-num { font-variant-numeric: tabular-nums; color: #6e0c57; font-weight: 800; }
+@media (max-width: 590px) {
+  .thought-compare, .thought-groups { grid-template-columns: minmax(0,1fr); }
+  .thought-compare > section + section { border-inline-start: 0; border-top: 1px solid #111; }
+  .thought-compare > section { padding-inline: .15rem; }
+}
+.thought-edition .comparison { table-layout: fixed; }
+.thought-edition .comparison :is(td,th) { white-space: normal; overflow-wrap: anywhere; }
+.thought-edition .comparison :is(td,th):first-child { width: 21%; }
