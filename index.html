@@ -2,7 +2,7 @@
 
 <html lang="ja"><head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src &#x27;self&#x27;; base-uri &#x27;none&#x27;; object-src &#x27;none&#x27;; script-src &#x27;self&#x27; &#x27;sha256-5OWvCCkrNLGi5ed8Xvz9Oqwg/XvjZMpRY8JJ6gPhOoQ=&#x27; &#x27;sha256-anB2+rF2n6WCGPg2iovo6frwQTBnkBd8sTtIp1U4ODw=&#x27; &#x27;sha256-hC04PYYel+vOWR+WAiwzFyaja4RpfYM9d+x2pOvlzrM=&#x27; &#x27;sha256-obVGjHACS6Aa7uXLdPSA7Jv8UD6AWYKxVfI8s21fheg=&#x27; https://www.googletagmanager.com; style-src &#x27;self&#x27; &#x27;unsafe-inline&#x27;; img-src &#x27;self&#x27; data: https://www.googletagmanager.com https://*.google-analytics.com; font-src &#x27;self&#x27;; connect-src &#x27;self&#x27; https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com; manifest-src &#x27;self&#x27;; form-action &#x27;self&#x27;; upgrade-insecure-requests; frame-src https://www.googletagmanager.com">
+<meta http-equiv="Content-Security-Policy" content="default-src &#x27;self&#x27;; base-uri &#x27;none&#x27;; object-src &#x27;none&#x27;; script-src &#x27;self&#x27; &#x27;sha256-5OWvCCkrNLGi5ed8Xvz9Oqwg/XvjZMpRY8JJ6gPhOoQ=&#x27; &#x27;sha256-anB2+rF2n6WCGPg2iovo6frwQTBnkBd8sTtIp1U4ODw=&#x27; &#x27;sha256-hC04PYYel+vOWR+WAiwzFyaja4RpfYM9d+x2pOvlzrM=&#x27; &#x27;sha256-obVGjHACS6Aa7uXLdPSA7Jv8UD6AWYKxVfI8s21fheg=&#x27; &#x27;sha256-TsEnGY1R+Gnh7BYx9heSPqM3fMxSE6ITn6CWs/7h+7c=&#x27; https://www.googletagmanager.com; style-src &#x27;self&#x27; &#x27;unsafe-inline&#x27;; img-src &#x27;self&#x27; data: https://www.googletagmanager.com https://*.google-analytics.com; font-src &#x27;self&#x27;; connect-src &#x27;self&#x27; https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com; manifest-src &#x27;self&#x27;; form-action &#x27;self&#x27;; upgrade-insecure-requests; frame-src https://www.googletagmanager.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -109,6 +109,16 @@ footer{padding:24px 5vw;border-top:1px solid #111;display:flex;justify-content:s
   margin:0 0 .14rem;color:#30202c;font-size:.76rem;font-weight:750;letter-spacing:.06em
 }
 </style>
+<style id="mina-home-letter-reveal">
+@media screen and (prefers-reduced-motion: no-preference){
+  #mina-pair-title[data-mina-letters="waiting"] .mina-reveal-letter{opacity:0}
+  #mina-pair-title[data-mina-letters="shown"] .mina-reveal-letter{
+    animation:mina-pair-letter-in 1ms steps(1,end) both;
+    animation-delay:calc(var(--mina-letter) * 74ms);
+  }
+}
+@keyframes mina-pair-letter-in{from{opacity:0}to{opacity:1}}
+</style>
 <style id="mina-home-editor-colour">
 main > .editor-note[aria-labelledby="home-editor"]{
   --mina-editor-paper:#ffe7f7;
@@ -129,7 +139,7 @@ main + .mina-page-tools{
 <div class="cover-dots" role="group" aria-label="表紙を選ぶ"><button class="cover-dot" type="button" data-cover-index="0" aria-label="1枚目：火焔型土器・渦文" aria-current="true"><span aria-hidden="true"></span></button><button class="cover-dot" type="button" data-cover-index="1" aria-label="2枚目：遮光器土偶・眼" ><span aria-hidden="true"></span></button><button class="cover-dot" type="button" data-cover-index="2" aria-label="3枚目：稲作のはじまり" ><span aria-hidden="true"></span></button><button class="cover-dot" type="button" data-cover-index="3" aria-label="4枚目：交流と広がり" ><span aria-hidden="true"></span></button><button class="cover-dot" type="button" data-cover-index="4" aria-label="5枚目：現代へのつながり" ><span aria-hidden="true"></span></button></div><button class="cover-arrow" type="button" data-cover-dir="1" aria-label="次の表紙" aria-controls="home-cover-slides"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" aria-hidden="true"><path d="M9 5l7 7-7 7" stroke="currentColor" stroke-width="1.8"/></svg></button></div>
 </div><noscript><p class="cover-hint">左右にスクロールすると、残りの表紙も見られます。</p></noscript></div></section><section class="wrap" id="features"><div class="section-title"><h2>三大特集</h2><span class="micro">FEATURES / 01—03</span></div><div class="features"><a class="entry" data-number="01" href="features/yamatai.html"><span class="micro">FEATURE 01</span><b>邪馬台国はどこにあったのか？</b><small>20記事　読む →</small></a><a class="entry" data-number="02" href="features/transition.html"><span class="micro">FEATURE 02</span><b>縄文時代と弥生時代の決定的な違い。</b><small>20記事　読む →</small></a><a class="entry" data-number="03" href="features/thought.html"><span class="micro">FEATURE 03</span><b>現代にも受け継がれる縄文思想。</b><small>20記事　読む →</small></a></div></section><section class="wrap" id="directory"><div class="section-title"><h2>教科書をひらく</h2><span class="micro">CONTENTS / 04—13</span></div>
 <section class="mina-start-pair" aria-labelledby="mina-pair-title">
-  <header><p class="mina-pair-kicker">MINAの読み方</p><h3 id="mina-pair-title">物を見て、問いを持つ。</h3></header>
+  <header><p class="mina-pair-kicker">MINAの読み方</p><h3 id="mina-pair-title" aria-label="物を見て、問いを持つ。"><span aria-hidden="true" class="mina-reveal-letter" style="--mina-letter:0">物</span><span aria-hidden="true" class="mina-reveal-letter" style="--mina-letter:1">を</span><span aria-hidden="true" class="mina-reveal-letter" style="--mina-letter:2">見</span><span aria-hidden="true" class="mina-reveal-letter" style="--mina-letter:3">て</span><span aria-hidden="true" class="mina-reveal-letter" style="--mina-letter:4">、</span><span aria-hidden="true" class="mina-reveal-letter" style="--mina-letter:5">問</span><span aria-hidden="true" class="mina-reveal-letter" style="--mina-letter:6">い</span><span aria-hidden="true" class="mina-reveal-letter" style="--mina-letter:7">を</span><span aria-hidden="true" class="mina-reveal-letter" style="--mina-letter:8">持</span><span aria-hidden="true" class="mina-reveal-letter" style="--mina-letter:9">つ</span><span aria-hidden="true" class="mina-reveal-letter" style="--mina-letter:10">。</span></h3><script>(()=>{const title=document.getElementById('mina-pair-title');if(!title||typeof IntersectionObserver!=='function'||!window.matchMedia||!window.matchMedia('(prefers-reduced-motion: no-preference)').matches)return;const observer=new IntersectionObserver(entries=>{if(!entries.some(entry=>entry.isIntersecting&&entry.intersectionRatio>=.25))return;title.dataset.minaLetters='shown';observer.disconnect();},{threshold:.25});observer.observe(title);title.dataset.minaLetters='waiting';})();</script></header>
   <div class="mina-pair-grid">
     <a class="mina-pair-card" data-number="07" href="objects/index.html"><span class="mina-pair-step">01　物を見る</span><strong>出土品図鑑 <span aria-hidden="true" class="mina-pair-arrow">→</span></strong><span>器のふち、石のかけら。名前より先に、形を見てみる。</span></a>
     <a class="mina-pair-card" data-number="12" href="unresolved/index.html"><span class="mina-pair-step">02　問いを持つ</span><strong>未解決問題 <span aria-hidden="true" class="mina-pair-arrow">→</span></strong><span>何が分かっていて、何が足りないのか。気になった問いの続きを。</span></a>
