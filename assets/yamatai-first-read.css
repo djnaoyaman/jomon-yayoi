@@ -49,3 +49,12 @@
  .yme-chapter .hero .yt-first-original { margin-block:.09em; }
  .yme-chapter .yt-first { padding-top:11px; }
 }
+
+/* Touch targets and readable equivalents for labels embedded in the drawings. */
+.yt-books li { align-items:center; padding-block:.18rem; }
+.yt-books .yt-toc-title { display:block; min-block-size:44px; align-content:center; padding-block:.35rem; }
+.yt-label-line { display:block; margin-bottom:.3rem; color:#503347; font-weight:650; }
+.yt-mirror-enlarge { display:inline-flex; min-height:44px; align-items:center; margin-inline-start:.52em; text-underline-offset:.23em; }
+@media (max-width:570px) {
+  .yt-mirror-enlarge { margin-inline-start:0; margin-inline-end:.6em; }
+}
