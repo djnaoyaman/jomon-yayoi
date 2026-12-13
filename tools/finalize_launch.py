@@ -15,6 +15,7 @@ from xml.sax.saxutils import escape
 from PIL import Image
 from gtm_shared import config as load_tracking_config, with_fallback
 from prepare_launch import analytics_csp_sources
+from check_image_seo import sync_sitemap as sync_image_sitemap
 
 ROOT = Path(__file__).resolve().parents[1]
 BASE = "https://djnaoyaman.github.io/jomon-yayoi/"
@@ -105,6 +106,9 @@ def main() -> None:
         xml += f'  <url><loc>{escape(page["url"])}</loc>{date_tag}</url>\n'
     xml += '</urlset>\n'
     (ROOT / 'sitemap.xml').write_text(xml)
+    image_issues, _ = sync_image_sitemap(ROOT)
+    if image_issues:
+        raise ValueError(image_issues)
     # This project-path copy is an explicit handoff, not a host-root robots policy.
     (ROOT / 'robots.txt').write_text(
         '# GitHub Pages project-path reference. Robots rules are read at the host root.\n'

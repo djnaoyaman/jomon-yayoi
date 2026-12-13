@@ -20,50 +20,125 @@
    "review_basis": "青土社公式の掲載画像を改変せず、特定の号を紹介する記事内の書誌資料として掲載。キャプションに誌名・号・特集名・出版社・ISBNと版元へのリンクを表示。一般の制作挿絵やSNS画像への転用はしない。",
    "basis_reference_url": "https://www.bunka.go.jp/seisaku/chosakuken/seidokaisetsu/seminar/2022/pdf/93718401_01.pdf#page=10"
   },
+  "assets/covers/landscape-01-960w.webp": {
+   "role": "mina-art",
+   "sha256": "2600c764a1e5a20a96fa25dfbad7eb53857a363f9769abb36d523451d32bb744",
+   "review_basis": "承認済みの表紙絵（assets/covers/landscape-01.webp）を、同じ構図・配色・縦横比で配信する縮小版。"
+  },
   "assets/covers/landscape-01.webp": {
    "role": "mina-art",
    "sha256": "0f0f35961a9802ead8b143a08b4de52c24c3d55a5a3a3b29fa46ec9b711ba879",
    "review_basis": "公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
+  },
+  "assets/covers/landscape-02-960w.webp": {
+   "role": "mina-art",
+   "sha256": "365306cf044aebfe4987453f7aa0d9353b4095fa3ecfcfc18852dc9036ea72a0",
+   "review_basis": "承認済みの表紙絵（assets/covers/landscape-02.webp）を、同じ構図・配色・縦横比で配信する縮小版。"
   },
   "assets/covers/landscape-02.webp": {
    "role": "mina-art",
    "sha256": "2a67f590aa1cfb7cce7b3e5735a8a877a2c4acf2dbcad4a20e42b2eaadb8996f",
    "review_basis": "公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
   },
+  "assets/covers/landscape-03-960w.webp": {
+   "role": "mina-art",
+   "sha256": "db07e94bcedb6e565f5442539f4ab7225ddc60d21590d18bddfab4492b984439",
+   "review_basis": "承認済みの表紙絵（assets/covers/landscape-03.webp）を、同じ構図・配色・縦横比で配信する縮小版。"
+  },
   "assets/covers/landscape-03.webp": {
    "role": "mina-art",
    "sha256": "214c6c9749a199611c374a0f5973d899820819a15ed71e140d1f8b331660372d",
    "review_basis": "公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
+  },
+  "assets/covers/landscape-04-960w.webp": {
+   "role": "mina-art",
+   "sha256": "61156331157689dc631aad2de0729fbd000a71719a47c9070bfec2f0cb4b68db",
+   "review_basis": "承認済みの表紙絵（assets/covers/landscape-04.webp）を、同じ構図・配色・縦横比で配信する縮小版。"
   },
   "assets/covers/landscape-04.webp": {
    "role": "mina-art",
    "sha256": "490603bf41066c41d29dc8e61a38ba1cd39f4c27f2255c81e217ae8a02ca508f",
    "review_basis": "公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
   },
+  "assets/covers/landscape-05-960w.webp": {
+   "role": "mina-art",
+   "sha256": "4297494f6d348934314a24dbc0563eb557b98633b14f29885ac141b4f7b71966",
+   "review_basis": "承認済みの表紙絵（assets/covers/landscape-05.webp）を、同じ構図・配色・縦横比で配信する縮小版。"
+  },
   "assets/covers/landscape-05.webp": {
    "role": "mina-art",
    "sha256": "be03275e0e204147199bc9a6c7372db0f1e73b196753000f233b285c3deb3715",
    "review_basis": "公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
+  },
+  "assets/covers/portrait-01-480w.webp": {
+   "role": "mina-art",
+   "sha256": "ddd7ac8c43b4e8998fd2baaeb5f1c07bebaec1f0094cb2db5759a7aa3647e26a",
+   "review_basis": "承認済みの表紙絵（assets/covers/portrait-01.webp）を、同じ構図・配色・縦横比で配信する縮小版。"
+  },
+  "assets/covers/portrait-01-768w.webp": {
+   "role": "mina-art",
+   "sha256": "709a9578ee8c9b561d03606d3fbe10d916dbe6ce58ecaa4a7491c54528951610",
+   "review_basis": "承認済みの表紙絵（assets/covers/portrait-01.webp）を、同じ構図・配色・縦横比で配信する縮小版。"
   },
   "assets/covers/portrait-01.webp": {
    "role": "mina-art",
    "sha256": "b6b57e0c8ba0021cfde96a854970c937baf972afb074ed69e042bbf5abf9689c",
    "review_basis": "公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
   },
+  "assets/covers/portrait-02-480w.webp": {
+   "role": "mina-art",
+   "sha256": "ba35b78c3e8792375aa09f66f5b95260e8e0a4dc5af4443f538dc9bc3670de91",
+   "review_basis": "承認済みの表紙絵（assets/covers/portrait-02.webp）を、同じ構図・配色・縦横比で配信する縮小版。"
+  },
+  "assets/covers/portrait-02-768w.webp": {
+   "role": "mina-art",
+   "sha256": "dd3b648770cf501445c50d980ce3e0dc30451f84adf8931c9e0840716a85c1bd",
+   "review_basis": "承認済みの表紙絵（assets/covers/portrait-02.webp）を、同じ構図・配色・縦横比で配信する縮小版。"
+  },
   "assets/covers/portrait-02.webp": {
    "role": "mina-art",
    "sha256": "08ed9820793c0dad80ca0e0e9495b74b145c8c7686b1651f805d92259a3a3de7",
    "review_basis": "公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
+  },
+  "assets/covers/portrait-03-480w.webp": {
+   "role": "mina-art",
+   "sha256": "777369602319ce362efb632344cf342a11277f3beefb2dc235f6625d7896cbe1",
+   "review_basis": "承認済みの表紙絵（assets/covers/portrait-03.webp）を、同じ構図・配色・縦横比で配信する縮小版。"
+  },
+  "assets/covers/portrait-03-768w.webp": {
+   "role": "mina-art",
+   "sha256": "f295a628d8fea1f696c1377cadccdbf37bc3d16227267a589980d829f7ec0f91",
+   "review_basis": "承認済みの表紙絵（assets/covers/portrait-03.webp）を、同じ構図・配色・縦横比で配信する縮小版。"
   },
   "assets/covers/portrait-03.webp": {
    "role": "mina-art",
    "sha256": "119d84430baae99a3815d1cb6e9e5b1ea68d8ac1bdca35fba6808583c1fc3599",
    "review_basis": "公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
   },
+  "assets/covers/portrait-04-480w.webp": {
+   "role": "mina-art",
+   "sha256": "f8f7d91fbf690f07d0ec08ecc1340b67354b58fa96360d9696320a5eaa4f9516",
+   "review_basis": "承認済みの表紙絵（assets/covers/portrait-04.webp）を、同じ構図・配色・縦横比で配信する縮小版。"
+  },
+  "assets/covers/portrait-04-768w.webp": {
+   "role": "mina-art",
+   "sha256": "32b35c82e52f36df5b3af0a744679d19ce239723af1855598d43da282728b94e",
+   "review_basis": "承認済みの表紙絵（assets/covers/portrait-04.webp）を、同じ構図・配色・縦横比で配信する縮小版。"
+  },
   "assets/covers/portrait-04.webp": {
    "role": "mina-art",
    "sha256": "bd26c22f5e34ad2a631244632c5e6dddc625d9c235601be862d79ef67810b4f6",
    "review_basis": "公開画像の全点検。既存の白地・黒線とピンクの画風を目視と配色検査で照合。"
+  },
+  "assets/covers/portrait-05-480w.webp": {
+   "role": "mina-art",
+   "sha256": "3eae258383d50fd673be377c7e4ddbbbf8e9f08372639ad22523a7249c495dd9",
+   "review_basis": "承認済みの表紙絵（assets/covers/portrait-05.webp）を、同じ構図・配色・縦横比で配信する縮小版。"
+  },
+  "assets/covers/portrait-05-768w.webp": {
+   "role": "mina-art",
+   "sha256": "3f17d3bf428d62842340168824809d39014911ba3008b9bfe44dff1de6fc24c9",
+   "review_basis": "承認済みの表紙絵（assets/covers/portrait-05.webp）を、同じ構図・配色・縦横比で配信する縮小版。"
   },
   "assets/covers/portrait-05.webp": {
    "role": "mina-art",

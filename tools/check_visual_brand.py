@@ -163,8 +163,12 @@ def main():
         for k,v in a.items():print(k,sorted(v))
         for k,v in b.items():print(k,v)
     else:
+        from check_image_seo import check as check_image_seo
         issues,n,assets,svgs=check(root)
         print(f"MINA visual review gate: {n} HTML pages, {assets} image assets, {svgs} inline SVG; {len(issues)} error(s).")
+        seo_issues, seo_stats = check_image_seo(root)
+        print("MINA image SEO gate:", json.dumps({**seo_stats, "errors": len(seo_issues)}, ensure_ascii=False))
+        issues.extend(seo_issues)
     for where,error in issues:print(f"{where}: {error}")
     return int(bool(issues))
 if __name__=="__main__":raise SystemExit(main())
