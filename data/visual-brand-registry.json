@@ -571,6 +571,46 @@
    "role": "mina-art",
    "sha256": "0fcd924e749225e37604feacad9e8671ae34652dd86f9889a2e24caf23e3ad97",
    "review_basis": "特集2の承認済み挿絵と比較した観察画。模様があるもの、ないもの。黒い線で素材の質感を描き、ショッキングピンクを一つの観察点に限定。原資料と分けて掲載。"
+  },
+  "assets/illustrations/observation/03-16-rim-and-gaze-v1.webp": {
+   "role": "mina-art",
+   "sha256": "3a5f9f1184be9cb94cd04d5d47dce507407333a54bcc69630d4d9b9d9c6ad908",
+   "review_basis": "特集2の承認済み挿絵と比較した観察画。器のふちを目でたどる。黒い線で素材の質感を描き、ショッキングピンクを一つの観察点に限定。原資料と分けて掲載。"
+  },
+  "assets/illustrations/observation/03-18-open-journal-v1.webp": {
+   "role": "mina-art",
+   "sha256": "35881134863b81db89576a2171be81bb4dc961a02712b8c938502e8441be3538",
+   "review_basis": "特集2の承認済み挿絵と比較した観察画。一冊をひらく。黒い線で素材の質感を描き、ショッキングピンクを一つの観察点に限定。原資料と分けて掲載。"
+  },
+  "assets/illustrations/observation/03-20-open-outline-v1.webp": {
+   "role": "mina-art",
+   "sha256": "d0e7f98b96d5b6fe314ea786dadb33db23159c0b0e4c8b8244554ff112be1777",
+   "review_basis": "特集2の承認済み挿絵と比較した観察画。欠けた先は、描ききらない。黒い線で素材の質感を描き、ショッキングピンクを一つの観察点に限定。原資料と分けて掲載。"
+  },
+  "assets/illustrations/observation/h-01-canoe-current-v1.webp": {
+   "role": "mina-art",
+   "sha256": "118a4b40f6d9392dd6d1321b3bb07b64a8d5e19fdf63298d87440c3b48afc946",
+   "review_basis": "特集2の承認済み挿絵と比較した観察画。舟と流れ。黒い線で素材の質感を描き、ショッキングピンクを一つの観察点に限定。原資料と分けて掲載。"
+  },
+  "assets/illustrations/observation/h-02-charred-trace-v1.webp": {
+   "role": "mina-art",
+   "sha256": "074da0d3328988a99b7c50a0ecbf0ed9fd69946a33761367066b74735121bbc8",
+   "review_basis": "特集2の承認済み挿絵と比較した観察画。模様のない土器に残る跡。黒い線で素材の質感を描き、ショッキングピンクを一つの観察点に限定。原資料と分けて掲載。"
+  },
+  "assets/illustrations/observation/h-03-different-layers-v1.webp": {
+   "role": "mina-art",
+   "sha256": "b209223bebb110e5ef3bb36638451b71130967ed5589110c49686b48426870dc",
+   "review_basis": "特集2の承認済み挿絵と比較した観察画。同じ場所でも、違う時期。黒い線で素材の質感を描き、ショッキングピンクを一つの観察点に限定。原資料と分けて掲載。"
+  },
+  "assets/illustrations/observation/h-04-paddy-bund-v1.webp": {
+   "role": "mina-art",
+   "sha256": "4f0af5566fc7a63fe67cd9e4afb6f0c9ae0b4c36d380c4a8c7b85ecacc1bb7a9",
+   "review_basis": "特集2の承認済み挿絵と比較した観察画。水を分けるあぜ。黒い線で素材の質感を描き、ショッキングピンクを一つの観察点に限定。原資料と分けて掲載。"
+  },
+  "assets/illustrations/observation/n-01-bronze-edge-v1.webp": {
+   "role": "mina-art",
+   "sha256": "699f3d3eb22ecbcc7dee4f3e19ad38bb7224ccab748aa24df6f8eb4c5ca66700",
+   "review_basis": "特集2の承認済み挿絵と比較した観察画。銅鏡は、ふちにも注目。黒い線で素材の質感を描き、ショッキングピンクを一つの観察点に限定。原資料と分けて掲載。"
   }
  },
  "inline_svg": {
