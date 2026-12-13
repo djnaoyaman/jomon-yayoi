@@ -1735,6 +1735,156 @@
           "width": 1440
         }
       ]
+    },
+    {
+      "page": "objects/object-024.html",
+      "src": "assets/headers/object-024-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "石包丁（小原田出土）の薄い粘板岩の輪郭。面の中央近くに二つの小さな穴。",
+      "caption": "小原田から出土した石包丁。公式写真で見える側を描き、左右で異なる端の形と、面に開いた二つの小さな穴を残した。",
+      "kind": "artifact-reference",
+      "sources": [
+        {
+          "label": "文化遺産オンライン「石包丁」",
+          "url": "https://online.bunka.go.jp/heritages/detail/526435"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/object-024-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/object-024-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/object-024-v1-1440.webp",
+          "width": 1440
+        }
+      ]
+    },
+    {
+      "page": "objects/object-026.html",
+      "src": "assets/headers/object-026-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "中里遺跡の木製の鍬の一部。斜めに細まる不規則な木の板の中央寄りに穴がある",
+      "caption": "小田原市の特別展資料に掲載された木製の鍬のうち、手前に置かれた一点。柄を想像でつけず、残った板状の部分を描いた。",
+      "kind": "artifact-reference",
+      "sources": [
+        {
+          "label": "小田原市特別展「弥生の大集落 中里遺跡」出品資料",
+          "url": "https://www.city.odawara.kanagawa.jp/public-i/facilities/kyodo/topics/exhibition-2022.html"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/object-026-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/object-026-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/object-026-v1-1440.webp",
+          "width": 1440
+        }
+      ]
+    },
+    {
+      "page": "objects/object-028.html",
+      "src": "assets/headers/object-028-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "伝香川県出土の扁平鈕式銅鐸。半円状に開いた鈕と、横三段に分かれた胴の区画",
+      "caption": "伝香川県出土の扁平鈕式銅鐸の正面。上の平たい輪と、胴に残る区画の大きさを見比べたい。",
+      "kind": "artifact-reference",
+      "sources": [
+        {
+          "label": "文化遺産オンライン「扁平鈕式銅鐸」",
+          "url": "https://online.bunka.go.jp/heritages/detail/507767"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/object-028-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/object-028-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/object-028-v1-1440.webp",
+          "width": 1440
+        }
+      ]
+    },
+    {
+      "page": "objects/object-029.html",
+      "src": "assets/headers/object-029-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "名柄出土の外縁付鈕式銅鐸。縁のある上部の輪、胴の左右で形が異なる穴、裾の欠け",
+      "caption": "名柄出土の外縁付鈕式銅鐸一点。参照資料の正面写真に見える、上の輪の縁と、胴や裾の欠損を描いた。",
+      "kind": "artifact-reference",
+      "sources": [
+        {
+          "label": "文化遺産オンライン「外縁付鈕式銅鐸」",
+          "url": "https://online.bunka.go.jp/heritages/detail/453968"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/object-029-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/object-029-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/object-029-v1-1440.webp",
+          "width": 1440
+        }
+      ]
+    },
+    {
+      "page": "objects/object-067.html",
+      "src": "assets/headers/object-067-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "加茂岩倉遺跡の4号銅鐸A面。低めの半円の穴を持つ鈕、縁が裾へ開く輪郭と胴の小さな穴",
+      "caption": "加茂岩倉遺跡の銅鐸群から4号鐸のA面を描いた。群全体の並べ方は復元せず、輪郭と確認できる欠損だけを表した。",
+      "kind": "artifact-reference",
+      "sources": [
+        {
+          "label": "島根県遺跡データベース「加茂岩倉遺跡 4号鐸A面」",
+          "url": "https://iseki.shimane-u.ac.jp/image.php?id=1771"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/object-067-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/object-067-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/object-067-v1-1440.webp",
+          "width": 1440
+        }
+      ]
     }
   ]
 }
