@@ -2335,6 +2335,186 @@
           "width": 1440
         }
       ]
+    },
+    {
+      "page": "objects/object-055.html",
+      "src": "assets/headers/object-055-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "上野出土の縄目文様の壺。すぼまる首、外へ開く口と丸い胴を持ち、胴下部に濃い部分が見える",
+      "caption": "上野出土の壺。滑らかな輪郭と胴の表面の濃淡を描いた。細かな縄目は出典の実物写真で見比べられる。",
+      "kind": "artifact-reference",
+      "sources": [
+        {
+          "label": "文化遺産オンライン「上野出土の壺」",
+          "url": "https://online.bunka.go.jp/heritages/detail/517191"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/object-055-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/object-055-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/object-055-v1-1440.webp",
+          "width": 1440
+        }
+      ]
+    },
+    {
+      "page": "objects/object-061.html",
+      "src": "assets/headers/object-061-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "軽米町出土の香炉形土器。丸く広がった胴と、上部の大きな開口部、その上に小穴がある",
+      "caption": "軽米町出土の香炉形土器。胴のふくらみと大きな開口、小穴の位置を描いた。使い方は絵では補っていない。",
+      "kind": "artifact-reference",
+      "sources": [
+        {
+          "label": "文化遺産オンライン「香炉形土器」",
+          "url": "https://online.bunka.go.jp/heritages/detail/473171"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/object-061-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/object-061-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/object-061-v1-1440.webp",
+          "width": 1440
+        }
+      ]
+    },
+    {
+      "page": "objects/object-064.html",
+      "src": "assets/headers/object-064-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "小豆沢貝塚出土の堀之内2式注口土器。胴の中央が張り出し、短い注口の後ろに板状の突起がある",
+      "caption": "小豆沢貝塚出土の注口土器。胴の形、短い注口と、その後ろに立つ板状の突起の位置を見比べられる。",
+      "kind": "artifact-reference",
+      "sources": [
+        {
+          "label": "文化遺産オンライン「注口土器」",
+          "url": "https://online.bunka.go.jp/heritages/detail/498289"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/object-064-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/object-064-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/object-064-v1-1440.webp",
+          "width": 1440
+        }
+      ]
+    },
+    {
+      "page": "objects/object-065.html",
+      "src": "assets/headers/object-065-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "東寺尾出土の注口土器。胴は中ほどで大きく広がり、上部に短い注ぎ口と帯状の把手がある",
+      "caption": "東寺尾出土の注口土器。胴の張り出しと上部に残った形を、資料写真の向きに合わせて描いた。",
+      "kind": "artifact-reference",
+      "sources": [
+        {
+          "label": "文化遺産オンライン「注口土器」",
+          "url": "https://online.bunka.go.jp/heritages/detail/516790"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/object-065-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/object-065-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/object-065-v1-1440.webp",
+          "width": 1440
+        }
+      ]
+    },
+    {
+      "page": "objects/object-069.html",
+      "src": "assets/headers/object-069-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "気比溝谷出土の銅鐸。丸い上部の鈕、胴の左右の小穴、裾に向かって開く外形",
+      "caption": "気比溝谷出土の銅鐸。写真で確認できる鈕、胴の小穴、裾の欠けを中心に描いた。不鮮明な文様は描き足さない。",
+      "kind": "artifact-reference",
+      "sources": [
+        {
+          "label": "文化遺産オンライン「流水文銅鐸」",
+          "url": "https://online.bunka.go.jp/heritages/detail/519816"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/object-069-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/object-069-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/object-069-v1-1440.webp",
+          "width": 1440
+        }
+      ]
+    },
+    {
+      "page": "objects/object-070.html",
+      "src": "assets/headers/object-070-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "船橋遺跡出土の高坏。浅く広い坏の下に細い台脚が続き、台脚の下端は大きく開く",
+      "caption": "船橋遺跡出土の高坏。浅い器から細い台脚へ移る曲線と、下端が開いた据わりのよい形が見える。",
+      "kind": "artifact-reference",
+      "sources": [
+        {
+          "label": "文化遺産オンライン「高坏」",
+          "url": "https://online.bunka.go.jp/heritages/detail/471873"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/object-070-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/object-070-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/object-070-v1-1440.webp",
+          "width": 1440
+        }
+      ]
     }
   ]
 }
