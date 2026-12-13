@@ -1,0 +1,71 @@
+/* MINA / Yamatai long feature: reading order and evidence plates. */
+.yt-group-line { padding: .6rem 0 .52rem; border-bottom: 1px solid #e2d2dc; font-size: .78rem; }
+.yt-group-line a { text-decoration: underline; color: #81154f; }
+.yt-group-line span { margin-inline-start: .5em; color: #55444d; }
+.yt-opening h2 { margin-bottom: .46rem; }
+.yt-source-row { display: flex; gap: .22rem 1.2rem; flex-wrap: wrap; align-items: baseline; color: #55444d; font-size: .88rem; margin-top: .75rem; }
+.yt-source-row a { padding-block: .26rem; }
+.yt-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: .7rem; }
+.yt-grid.yt-three { grid-template-columns: repeat(3,minmax(0,1fr)); }
+.yt-panel,.yt-paper,.yt-letters,.yt-track,.yt-mode,.yt-rubbing { min-width: 0; padding: clamp(.72rem,2vw,1.15rem); border: 1px solid #ddced7; background: #fcf6f9; }
+.yt-panel { border-top: 3px solid #352c31; }
+.yt-panel h3,.yt-track h3 { margin: .22rem 0 .25rem; font-size: clamp(1.05rem,2.4vw,1.32rem); line-height: 1.4; }
+.yt-panel p:not(.yme-label),.yt-track p,.yt-mode p:not(.yme-label),.yt-rubbing p { font-size: .93rem; line-height: 1.6; }
+.yt-object { display: block; width: 5.5rem; height: 4.5rem; max-width: 100%; margin-bottom: .12rem; }
+.yt-timeline { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); list-style: none; padding: 0; margin: 0; column-gap: .65rem; }
+.yt-timeline li { border-top: 2px solid #6d5b67; padding: .55rem .35rem .48rem; background: #fcf6f9; line-height: 1.6; }
+.yt-timeline span { color: #94105c; display: block; font-size: .85rem; letter-spacing: .08em; font-weight: 760; }
+.yt-timeline b { display: block; }
+.yt-timeline small { font-size: .8rem; }
+.yt-paper p[lang],.yt-letters blockquote,.yt-rubbing p[lang] { font: 700 clamp(1.04rem,3.1vw,1.63rem)/1.8 "Noto Serif CJK JP","Yu Mincho","Hiragino Mincho ProN",serif; }
+.yt-paper p[lang]+p[lang] { margin-top: .5rem; }
+.yt-paper mark,.yt-letters mark { color: #82134d; background: #f5d5e9; }
+.yt-line-keys { margin: .6rem 0 0; border-top: 1px solid #d9c9d1; }
+.yt-line-keys div { display: grid; grid-template-columns: minmax(8rem,.7fr) 1.3fr; gap: .45rem; padding-top: .4rem; }
+.yt-line-keys dt { color: #82134d; font-weight: 730; }
+.yt-line-keys dd { margin: 0; }
+.yt-letters>div { display: flex; gap: .65rem; align-items: center; flex-wrap: wrap; padding: 0 .15rem .35rem; }
+.yt-letters>div span { color: #82134d; }
+.yt-letters blockquote { margin: .48em .1em 0; padding-top: .4em; border-top: 1px solid #dbcbd5; }
+.yt-mode-buttons { display: flex; gap: .45rem; flex-wrap: wrap; margin-bottom: .55rem; }
+.yt-mode-buttons[hidden],.yt-compare [hidden] { display: none !important; }
+.yt-mode-buttons button { min-height: 44px; font: 690 .92rem/1.3 system-ui,sans-serif; color: #82134d; background: white; border: 1px solid #94627e; border-radius: 4px; cursor: pointer; padding: .55rem .78rem; }
+.yt-mode-buttons button[aria-pressed=true] { color: white; background: #861351; }
+.yt-mode-buttons button:focus-visible { outline: 2px solid #861351; outline-offset: 2px; }
+.yt-mode svg { display: block; max-width: 560px; width: 100%; height: auto; }
+.yt-mode+.yt-mode { margin-top: .5em; }
+.yt-compare .yt-formula { font-variant-numeric: tabular-nums; padding: .3rem 0; font-weight: 730; font-size: .93rem; }
+.yt-tracks { display: grid; gap: .55rem; }
+.yt-track { display: grid; grid-template-columns: 1fr 1fr; gap: .7rem; align-items: center; }
+.yt-track svg,.yt-sea svg { width: 100%; height: auto; display: block; }
+.yt-sea { background: #fcf6f9; border: 1px solid #ddced7; padding: .75rem clamp(.75rem,3vw,1.5rem); }
+.yt-sea svg { max-width: 600px; margin: auto; }
+.yt-sea p { font-size: .9rem; }
+.yt-fork>.yt-object { margin: auto; }
+.yt-fork>.yme-label { text-align: center; margin: .1rem 0 .65rem; }
+.yt-mirror { display: grid; grid-template-columns: minmax(0,1.27fr) minmax(0,.73fr); gap: .9rem; margin: 1rem 0 .8rem; align-items: center; }
+.yt-mirror figure { margin: 0; min-width: 0; }
+.yt-mirror img { width: 100%; height: auto; display: block; }
+.yt-mirror figcaption { font-size: .85rem; line-height: 1.6; margin-top: .4rem; }
+.yt-rubbing p[lang] { font-size: clamp(1.7rem,4.2vw,2.45rem); }
+.yt-next { margin: 1.75rem auto; padding: 1.15rem clamp(.9rem,2.6vw,1.45rem); border: 1px solid #ddcad6; border-left: 4px solid #8d195b; background: #fbf4f8; }
+.yt-next .yme-label { margin: 0; }
+.yt-next p:not(.yme-label) { margin: .35em 0 .65em; line-height: 1.7; }
+.yt-next a { color: #841355; text-decoration: underline; }
+.yt-next a+a { margin-inline-start: .75rem; }
+.yt-books { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 1rem; margin: 1.45rem 0 0; }
+.yt-paths { display: flex; flex-wrap: wrap; gap: .35rem .85rem; margin-top: 1rem; }
+.yt-book { min-width: 0; border: 1px solid #dccbd3; border-top: 3px solid #8f1557; padding: .85rem 1.1rem; background: #fffafa; scroll-margin-top: 1rem; }
+.yt-book h3 { margin: .25em 0 .45em; font-size: clamp(1.15rem,2.9vw,1.57rem); }
+.yt-book p { margin: 0 0 .4em; font-size: .92rem; line-height: 1.65; }
+.yt-books ol { margin: .6em 0 0; padding: 0; list-style: none; }
+.yt-books li { display: grid; grid-template-columns: 1.75rem minmax(0,1fr); gap: .15rem .4rem; border-top: 1px solid #e4d7df; padding: .52rem 0; }
+.yt-books li b { color: #81154f; font-size: .82rem; }
+.yt-books li small { grid-column: 2; line-height: 1.55; font-size: .82rem; }
+.yt-books a { line-height: 1.5; }
+@media (max-width: 620px) {
+ .yt-grid,.yt-grid.yt-three,.yt-track,.yt-mirror,.yt-books { grid-template-columns: 1fr; }
+ .yt-timeline { grid-template-columns: repeat(2,minmax(0,1fr)); gap: .55rem; }
+ .yt-line-keys div { display: block; }
+ .yt-next a+a { margin-inline-start: 0; display: block; margin-top: .25rem; }
+}
