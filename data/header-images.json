@@ -3059,6 +3059,168 @@
           "width": 1440
         }
       ]
+    },
+    {
+      "page": "objects/object-063.html",
+      "src": "assets/headers/object-063-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "堂ヶ谷戸遺跡の顔面把手付土器。樽形の胴、上に突き出した小さな顔面の把手、下の縦筋を描いた挿絵",
+      "caption": "口の縁についた小さな顔面の把手と、上下で文様が変わる樽形の胴。世田谷区の指定資料に載る写真に基づく挿絵。",
+      "kind": "artifact-reference",
+      "sources": [
+        {
+          "label": "世田谷区：同じ土器の二方向の写真（資料1）",
+          "url": "https://www.city.setagaya.lg.jp/documents/11000/3.pdf#page=3"
+        },
+        {
+          "label": "世田谷区：堂ヶ谷戸遺跡出土の顔面把手付土器",
+          "url": "https://www.city.setagaya.lg.jp/02059/10870.html"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/object-063-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/object-063-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/object-063-v1-1440.webp",
+          "width": 1440
+        }
+      ]
+    },
+    {
+      "page": "objects/object-075.html",
+      "src": "assets/headers/object-075-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "伊場遺跡群の木甲の破片二点。曲面のある細長い破片と、横に文様が走る平たい破片を描いた挿絵",
+      "caption": "伊場遺跡群出土資料のうち、木甲の二つの破片を描いた。つながり方を復元せず、元の写真と同じく分けて示す挿絵。",
+      "kind": "artifact-reference",
+      "sources": [
+        {
+          "label": "文化遺産オンライン：資料写真と解説",
+          "url": "https://online.bunka.go.jp/heritages/detail/579655"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/object-075-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/object-075-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/object-075-v1-1440.webp",
+          "width": 1440
+        }
+      ]
+    },
+    {
+      "page": "objects/object-078.html",
+      "src": "assets/headers/object-078-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "菅生字中出土の石皿と磨石。細かな穴のある平たい石皿に小さな丸い磨石を置いた挿絵",
+      "caption": "二つの石を大きさと表面で見比べる。石皿の中央に磨石を置いた、東京国立博物館の資料写真に基づく挿絵。",
+      "kind": "artifact-reference",
+      "sources": [
+        {
+          "label": "文化遺産オンライン：資料写真と解説",
+          "url": "https://online.bunka.go.jp/heritages/detail/522101"
+        },
+        {
+          "label": "東京国立博物館 ColBase：石皿・磨石（J-37836）",
+          "url": "https://colbase.nich.go.jp/collection_items/tnm/J-37836?locale=ja"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/object-078-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/object-078-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/object-078-v1-1440.webp",
+          "width": 1440
+        }
+      ]
+    },
+    {
+      "page": "objects/object-085.html",
+      "src": "assets/headers/object-085-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "安道寺遺跡の水煙文土器。口の周りの大きな把手と、胴を下る渦や曲線を描いた挿絵",
+      "caption": "縁の把手から胴へ続く渦や蛇行する隆線。山梨県の公開写真に基づく挿絵。",
+      "kind": "artifact-reference",
+      "sources": [
+        {
+          "label": "文化遺産オンライン：資料写真と解説",
+          "url": "https://online.bunka.go.jp/heritages/detail/545924"
+        },
+        {
+          "label": "山梨県立考古博物館：渦巻文把手付土器",
+          "url": "https://jmapps.ne.jp/yamanashikoko/det.html?data_id=103227"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/object-085-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/object-085-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/object-085-v1-1440.webp",
+          "width": 1440
+        }
+      ]
+    },
+    {
+      "page": "objects/object-090.html",
+      "src": "assets/headers/object-090-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "上浜田遺跡の玦状耳飾のうち一点。中央に穴があり、外縁まで細い切れ込みが通る石の輪の挿絵",
+      "caption": "上浜田遺跡の耳飾六点の写真から、輪の下に細い切れ込みがある一点を選んで描いた挿絵。",
+      "kind": "artifact-reference",
+      "sources": [
+        {
+          "label": "文化遺産オンライン：資料写真と解説",
+          "url": "https://online.bunka.go.jp/heritages/detail/600360"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/object-090-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/object-090-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/object-090-v1-1440.webp",
+          "width": 1440
+        }
+      ]
     }
   ]
 }
