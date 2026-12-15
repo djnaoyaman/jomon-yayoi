@@ -124,6 +124,7 @@ def main() -> None:
         '## まず読む', '',
         f'- [教科書のトップ]({BASE})',
         f'- [全記事検索]({BASE}library.html)',
+        f'- [編者について]({BASE}about/editor.html): MINAが教科書をつくった背景と、noteに掲載した4本のエッセイ。',
     ]
     for path in ("features/yamatai.html", "features/transition.html", "features/thought.html", "atlas.html"):
         page = by_path[path]

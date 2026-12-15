@@ -23,6 +23,15 @@
       ]
     },
     {
+      "page": "about/editor.html",
+      "path": "assets/social/about--editor.png",
+      "width": 1200,
+      "height": 630,
+      "bytes": 200901,
+      "sha256": "89dfe1aa5bc0158d3ffddfaa8b0a1b92209487d8964a1c40026cdf9317e79c41",
+      "kind": "preserved-illustration"
+    },
+    {
       "page": "about/use.html",
       "path": "assets/social/about--use.png",
       "width": 1200,
@@ -11993,30 +12002,12 @@
     },
     {
       "page": "unresolved/unresolved-026.html",
-      "path": "assets/social/unresolved--unresolved-026.png",
+      "path": "assets/social/unresolved-026-evidence-v1.png",
       "width": 1200,
       "height": 630,
-      "bytes": 24151,
-      "sha256": "53a4e81f7f5cebc62613211c781b893c3e1f951a2a5553d86d57a5486caa578b",
-      "font_size": 78,
-      "lines": [
-        "三内丸山の六本柱は何",
-        "のために立てられたのか"
-      ],
-      "title_bounds": [
-        [
-          78,
-          283,
-          858,
-          360
-        ],
-        [
-          78,
-          396,
-          936,
-          469
-        ]
-      ]
+      "bytes": 84550,
+      "sha256": "81e720df34c8cc642da406825b511c45392fe9479fc59280eb32d58e0c70e565",
+      "kind": "preserved-illustration"
     },
     {
       "page": "unresolved/unresolved-027.html",

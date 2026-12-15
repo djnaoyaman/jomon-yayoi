@@ -9,7 +9,9 @@
 - 白地、黒、ピンクの組版。縦2対3の表紙5種類を切り替え。
 - 画像・図の公開前に [MINAのビジュアル基準](docs/VISUAL_BRAND.md) と `python3 tools/check_visual_brand.py` を確認する。
 - 570記事と図鑑・通史の索引を、独立した固定URLで公開。
-- ページごとの検索情報、構造化データ、固有の横長共有カード。トップの共有画像は表紙02「遮光器土偶」。
+- ページごとの検索情報、構造化データ、固有の横長共有カード。本文のみの変更では共有カードの再描画は不要です。見出しやURLを変えた場合は共有カードも点検します。
+
+トップの共有画像は表紙02「遮光器土偶」。
 - ホーム画面アイコン、共有・URLコピー、検索・復帰導線。
 - 記事共通ヘッダーは既存の土偶マークとサイト名。ロゴから教科書トップ、MINAから[編集元のサイト](https://djnaoyaman.github.io/)へ移動できます。
 - フッターは `Since 1989 ©️ MINA`。全ページからMINAへリンクします。
@@ -17,6 +19,8 @@
 ローンチパックの実施状況と未確認事項は [公開チェック記録](docs/LAUNCH_PACKAGE.md)、制作状態は [STATE.json](docs/STATE.json)、引き継ぎは [NEXT.md](docs/NEXT.md) を参照してください。追加挿絵は2026年12月12日の指示で制作・公開を再開しました。仕様と更新手順は [ヘッダー画像の制作記録](docs/HEADER_IMAGES.md) にまとめています。以前の自動制作タスクは停止を維持しています。
 
 ## 編集の方針
+
+新規執筆と既刊の推敲では、[文章編集指針](docs/EDITORIAL.md) を使用します。各分野の書き方、史料の扱い、本文の例と最終校正の手順を収録しています。記事を直すときは、対象記事とその前後を続けて読みます。
 
 文字を残さなかった人々に近づく入口として、物の形、手ざわり、場面を想像できる問いを置く。編者や読者が感じたことは、その人の見方として書く。記録に残すときは、好きな説に都合のよい資料だけを選ばない。観察できる痕跡、研究者の解釈、編者の想像を区別し、わからないことはそのままにする。後から読む人が出典に戻り、別の見方を試せるようにする。詳しくは[編者MINA「感じること、残すこと」](about/editor.html#mina-history)。
 
@@ -29,6 +33,8 @@ Python 3、Pillow、日本語Noto CJKフォントを使用します。既存記�
 ```sh
 python3 tools/update_public_dates.py --date YYYY-MM-DD path/to/changed-page.html
 python3 tools/update_public_dates.py --check
+python3 tools/review_prose.py --show
+python3 tools/check_ruby_duplicates.py
 ```
 
 `--all` は全ページを編集したリリースに限ります。画像や別ページを更新しただけで、対象外のページの日付は進めません。
@@ -38,6 +44,8 @@ python3 tools/prepare_brand_links.py
 python3 tools/prepare_launch.py
 python3 tools/build_social_cards.py
 python3 tools/finalize_launch.py
+python3 tools/prepare_launch.py --check
+python3 tools/check_image_seo.py
 python3 tools/check_launch.py
 ```
 
@@ -48,6 +56,8 @@ python3 tools/check_launch.py --live
 ```
 
 本番巡回の並列数は標準6です。必要に応じて `--workers 12` まで指定できます。HTTPの失敗は1回だけ再試行します。
+
+本文のみの変更では共有カードの再描画は不要です。見出しやURLを変えた場合は共有カードも点検します。
 
 トップの共有画像 `assets/social/home-cover-02.png` は完成画像として保持し、通常のカード生成では上書きしません。画像を更新した際は `python3 tools/build_social_cards.py --home-only` でトップの台帳だけを更新できます。
 

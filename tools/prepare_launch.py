@@ -37,7 +37,7 @@ HEAD_RE = re.compile(r"(<head\b[^>]*>)([\s\S]*?)(</head>)", re.I)
 SCRIPT_RE = re.compile(r"<script\b([^>]*)>[\s\S]*?</script>", re.I)
 DATE_RE = re.compile(r'<span class="page-updated">更新日 <time datetime="(\d{4}-\d{2}-\d{2})">')
 SOURCES_RE = re.compile(r'<h2\b([^>]*)>(出典・調査資料|出典)</h2>')
-LEAD_RE = re.compile(r'<p class="lead">[\s\S]*?</p>')
+LEAD_RE = re.compile(r'<p class="(?:lead|mina-desk-lead|yt-first-lead|thought-lead)">[\s\S]*?</p>')
 SOURCE_LINK = '<p class="source-jump"><a href="#references">出典・調査資料へ</a></p>'
 COLLECTIONS = {
     "history": ("通史", "縄文から弥生への歩みを、年代順にたどります。"),
@@ -165,7 +165,7 @@ def enhance_sources(body: str, *, add_jump: bool) -> tuple[str, list[dict[str, s
     if 'id="references"' not in h[1]:
         assert not re.search(r'\bid\s*=', h[1]) and 'id="references"' not in body
         body = body[:h.start()] + '<h2 id="references"' + h[1] + '>' + h[2] + '</h2>' + body[h.end():]
-    if add_jump and SOURCE_LINK not in body:
+    if add_jump and not re.search(r'<a\b[^>]*\bhref="#references"', body):
         body, count = LEAD_RE.subn(lambda m: m[0] + SOURCE_LINK, body, count=1)
         assert count == 1
     match = SOURCES_RE.search(body)
@@ -191,6 +191,10 @@ def enhance_sources(body: str, *, add_jump: bool) -> tuple[str, list[dict[str, s
 def article_description(body: str, heading: str) -> str:
     lead_match = LEAD_RE.search(body)
     lead = plain_markup(lead_match[0]) if lead_match else ""
+    # Prefer the article's own opening. Never excerpt a half-sentence or drop
+    # the end of a lead that qualifies the first sentence.
+    if lead and len(lead) >= 23 and len(heading + lead) <= 148:
+        return sentence(heading) + sentence(lead)
     facts = re.search(r'<h2\b[^>]*>知る</h2>([\s\S]*?)(?:</section>|<h2\b)', body)
     paragraphs = re.findall(r'<p(?:\s[^>]*)?>([\s\S]*?)</p>', facts[1]) if facts else []
     forbidden = re.compile(r'初稿|制作日|後工程|次工程|再点検|確認日|原典未閲覧と明記')
@@ -231,6 +235,8 @@ def classify(path: str, ledger: dict[str, dict[str, str]]) -> tuple[str, str, bo
         return "legacy", "旧版記事一覧", False
     if path == "404.html":
         return "not_found", "ページ案内", False
+    if path == "about/editor.html":
+        return "page", "編者について", True
     if path.startswith("about/") or path.startswith("use/") or path in {"about.html", "use.html"}:
         return "guide", "サイト案内", False
     if path == "atlas.html":
@@ -252,6 +258,8 @@ def make_description(page: dict, counts: Counter, duplicate_descriptions: set[st
         return "v0.6で追加した18記事の旧版一覧です。現在の縄文・弥生の教科書 MINA では、全570記事をトップページと全記事検索から探せます。"
     if kind == "not_found":
         return "お探しのページが見つからない場合は、縄文・弥生の教科書 MINA のトップページまたは全記事検索から、読みたい記事を探せます。"
+    if kind == "page":
+        return existing
     if kind == "guide":
         return bounded_description(existing or "記事の探し方、ページの共有、スマートフォンのホーム画面への追加方法を案内する、縄文・弥生の教科書 MINA の使い方です。")
     if path == "atlas.html":
@@ -283,6 +291,8 @@ def make_description(page: dict, counts: Counter, duplicate_descriptions: set[st
 
 
 def social_image_alt(page: dict) -> str:
+    if page["path"] == "unresolved/unresolved-026.html":
+        return "三内丸山遺跡の六つの柱穴を三つずつ二列に示す模式図。右は一か所の断面と、地中に残ったクリの柱の一部。"
     return HOME_SOCIAL_IMAGE_ALT if page["path"] == "index.html" else f"『{page['heading']}』の題名を組んだ縄文・弥生の教科書 MINA の共有カード"
 
 
@@ -332,6 +342,10 @@ def schema_graph(page: dict, category_urls: dict[str, str]) -> dict:
         if page.get("citations"):
             entry["citation"] = page["citations"]
         graph.append(entry)
+    # Keep credited in-article diagrams separate from the 1200 x 630 share card.
+    for illustration in page.get("illustrations", []):
+        graph.append(illustration)
+        webpage.setdefault("associatedMedia", []).append({"@id": illustration["@id"]})
     graph.append(webpage)
     return {"@context": "https://schema.org", "@graph": graph}
 
@@ -429,7 +443,12 @@ def make_head(page: dict, old_head: str, category_urls: dict[str, str],
     shared += [f'<script type="application/ld+json">{schema}</script>',
                loader_tag(measurement_id, gtm_container_id),
                f'<script src="{BASE_PATH}assets/launch.js" defer></script>']
-    unchanged = clean_head(old_head)
+    # Preserve the relative order of the common and section-specific styles.
+    launch_style = f'<link rel="stylesheet" href="{BASE_PATH}assets/launch.css">'
+    if launch_style in old_head and re.search(r'<style\b|<link [^>]*rel="stylesheet"',old_head.split(launch_style, 1)[1]):
+        shared.remove(launch_style)
+        old_head = old_head.replace(launch_style, '<!--shared-style-->', 1)
+    unchanged = clean_head(old_head).replace('<!--shared-style-->', launch_style)
     return "\n" + "\n".join(metadata) + ("\n" + unchanged if unchanged else "") + "\n" + "\n".join(shared) + "\n"
 
 
@@ -481,11 +500,20 @@ def main() -> None:
         if len(visible.headings) != 1 or not visible.headings[0]:
             raise ValueError(f"Expected one visible h1: {path}: {visible.headings}")
         heading = visible.headings[0]
+        illustrations = []
+        if path.startswith("unresolved/"):
+            schema = re.search(r'<script type="application/ld\+json">([\s\S]*?)</script>', head.group(2))
+            if schema:
+                for item in json.loads(schema[1]).get("@graph", []):
+                    if item.get("@type") == "ImageObject" and item.get("url","").startswith(BASE_URL + "assets/illustrations/"):
+                        illustrations.append(item)
         image_path = (HOME_SOCIAL_IMAGE if path == "index.html"
+                      else "assets/social/about--editor.png?v=mina" if path == "about/editor.html"
+                      else "assets/social/unresolved-026-evidence-v1.png" if path == "unresolved/unresolved-026.html"
                       else "assets/social/" + path.removesuffix(".html").replace("/", "--") + ".png")
         pages.append({
             "path": path, "url": BASE_URL if path == "index.html" else BASE_URL + path,
-            "title": (SITE_NAME + " | " + heading if kind == "home" else heading + " | " + SITE_NAME),
+            "title": (SITE_NAME + " | " + heading if kind == "home" else "編者について | " + SITE_NAME if kind == "page" else heading + " | " + SITE_NAME),
             "heading": heading,
             "description": "", "category": category, "indexable": indexable,
             "kind": kind, "image": BASE_URL + image_path,
@@ -493,6 +521,7 @@ def main() -> None:
             "article_description": article_description(body, heading) if kind == "article" else "",
             "date_modified": modified, "citations": citations if kind == "article" else [],
             "sources_url": (BASE_URL + path + "#references") if 'id="references"' in body else "",
+            "illustrations": illustrations,
             "paragraphs": visible.paragraphs, "source": source,
             "original_source": original_source, "head_match": head,
         })
@@ -516,6 +545,9 @@ def main() -> None:
         # Keep the entire body and every character outside the head unchanged.
         assert updated[:match.start(2)] == source[:match.start(2)]
         assert updated[HEAD_RE.search(updated).end():] == source[match.end():]
+        # The editor's separately composed ProfilePage has a Person as its main entity.
+        if page["path"] == "about/editor.html":
+            updated = page["original_source"]
         updated = with_fallback(updated, gtm_container_id)
         if updated != page["original_source"]:
             changed.append(page["path"])

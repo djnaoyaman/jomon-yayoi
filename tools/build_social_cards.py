@@ -221,6 +221,16 @@ def main() -> None:
             raise ValueError("Unexpected card path")
         dest = root / local_path
         dest.parent.mkdir(parents=True, exist_ok=True)
+        if local_path in {"assets/social/unresolved-026-evidence-v1.png", "assets/social/about--editor.png"}:
+            with Image.open(dest) as card:
+                if card.size != (1200, 630) or card.format != "PNG":
+                    raise ValueError(f"Invalid illustrated card: {dest}")
+                card.verify()
+            manifest.append({"page": page["path"], "path": local_path, "width": 1200,
+                             "height": 630, "bytes": dest.stat().st_size,
+                             "sha256": hashlib.sha256(dest.read_bytes()).hexdigest(),
+                             "kind": "preserved-illustration"})
+            continue
         image, layout = render(page)
         # A restrained palette keeps small Japanese type sharp and the PNG light.
         image = image.quantize(colors=128, method=Image.Quantize.MEDIANCUT)

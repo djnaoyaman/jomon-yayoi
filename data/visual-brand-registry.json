@@ -1,6 +1,6 @@
 {
  "version": 1,
- "reviewed_on": "2026-12-13",
+ "reviewed_on": "2026-12-16",
  "assets": {
   "assets/book-covers/eureka-jomon-9784791703265-hd.jpg": {
    "role": "book-cover",
@@ -2054,6 +2054,230 @@
    "role": "mina-art",
    "sha256": "c65e22ffab11249ec9c5d17c6459eeb47fb034c2f0ef2a1a9aedcfcbb19773e8",
    "review_basis": "所蔵機関の該当資料と形・欠損・模様を照合。白地・黒線・ショッキングピンクの統一と３対２を確認。"
+  },
+  "assets/illustrations/unresolved-001-evidence-v1.svg": {
+   "role": "evidence-diagram",
+   "page": "unresolved/unresolved-001.html",
+   "sha256": "a188f3023f9a42a1fe65883137390be7cdec10e34bd50f0bf76c074821c6dac9",
+   "review_basis": "既刊の資料図を本文・図注・基準画と対照。土器片の黒い付着物を拡大し、年代を測る箇所と器の断面が対応する。",
+   "reviewed_on": "2026-12-16"
+  },
+  "assets/illustrations/unresolved-002-evidence-v1.svg": {
+   "role": "evidence-diagram",
+   "page": "unresolved/unresolved-002.html",
+   "sha256": "3507bbe727034ba54c87f38c672ad4b4aa667c8b4816224640cd2f0ca02143d7",
+   "review_basis": "既刊の資料図を本文・図注・基準画と対照。器の内側の採取位置と脂質分析の概念図。実測値や使用回数の図と区別できる。",
+   "reviewed_on": "2026-12-16"
+  },
+  "assets/illustrations/unresolved-003-evidence-v1.svg": {
+   "role": "evidence-diagram",
+   "page": "unresolved/unresolved-003.html",
+   "sha256": "ba1b20363c81ea906bcfb143ada720c084ba8557ef11a883faeb4dcf178183f9",
+   "review_basis": "既刊の資料図を本文・図注・基準画と対照。集落の年代と水温を共通の時間軸上で示し、単一の因果を描かない。",
+   "reviewed_on": "2026-12-16"
+  },
+  "assets/illustrations/unresolved-004-evidence-v1.svg": {
+   "role": "evidence-diagram",
+   "page": "unresolved/unresolved-004.html",
+   "sha256": "9a79f7426be757ece7b0a0d094a6b14d0ed351ca19e349b6f4aa66c1e17d007e",
+   "review_basis": "既刊の資料図を本文・図注・基準画と対照。埋葬の位置と犬の歯に残る痕跡を左右に分け、犬の役割は推定にとどめる。",
+   "reviewed_on": "2026-12-16"
+  },
+  "assets/illustrations/unresolved-005-evidence-v1.svg": {
+   "role": "evidence-diagram",
+   "page": "unresolved/unresolved-005.html",
+   "sha256": "36ec6f13e63412819b6b008b6f2d083dc46b13976fcd89968bd81a3af75199cc",
+   "review_basis": "既刊の資料図を本文・図注・基準画と対照。治った可能性のある傷と時期のわからない欠損を別に示す。",
+   "reviewed_on": "2026-12-16"
+  },
+  "assets/illustrations/unresolved-006-evidence-v1.svg": {
+   "role": "evidence-diagram",
+   "page": "unresolved/unresolved-006.html",
+   "sha256": "d7457210ac7f23504f6c050f54a6620598b13634581f622d0697e02009ceac75",
+   "review_basis": "既刊の資料図を本文・図注・基準画と対照。土偶の破面と二つの破片の照合。故意に壊した場面を補っていない。",
+   "reviewed_on": "2026-12-16"
+  },
+  "assets/illustrations/unresolved-007-evidence-v1.svg": {
+   "role": "evidence-diagram",
+   "page": "unresolved/unresolved-007.html",
+   "sha256": "9d9a71f340cd2b4cd5b5fd4b79c4862b791af4ae30a703b269dccecf6e2a183d",
+   "review_basis": "既刊の資料図を本文・図注・基準画と対照。三時期の人骨資料の札と祖先成分を分け、移住回数の解釈が一つに固定されない。",
+   "reviewed_on": "2026-12-16"
+  },
+  "assets/illustrations/unresolved-008-evidence-v1.svg": {
+   "role": "evidence-diagram",
+   "page": "unresolved/unresolved-008.html",
+   "sha256": "9e1ae41c32c824c6472af26411922de4ce8a85b10ed4c4d7b7d71b54d7e6e3e9",
+   "review_basis": "既刊の資料図を本文・図注・基準画と対照。花粉の届く距離と地層の図で、植えた人を創作していない。",
+   "reviewed_on": "2026-12-16"
+  },
+  "assets/illustrations/unresolved-009-evidence-v1.svg": {
+   "role": "evidence-diagram",
+   "page": "unresolved/unresolved-009.html",
+   "sha256": "ebcb7f575763770a0d81d36db2aa12560081745caa68eed80b235fe5d5bfa246",
+   "review_basis": "既刊の資料図を本文・図注・基準画と対照。ウルシ材と塗膜の断面を比較する図。木と技術の年代を混同しない。",
+   "reviewed_on": "2026-12-16"
+  },
+  "assets/illustrations/unresolved-010-evidence-v1.svg": {
+   "role": "evidence-diagram",
+   "page": "unresolved/unresolved-010.html",
+   "sha256": "609a370bf74c7a302eeb431bdfe939aaea3ff3816c2dd9fa3c73dcc9449cabe4",
+   "review_basis": "既刊の資料図を本文・図注・基準画と対照。隆線上の七つの跡と内部の一つの空隙を区別した図で、本文の数に対応する。",
+   "reviewed_on": "2026-12-16"
+  },
+  "assets/illustrations/unresolved-011-evidence-v1.svg": {
+   "role": "evidence-diagram",
+   "page": "unresolved/unresolved-011.html",
+   "sha256": "7bfe9bbd8f016501c27bc1cf78239247480e410d44ebf0c290e165596f769453",
+   "review_basis": "既刊の資料図を本文・図注・基準画と対照。銅鐸の内側に着目し、下からの見え方と舌が触れる部分を対照できる。",
+   "reviewed_on": "2026-12-16"
+  },
+  "assets/illustrations/unresolved-012-evidence-v1.svg": {
+   "role": "evidence-diagram",
+   "page": "unresolved/unresolved-012.html",
+   "sha256": "288128c1717d9c5dd5c2f4fd46c02220513c7894446bbcf060b35e5fae2cc00b",
+   "review_basis": "既刊の資料図を本文・図注・基準画と対照。何の年代を測っているかを水田・土器・測定試料別に示す。",
+   "reviewed_on": "2026-12-16"
+  },
+  "assets/illustrations/unresolved-013-evidence-v1.svg": {
+   "role": "evidence-diagram",
+   "page": "unresolved/unresolved-013.html",
+   "sha256": "d7630c3d6a3a2e8deddae815e4450465070a8bd7b67a8f62df9a1f7a4286b6f0",
+   "review_basis": "既刊の資料図を本文・図注・基準画と対照。灰の層と器のふちを並べ、専業だったという前提を置かない。",
+   "reviewed_on": "2026-12-16"
+  },
+  "assets/illustrations/unresolved-014-evidence-v1.svg": {
+   "role": "evidence-diagram",
+   "page": "unresolved/unresolved-014.html",
+   "sha256": "d7fdc8ec6d00823af35d821269e2c9b8d3a3121001ac9cd5ebdddd689b00a663",
+   "review_basis": "既刊の資料図を本文・図注・基準画と対照。石材と島の位置の図。未確認の航路や運んだ人は描かれていない。",
+   "reviewed_on": "2026-12-16"
+  },
+  "assets/illustrations/unresolved-015-evidence-v1.svg": {
+   "role": "evidence-diagram",
+   "page": "unresolved/unresolved-015.html",
+   "sha256": "fb1306f6b31dd8f8805f5db7f1eb9fb9906e798f30df384f9d6b9427f65b6cc9",
+   "review_basis": "既刊の資料図を本文・図注・基準画と対照。歯の状態と穴の閉じ方の凡例があり、集団の所属を図で決めつけない。",
+   "reviewed_on": "2026-12-16"
+  },
+  "assets/illustrations/unresolved-016-evidence-v1.svg": {
+   "role": "evidence-diagram",
+   "page": "unresolved/unresolved-016.html",
+   "sha256": "2bf566ae1f68b42f604cee0bf01700e51fa9155cfde636da3f67f23fd37b60dc",
+   "review_basis": "既刊の資料図を本文・図注・基準画と対照。原石から完成品までの形態差を示し、経路を決めていない。",
+   "reviewed_on": "2026-12-16"
+  },
+  "assets/illustrations/unresolved-017-evidence-v1.svg": {
+   "role": "evidence-diagram",
+   "page": "unresolved/unresolved-017.html",
+   "sha256": "8edc45c28741c980034a50653ea3a095610510fcad80419720de711e3207d342",
+   "review_basis": "既刊の資料図を本文・図注・基準画と対照。二つの石の輪の径を共通尺度で比較できる。実測平面図とは区別されている。",
+   "reviewed_on": "2026-12-16"
+  },
+  "assets/illustrations/unresolved-018-evidence-v1.svg": {
+   "role": "evidence-diagram",
+   "page": "unresolved/unresolved-018.html",
+   "sha256": "b5c622f59d134fa23e69fe3d8380940917ca9e03f3cfeba51fa9707314ed0446",
+   "review_basis": "既刊の資料図を本文・図注・基準画と対照。貝の成長線と貝層を分け、採取の季節と居住の期間を比べられる。",
+   "reviewed_on": "2026-12-16"
+  },
+  "assets/illustrations/unresolved-019-evidence-v1.svg": {
+   "role": "evidence-diagram",
+   "page": "unresolved/unresolved-019.html",
+   "sha256": "1f8eb4327e574069339423a872964c7f76d73a74989ae3af383f3fc599a0a4f8",
+   "review_basis": "既刊の資料図を本文・図注・基準画と対照。文様を断面の違いでも見比べられる。人の移動の図を加えていない。",
+   "reviewed_on": "2026-12-16"
+  },
+  "assets/illustrations/unresolved-020-evidence-v1.svg": {
+   "role": "evidence-diagram",
+   "page": "unresolved/unresolved-020.html",
+   "sha256": "69062f0fb9c2e8205829f9a433d28c8f7528abdbd16451370fe7f2179098ae98",
+   "review_basis": "既刊の資料図を本文・図注・基準画と対照。水路と小区画を示し、所有者の境界や管理者を指定しない。",
+   "reviewed_on": "2026-12-16"
+  },
+  "assets/illustrations/unresolved-021-evidence-v1.svg": {
+   "role": "evidence-diagram",
+   "page": "unresolved/unresolved-021.html",
+   "sha256": "d6ddd84eb165ca889939b87b87ceafe00106691ada0762ef78364de506ac087d",
+   "review_basis": "既刊の資料図を本文・図注・基準画と対照。曲がる溝の平面と断面の見比べに絞り、使途を一つに決めない。",
+   "reviewed_on": "2026-12-16"
+  },
+  "assets/illustrations/unresolved-022-evidence-v1.svg": {
+   "role": "evidence-diagram",
+   "page": "unresolved/unresolved-022.html",
+   "sha256": "7278a1880d17ef2dd1970dca4472fcf1141de8917407641f1f5ee6663d5d9dd7",
+   "review_basis": "既刊の資料図を本文・図注・基準画と対照。元の縁と加工された割れ口、穴の位置を見分けられる。",
+   "reviewed_on": "2026-12-16"
+  },
+  "assets/illustrations/unresolved-023-evidence-v1.svg": {
+   "role": "evidence-diagram",
+   "page": "unresolved/unresolved-023.html",
+   "sha256": "1c37faa5dcc4df1e6d7ff621c2599e432e066a98b7f07d44101ad5c46ee72701",
+   "review_basis": "既刊の資料図を本文・図注・基準画と対照。織りと縫い目を拡大し、身分や全身の復元を補わない。",
+   "reviewed_on": "2026-12-16"
+  },
+  "assets/illustrations/unresolved-024-evidence-v1.svg": {
+   "role": "evidence-diagram",
+   "page": "unresolved/unresolved-024.html",
+   "sha256": "002fa4b6071446e7810db5bfce345c6281898a3d32ba439a22dc3404bd750855",
+   "review_basis": "既刊の資料図を本文・図注・基準画と対照。舟と櫂の寸法・残存範囲に焦点があり、航路の推定線を引かない。",
+   "reviewed_on": "2026-12-16"
+  },
+  "assets/illustrations/unresolved-025-evidence-v1.svg": {
+   "role": "evidence-diagram",
+   "page": "unresolved/unresolved-025.html",
+   "sha256": "124d7ce1a838db51cce98eb0c5b17898421018912c777cbcba9f9cc53c9bd6e3",
+   "review_basis": "既刊の資料図を本文・図注・基準画と対照。磨いた面と破面を左右で示す。儀礼の場面を創作していない。",
+   "reviewed_on": "2026-12-16"
+  },
+  "assets/illustrations/unresolved-026-v1-1400.webp": {
+   "role": "evidence-diagram",
+   "page": "unresolved/unresolved-026.html",
+   "sha256": "f6abf4ebf035eb21181ae7fe9c3dd501b2ee5bb9d4cadad2478d4a135089a845",
+   "review_basis": "既刊の資料図を本文・図注・基準画と対照。二列の六つの穴と地中の根元を左右に分けた図。三つの解像度で間隔と深さを見比べ、未知の上部は復元していない。",
+   "reviewed_on": "2026-12-16"
+  },
+  "assets/illustrations/unresolved-026-v1-480.webp": {
+   "role": "evidence-diagram",
+   "page": "unresolved/unresolved-026.html",
+   "sha256": "b48647d7924bacf139285972e575aa936deb3da0792f6524d70ff7eedb630e49",
+   "review_basis": "既刊の資料図を本文・図注・基準画と対照。二列の六つの穴と地中の根元を左右に分けた図。三つの解像度で間隔と深さを見比べ、未知の上部は復元していない。",
+   "reviewed_on": "2026-12-16"
+  },
+  "assets/illustrations/unresolved-026-v1-960.webp": {
+   "role": "evidence-diagram",
+   "page": "unresolved/unresolved-026.html",
+   "sha256": "46a869900b99173e7607820ca9758df56466416653cb73fbb135d947ee62af73",
+   "review_basis": "既刊の資料図を本文・図注・基準画と対照。二列の六つの穴と地中の根元を左右に分けた図。三つの解像度で間隔と深さを見比べ、未知の上部は復元していない。",
+   "reviewed_on": "2026-12-16"
+  },
+  "assets/illustrations/unresolved-027-evidence-v1.svg": {
+   "role": "evidence-diagram",
+   "page": "unresolved/unresolved-027.html",
+   "sha256": "3846af1db5cd42cdb1203499c73e2c83eacd86ca552faa8a5733bc7517e8faa2",
+   "review_basis": "既刊の資料図を本文・図注・基準画と対照。三内丸山の二通りの埋葬と吉野ヶ里の甕棺の違いを地域別に示す。",
+   "reviewed_on": "2026-12-16"
+  },
+  "assets/illustrations/unresolved-028-evidence-v1.svg": {
+   "role": "evidence-diagram",
+   "page": "unresolved/unresolved-028.html",
+   "sha256": "4d716e2a11c070aca654c4fe6917d7f1ae66684657e820f7248350d54cbf6288",
+   "review_basis": "既刊の資料図を本文・図注・基準画と対照。足跡と重なりを並べ、人数を決めつけない。索引にも同じ図を掲載。",
+   "reviewed_on": "2026-12-16"
+  },
+  "assets/illustrations/unresolved-029-evidence-v1.svg": {
+   "role": "evidence-diagram",
+   "page": "unresolved/unresolved-029.html",
+   "sha256": "0eb9c4334ac94a613f701c98f7d0c3b08a013fb5492850fd8b72635529f5fdfe",
+   "review_basis": "既刊の資料図を本文・図注・基準画と対照。腕輪は九つ。三列の配置は個数表示だとわかり、出土時の位置を再現していない。",
+   "reviewed_on": "2026-12-16"
+  },
+  "assets/illustrations/unresolved-030-evidence-v1.svg": {
+   "role": "evidence-diagram",
+   "page": "unresolved/unresolved-030.html",
+   "sha256": "72e3cf99f18f79279854c3ad038040d0e731c3202e9ecc5e170afc9e07e4522d",
+   "review_basis": "既刊の資料図を本文・図注・基準画と対照。盛土断面と遺物の例を別枠で示し、特定の層への帰属を描き足さない。",
+   "reviewed_on": "2026-12-16"
   }
  },
  "inline_svg": {
