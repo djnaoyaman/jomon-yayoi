@@ -58,262 +58,386 @@
     {
       "path": "chapters/01-02.html",
       "url": "https://djnaoyaman.github.io/jomon-yayoi/chapters/01-02.html",
-      "title": "海をわたった人、本にまとめた人 | 縄文・弥生の教科書 MINA",
+      "title": "陳寿と『三国志』・魏志倭人伝 ― 海をわたった人、本にまとめた人 | 縄文・弥生の教科書 MINA",
       "heading": "海をわたった人、本にまとめた人",
-      "description": "海をわたった人、本にまとめた人。旅から帰ってきた友だちが、海をわたった話をしてくれました。その話をあなたが文章にしたら、旅をした人と、書いた人は別々ですね。『三国志』に出てくる旅も、旅人がその場で書いた日記とはちがいます。",
+      "description": "陳寿が編纂した『三国志』の魏書巻30にある倭人の記事は、魏志倭人伝と呼ばれます。出来事、報告、史書の編纂、後世の伝承を分けて読みます。",
       "category": "邪馬台国はどこにあったのか？",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/chapters--01-02.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/chapters/01-02.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/chapters/01-02.html#references",
+      "keywords": [
+        "魏志倭人伝",
+        "陳寿",
+        "魏書",
+        "三国志"
+      ],
+      "about": [
+        {
+          "@type": "Person",
+          "name": "陳寿"
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "三国志"
+        }
+      ],
+      "mentions": [
+        {
+          "@type": "CreativeWork",
+          "name": "魏志倭人伝"
+        }
+      ]
     },
     {
       "path": "chapters/01-03.html",
       "url": "https://djnaoyaman.github.io/jomon-yayoi/chapters/01-03.html",
-      "title": "同じような名前に、ちがう一字 | 縄文・弥生の教科書 MINA",
+      "title": "魏志倭人伝の底本と異文 ― 同じような名前に、ちがう一字 | 縄文・弥生の教科書 MINA",
       "heading": "同じような名前に、ちがう一字",
-      "description": "同じような名前に、ちがう一字。二冊の古い本を開いて、国の名前を一字ずつ読んでみます。「邪」「馬」。ここまでは同じです。三字目で、あれ、と思います。",
+      "description": "魏志倭人伝の「壹」と後漢書の「臺」を公開翻刻で見比べ、史書・底本・異文と現代表記の違いを読み解きます。",
       "category": "邪馬台国はどこにあったのか？",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/chapters--01-03.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/chapters/01-03.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/chapters/01-03.html#references",
+      "keywords": [
+        "魏志倭人伝",
+        "後漢書",
+        "底本",
+        "異文"
+      ]
     },
     {
       "path": "chapters/01-04.html",
       "url": "https://djnaoyaman.github.io/jomon-yayoi/chapters/01-04.html",
-      "title": "地名より先に、「進む」をさがす | 縄文・弥生の教科書 MINA",
+      "title": "魏志倭人伝の道のり・原文と現代語訳 ― 地名より先に、「進む」をさがす | 縄文・弥生の教科書 MINA",
       "heading": "地名より先に、「進む」をさがす",
-      "description": "地名より先に、「進む」をさがす。知らない地名がずらり。こんなときは、国の名前をひとまず飛ばして、「海をわたった」「着いた」と、旅人の動きを追ってみましょう。",
+      "description": "帯方郡から対馬国、一大国、末廬国、伊都国へ。公開翻刻に基づく道程記事の抜粋訳を手がかりに、地名と進む方向を読みます。",
       "category": "邪馬台国はどこにあったのか？",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/chapters--01-04.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/chapters/01-04.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/chapters/01-04.html#references",
+      "keywords": [
+        "現代語訳",
+        "一大国",
+        "伊都国",
+        "対馬国",
+        "帯方郡",
+        "末廬国",
+        "原文"
+      ]
     },
     {
       "path": "chapters/01-05.html",
       "url": "https://djnaoyaman.github.io/jomon-yayoi/chapters/01-05.html",
-      "title": "昔の買い物は、どこでしていた？ | 縄文・弥生の教科書 MINA",
+      "title": "倭人条にみる倭の社会 ― 昔の買い物は、どこでしていた? | 縄文・弥生の教科書 MINA",
       "heading": "昔の買い物は、どこでしていた？",
-      "description": "昔の買い物は、どこでしていた？島で見つかった、海の向こうの品物。昔の本を読むと、国々に市があったそうです。この品も、だれかが市で手に入れたのでしょうか。",
+      "description": "倭人条に記された作物、衣食、交易、葬送を読みます。中国の史書に残る観察や伝聞を、列島全体の生活と同一視できないことにも注意します。",
       "category": "邪馬台国はどこにあったのか？",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/chapters--01-05.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/chapters/01-05.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/chapters/01-05.html#references",
+      "keywords": [
+        "現代語訳",
+        "倭人条",
+        "原文",
+        "葬送"
+      ]
     },
     {
       "path": "chapters/01-06.html",
       "url": "https://djnaoyaman.github.io/jomon-yayoi/chapters/01-06.html",
-      "title": "女王が人を送り、海の向こうから返事が来た | 縄文・弥生の教科書 MINA",
+      "title": "卑弥呼と魏への外交 ― 女王が人を送り、海の向こうから返事が来た | 縄文・弥生の教科書 MINA",
       "heading": "女王が人を送り、海の向こうから返事が来た",
-      "description": "女王が人を送り、海の向こうから返事が来た。女王が使者を送り、海の向こうにいる魏の皇帝から返事が来ました。さて、次の文で「あなた」と呼ばれているのは、どちらでしょう。",
+      "description": "倭人条に記された卑弥呼の即位と魏への外交を読みます。女王と使者、魏の皇帝を区別して史料をたどり、記録から分かる範囲を考えます。",
       "category": "邪馬台国はどこにあったのか？",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/chapters--01-06.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/chapters/01-06.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/chapters/01-06.html#references",
+      "keywords": [
+        "現代語訳",
+        "倭人条",
+        "卑弥呼",
+        "原文",
+        "外交"
+      ]
     },
     {
       "path": "chapters/01-07.html",
       "url": "https://djnaoyaman.github.io/jomon-yayoi/chapters/01-07.html",
-      "title": "百里と百里、いつでも足せる？ | 縄文・弥生の教科書 MINA",
+      "title": "邪馬台国の里数と方角 ― 百里と百里、いつでも足せる? | 縄文・弥生の教科書 MINA",
       "heading": "百里と百里、いつでも足せる？",
-      "description": "百里と百里、いつでも足せる？家から駅まで100メートル。家から公園までも100メートル。では、家を出て駅に寄ってから、公園まで歩くと200メートルでしょうか。ひとつ、足りない数字があります。",
+      "description": "女王国までの一万二千余里と、海路・陸路の各区間。里数と方角をどう足し合わせるか、道程記事の読み方を考えます。",
       "category": "邪馬台国はどこにあったのか？",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/chapters--01-07.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/chapters/01-07.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/chapters/01-07.html#references",
+      "keywords": [
+        "方角",
+        "里数"
+      ]
     },
     {
       "path": "chapters/01-08.html",
       "url": "https://djnaoyaman.github.io/jomon-yayoi/chapters/01-08.html",
-      "title": "その「十日」は、いつから数える？ | 縄文・弥生の教科書 MINA",
+      "title": "投馬国・女王国への日数と航路 ― その「十日」は、いつから数える? | 縄文・弥生の教科書 MINA",
       "heading": "その「十日」は、いつから数える？",
-      "description": "その「十日」は、いつから数える？旅先からの手紙に「十日で着いた」とだけ書いてあったら。家を出てから十日？ それとも、最後の港を出てから十日？ ここは、書いた人に聞き返したくなります。",
+      "description": "投馬国についての水行二十日、女王の都についての水行十日・陸行一月。どこを起点にした日数なのか、航路の解釈を考えます。",
       "category": "邪馬台国はどこにあったのか？",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/chapters--01-08.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/chapters/01-08.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/chapters/01-08.html#references",
+      "keywords": [
+        "投馬国",
+        "水行",
+        "航路",
+        "陸行"
+      ]
     },
     {
       "path": "chapters/01-09.html",
       "url": "https://djnaoyaman.github.io/jomon-yayoi/chapters/01-09.html",
-      "title": "海の上には、二つの道がある | 縄文・弥生の教科書 MINA",
+      "title": "朝鮮半島・対馬・壱岐の航路 ― 海の上には、二つの道がある | 縄文・弥生の教科書 MINA",
       "heading": "海の上には、二つの道がある",
-      "description": "海の上には、二つの道がある。島に着いて、また次の島へ向かう使者。食べ物を求めて、島から船を出す人。対馬と壱岐のところで、二つの旅が重なります。",
+      "description": "倭人条は朝鮮半島沿岸から島々を渡る道と、対馬国・一大国の食料を求める航海を伝えています。使者と島の人々の移動を分けて読みます。",
       "category": "邪馬台国はどこにあったのか？",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/chapters--01-09.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/chapters/01-09.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/chapters/01-09.html#references",
+      "keywords": [
+        "一大国",
+        "倭人条",
+        "対馬国"
+      ]
     },
     {
       "path": "chapters/01-10.html",
       "url": "https://djnaoyaman.github.io/jomon-yayoi/chapters/01-10.html",
-      "title": "答えを開く前に、白鳥の読み方を見る | 縄文・弥生の教科書 MINA",
+      "title": "白鳥庫吉と邪馬台国九州説 ― 答えを開く前に、白鳥の読み方を見る | 縄文・弥生の教科書 MINA",
       "heading": "答えを開く前に、白鳥の読み方を見る",
-      "description": "答えを開く前に、白鳥の読み方を見る。「陸を一か月歩く」と「陸を一日歩く」。漢字なら、ちがいは「月」と「日」の一字です。白鳥庫吉という研究者は、この一字に目を留めました。",
+      "description": "白鳥庫吉の九州説を軸に、道程記事の文字や地名をどう読んだかをたどります。九州説の内部にも異なる所在地の案があります。",
       "category": "邪馬台国はどこにあったのか？",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/chapters--01-10.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/chapters/01-10.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/chapters/01-10.html#references",
+      "keywords": [
+        "九州説",
+        "白鳥庫吉"
+      ]
     },
     {
       "path": "chapters/01-11.html",
       "url": "https://djnaoyaman.github.io/jomon-yayoi/chapters/01-11.html",
-      "title": "墓と仕事場では、出てくる物がちがう | 縄文・弥生の教科書 MINA",
+      "title": "邪馬台国九州説の候補地比較 ― 墓と仕事場では、出てくる物がちがう | 縄文・弥生の教科書 MINA",
       "heading": "墓と仕事場では、出てくる物がちがう",
-      "description": "墓と仕事場では、出てくる物がちがう。ある場所からは鏡が四十枚。別の場所からは、金属の品を作ったあとが出てきました。どちらがにぎやかなところだったか、数をくらべても分かりそうにありません。",
+      "description": "平原遺跡1号墓の銅鏡と、金属製品を作った跡などを比較します。弥生時代の墓や生産の痕跡は、伊都国や女王の都をどう考える手がかりになるのでしょうか。",
       "category": "邪馬台国はどこにあったのか？",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/chapters--01-11.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/chapters/01-11.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/chapters/01-11.html#references",
+      "keywords": [
+        "平原遺跡",
+        "弥生時代",
+        "伊都国",
+        "銅鏡"
+      ]
     },
     {
       "path": "chapters/01-12.html",
       "url": "https://djnaoyaman.github.io/jomon-yayoi/chapters/01-12.html",
-      "title": "「大和にあった」という考えはいつ生まれた？ | 縄文・弥生の教科書 MINA",
+      "title": "内藤湖南と邪馬台国畿内説 ― 「大和にあった」という考えはいつ生まれた? | 縄文・弥生の教科書 MINA",
       "heading": "「大和にあった」という考えはいつ生まれた？",
-      "description": "「大和にあった」という考えはいつ生まれた？今の奈良県のあたりを、昔は大和と呼びました。ここで大きな建物のあとが見つかるずっと前に、「邪馬台国は大和にあった」と考えた人がいます。何を見て、そう考えたのでしょう。",
+      "description": "内藤湖南の「卑弥呼考」と畿内説の研究史をたどります。大和に女王の都を置く見方が、どの史料の解釈から生まれたのか考えます。",
       "category": "邪馬台国はどこにあったのか？",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/chapters--01-12.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/chapters/01-12.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/chapters/01-12.html#references",
+      "keywords": [
+        "内藤湖南",
+        "卑弥呼",
+        "畿内説"
+      ]
     },
     {
       "path": "chapters/01-13.html",
       "url": "https://djnaoyaman.github.io/jomon-yayoi/chapters/01-13.html",
-      "title": "本当に残っていたのは柱？ 穴？ | 縄文・弥生の教科書 MINA",
+      "title": "纒向遺跡と3世紀の建物跡 ― 本当に残っていたのは柱? 穴? | 縄文・弥生の教科書 MINA",
       "heading": "本当に残っていたのは柱？ 穴？",
-      "description": "本当に残っていたのは柱？ 穴？建物Dの図では、地面に残った穴に、今はもうない柱を重ねて描きました。ところで、この遺跡では桃の種もたくさん見つかっています。種が出たのは、どの穴だったのでしょう。",
+      "description": "纒向遺跡の柱穴と、別の土坑から出た桃の種。発掘された痕跡と建物の復元図を見比べ、3世紀の遺跡から分かる範囲を考えます。",
       "category": "邪馬台国はどこにあったのか？",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/chapters--01-13.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/chapters/01-13.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/chapters/01-13.html#references",
+      "keywords": [
+        "纒向遺跡",
+        "土坑",
+        "柱穴"
+      ]
     },
     {
       "path": "chapters/01-14.html",
       "url": "https://djnaoyaman.github.io/jomon-yayoi/chapters/01-14.html",
-      "title": "今立っている建物は、いつの町？ | 縄文・弥生の教科書 MINA",
+      "title": "吉野ヶ里遺跡と弥生時代の環壕集落 ― 今立っている建物は、いつの町? | 縄文・弥生の教科書 MINA",
       "heading": "今立っている建物は、いつの町？",
-      "description": "今立っている建物は、いつの町？吉野ヶ里の公園には、昔の姿を考えて建てた家や倉庫が並びます。足もとの地面には、それよりずっと前の町のあとも残っています。いま歩いているのは、いつごろの町でしょう。",
+      "description": "吉野ヶ里遺跡の弥生時代の環壕集落を読み解きます。公園の復元建物と地中に残された遺構を区別し、集落の変化をたどります。",
       "category": "邪馬台国はどこにあったのか？",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/chapters--01-14.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/chapters/01-14.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/chapters/01-14.html#references",
+      "keywords": [
+        "吉野ヶ里遺跡",
+        "弥生時代",
+        "環壕集落"
+      ]
     },
     {
       "path": "chapters/01-15.html",
       "url": "https://djnaoyaman.github.io/jomon-yayoi/chapters/01-15.html",
-      "title": "動いたのは、物？ 作り方？ 人？ | 縄文・弥生の教科書 MINA",
+      "title": "邪馬台国の所在地・ヤマト王権と移動説 ― 動いたのは、物? 作り方? 人? | 縄文・弥生の教科書 MINA",
       "heading": "動いたのは、物？ 作り方？ 人？",
-      "description": "動いたのは、物？ 作り方？ 人？となり町にも、うちの町とそっくりなコップがありました。だれかが運んだのかな。作り方を教わって、となり町で作ったのかな。もう一つ、考えられそうです。",
+      "description": "邪馬台国の3世紀の所在地と、その後のヤマト王権との関係は別の問いです。出土品や技術の移動が、そのまま人々の移動を示すとは限りません。",
       "category": "邪馬台国はどこにあったのか？",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/chapters--01-15.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/chapters/01-15.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/chapters/01-15.html#references",
+      "keywords": [
+        "ヤマト王権",
+        "邪馬台国"
+      ]
     },
     {
       "path": "chapters/01-16.html",
       "url": "https://djnaoyaman.github.io/jomon-yayoi/chapters/01-16.html",
-      "title": "鏡のうらで、読めない字をさがす | 縄文・弥生の教科書 MINA",
+      "title": "銅鏡と三角縁神獣鏡 ― 鏡のうらで、読めない字をさがす | 縄文・弥生の教科書 MINA",
       "heading": "鏡のうらで、読めない字をさがす",
-      "description": "鏡のうらで、読めない字をさがす。鏡をくるりと返すと、人や動物のもよう。そのまわりを、ぐるっと文字が取りかこんでいます。顔を映すのは反対側です。",
+      "description": "三角縁神獣鏡の形と文様、倭人条に記された銅鏡百枚との関係を読み解きます。どの鏡が女王に贈られたのかは確定していません。",
       "category": "邪馬台国はどこにあったのか？",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/chapters--01-16.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/chapters/01-16.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/chapters/01-16.html#references",
+      "keywords": [
+        "三角縁神獣鏡",
+        "倭人条",
+        "銅鏡"
+      ]
     },
     {
       "path": "chapters/01-17.html",
       "url": "https://djnaoyaman.github.io/jomon-yayoi/chapters/01-17.html",
-      "title": "矢じりを見つけた。ここで作った？ | 縄文・弥生の教科書 MINA",
+      "title": "弥生時代の鉄器・交易・生産 ― 矢じりを見つけた。ここで作った? | 縄文・弥生の教科書 MINA",
       "heading": "矢じりを見つけた。ここで作った？",
-      "description": "矢じりを見つけた。ここで作った？校庭でえんぴつを拾いました。持ち主はこの学校の子かもしれません。では、えんぴつを作ったのもこの学校でしょうか。昔の道具が出てきたときも、こんなことが問題になります。",
+      "description": "弥生時代の鉄器は、どこで作られ、どのように交易されたのでしょうか。完成品の移動と、素材を得て加工した痕跡を区別して考えます。",
       "category": "邪馬台国はどこにあったのか？",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/chapters--01-17.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/chapters/01-17.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/chapters/01-17.html#references",
+      "keywords": [
+        "弥生時代",
+        "交易",
+        "鉄器"
+      ]
     },
     {
       "path": "chapters/01-18.html",
       "url": "https://djnaoyaman.github.io/jomon-yayoi/chapters/01-18.html",
-      "title": "積んだ土は、溝の向こうまで続いていた？ | 縄文・弥生の教科書 MINA",
+      "title": "箸墓古墳の墓制・内濠と盛土 ― 積んだ土は、溝の向こうまで続いていた? | 縄文・弥生の教科書 MINA",
       "heading": "積んだ土は、溝の向こうまで続いていた？",
-      "description": "積んだ土は、溝の向こうまで続いていた？大きな墓のまわりにほった溝。そのなかに、土を積み上げたところがありました。図の黒い線は、溝をわたりきる前にぷつりと切れています。どうしてでしょう。",
+      "description": "箸墓古墳の内濠で見つかった盛土を図で読み、調査で確認された範囲と古墳の年代や埋葬者に関する問題を区別します。",
       "category": "邪馬台国はどこにあったのか？",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/chapters--01-18.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/chapters/01-18.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/chapters/01-18.html#references",
+      "keywords": [
+        "箸墓古墳",
+        "墓制",
+        "盛土"
+      ]
     },
     {
       "path": "chapters/01-19.html",
       "url": "https://djnaoyaman.github.io/jomon-yayoi/chapters/01-19.html",
-      "title": "使者の話と、迎えた町の話 | 縄文・弥生の教科書 MINA",
+      "title": "卑弥呼と親魏倭王・東アジアの外交 ― 使者の話と、迎えた町の話 | 縄文・弥生の教科書 MINA",
       "heading": "使者の話と、迎えた町の話",
-      "description": "使者の話と、迎えた町の話。海をわたった使者の話を読んでいたら、使者を迎えた土地で、治める人が変わったことも分かりました。さて、使者が着いたのは、その前でしょうか、あとでしょうか。",
+      "description": "倭人条に記された卑弥呼の使者は帯方郡を経て魏へ赴き、女王は親魏倭王の称号を受けました。魏・呉・蜀が並び立つ時代の外交を読みます。",
       "category": "邪馬台国はどこにあったのか？",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/chapters--01-19.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/chapters/01-19.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/chapters/01-19.html#references",
+      "keywords": [
+        "親魏倭王",
+        "倭人条",
+        "卑弥呼",
+        "帯方郡",
+        "外交"
+      ]
     },
     {
       "path": "chapters/01-20.html",
       "url": "https://djnaoyaman.github.io/jomon-yayoi/chapters/01-20.html",
-      "title": "明日、名前のある木の板が出たら | 縄文・弥生の教科書 MINA",
+      "title": "邪馬台国論争・学説比較と残された問い ― 明日、名前のある木の板が出たら | 縄文・弥生の教科書 MINA",
       "heading": "明日、名前のある木の板が出たら",
-      "description": "明日、名前のある木の板が出たら。あした、「邪馬台国」と書かれた木の板が土の中から出てきたら。見つけた場所に、女王の都があったと言っていいでしょうか。",
+      "description": "邪馬台国論争では文献の道のりの解釈と出土品・遺跡の評価が問われます。新しい史料が出たとき、どの学説をどう検証できるかを考えます。",
       "category": "邪馬台国はどこにあったのか？",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/chapters--01-20.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/chapters/01-20.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/chapters/01-20.html#references",
+      "keywords": [
+        "遺跡",
+        "邪馬台国"
+      ]
     },
     {
       "path": "chapters/02-02.html",
       "url": "https://djnaoyaman.github.io/jomon-yayoi/chapters/02-02.html",
-      "title": "年代をどう決めるか | 縄文・弥生の教科書 MINA",
+      "title": "炭素14・年輪・土器から年代をどう決めるか | 縄文・弥生の教科書 MINA",
       "heading": "年代をどう決めるか",
-      "description": "年代をどう決めるか。古い家の柱が一本、見つかりました。年輪を調べて、木が育った年が分かったとします。これで、家を建てた年も分かったことになるでしょうか。",
+      "description": "土器の形や模様、木の年輪、炭素14年代法を手がかりに年代を調べます。木が育った時期と、建物が建てられた時期は同じとは限りません。",
       "category": "縄文時代と弥生時代の決定的な違い。",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/chapters--02-02.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/chapters/02-02.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/chapters/02-02.html#references",
+      "keywords": [
+        "炭素14",
+        "土器"
+      ]
     },
     {
       "path": "chapters/02-03.html",
@@ -326,20 +450,26 @@
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/chapters--02-03.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/chapters/02-03.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/chapters/02-03.html#references",
+      "keywords": [
+        "縄文時代"
+      ]
     },
     {
       "path": "chapters/02-04.html",
       "url": "https://djnaoyaman.github.io/jomon-yayoi/chapters/02-04.html",
       "title": "狩猟・漁労・採集 | 縄文・弥生の教科書 MINA",
       "heading": "狩猟・漁労・採集",
-      "description": "狩猟・漁労・採集。たとえば、魚の骨がどっさり。ところが、木の実はほんの少し。こんな場所があったら、そこに住んでいた人は、魚ばかり食べていたと思いますか。",
+      "description": "狩猟・漁労・採集。三内丸山遺跡からは魚や鳥、けものの骨のほか、釣り針や銛などの道具も出ています。 陸にも海や川にも、暮らしに取り入れた生き物がいました。",
       "category": "縄文時代と弥生時代の決定的な違い。",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/chapters--02-04.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/chapters/02-04.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/chapters/02-04.html#references",
+      "keywords": [
+        "三内丸山遺跡"
+      ]
     },
     {
       "path": "chapters/02-05.html",
@@ -365,7 +495,11 @@
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/chapters--02-06.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/chapters/02-06.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/chapters/02-06.html#references",
+      "keywords": [
+        "国立歴史民俗博物館",
+        "弥生時代"
+      ]
     },
     {
       "path": "chapters/02-07.html",
@@ -378,33 +512,47 @@
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/chapters--02-07.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/chapters/02-07.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/chapters/02-07.html#references",
+      "keywords": [
+        "三内丸山遺跡",
+        "弥生時代"
+      ]
     },
     {
       "path": "chapters/02-08.html",
       "url": "https://djnaoyaman.github.io/jomon-yayoi/chapters/02-08.html",
       "title": "住居と集落 | 縄文・弥生の教科書 MINA",
       "heading": "住居と集落",
-      "description": "住居と集落。登呂の家を出て、田んぼまで歩くとします。どちらへ向かえばいいでしょう。垣ノ島で住まいの近くを歩くなら、今度は墓がどこに集まっていたかを探します。",
+      "description": "住居と集落。垣ノ島遺跡では、竪穴建物の集まる住居域と、死者を葬る墓域を、それぞれ別の場所に設けていました。",
       "category": "縄文時代と弥生時代の決定的な違い。",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/chapters--02-08.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/chapters/02-08.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/chapters/02-08.html#references",
+      "keywords": [
+        "垣ノ島遺跡",
+        "竪穴建物"
+      ]
     },
     {
       "path": "chapters/02-09.html",
       "url": "https://djnaoyaman.github.io/jomon-yayoi/chapters/02-09.html",
       "title": "道具と生産技術 | 縄文・弥生の教科書 MINA",
       "heading": "道具と生産技術",
-      "description": "道具と生産技術。新しいはさみを買った日に、家じゅうの古い道具を捨てる人は、まずいないでしょう。弥生時代の村にも、金属の品といっしょに、木や石の道具が残っています。",
+      "description": "道具と生産技術。三内丸山遺跡で見つかったのは、石器や骨角器、木製品などです。 草木を編んだ品もあって、木や草の使い方一つとっても、ひと通りではありません。",
       "category": "縄文時代と弥生時代の決定的な違い。",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/chapters--02-09.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/chapters/02-09.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/chapters/02-09.html#references",
+      "keywords": [
+        "三内丸山遺跡",
+        "骨角器",
+        "石器",
+        "弥生時代"
+      ]
     },
     {
       "path": "chapters/02-10.html",
@@ -417,7 +565,11 @@
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/chapters--02-10.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/chapters/02-10.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/chapters/02-10.html#references",
+      "keywords": [
+        "登呂遺跡",
+        "貯蔵穴"
+      ]
     },
     {
       "path": "chapters/02-11.html",
@@ -430,7 +582,10 @@
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/chapters--02-11.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/chapters/02-11.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/chapters/02-11.html#references",
+      "keywords": [
+        "稲作"
+      ]
     },
     {
       "path": "chapters/02-12.html",
@@ -443,7 +598,12 @@
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/chapters--02-12.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/chapters/02-12.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/chapters/02-12.html#references",
+      "keywords": [
+        "寺野東遺跡",
+        "登呂遺跡",
+        "水路"
+      ]
     },
     {
       "path": "chapters/02-13.html",
@@ -469,7 +629,12 @@
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/chapters--02-14.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/chapters/02-14.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/chapters/02-14.html#references",
+      "keywords": [
+        "原の辻遺跡",
+        "弥生時代",
+        "石器"
+      ]
     },
     {
       "path": "chapters/02-15.html",
@@ -482,7 +647,10 @@
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/chapters--02-15.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/chapters/02-15.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/chapters/02-15.html#references",
+      "keywords": [
+        "弥生時代"
+      ]
     },
     {
       "path": "chapters/02-16.html",
@@ -508,7 +676,12 @@
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/chapters--02-17.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/chapters/02-17.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/chapters/02-17.html#references",
+      "keywords": [
+        "墳丘墓",
+        "管玉",
+        "銅剣"
+      ]
     },
     {
       "path": "chapters/02-18.html",
@@ -534,7 +707,10 @@
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/chapters--02-19.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/chapters/02-19.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/chapters/02-19.html#references",
+      "keywords": [
+        "墳丘墓"
+      ]
     },
     {
       "path": "chapters/02-20.html",
@@ -554,26 +730,34 @@
       "url": "https://djnaoyaman.github.io/jomon-yayoi/chapters/03-02.html",
       "title": "資料から心を読むということ | 縄文・弥生の教科書 MINA",
       "heading": "資料から心を読むということ",
-      "description": "資料から心を読むということ。足のうらのくぼみに、小さな指の跡。垣ノ島でこの土の板が出てきたのは、お墓のところでした。足形を残した子と、板を墓に置いた人。二人はどんな間柄だったのでしょう。",
+      "description": "資料から心を読むということ。垣ノ島遺跡の墓で、子どもの足形をつけた土版が見つかりました。 土という材料に、人の体の跡がそのまま残っています。",
       "category": "現代にも受け継がれる縄文思想。",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/chapters--03-02.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/chapters/03-02.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/chapters/03-02.html#references",
+      "keywords": [
+        "垣ノ島遺跡",
+        "土版"
+      ]
     },
     {
       "path": "chapters/03-03.html",
       "url": "https://djnaoyaman.github.io/jomon-yayoi/chapters/03-03.html",
       "title": "自然と資源の利用 | 縄文・弥生の教科書 MINA",
       "heading": "自然と資源の利用",
-      "description": "自然と資源の利用。ひとつの櫂に、もとから木にあった木目と、人が削って作った形が残っています。木の道具が、どうして土の中でくさらずにすんだのでしょう。",
+      "description": "自然と資源の利用。鳥浜貝塚からは、漆で模様をつけた土器や、木の道具、舟などが出ています。 木から得た材料を表面に塗ったものも、木そのものを削って形にしたものもあります。",
       "category": "現代にも受け継がれる縄文思想。",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/chapters--03-03.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/chapters/03-03.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/chapters/03-03.html#references",
+      "keywords": [
+        "鳥浜貝塚",
+        "土器"
+      ]
     },
     {
       "path": "chapters/03-04.html",
@@ -606,52 +790,65 @@
       "url": "https://djnaoyaman.github.io/jomon-yayoi/chapters/03-06.html",
       "title": "墓と埋葬 | 縄文・弥生の教科書 MINA",
       "heading": "墓と埋葬",
-      "description": "墓と埋葬。垣ノ島の地図で、家のあとに丸、墓のあとに三角をつけてみます。丸のすぐ隣に三角もあるでしょうか。それとも、三角ばかりが集まるところがあるでしょうか。",
+      "description": "墓と埋葬。住む場所と墓の場所が分かれていた垣ノ島遺跡。少し前に見た足形付土版も、ここの墓に伴って見つかりました。",
       "category": "現代にも受け継がれる縄文思想。",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/chapters--03-06.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/chapters/03-06.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/chapters/03-06.html#references",
+      "keywords": [
+        "垣ノ島遺跡",
+        "土版"
+      ]
     },
     {
       "path": "chapters/03-07.html",
       "url": "https://djnaoyaman.github.io/jomon-yayoi/chapters/03-07.html",
       "title": "環状列石と祭祀 | 縄文・弥生の教科書 MINA",
       "heading": "環状列石と祭祀",
-      "description": "環状列石と祭祀。秋田の大湯にある大きな石の輪。石を一つずつたどっていくと、輪の向こうには、墓や建物のあともあります。これだけの石を、どこから運んだのでしょう。",
+      "description": "環状列石と祭祀。秋田県鹿角市の大湯環状列石には、万座（まんざ）と野中堂（のなかどう）という二つの大きな石の輪があります。公式解説では最大径がそれぞれ52メートル、44メートルとされています。",
       "category": "現代にも受け継がれる縄文思想。",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/chapters--03-07.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/chapters/03-07.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/chapters/03-07.html#references",
+      "keywords": [
+        "大湯環状列石"
+      ]
     },
     {
       "path": "chapters/03-08.html",
       "url": "https://djnaoyaman.github.io/jomon-yayoi/chapters/03-08.html",
       "title": "土偶をめぐる諸説 | 縄文・弥生の教科書 MINA",
       "heading": "土偶をめぐる諸説",
-      "description": "土偶をめぐる諸説。土偶の割れ口を見て、「わざとこわしたのかな」と思いましたか。作っている途中に割れたのか、埋める前か、土の中でか、それとも掘り出すときか。割れたのがいつかで、話はずいぶん変わります。",
+      "description": "土偶をめぐる諸説。長野県茅野市にある二つの国宝の土偶。「縄文のビーナス」は集落の中央に近い穴から、「仮面の女神」は別の遺跡の穴から出ました。ともに穴の中にあったとはいえ、見つかったときの姿には違いがあります。",
       "category": "現代にも受け継がれる縄文思想。",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/chapters--03-08.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/chapters/03-08.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/chapters/03-08.html#references",
+      "keywords": [
+        "遺跡"
+      ]
     },
     {
       "path": "chapters/03-09.html",
       "url": "https://djnaoyaman.github.io/jomon-yayoi/chapters/03-09.html",
       "title": "縄文土器の造形 | 縄文・弥生の教科書 MINA",
       "heading": "縄文土器の造形",
-      "description": "縄文土器の造形。土器のかけらが二つ。片方はつるり。もう片方には、縄を押したような筋があります。「縄文土器を選んで」と言われたら、どちらを手に取りますか。",
+      "description": "縄文土器の造形。大平山元遺跡の古い土器片には、縄目などの飾りがまったくないものがあります。 「縄文土器」という名前のせいで、つるりとしたほうを、うっかり仲間外れにしてしまいそうです。",
       "category": "現代にも受け継がれる縄文思想。",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/chapters--03-09.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/chapters/03-09.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/chapters/03-09.html#references",
+      "keywords": [
+        "大平山元遺跡"
+      ]
     },
     {
       "path": "chapters/03-10.html",
@@ -664,7 +861,10 @@
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/chapters--03-10.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/chapters/03-10.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/chapters/03-10.html#references",
+      "keywords": [
+        "遺跡"
+      ]
     },
     {
       "path": "chapters/03-11.html",
@@ -703,7 +903,10 @@
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/chapters--03-13.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/chapters/03-13.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/chapters/03-13.html#references",
+      "keywords": [
+        "土器"
+      ]
     },
     {
       "path": "chapters/03-14.html",
@@ -755,7 +958,10 @@
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/chapters--03-17.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/chapters/03-17.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/chapters/03-17.html#references",
+      "keywords": [
+        "深鉢"
+      ]
     },
     {
       "path": "chapters/03-18.html",
@@ -781,33 +987,43 @@
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/chapters--03-19.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/chapters/03-19.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/chapters/03-19.html#references",
+      "keywords": [
+        "遺跡"
+      ]
     },
     {
       "path": "chapters/03-20.html",
       "url": "https://djnaoyaman.github.io/jomon-yayoi/chapters/03-20.html",
       "title": "変わったものは戻せない——未来への問い | 縄文・弥生の教科書 MINA",
       "heading": "変わったものは戻せない——未来への問い",
-      "description": "変わったものは戻せない——未来への問い。欠けた土器を見ると、その先の輪郭をつい指でなぞりたくなります。もし、もう一つかけらが出てきて、思い描いたのとはまるで違う形につながったら。それも、見てみたい気がします。",
+      "description": "変わったものは戻せない——未来への問い。北海道・北東北の縄文遺跡群は、農耕を基盤とせずに定住した人々の暮らしと精神文化を伝えるものとして、世界遺産に登録されました。 墓や石の並びが残っていても、そこで人が何を思ったかのすべてが分かったわけではありません。",
       "category": "現代にも受け継がれる縄文思想。",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/chapters--03-20.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/chapters/03-20.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/chapters/03-20.html#references",
+      "keywords": [
+        "遺跡",
+        "土器"
+      ]
     },
     {
       "path": "chapters/N-01.html",
       "url": "https://djnaoyaman.github.io/jomon-yayoi/chapters/N-01.html",
       "title": "九州国立博物館「卑弥呼の鏡」展 | 縄文・弥生の教科書 MINA",
       "heading": "九州国立博物館「卑弥呼の鏡」展",
-      "description": "九州国立博物館「卑弥呼の鏡」展。三角縁神獣鏡の「三角」は、鏡のどこにあるのでしょう。",
+      "description": "九州国立博物館「卑弥呼の鏡」展。九州国立博物館の特別展「卑弥呼の鏡 ―三角縁神獣鏡がヤマト王権をつくった―」の会期は2026年10月31日から2027年1月11日まで。12月24〜31日は休館です。高校生以下・18歳未満は無料です。来館の際は公式案内をご確認ください。",
       "category": "考古学ニュース",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/chapters--N-01.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/chapters/N-01.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/chapters/N-01.html#references",
+      "keywords": [
+        "ヤマト王権"
+      ]
     },
     {
       "path": "features/thought.html",
@@ -846,7 +1062,10 @@
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/features--yamatai.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/features/yamatai.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/features/yamatai.html#references",
+      "keywords": [
+        "銅鏡"
+      ]
     },
     {
       "path": "history/h-01.html",
@@ -866,13 +1085,17 @@
       "url": "https://djnaoyaman.github.io/jomon-yayoi/history/h-02.html",
       "title": "縄文草創期｜土器が現れた | 縄文・弥生の教科書 MINA",
       "heading": "縄文草創期｜土器が現れた",
-      "description": "縄文草創期｜土器が現れた。土を焼いて器をこしらえる。割れるし、持ち歩くにもかさばります。それでも、わざわざ作ったのはなぜでしょう。",
+      "description": "縄文草創期|土器が現れた。青森県の大平山元遺跡では、古い土器のかけらとともに、旧石器時代の終わりごろの特徴をもつ石器が見つかっています。",
       "category": "通史",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/history--h-02.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/history/h-02.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/history/h-02.html#references",
+      "keywords": [
+        "大平山元遺跡",
+        "旧石器時代"
+      ]
     },
     {
       "path": "history/h-03.html",
@@ -918,13 +1141,16 @@
       "url": "https://djnaoyaman.github.io/jomon-yayoi/history/h-06.html",
       "title": "旧石器時代の石器と生活 | 縄文・弥生の教科書 MINA",
       "heading": "旧石器時代の石器と生活",
-      "description": "旧石器時代の石器と生活。石器が一つ見つかる。そばに石のかけらが散らばっていたら、そのかけらも気になります。",
+      "description": "旧石器時代の石器と生活。旧石器時代の石器には、ナイフ形石器、尖頭器、細石刃などがあり、材料は土地によってさまざまでした。東京国立博物館の展示品には、北海道の白滝から出た黒曜石の原石もあります。",
       "category": "通史",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/history--h-06.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/history/h-06.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/history/h-06.html#references",
+      "keywords": [
+        "黒曜石"
+      ]
     },
     {
       "path": "history/h-07.html",
@@ -944,26 +1170,33 @@
       "url": "https://djnaoyaman.github.io/jomon-yayoi/history/h-08.html",
       "title": "縄文草創期の地域差 | 縄文・弥生の教科書 MINA",
       "heading": "縄文草創期の地域差",
-      "description": "縄文草創期の地域差。土器の年代を知りたいのに、調べたのは植物。福井県の鳥浜貝塚での話です。",
+      "description": "縄文草創期の地域差。青森県の大平山元遺跡からは、模様のない土器と、旧石器時代の終わりごろの特徴をもつ石器が出ています。鳥浜貝塚にも、縄文草創期に積もった層があります。",
       "category": "通史",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/history--h-08.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/history/h-08.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/history/h-08.html#references",
+      "keywords": [
+        "大平山元遺跡",
+        "旧石器時代"
+      ]
     },
     {
       "path": "history/h-09.html",
       "url": "https://djnaoyaman.github.io/jomon-yayoi/history/h-09.html",
       "title": "縄文早期の定住と資源 | 縄文・弥生の教科書 MINA",
       "heading": "縄文早期の定住と資源",
-      "description": "縄文早期の定住と資源。家の跡が見つかったとして、そこに冬も夏も人がいたとわかるでしょうか。",
+      "description": "縄文早期の定住と資源。鹿児島県霧島市の上野原遺跡には、約1万600年前の住居の跡と、調理に使ったとみられる施設が残っていました。",
       "category": "通史",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/history--h-09.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/history/h-09.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/history/h-09.html#references",
+      "keywords": [
+        "上野原遺跡"
+      ]
     },
     {
       "path": "history/h-10.html",
@@ -983,65 +1216,92 @@
       "url": "https://djnaoyaman.github.io/jomon-yayoi/history/h-11.html",
       "title": "縄文中期の集落と造形 | 縄文・弥生の教科書 MINA",
       "heading": "縄文中期の集落と造形",
-      "description": "縄文中期の集落と造形。三内丸山で土偶が2000点以上。この「点」を「体」と読み替えると、話が変わってしまいます。",
+      "description": "縄文中期の集落と造形。青森市の三内丸山遺跡では、住居や大型建物の跡、墓のほかに、土や物が幾重にも積み重なった盛土が見つかっています。縄文中期には各地で、立体的に飾った土器も作られました。",
       "category": "通史",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/history--h-11.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/history/h-11.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/history/h-11.html#references",
+      "keywords": [
+        "三内丸山遺跡",
+        "土器",
+        "盛土",
+        "土偶"
+      ]
     },
     {
       "path": "history/h-12.html",
       "url": "https://djnaoyaman.github.io/jomon-yayoi/history/h-12.html",
       "title": "縄文後期の地域文化 | 縄文・弥生の教科書 MINA",
       "heading": "縄文後期の地域文化",
-      "description": "縄文後期の地域文化。秋田の大湯には、石でできた大きな輪が二つあります。大きいほうは、端から端まで52メートルです。",
+      "description": "縄文後期の地域文化。縄文後期の北日本では、石を輪の形に並べた環状列石など、大がかりな記念物が造られました。各地の土器も、器の形や表面の飾りに変化が現れます。",
       "category": "通史",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/history--h-12.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/history/h-12.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/history/h-12.html#references",
+      "keywords": [
+        "環状列石",
+        "土器"
+      ]
     },
     {
       "path": "history/h-13.html",
       "url": "https://djnaoyaman.github.io/jomon-yayoi/history/h-13.html",
       "title": "縄文晩期の技術と社会 | 縄文・弥生の教科書 MINA",
       "heading": "縄文晩期の技術と社会",
-      "description": "縄文晩期の技術と社会。墓に納められた美しい玉。あれをどうやって磨いたのか、青森の亀ヶ岡には、そちらを知るための石もあります。",
+      "description": "縄文晩期の技術と社会。亀ヶ岡石器時代遺跡からは、漆を使った工芸品や土偶、玉類が出ています。縄文晩期の東北を代表する品々です。",
       "category": "通史",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/history--h-13.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/history/h-13.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/history/h-13.html#references",
+      "keywords": [
+        "亀ヶ岡石器時代遺跡",
+        "土偶"
+      ]
     },
     {
       "path": "history/h-14.html",
       "url": "https://djnaoyaman.github.io/jomon-yayoi/history/h-14.html",
       "title": "北日本の縄文文化 | 縄文・弥生の教科書 MINA",
       "heading": "北日本の縄文文化",
-      "description": "北日本の縄文文化。石は北から南へ。貝の腕輪は、もしかすると南から北へ。津軽海峡を渡った品々の話です。",
+      "description": "北日本の縄文文化。青森県の田小屋野貝塚からは、北海道産とされる黒曜石と、作りかけの貝輪が出ています。海峡の向こう、北海道の遺跡にも同じ種類の貝輪があります。",
       "category": "通史",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/history--h-14.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/history/h-14.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/history/h-14.html#references",
+      "keywords": [
+        "田小屋野貝塚",
+        "黒曜石",
+        "貝輪",
+        "遺跡"
+      ]
     },
     {
       "path": "history/h-15.html",
       "url": "https://djnaoyaman.github.io/jomon-yayoi/history/h-15.html",
       "title": "西日本の縄文文化 | 縄文・弥生の教科書 MINA",
       "heading": "西日本の縄文文化",
-      "description": "西日本の縄文文化。土器や石器だけで縄文時代の道具箱をこしらえたら、丸木舟をこぐ櫂が抜け落ちてしまいます。",
+      "description": "西日本の縄文文化。鹿児島県の上野原遺跡で目を引くのは、縄文早期の住居のまとまりです。一方、福井県の鳥浜貝塚には、木の道具や植物の一部まで残っていました。",
       "category": "通史",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/history--h-15.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/history/h-15.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/history/h-15.html#references",
+      "keywords": [
+        "上野原遺跡",
+        "鳥浜貝塚",
+        "縄文時代",
+        "土器",
+        "石器"
+      ]
     },
     {
       "path": "history/h-16.html",
@@ -1054,46 +1314,64 @@
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/history--h-16.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/history/h-16.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/history/h-16.html#references",
+      "keywords": [
+        "土器",
+        "石器",
+        "編年"
+      ]
     },
     {
       "path": "history/h-17.html",
       "url": "https://djnaoyaman.github.io/jomon-yayoi/history/h-17.html",
       "title": "縄文から弥生への地域別移行 | 縄文・弥生の教科書 MINA",
       "heading": "縄文から弥生への地域別移行",
-      "description": "縄文から弥生への地域別移行。福岡に田んぼがあったころ、北海道や沖縄ではどんな暮らしが続いていたのでしょう。",
+      "description": "縄文から弥生への地域別移行。福岡の板付遺跡には、縄文晩期の終わりごろからの水田と、弥生前期の集落が残ります。本州で弥生時代と呼ぶころ、北海道と沖縄にはそれぞれ独自の文化がありました。",
       "category": "通史",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/history--h-17.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/history/h-17.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/history/h-17.html#references",
+      "keywords": [
+        "弥生時代",
+        "板付遺跡"
+      ]
     },
     {
       "path": "history/h-18.html",
       "url": "https://djnaoyaman.github.io/jomon-yayoi/history/h-18.html",
       "title": "朝鮮半島との交流 | 縄文・弥生の教科書 MINA",
       "heading": "朝鮮半島との交流",
-      "description": "朝鮮半島との交流。壱岐で見つかった朝鮮半島ゆかりの土器。器を焼いた人も、海を渡って来たのでしょうか。",
+      "description": "朝鮮半島との交流。壱岐の原の辻遺跡からは朝鮮半島に由来する土器が出ています。山口県の土井ヶ浜遺跡では、弥生時代に暮らした人のゲノムから、大陸側の人々との関係が調べられています。",
       "category": "通史",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/history--h-18.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/history/h-18.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/history/h-18.html#references",
+      "keywords": [
+        "土井ヶ浜遺跡",
+        "原の辻遺跡"
+      ]
     },
     {
       "path": "history/h-19.html",
       "url": "https://djnaoyaman.github.io/jomon-yayoi/history/h-19.html",
       "title": "弥生早期と前期 | 縄文・弥生の教科書 MINA",
       "heading": "弥生早期と前期",
-      "description": "弥生早期と前期。低い土地に残る田んぼの跡、黒く炭になった米。稲作の始まりを探す場所は、田んぼの中だけではありません。",
+      "description": "弥生早期と前期。佐賀県唐津市の菜畑遺跡と福岡市の板付遺跡には、早い時期の水田稲作の跡があります。板付の古い田んぼは、集落の周りの低地にありました。",
       "category": "通史",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/history--h-19.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/history/h-19.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/history/h-19.html#references",
+      "keywords": [
+        "板付遺跡",
+        "水田稲作",
+        "菜畑遺跡"
+      ]
     },
     {
       "path": "history/h-20.html",
@@ -1126,13 +1404,16 @@
       "url": "https://djnaoyaman.github.io/jomon-yayoi/history/h-22.html",
       "title": "水田稲作の広がり | 縄文・弥生の教科書 MINA",
       "heading": "水田稲作の広がり",
-      "description": "水田稲作の広がり。登呂の復元集落を訪ねると、二度あった洪水のうち、最初の洪水が来る前の村に出会えます。",
+      "description": "水田稲作の広がり。登呂遺跡では、田を作った場所と人が住んだ場所がわかっています。集落は洪水にも見舞われました。",
       "category": "通史",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/history--h-22.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/history/h-22.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/history/h-22.html#references",
+      "keywords": [
+        "登呂遺跡"
+      ]
     },
     {
       "path": "history/h-23.html",
@@ -1152,13 +1433,18 @@
       "url": "https://djnaoyaman.github.io/jomon-yayoi/history/h-24.html",
       "title": "交易と交通 | 縄文・弥生の教科書 MINA",
       "heading": "交易と交通",
-      "description": "交易と交通。壱岐には、遠くから来た品と、船着場らしい跡が一緒に見つかった場所があります。",
+      "description": "交易と交通。原の辻遺跡です。東アジアのほかの地域から来た土器や貨幣が出土し、船着場とみられる遺構も見つかりました。",
       "category": "通史",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/history--h-24.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/history/h-24.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/history/h-24.html#references",
+      "keywords": [
+        "原の辻遺跡",
+        "土器",
+        "遺構"
+      ]
     },
     {
       "path": "history/h-25.html",
@@ -1171,7 +1457,11 @@
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/history--h-25.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/history/h-25.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/history/h-25.html#references",
+      "keywords": [
+        "墳丘墓",
+        "盛土"
+      ]
     },
     {
       "path": "history/h-26.html",
@@ -1191,52 +1481,69 @@
       "url": "https://djnaoyaman.github.io/jomon-yayoi/history/h-27.html",
       "title": "卑弥呼と対外関係 | 縄文・弥生の教科書 MINA",
       "heading": "卑弥呼と対外関係",
-      "description": "卑弥呼と対外関係。卑弥呼が魏に使いを送ったのは何年か。年まで書いてある史料を読んでも、答えは一つに決まりません。",
+      "description": "卑弥呼と対外関係。倭と魏が交渉したのは3世紀のこと。吉野ヶ里歴史公園の解説は、『三国志』の「魏志倭人伝」が描く時代と遺跡との関係を紹介しています。使いを送った年については史料に違いがあります。",
       "category": "通史",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/history--h-27.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/history/h-27.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/history/h-27.html#references",
+      "keywords": [
+        "魏志倭人伝",
+        "三国志",
+        "遺跡"
+      ]
     },
     {
       "path": "history/h-28.html",
       "url": "https://djnaoyaman.github.io/jomon-yayoi/history/h-28.html",
       "title": "北海道の続縄文文化 | 縄文・弥生の教科書 MINA",
       "heading": "北海道の続縄文文化",
-      "description": "北海道の続縄文文化。北海道大学の構内から、注ぎ口のついた土器が出ています。本州で弥生時代と呼ぶころ、北海道ではどんな道具が使われたのでしょう。",
+      "description": "北海道の続縄文文化。東京国立博物館は、続縄文時代の北海道の土器や魚形石器、骨角器などを紹介しています。人々の暮らしを支えたのは、漁や狩りでした。",
       "category": "通史",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/history--h-28.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/history/h-28.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/history/h-28.html#references",
+      "keywords": [
+        "縄文時代",
+        "骨角器",
+        "石器",
+        "弥生時代"
+      ]
     },
     {
       "path": "history/h-29.html",
       "url": "https://djnaoyaman.github.io/jomon-yayoi/history/h-29.html",
       "title": "沖縄の貝塚文化 | 縄文・弥生の教科書 MINA",
       "heading": "沖縄の貝塚文化",
-      "description": "沖縄の貝塚文化。腕輪の材料として沖縄から九州へ渡った貝。やがて九州では、貝そっくりの腕飾りを別の材料で作るようになります。",
+      "description": "沖縄の貝塚文化。沖縄県の先史時代の解説には、本土の弥生時代と重なるころ、貝製品の材料をめぐって島々と九州の間に交流があったとあります。沖縄の歴史をどこで区切るかについては、いくつかの案があります。",
       "category": "通史",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/history--h-29.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/history/h-29.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/history/h-29.html#references",
+      "keywords": [
+        "弥生時代"
+      ]
     },
     {
       "path": "history/h-30.html",
       "url": "https://djnaoyaman.github.io/jomon-yayoi/history/h-30.html",
       "title": "古墳時代への移行 | 縄文・弥生の教科書 MINA",
       "heading": "古墳時代への移行",
-      "description": "古墳時代への移行。田んぼや家は昨日のままでも、近くに、これまで見たことのない形の墓が築かれ始めたとしたら。どこからを新しい時代と呼びますか。",
+      "description": "古墳時代への移行。奈良県桜井市の纒向遺跡は3世紀にできた大集落で、周りには初期の古墳があります。吉野ヶ里でも、弥生時代に人が住んだ場所の一部が、のちに墓地へと変わりました。",
       "category": "通史",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/history--h-30.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/history/h-30.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/history/h-30.html#references",
+      "keywords": [
+        "纒向遺跡"
+      ]
     },
     {
       "path": "history/index.html",
@@ -1308,26 +1615,34 @@
       "url": "https://djnaoyaman.github.io/jomon-yayoi/museums/museum-002.html",
       "title": "函館市縄文文化交流センター | 縄文・弥生の教科書 MINA",
       "heading": "函館市縄文文化交流センター",
-      "description": "函館市縄文文化交流センター。高さ41.5センチの土偶「カックウ」の内側は空洞。",
+      "description": "函館市縄文文化交流センター。函館市臼尻町にあるセンターの国宝展示室で紹介されているのが、「カックウ」の愛称で知られる中空土偶です。著保内野遺跡の墓から出土しました。館内には函館市内の縄文遺跡で見つかった土器や石器も並びます。",
       "category": "博物館図鑑",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/museums--museum-002.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/museums/museum-002.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/museums/museum-002.html#references",
+      "keywords": [
+        "土器",
+        "石器",
+        "遺跡"
+      ]
     },
     {
       "path": "museums/museum-003.html",
       "url": "https://djnaoyaman.github.io/jomon-yayoi/museums/museum-003.html",
       "title": "三内丸山遺跡センター（縄文時遊館） | 縄文・弥生の教科書 MINA",
       "heading": "三内丸山遺跡センター（縄文時遊館）",
-      "description": "三内丸山遺跡センター（縄文時遊館）。大きな集落で見つかった、小さな「縄文ポシェット」。",
+      "description": "三内丸山遺跡センター(縄文時遊館)。青森市の三内丸山遺跡。縄文時遊館の「さんまるミュージアム」では、大型板状土偶とともに、「縄文ポシェット」と呼ばれる編みかごが紹介されています。",
       "category": "博物館図鑑",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/museums--museum-003.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/museums/museum-003.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/museums/museum-003.html#references",
+      "keywords": [
+        "土偶"
+      ]
     },
     {
       "path": "museums/museum-004.html",
@@ -1353,7 +1668,10 @@
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/museums--museum-005.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/museums/museum-005.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/museums/museum-005.html#references",
+      "keywords": [
+        "遺跡"
+      ]
     },
     {
       "path": "museums/museum-006.html",
@@ -1412,13 +1730,18 @@
       "url": "https://djnaoyaman.github.io/jomon-yayoi/museums/museum-010.html",
       "title": "茅野市尖石縄文考古館 | 縄文・弥生の教科書 MINA",
       "heading": "茅野市尖石縄文考古館",
-      "description": "茅野市尖石縄文考古館。「縄文のビーナス」と「仮面の女神」が同じ展示室に。",
+      "description": "茅野市尖石縄文考古館。長野県茅野市の考古館には、「縄文のビーナス」と「仮面の女神」という二体の国宝土偶があります。市内で出土した土器や石器、尖石遺跡の調査に力を尽くした宮坂英弌の仕事も紹介しています。",
       "category": "博物館図鑑",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/museums--museum-010.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/museums/museum-010.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/museums/museum-010.html#references",
+      "keywords": [
+        "尖石遺跡",
+        "土器",
+        "石器"
+      ]
     },
     {
       "path": "museums/museum-011.html",
@@ -1431,7 +1754,10 @@
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/museums--museum-011.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/museums/museum-011.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/museums/museum-011.html#references",
+      "keywords": [
+        "遺跡"
+      ]
     },
     {
       "path": "museums/museum-012.html",
@@ -1516,13 +1842,17 @@
       "url": "https://djnaoyaman.github.io/jomon-yayoi/museums/museum-018.html",
       "title": "国立歴史民俗博物館 | 縄文・弥生の教科書 MINA",
       "heading": "国立歴史民俗博物館",
-      "description": "国立歴史民俗博物館。同じころ、列島の北と南でどんな暮らしがあったか。",
+      "description": "国立歴史民俗博物館。千葉県佐倉市にある国立歴史民俗博物館の第1展示室では、各地の縄文の暮らしから、水田稲作の広がり、東アジアとの交流までをたどれます。大きな石棒の実物や、墓を復元した模型も見どころです。",
       "category": "博物館図鑑",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/museums--museum-018.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/museums/museum-018.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/museums/museum-018.html#references",
+      "keywords": [
+        "水田稲作",
+        "石棒"
+      ]
     },
     {
       "path": "museums/museum-019.html",
@@ -1607,13 +1937,16 @@
       "url": "https://djnaoyaman.github.io/jomon-yayoi/museums/museum-025.html",
       "title": "長野県立歴史館 | 縄文・弥生の教科書 MINA",
       "heading": "長野県立歴史館",
-      "description": "長野県立歴史館。高さ約73センチ。大きな土器は村の広場に埋まっていた。",
+      "description": "長野県立歴史館。長野県千曲市の歴史館では、原始エリアに八ヶ岳山麓の縄文の村を再現しています。常設展の案内でひときわ大きいのが、小諸市の郷土遺跡で出土した、高さ約73センチの土器です。",
       "category": "博物館図鑑",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/museums--museum-025.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/museums/museum-025.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/museums/museum-025.html#references",
+      "keywords": [
+        "遺跡"
+      ]
     },
     {
       "path": "museums/museum-026.html",
@@ -1724,13 +2057,17 @@
       "url": "https://djnaoyaman.github.io/jomon-yayoi/museums/museum-034.html",
       "title": "群馬県立歴史博物館 | 縄文・弥生の教科書 MINA",
       "heading": "群馬県立歴史博物館",
-      "description": "群馬県立歴史博物館。山の恵みと田んぼの米、群馬の人々はどう暮らした？",
+      "description": "群馬県立歴史博物館。高崎市にある県立歴史博物館の「原始」の展示では、縄文の土偶や耳飾り、弥生時代の米作りを紹介しています。石、土、金属と、道具の材料が増えていく様子もたどれます。",
       "category": "博物館図鑑",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/museums--museum-034.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/museums/museum-034.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/museums/museum-034.html#references",
+      "keywords": [
+        "土偶",
+        "耳飾"
+      ]
     },
     {
       "path": "museums/museum-035.html",
@@ -1854,13 +2191,16 @@
       "url": "https://djnaoyaman.github.io/jomon-yayoi/museums/museum-044.html",
       "title": "じょーもぴあ宮畑 | 縄文・弥生の教科書 MINA",
       "heading": "じょーもぴあ宮畑",
-      "description": "じょーもぴあ宮畑。直径90センチのクリの柱を、両腕で抱えるとしたら。",
+      "description": "じょーもぴあ宮畑。福島市の宮畑遺跡を整備した公園です。展示室には、縄文の四季や祭りとともに、直径90センチのクリの柱を使った建物が登場します。屋外では、発掘当時の様子を伝える施設と復元建物の両方を見られます。",
       "category": "博物館図鑑",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/museums--museum-044.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/museums/museum-044.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/museums/museum-044.html#references",
+      "keywords": [
+        "宮畑遺跡"
+      ]
     },
     {
       "path": "museums/museum-045.html",
@@ -1958,26 +2298,32 @@
       "url": "https://djnaoyaman.github.io/jomon-yayoi/news/news-002.html",
       "title": "恋ヶ窪の土器に残るミズキの種を年代測定 | 縄文・弥生の教科書 MINA",
       "heading": "恋ヶ窪の土器に残るミズキの種を年代測定",
-      "description": "恋ヶ窪の土器に残るミズキの種を年代測定。土器の表面で見つかった種や実の跡は9点。ところが、粘土の中にはさらに17点が隠れていました。",
+      "description": "恋ヶ窪の土器に残るミズキの種を年代測定。東京都国分寺市の恋ヶ窪遺跡で出土した縄文中期の土器から、合わせて26点の種実の跡が見つかりました。その一つに残っていた、炭化したミズキの核を測定すると、1950年を基準に4760～4620年前という結果が出ました。",
       "category": "考古学ニュース",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/news--news-002.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/news/news-002.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/news/news-002.html#references",
+      "keywords": [
+        "遺跡"
+      ]
     },
     {
       "path": "news/news-003.html",
       "url": "https://djnaoyaman.github.io/jomon-yayoi/news/news-003.html",
       "title": "川田条里遺跡で水田の重なりを確認 | 縄文・弥生の教科書 MINA",
       "heading": "川田条里遺跡で水田の重なりを確認",
-      "description": "川田条里遺跡で水田の重なりを確認。田んぼを掘り下げると、その下にも昔の田んぼがありました。",
+      "description": "川田条里遺跡で水田の重なりを確認。長野県埋蔵文化財センターは、長野市の川田条里遺跡で2022年度から続けてきた発掘作業を終えました。見つかったのは、弥生時代から近世にかけて、同じ土地に何度も造られた水田の跡です。",
       "category": "考古学ニュース",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/news--news-003.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/news/news-003.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/news/news-003.html#references",
+      "keywords": [
+        "弥生時代"
+      ]
     },
     {
       "path": "news/news-004.html",
@@ -2023,26 +2369,33 @@
       "url": "https://djnaoyaman.github.io/jomon-yayoi/news/news-007.html",
       "title": "西岩野遺跡に新たな掘立柱建物 | 縄文・弥生の教科書 MINA",
       "heading": "西岩野遺跡に新たな掘立柱建物",
-      "description": "西岩野遺跡に新たな掘立柱建物。小さな建物の柱の列が、先に見つかっていた大きな建物と同じ方角を向いていました。",
+      "description": "西岩野遺跡に新たな掘立柱建物。新潟県柏崎市は、西岩野遺跡で小型の掘立柱建物の跡を新たに見つけたと発表しました。近くには、弥生時代の大型建物の跡があります。",
       "category": "考古学ニュース",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/news--news-007.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/news/news-007.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/news/news-007.html#references",
+      "keywords": [
+        "弥生時代",
+        "方角"
+      ]
     },
     {
       "path": "news/news-008.html",
       "url": "https://djnaoyaman.github.io/jomon-yayoi/news/news-008.html",
       "title": "加曽利貝塚の北側集落を再調査 | 縄文・弥生の教科書 MINA",
       "heading": "加曽利貝塚の北側集落を再調査",
-      "description": "加曽利貝塚の北側集落を再調査。前の調査で見つかった柱の穴は、何棟分の家にあたるのでしょう。加曽利貝塚の北側で調査が続いています。",
+      "description": "加曽利貝塚の北側集落を再調査。千葉市は北貝塚の本格調査を2028年度まで延長しました。2026年度の発掘は8月20日に始まり、約4000年前の住居跡とみられる場所や、多くの遺物が見つかっています。",
       "category": "考古学ニュース",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/news--news-008.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/news/news-008.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/news/news-008.html#references",
+      "keywords": [
+        "遺物"
+      ]
     },
     {
       "path": "news/news-009.html",
@@ -2062,13 +2415,17 @@
       "url": "https://djnaoyaman.github.io/jomon-yayoi/news/news-010.html",
       "title": "縄文時代初期の人口変動をDNAから推定 | 縄文・弥生の教科書 MINA",
       "heading": "縄文時代初期の人口変動をDNAから推定",
-      "description": "縄文時代初期の人口変動をDNAから推定。市原市で見つかった13人分の人骨から、縄文時代の初めに人々の集団が大きくなった時期を探る研究です。",
+      "description": "縄文時代初期の人口変動をDNAから推定。東京大学などの研究チームは、千葉県市原市の遺跡から出た縄文人13人のミトコンドリアDNAを解析しました。推定によると、集団が拡大したのは約1万3000～8000年前です。",
       "category": "考古学ニュース",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/news--news-010.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/news/news-010.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/news/news-010.html#references",
+      "keywords": [
+        "ミトコンドリアDNA",
+        "遺跡"
+      ]
     },
     {
       "path": "news/news-011.html",
@@ -2127,13 +2484,16 @@
       "url": "https://djnaoyaman.github.io/jomon-yayoi/news/news-015.html",
       "title": "縄文土器のダイズ装飾を確認 | 縄文・弥生の教科書 MINA",
       "heading": "縄文土器のダイズ装飾を確認",
-      "description": "縄文土器のダイズ装飾を確認。豆の跡が見つかったのは、土器の表面でも、粘土を盛り上げて模様をつけたところでした。",
+      "description": "縄文土器のダイズ装飾を確認。東京都府中市の清水が丘遺跡から2021年に出土した勝坂式土器に、ダイズ属の種が押し込まれた跡が残っていました。大きさは、栽培されているダイズに近いといいます。",
       "category": "考古学ニュース",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/news--news-015.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/news/news-015.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/news/news-015.html#references",
+      "keywords": [
+        "遺跡"
+      ]
     },
     {
       "path": "news/news-016.html",
@@ -2179,13 +2539,16 @@
       "url": "https://djnaoyaman.github.io/jomon-yayoi/news/news-019.html",
       "title": "加曽利B式土器の県南部比較展 | 縄文・弥生の教科書 MINA",
       "heading": "加曽利B式土器の県南部比較展",
-      "description": "加曽利B式土器の県南部比較展。同じ「加曽利B式」と呼ばれる器のどこに、土地ごとの癖が出るのか。千葉県の南部から出た品々が並びます。",
+      "description": "加曽利B式土器の県南部比較展。千葉市立加曽利貝塚博物館の企画展は、2026年10月20日から2027年2月28日まで。市原市や館山市などの遺跡で見つかった加曽利B式土器と、関連する出土品を紹介しています。",
       "category": "考古学ニュース",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/news--news-019.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/news/news-019.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/news/news-019.html#references",
+      "keywords": [
+        "遺跡"
+      ]
     },
     {
       "path": "news/news-020.html",
@@ -2231,26 +2594,34 @@
       "url": "https://djnaoyaman.github.io/jomon-yayoi/objects/object-002.html",
       "title": "仮面の女神 | 縄文・弥生の教科書 MINA",
       "heading": "仮面の女神",
-      "description": "仮面の女神。逆三角形の顔。発掘のとき、右脚は胴から離れていました。",
+      "description": "仮面の女神。2000年に中ッ原遺跡で発見された高さ34センチメートルの土偶です。中は空洞で、顔が仮面のような形をしています。穴の中で右脚が胴から外れた状態で見つかり、2014年に国宝となりました。",
       "category": "出土品図鑑",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/objects--object-002.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/objects/object-002.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/objects/object-002.html#references",
+      "keywords": [
+        "土偶",
+        "遺跡"
+      ]
     },
     {
       "path": "objects/object-003.html",
       "url": "https://djnaoyaman.github.io/jomon-yayoi/objects/object-003.html",
       "title": "縄文の女神 | 縄文・弥生の教科書 MINA",
       "heading": "縄文の女神",
-      "description": "縄文の女神。肩を広げ、細い胴で立つ。高さは45センチメートル。",
+      "description": "縄文の女神。1992年、山形県の西ノ前遺跡から出土しました。肩の広さに比べて、胴の細いこと。左右の脚までそろった高さ45センチメートルの土偶で、2012年に国宝になりました。",
       "category": "出土品図鑑",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/objects--object-003.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/objects/object-003.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/objects/object-003.html#references",
+      "keywords": [
+        "西ノ前遺跡",
+        "土偶"
+      ]
     },
     {
       "path": "objects/object-004.html",
@@ -2270,13 +2641,16 @@
       "url": "https://djnaoyaman.github.io/jomon-yayoi/objects/object-005.html",
       "title": "合掌土偶 | 縄文・弥生の教科書 MINA",
       "heading": "合掌土偶",
-      "description": "合掌土偶。左足が見つかったのは、体から約2.5メートル先です。",
+      "description": "合掌土偶。青森県の風張1遺跡で見つかった、高さ19.8センチメートルの土偶です。膝を立てて座り、両手を合わせています。割れたところには天然アスファルトで直した跡がありました。2009年に国宝に指定されました。",
       "category": "出土品図鑑",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/objects--object-005.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/objects/object-005.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/objects/object-005.html#references",
+      "keywords": [
+        "遺跡"
+      ]
     },
     {
       "path": "objects/object-006.html",
@@ -2296,13 +2670,16 @@
       "url": "https://djnaoyaman.github.io/jomon-yayoi/objects/object-007.html",
       "title": "東名遺跡出土編みかご | 縄文・弥生の教科書 MINA",
       "heading": "東名遺跡出土編みかご",
-      "description": "東名遺跡出土編みかご。約8000年前に編んだかごが、編み目まで残りました。",
+      "description": "東名遺跡出土編みかご。東名遺跡の湿地にある貝塚から、木やつるで編んだかごが数多く見つかりました。佐賀市では出土した資料をもとに、かごの復元に取り組んでいます。",
       "category": "出土品図鑑",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/objects--object-007.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/objects/object-007.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/objects/object-007.html#references",
+      "keywords": [
+        "貝塚"
+      ]
     },
     {
       "path": "objects/object-008.html",
@@ -2322,13 +2699,16 @@
       "url": "https://djnaoyaman.github.io/jomon-yayoi/objects/object-009.html",
       "title": "金印「漢委奴国王」 | 縄文・弥生の教科書 MINA",
       "heading": "金印「漢委奴国王」",
-      "description": "金印「漢委奴国王」。約2.35センチ四方に、きっちり五文字。「漢委奴国王」とあります。",
+      "description": "金印「漢委奴国王」。江戸時代の1784年に志賀島で見つかったと伝えられる金印です。印面は一辺約2.35センチメートルで、蛇をかたどったつまみがあり、「漢委奴国王」の文字が刻まれています。福岡市博物館が所蔵しています。",
       "category": "出土品図鑑",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/objects--object-009.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/objects/object-009.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/objects/object-009.html#references",
+      "keywords": [
+        "福岡市博物館"
+      ]
     },
     {
       "path": "objects/object-010.html",
@@ -2361,13 +2741,16 @@
       "url": "https://djnaoyaman.github.io/jomon-yayoi/objects/object-012.html",
       "title": "土版（荒谷遺跡出土） | 縄文・弥生の教科書 MINA",
       "heading": "土版（荒谷遺跡出土）",
-      "description": "土版（荒谷遺跡出土）。中央に一本の溝。そこへ向かって、いくつもの弧が重なります。",
+      "description": "土版(荒谷遺跡出土)。縦9.2センチメートル、横6.7センチメートルの土の板です。真ん中を縦に走る溝へ向かって、弧が幾重にも重なります。九州国立博物館が紹介する亀ヶ岡文化の資料です。",
       "category": "出土品図鑑",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/objects--object-012.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/objects/object-012.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/objects/object-012.html#references",
+      "keywords": [
+        "九州国立博物館"
+      ]
     },
     {
       "path": "objects/object-013.html",
@@ -2387,39 +2770,48 @@
       "url": "https://djnaoyaman.github.io/jomon-yayoi/objects/object-014.html",
       "title": "石棒（緑川東遺跡出土） | 縄文・弥生の教科書 MINA",
       "heading": "石棒（緑川東遺跡出土）",
-      "description": "石棒（緑川東遺跡出土）。一本およそ30キロ。それが四本、石敷きの床に並んでいました。",
+      "description": "石棒(緑川東遺跡出土)。石を敷いた遺構の床面で、大型の石棒四本が横向きに並んだ状態で見つかりました。どれも長さ1メートルを超え、重さは30キログラム前後です。四本は重要文化財に指定されています。",
       "category": "出土品図鑑",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/objects--object-014.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/objects/object-014.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/objects/object-014.html#references",
+      "keywords": [
+        "遺構"
+      ]
     },
     {
       "path": "objects/object-015.html",
       "url": "https://djnaoyaman.github.io/jomon-yayoi/objects/object-015.html",
       "title": "石冠（東日本出土品） | 縄文・弥生の教科書 MINA",
       "heading": "石冠（東日本出土品）",
-      "description": "石冠（東日本出土品）。「冠」と呼ばれる石の底に、小さなくぼみがあります。",
+      "description": "石冠(東日本出土品)。九州国立博物館の紹介する石冠は、縦7.9センチメートル、横5.7センチメートル。上側が斧に似た形を持ち、底にはくぼみがあります。縄文後半には、三角柱に近い形の石製品や土製品が作られました。",
       "category": "出土品図鑑",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/objects--object-015.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/objects/object-015.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/objects/object-015.html#references",
+      "keywords": [
+        "九州国立博物館"
+      ]
     },
     {
       "path": "objects/object-016.html",
       "url": "https://djnaoyaman.github.io/jomon-yayoi/objects/object-016.html",
       "title": "石匙（十腰内出土） | 縄文・弥生の教科書 MINA",
       "heading": "石匙（十腰内出土）",
-      "description": "石匙（十腰内出土）。「匙」という名がついています。小さなつまみの先に、何を結んだのでしょう。",
+      "description": "石匙(十腰内出土)。頁岩を材料にした長さ約11センチメートルの石器です。石匙は石の薄い破片の一端にくびれを作り、指でつまめる部分を残すのが特徴です。本品は東京国立博物館が所蔵しています。",
       "category": "出土品図鑑",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/objects--object-016.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/objects/object-016.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/objects/object-016.html#references",
+      "keywords": [
+        "石器"
+      ]
     },
     {
       "path": "objects/object-017.html",
@@ -2452,26 +2844,33 @@
       "url": "https://djnaoyaman.github.io/jomon-yayoi/objects/object-019.html",
       "title": "カリンバ遺跡出土漆製装身具 | 縄文・弥生の教科書 MINA",
       "heading": "カリンバ遺跡出土漆製装身具",
-      "description": "カリンバ遺跡出土漆製装身具。骨が残らなくても、櫛や腕輪の位置から人の姿をたどれることがあります。",
+      "description": "カリンバ遺跡出土漆製装身具。櫛、耳飾り、腕輪、腰や頭を飾る品。カリンバ遺跡の第118・119・123号墓坑から出た副葬品には、漆を使った装身具がそろっています。三つの墓の副葬品が、まとめて重要文化財になりました。",
       "category": "出土品図鑑",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/objects--object-019.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/objects/object-019.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/objects/object-019.html#references",
+      "keywords": [
+        "耳飾"
+      ]
     },
     {
       "path": "objects/object-020.html",
       "url": "https://djnaoyaman.github.io/jomon-yayoi/objects/object-020.html",
       "title": "常呂川河口遺跡墓坑出土品 | 縄文・弥生の教科書 MINA",
       "heading": "常呂川河口遺跡墓坑出土品",
-      "description": "常呂川河口遺跡墓坑出土品。挿絵の二つの玉はヒスイです。同じ墓地から、琥珀の玉も出ています。",
+      "description": "常呂川河口遺跡墓坑出土品。川の改修に伴う調査で墓地が見つかりました。重要文化財になったのは、土器や石器、装身具など1805点。なかでも琥珀の玉には、もとの形を生かしたものと、円筒形に整えて穴をあけたものがあります。",
       "category": "出土品図鑑",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/objects--object-020.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/objects/object-020.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/objects/object-020.html#references",
+      "keywords": [
+        "土器",
+        "石器"
+      ]
     },
     {
       "path": "objects/object-021.html",
@@ -2491,13 +2890,16 @@
       "url": "https://djnaoyaman.github.io/jomon-yayoi/objects/object-022.html",
       "title": "酒呑場遺跡出土土器群 | 縄文・弥生の教科書 MINA",
       "heading": "酒呑場遺跡出土土器群",
-      "description": "酒呑場遺跡出土土器群。口の縁、首、胴。器を上から見ていくと、模様が三段に分かれます。",
+      "description": "酒呑場遺跡出土土器群。指定された出土品683点には、土器や土製品463点と石器・石製品220点が含まれます。中期の勝坂様式の土器が中心で、口の縁、首、胴に分けて模様を配置したものが多く見られます。",
       "category": "出土品図鑑",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/objects--object-022.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/objects/object-022.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/objects/object-022.html#references",
+      "keywords": [
+        "石器"
+      ]
     },
     {
       "path": "objects/object-023.html",
@@ -2543,26 +2945,33 @@
       "url": "https://djnaoyaman.github.io/jomon-yayoi/objects/object-026.html",
       "title": "中里遺跡出土木製農具・石器 | 縄文・弥生の教科書 MINA",
       "heading": "中里遺跡出土木製農具・石器",
-      "description": "中里遺跡出土木製農具・石器。田を耕す鍬と、その鍬を作るための道具がありました。",
+      "description": "中里遺跡出土木製農具・石器。県指定重要文化財の資料群は141点です。地元で作られた系統の土器と他地域の系統の土器のほか、木製の鍬、木を切ったり加工したりする磨製石斧などが含まれています。",
       "category": "出土品図鑑",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/objects--object-026.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/objects/object-026.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/objects/object-026.html#references",
+      "keywords": [
+        "磨製石斧",
+        "土器"
+      ]
     },
     {
       "path": "objects/object-027.html",
       "url": "https://djnaoyaman.github.io/jomon-yayoi/objects/object-027.html",
       "title": "朝日遺跡出土円窓付土器・関連資料 | 縄文・弥生の教科書 MINA",
       "heading": "朝日遺跡出土円窓付土器・関連資料",
-      "description": "朝日遺跡出土円窓付土器・関連資料。土器に丸い窓があいています。中には何を入れられたのでしょう。",
+      "description": "朝日遺跡出土円窓付土器・関連資料。丸い窓をあけた土器、赤く塗った土器、木の農具、石の玉、青銅器、骨や角の道具。これらはみな、朝日遺跡の同じ集落を調べて見つかった重要文化財です。",
       "category": "出土品図鑑",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/objects--object-027.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/objects/object-027.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/objects/object-027.html#references",
+      "keywords": [
+        "青銅器"
+      ]
     },
     {
       "path": "objects/object-028.html",
@@ -2608,26 +3017,33 @@
       "url": "https://djnaoyaman.github.io/jomon-yayoi/objects/object-031.html",
       "title": "銅鐸（西本庄出土） | 縄文・弥生の教科書 MINA",
       "heading": "銅鐸（西本庄出土）",
-      "description": "銅鐸（西本庄出土）。背の高さは112.2センチ。ところが、吊るすところは薄くなっています。",
+      "description": "銅鐸(西本庄出土)。東京国立博物館の銅鐸は高さ112.2センチメートル、鐘の本体部分だけでも79センチメートルです。青銅製で、弥生時代後期の大型化した銅鐸を代表する資料の一つです。",
       "category": "出土品図鑑",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/objects--object-031.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/objects/object-031.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/objects/object-031.html#references",
+      "keywords": [
+        "弥生時代"
+      ]
     },
     {
       "path": "objects/object-032.html",
       "url": "https://djnaoyaman.github.io/jomon-yayoi/objects/object-032.html",
       "title": "中細形銅矛（瓦谷出土） | 縄文・弥生の教科書 MINA",
       "heading": "中細形銅矛（瓦谷出土）",
-      "description": "中細形銅矛（瓦谷出土）。畑を開くときに出てきた青銅器は、合わせて八本。",
+      "description": "中細形銅矛(瓦谷出土)。長さ54.7センチメートル、重さ577グラムの青銅製品です。瓦谷では開墾の際に銅矛と銅剣あわせて八本が見つかりました。公開解説では先端を上にしてまとまった状態で出たとされています。",
       "category": "出土品図鑑",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/objects--object-032.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/objects/object-032.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/objects/object-032.html#references",
+      "keywords": [
+        "銅剣",
+        "青銅器"
+      ]
     },
     {
       "path": "objects/object-033.html",
@@ -2725,39 +3141,53 @@
       "url": "https://djnaoyaman.github.io/jomon-yayoi/objects/object-040.html",
       "title": "戸井貝塚出土骨角器・関連資料 | 縄文・弥生の教科書 MINA",
       "heading": "戸井貝塚出土骨角器・関連資料",
-      "description": "戸井貝塚出土骨角器・関連資料。津軽海峡の岸に、クジラの骨と南の海の貝が残りました。",
+      "description": "戸井貝塚出土骨角器・関連資料。函館市指定の資料群は514点で、骨角器251点のほか、貝製品、土器、石器などを含みます。鹿の角を使った釣針や銛の先端、クジラの骨で作られた品、鹿角を人の形に加工した角偶が含まれています。",
       "category": "出土品図鑑",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/objects--object-040.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/objects/object-040.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/objects/object-040.html#references",
+      "keywords": [
+        "土器",
+        "石器",
+        "釣針"
+      ]
     },
     {
       "path": "objects/object-041.html",
       "url": "https://djnaoyaman.github.io/jomon-yayoi/objects/object-041.html",
       "title": "入江貝塚出土骨角牙貝製品 | 縄文・弥生の教科書 MINA",
       "heading": "入江貝塚出土骨角牙貝製品",
-      "description": "入江貝塚出土骨角牙貝製品。漁に持っていく品と、身につける飾りが一つの貝塚に残りました。",
+      "description": "入江貝塚出土骨角牙貝製品。北海道指定の134点の中には、銛頭21点、釣針21点、骨製垂飾27点、歯牙製垂飾21点などがあります。針、管玉、貝玉なども含まれ、道具と身を飾る品の両方が保存されています。",
       "category": "出土品図鑑",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/objects--object-041.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/objects/object-041.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/objects/object-041.html#references",
+      "keywords": [
+        "管玉",
+        "釣針",
+        "銛頭"
+      ]
     },
     {
       "path": "objects/object-042.html",
       "url": "https://djnaoyaman.github.io/jomon-yayoi/objects/object-042.html",
       "title": "石鏃群（大畑町ほか出土） | 縄文・弥生の教科書 MINA",
       "heading": "石鏃群（大畑町ほか出土）",
-      "description": "石鏃群（大畑町ほか出土）。同じ青森県で見つかった土偶にも使われていた、天然アスファルトの話。",
+      "description": "石鏃群(大畑町ほか出土)。九州国立博物館が紹介するのは、むつ市大畑町などから出土した縄文時代の石鏃45点です。なかに天然アスファルトが残った例があります。",
       "category": "出土品図鑑",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/objects--object-042.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/objects/object-042.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/objects/object-042.html#references",
+      "keywords": [
+        "九州国立博物館",
+        "土偶"
+      ]
     },
     {
       "path": "objects/object-043.html",
@@ -2803,13 +3233,16 @@
       "url": "https://djnaoyaman.github.io/jomon-yayoi/objects/object-046.html",
       "title": "緒締形大珠の破片（切谷内タキヤ出土） | 縄文・弥生の教科書 MINA",
       "heading": "緒締形大珠の破片（切谷内タキヤ出土）",
-      "description": "緒締形大珠の破片（切谷内タキヤ出土）。残ったかけらの縦は4.4センチメートル。割れる前はどれほどの大きさだったでしょう。",
+      "description": "緒締形大珠の破片(切谷内タキヤ出土)。縦4.4センチメートル、横3.1センチメートルの翡翠製大珠の破片です。東北北部や北海道南西部で発達した球状の緒締形に分類されています。石材は糸魚川産と推定されています。",
       "category": "出土品図鑑",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/objects--object-046.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/objects/object-046.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/objects/object-046.html#references",
+      "keywords": [
+        "翡翠"
+      ]
     },
     {
       "path": "objects/object-047.html",
@@ -2829,13 +3262,16 @@
       "url": "https://djnaoyaman.github.io/jomon-yayoi/objects/object-048.html",
       "title": "丸木舟（匝瑳市出土） | 縄文・弥生の教科書 MINA",
       "heading": "丸木舟（匝瑳市出土）",
-      "description": "丸木舟（匝瑳市出土）。舟の長さは幅のおよそ10倍。櫂も一緒に出てきました。",
+      "description": "丸木舟(匝瑳市出土)。1955年の発掘で水田の下から見つかった舟で、長さ4.35メートル、幅43センチメートルです。カヤの木で作られ、同時にイヌガヤ製の櫂も出土しています。共に見つかった土器から約4000年前のものと推定されています。",
       "category": "出土品図鑑",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/objects--object-048.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/objects/object-048.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/objects/object-048.html#references",
+      "keywords": [
+        "土器"
+      ]
     },
     {
       "path": "objects/object-049.html",
@@ -2868,26 +3304,32 @@
       "url": "https://djnaoyaman.github.io/jomon-yayoi/objects/object-051.html",
       "title": "登呂遺跡出土農耕具・建築部材 | 縄文・弥生の教科書 MINA",
       "heading": "登呂遺跡出土農耕具・建築部材",
-      "description": "登呂遺跡出土農耕具・建築部材。田んぼには田下駄。収穫したものをしまう倉庫には鼠返し。",
+      "description": "登呂遺跡出土農耕具・建築部材。登呂遺跡出土品は2016年に重要文化財に指定されました。土器だけでなく田下駄や鼠返しなどの木製品も含まれています。戦中から戦後にかけて行われた調査では、水田と住居が近くにある弥生の集落の姿が明らかになりました。",
       "category": "出土品図鑑",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/objects--object-051.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/objects/object-051.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/objects/object-051.html#references",
+      "keywords": [
+        "土器"
+      ]
     },
     {
       "path": "objects/object-052.html",
       "url": "https://djnaoyaman.github.io/jomon-yayoi/objects/object-052.html",
       "title": "赤彩壺（金剛坂出土） | 縄文・弥生の教科書 MINA",
       "heading": "赤彩壺（金剛坂出土）",
-      "description": "赤彩壺（金剛坂出土）。赤い壺に「宮廷式」という名がついたのはなぜでしょう。",
+      "description": "赤彩壺(金剛坂出土)。高さ28.3センチメートル、口径18.1センチメートルの壺です。直線や波のような細かな文様と赤い彩色があり、鉄を含む顔料が焼成前に使われました。伊勢湾沿岸の華やかな土器に分類されています。",
       "category": "出土品図鑑",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/objects--object-052.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/objects/object-052.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/objects/object-052.html#references",
+      "keywords": [
+        "土器"
+      ]
     },
     {
       "path": "objects/object-053.html",
@@ -2946,13 +3388,16 @@
       "url": "https://djnaoyaman.github.io/jomon-yayoi/objects/object-057.html",
       "title": "桜ヶ丘出土銅戈 | 縄文・弥生の教科書 MINA",
       "heading": "桜ヶ丘出土銅戈",
-      "description": "桜ヶ丘出土銅戈。神戸の桜ヶ丘で、七点の銅戈とたくさんの銅鐸が一緒に出てきました。",
+      "description": "桜ヶ丘出土銅戈。1964年に土を取る作業中に発見された青銅器群に含まれる銅戈七点です。神戸市立博物館が所蔵し、同時に見つかった銅鐸とともに国宝に指定されています。",
       "category": "出土品図鑑",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/objects--object-057.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/objects/object-057.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/objects/object-057.html#references",
+      "keywords": [
+        "青銅器"
+      ]
     },
     {
       "path": "objects/object-058.html",
@@ -3063,13 +3508,17 @@
       "url": "https://djnaoyaman.github.io/jomon-yayoi/objects/object-066.html",
       "title": "蒔前遺跡出土品 | 縄文・弥生の教科書 MINA",
       "heading": "蒔前遺跡出土品",
-      "description": "蒔前遺跡出土品。鼻の曲がった土面に、亀の形の土製品。一緒に重要文化財になったのは、合わせて253点です。",
+      "description": "蒔前遺跡出土品。蒔前遺跡で見つかった土器158点、土製品20点、石器54点、石製品20点、大珠1点が、まとめて重要文化財になりました。土面や亀をかたどった品は、このうちの土製品に含まれます。",
       "category": "出土品図鑑",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/objects--object-066.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/objects/object-066.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/objects/object-066.html#references",
+      "keywords": [
+        "土器",
+        "石器"
+      ]
     },
     {
       "path": "objects/object-067.html",
@@ -3089,13 +3538,18 @@
       "url": "https://djnaoyaman.github.io/jomon-yayoi/objects/object-068.html",
       "title": "荒神谷遺跡出土青銅器群 | 縄文・弥生の教科書 MINA",
       "heading": "荒神谷遺跡出土青銅器群",
-      "description": "荒神谷遺跡出土青銅器群。合わせて380点。発掘の記録には、土の中での並び方も残っています。",
+      "description": "荒神谷遺跡出土青銅器群。荒神谷遺跡の発掘で確認されたのは、銅剣358本、銅矛16本、銅鐸6個です。調査の際には、それぞれが地中でどんな状態にあったかも記録されました。",
       "category": "出土品図鑑",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/objects--object-068.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/objects/object-068.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/objects/object-068.html#references",
+      "keywords": [
+        "銅剣",
+        "銅矛",
+        "銅鐸"
+      ]
     },
     {
       "path": "objects/object-069.html",
@@ -3154,13 +3608,16 @@
       "url": "https://djnaoyaman.github.io/jomon-yayoi/objects/object-073.html",
       "title": "内行花文鏡（東小田峰出土） | 縄文・弥生の教科書 MINA",
       "heading": "内行花文鏡（東小田峰出土）",
-      "description": "内行花文鏡（東小田峰出土）。直径9センチの鏡です。中国から福岡まで、何人の手を経たのでしょう。",
+      "description": "内行花文鏡(東小田峰出土)。東京国立博物館所蔵。直径9センチメートルの青銅鏡です。公開目録は中国製で紀元前1世紀の品とし、日本での時期を弥生中期としています。",
       "category": "出土品図鑑",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/objects--object-073.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/objects/object-073.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/objects/object-073.html#references",
+      "keywords": [
+        "銅鏡"
+      ]
     },
     {
       "path": "objects/object-074.html",
@@ -3180,13 +3637,16 @@
       "url": "https://djnaoyaman.github.io/jomon-yayoi/objects/object-075.html",
       "title": "伊場遺跡群出土木甲・関連資料 | 縄文・弥生の教科書 MINA",
       "heading": "伊場遺跡群出土木甲・関連資料",
-      "description": "伊場遺跡群出土木甲・関連資料。木に彫った模様に赤と黒の漆。土でかたどった銅鐸らしき品もあります。",
+      "description": "伊場遺跡群出土木甲・関連資料。2025年9月26日に重要文化財に指定された一括資料です。赤黒の漆を施し模様を彫った木甲のほか、西遠江の伊場式土器や銅鐸などをかたどったと考えられる土製品が含まれます。",
       "category": "出土品図鑑",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/objects--object-075.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/objects/object-075.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/objects/object-075.html#references",
+      "keywords": [
+        "土器"
+      ]
     },
     {
       "path": "objects/object-076.html",
@@ -3206,13 +3666,16 @@
       "url": "https://djnaoyaman.github.io/jomon-yayoi/objects/object-077.html",
       "title": "有脚石皿（田名部二又・松山町出土） | 縄文・弥生の教科書 MINA",
       "heading": "有脚石皿（田名部二又・松山町出土）",
-      "description": "有脚石皿（田名部二又・松山町出土）。縦54.5センチメートルの石の皿。下には脚もついています。",
+      "description": "有脚石皿(田名部二又・松山町出土)。九州国立博物館所蔵。縦54.5センチメートル、横34.5センチメートル、高さ10センチメートルの石製品です。脚を備えた石皿として分類されています。",
       "category": "出土品図鑑",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/objects--object-077.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/objects/object-077.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/objects/object-077.html#references",
+      "keywords": [
+        "九州国立博物館"
+      ]
     },
     {
       "path": "objects/object-078.html",
@@ -3232,13 +3695,16 @@
       "url": "https://djnaoyaman.github.io/jomon-yayoi/objects/object-079.html",
       "title": "動物形土製品（江刈五日市出土） | 縄文・弥生の教科書 MINA",
       "heading": "動物形土製品（江刈五日市出土）",
-      "description": "動物形土製品（江刈五日市出土）。脚にも、乳房にも見える突起。どちらと見るかで、動物の姿が変わります。",
+      "description": "動物形土製品(江刈五日市出土)。九州国立博物館の所蔵品で、縦8センチメートル、横7.4センチメートル、厚さ2.8センチメートル。中央の盛り上がった線と突起があり、内部に空洞を設けない造りです。",
       "category": "出土品図鑑",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/objects--object-079.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/objects/object-079.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/objects/object-079.html#references",
+      "keywords": [
+        "九州国立博物館"
+      ]
     },
     {
       "path": "objects/object-080.html",
@@ -3258,13 +3724,17 @@
       "url": "https://djnaoyaman.github.io/jomon-yayoi/objects/object-081.html",
       "title": "能満上小貝塚出土動物形土製品・関連資料 | 縄文・弥生の教科書 MINA",
       "heading": "能満上小貝塚出土動物形土製品・関連資料",
-      "description": "能満上小貝塚出土動物形土製品・関連資料。イノシシをかたどった二点。今の長さの差は、3.6センチメートルです。",
+      "description": "能満上小貝塚出土動物形土製品・関連資料。1992年の調査で見つかった六点を千葉県が文化財に指定しました。大小のイノシシ形土製品、手燭形土製品、ミミズク土偶の頭部に、土版二つ。大きいイノシシは長さ16.1センチメートルです。",
       "category": "出土品図鑑",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/objects--object-081.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/objects/object-081.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/objects/object-081.html#references",
+      "keywords": [
+        "土偶",
+        "土版"
+      ]
     },
     {
       "path": "objects/object-082.html",
@@ -3284,13 +3754,16 @@
       "url": "https://djnaoyaman.github.io/jomon-yayoi/objects/object-083.html",
       "title": "押型文鉢形土器（伝荒木町出土） | 縄文・弥生の教科書 MINA",
       "heading": "押型文鉢形土器（伝荒木町出土）",
-      "description": "押型文鉢形土器（伝荒木町出土）。丸い棒をころころ転がすと、大きな楕円が次々に現れます。",
+      "description": "押型文鉢形土器(伝荒木町出土)。高さ12センチ、直径14センチ。底はとがっています。九州国立博物館によると、丸い棒に模様を彫り、それを粘土の上で転がして楕円を並べた押型文土器です。",
       "category": "出土品図鑑",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/objects--object-083.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/objects/object-083.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/objects/object-083.html#references",
+      "keywords": [
+        "九州国立博物館"
+      ]
     },
     {
       "path": "objects/object-084.html",
@@ -3310,13 +3783,16 @@
       "url": "https://djnaoyaman.github.io/jomon-yayoi/objects/object-085.html",
       "title": "安道寺遺跡出土水煙文土器 | 縄文・弥生の教科書 MINA",
       "heading": "安道寺遺跡出土水煙文土器",
-      "description": "安道寺遺跡出土水煙文土器。高さ83センチの深鉢。四つの大きな持ち手に、円や曲線が躍ります。",
+      "description": "安道寺遺跡出土水煙文土器。17号住居跡内の土坑から出土した大型の深鉢で、四つの大きな把手に曲線や円の装飾があります。2025年9月26日に重要文化財に指定された資料です。",
       "category": "出土品図鑑",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/objects--object-085.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/objects/object-085.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/objects/object-085.html#references",
+      "keywords": [
+        "土坑"
+      ]
     },
     {
       "path": "objects/object-086.html",
@@ -3388,13 +3864,16 @@
       "url": "https://djnaoyaman.github.io/jomon-yayoi/objects/object-091.html",
       "title": "玦状耳飾（大窪・浦野沢石持出土） | 縄文・弥生の教科書 MINA",
       "heading": "玦状耳飾（大窪・浦野沢石持出土）",
-      "description": "玦状耳飾（大窪・浦野沢石持出土）。耳飾りの穴のなかには、壊れたあとにあけたらしいものもあります。",
+      "description": "玦状耳飾(大窪・浦野沢石持出土)。滑石とネフライトで作られた二点の耳飾です。九州国立博物館の解説では、平たい三角形に穴と切り込みを設けた形で、破損箇所に補修用と考えられる穴が見られると説明されています。",
       "category": "出土品図鑑",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/objects--object-091.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/objects/object-091.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/objects/object-091.html#references",
+      "keywords": [
+        "九州国立博物館"
+      ]
     },
     {
       "path": "objects/object-092.html",
@@ -3414,13 +3893,16 @@
       "url": "https://djnaoyaman.github.io/jomon-yayoi/objects/object-093.html",
       "title": "刺突文のある紡錘車 | 縄文・弥生の教科書 MINA",
       "heading": "刺突文のある紡錘車",
-      "description": "刺突文のある紡錘車。糸を紡ぐ小さな円盤に、裏も表も点々の模様がついています。",
+      "description": "刺突文のある紡錘車。九州国立博物館の目録にある直径5.4センチ、高さ1.8センチの土製品です。中央に穴があり、両面には小さな輪状の工具で付けた点状の模様があります。",
       "category": "出土品図鑑",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/objects--object-093.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/objects/object-093.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/objects/object-093.html#references",
+      "keywords": [
+        "九州国立博物館"
+      ]
     },
     {
       "path": "objects/object-094.html",
@@ -3466,26 +3948,33 @@
       "url": "https://djnaoyaman.github.io/jomon-yayoi/objects/object-097.html",
       "title": "丹塗磨研甕（伝春日市岡本出土） | 縄文・弥生の教科書 MINA",
       "heading": "丹塗磨研甕（伝春日市岡本出土）",
-      "description": "丹塗磨研甕（伝春日市岡本出土）。外を赤く塗って磨いた甕。内側には黒い顔料の跡があります。",
+      "description": "丹塗磨研甕(伝春日市岡本出土)。高さ41.5センチ、いちばん太いところの直径は40センチ。球に近い形の甕です。九州国立博物館の解説によると、外側は赤く塗って磨き、内側には黒い顔料の跡があります。口のすぐ下を、幅の広い帯のような突起が巡ります。",
       "category": "出土品図鑑",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/objects--object-097.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/objects/object-097.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/objects/object-097.html#references",
+      "keywords": [
+        "九州国立博物館"
+      ]
     },
     {
       "path": "objects/object-098.html",
       "url": "https://djnaoyaman.github.io/jomon-yayoi/objects/object-098.html",
       "title": "田能遺跡出土銅剣鋳型 | 縄文・弥生の教科書 MINA",
       "heading": "田能遺跡出土銅剣鋳型",
-      "description": "田能遺跡出土銅剣鋳型。割れたあとにも、石にはもう一つの役目があったようです。",
+      "description": "田能遺跡出土銅剣鋳型。砂岩で作られた鋳型の破片で、現存長と幅はいずれも6.6センチです。土坑から弥生中期前半の土器片とともに見つかり、破損後には砥石として再利用された跡があるとされています。",
       "category": "出土品図鑑",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/objects--object-098.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/objects/object-098.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/objects/object-098.html#references",
+      "keywords": [
+        "土器",
+        "土坑"
+      ]
     },
     {
       "path": "objects/object-099.html",
@@ -3765,13 +4254,16 @@
       "url": "https://djnaoyaman.github.io/jomon-yayoi/researchers/researcher-019.html",
       "title": "篠田謙一 | 縄文・弥生の教科書 MINA",
       "heading": "篠田謙一",
-      "description": "篠田謙一。古代の人骨から、どこまで人のつながりをたどれるか。",
+      "description": "篠田謙一。篠田謙一が調べてきた古代DNAは、日本列島の縄文人・弥生人の骨から得たものに加え、東アジアなど広い範囲に及びます。国立科学博物館の研究紹介には、解析技術の進歩で調べられる範囲が広がった経緯も記されています。",
       "category": "研究者図鑑",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/researchers--researcher-019.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/researchers/researcher-019.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/researchers/researcher-019.html#references",
+      "keywords": [
+        "古代DNA"
+      ]
     },
     {
       "path": "researchers/researcher-020.html",
@@ -3791,13 +4283,16 @@
       "url": "https://djnaoyaman.github.io/jomon-yayoi/researchers/researcher-021.html",
       "title": "山田康弘 | 縄文・弥生の教科書 MINA",
       "heading": "山田康弘",
-      "description": "山田康弘。墓の大きさから、どこまで生前の暮らしがわかるか。",
+      "description": "山田康弘。山田康弘は、縄文・弥生時代の人々が残した墓から、当時の社会を研究しています。東京都立大学が紹介する「骨考古学」は、人骨の形やDNA、同位体の分析結果を、考古学の資料とつき合わせる仕事です。",
       "category": "研究者図鑑",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/researchers--researcher-021.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/researchers/researcher-021.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/researchers/researcher-021.html#references",
+      "keywords": [
+        "弥生時代"
+      ]
     },
     {
       "path": "researchers/researcher-022.html",
@@ -3875,7 +4370,10 @@
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/researchers--researcher-027.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/researchers/researcher-027.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/researchers/researcher-027.html#references",
+      "keywords": [
+        "土器"
+      ]
     },
     {
       "path": "researchers/researcher-028.html",
@@ -3934,26 +4432,32 @@
       "url": "https://djnaoyaman.github.io/jomon-yayoi/sites/1632-001.html",
       "title": "大平山元遺跡 | 縄文・弥生の教科書 MINA",
       "heading": "大平山元遺跡",
-      "description": "大平山元遺跡。津軽半島で見つかった、小さな土器のかけら。年代を教えてくれたのは、表面の炭でした。",
+      "description": "大平山元遺跡。青森県外ヶ浜町、蟹田川の近くで、模様のない土器片と石器が出土しました。土器に付いていた炭化物を測ると、紀元前13000年ごろまでさかのぼる可能性が出てきました。",
       "category": "遺跡図鑑",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/sites--1632-001.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/sites/1632-001.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/sites/1632-001.html#references",
+      "keywords": [
+        "石器"
+      ]
     },
     {
       "path": "sites/1632-002.html",
       "url": "https://djnaoyaman.github.io/jomon-yayoi/sites/1632-002.html",
       "title": "垣ノ島遺跡 | 縄文・弥生の教科書 MINA",
       "heading": "垣ノ島遺跡",
-      "description": "垣ノ島遺跡。海のそばにある墓域から、子どもの足形を押した土の板が出てきました。",
+      "description": "垣ノ島遺跡。北海道函館市臼尻町にある、縄文早期から後期にかけての遺跡です。足形の残る板は「足形付土版」と呼ばれます。",
       "category": "遺跡図鑑",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/sites--1632-002.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/sites/1632-002.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/sites/1632-002.html#references",
+      "keywords": [
+        "土版"
+      ]
     },
     {
       "path": "sites/1632-003.html",
@@ -3999,13 +4503,16 @@
       "url": "https://djnaoyaman.github.io/jomon-yayoi/sites/1632-006.html",
       "title": "二ツ森貝塚 | 縄文・弥生の教科書 MINA",
       "heading": "二ツ森貝塚",
-      "description": "二ツ森貝塚。海水にすむ貝から、川の水が混じる場所を好む貝へ。",
+      "description": "二ツ森貝塚。青森県七戸町の縄文前期から中期の遺跡です。貝塚の上下の層で貝類の構成が異なることが確認されています。",
       "category": "遺跡図鑑",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/sites--1632-006.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/sites/1632-006.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/sites/1632-006.html#references",
+      "keywords": [
+        "遺跡"
+      ]
     },
     {
       "path": "sites/1632-007.html",
@@ -4018,20 +4525,26 @@
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/sites--1632-007.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/sites/1632-007.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/sites/1632-007.html#references",
+      "keywords": [
+        "盛土"
+      ]
     },
     {
       "path": "sites/1632-008.html",
       "url": "https://djnaoyaman.github.io/jomon-yayoi/sites/1632-008.html",
       "title": "大船遺跡 | 縄文・弥生の教科書 MINA",
       "heading": "大船遺跡",
-      "description": "大船遺跡。地面から床まで二メートルを超える家がありました。",
+      "description": "大船遺跡。北海道函館市大船町にある、縄文中期を中心とする遺跡です。竪穴建物のなかには、床を二メートルよりも深く掘り下げたものがあります。",
       "category": "遺跡図鑑",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/sites--1632-008.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/sites/1632-008.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/sites/1632-008.html#references",
+      "keywords": [
+        "竪穴建物"
+      ]
     },
     {
       "path": "sites/1632-009.html",
@@ -4077,13 +4590,17 @@
       "url": "https://djnaoyaman.github.io/jomon-yayoi/sites/1632-012.html",
       "title": "小牧野遺跡 | 縄文・弥生の教科書 MINA",
       "heading": "小牧野遺跡",
-      "description": "小牧野遺跡。石の輪をつくる最初の仕事は、丘の斜面をならすことでした。",
+      "description": "小牧野遺跡。約4000年前の環状列石（石を輪の形に並べた遺構）です。丘の斜面を整え、複数の輪をつくったことが調査で分かっています。",
       "category": "遺跡図鑑",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/sites--1632-012.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/sites/1632-012.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/sites/1632-012.html#references",
+      "keywords": [
+        "環状列石",
+        "遺構"
+      ]
     },
     {
       "path": "sites/1632-013.html",
@@ -4181,13 +4698,16 @@
       "url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-019.html",
       "title": "鷲ノ木遺跡 | 縄文・弥生の教科書 MINA",
       "heading": "鷲ノ木遺跡",
-      "description": "鷲ノ木遺跡。駒ヶ岳の火山灰の下に、602個の石が並んでいました。",
+      "description": "鷲ノ木遺跡。石を輪の形に並べた環状列石の近くに、墓が集まる場所も見つかりました。世界遺産の17の構成資産とは別に、関連資産として紹介されています。",
       "category": "遺跡図鑑",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/sites--site-019.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-019.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-019.html#references",
+      "keywords": [
+        "環状列石"
+      ]
     },
     {
       "path": "sites/site-020.html",
@@ -4233,13 +4753,17 @@
       "url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-023.html",
       "title": "曽根遺跡 | 縄文・弥生の教科書 MINA",
       "heading": "曽根遺跡",
-      "description": "曽根遺跡。湖底に沈む土器。縄文の初め、岸辺はどこにあったのだろう。",
+      "description": "曽根遺跡。諏訪湖の底にある、縄文時代の初めごろの遺跡です。爪で押したような文様をもつ土器や、石の矢じりが採集されました。",
       "category": "遺跡図鑑",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/sites--site-023.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-023.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-023.html#references",
+      "keywords": [
+        "縄文時代",
+        "採集"
+      ]
     },
     {
       "path": "sites/site-024.html",
@@ -4259,52 +4783,66 @@
       "url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-025.html",
       "title": "吉野ヶ里遺跡 | 縄文・弥生の教科書 MINA",
       "heading": "吉野ヶ里遺跡",
-      "description": "吉野ヶ里遺跡。村の外をぐるりと囲む溝。吉野ヶ里には、その内側にも溝がありました。",
+      "description": "吉野ヶ里遺跡。弥生時代の各時期の生活跡が残り、集落を囲む溝や墓地、大型の建物跡が見つかっています。歴史公園では後期後半の姿を中心に復元しています。",
       "category": "遺跡図鑑",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/sites--site-025.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-025.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-025.html#references",
+      "keywords": [
+        "弥生時代"
+      ]
     },
     {
       "path": "sites/site-026.html",
       "url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-026.html",
       "title": "原の辻遺跡 | 縄文・弥生の教科書 MINA",
       "heading": "原の辻遺跡",
-      "description": "原の辻遺跡。壱岐に残る大きな村を、中国の歴史書に出てくる一支国と照らし合わせます。",
+      "description": "原の辻遺跡。壱岐の深江田原に残る大規模な環濠集落です。国の特別史跡で、中国の歴史書に記された一支国の中心地に比定されています。",
       "category": "遺跡図鑑",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/sites--site-026.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-026.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-026.html#references",
+      "keywords": [
+        "環濠集落"
+      ]
     },
     {
       "path": "sites/site-027.html",
       "url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-027.html",
       "title": "唐古・鍵遺跡 | 縄文・弥生の教科書 MINA",
       "heading": "唐古・鍵遺跡",
-      "description": "唐古・鍵遺跡。土器に描かれた楼閣を、実際に建てた人たちがいます。",
+      "description": "唐古・鍵遺跡。奈良盆地の大規模な環濠集落です。井戸や住居、青銅器の工房に関係する跡が見つかり、楼閣を描いた土器も知られています。",
       "category": "遺跡図鑑",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/sites--site-027.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-027.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-027.html#references",
+      "keywords": [
+        "環濠集落",
+        "青銅器"
+      ]
     },
     {
       "path": "sites/site-028.html",
       "url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-028.html",
       "title": "里浜貝塚 | 縄文・弥生の教科書 MINA",
       "heading": "里浜貝塚",
-      "description": "里浜貝塚。松島湾に浮かぶ宮戸島で、貝塚の場所が時代とともに移っていきました。",
+      "description": "里浜貝塚。宮戸島の丘には縄文前期から集落ができ、あちこちに貝殻が積もりました。晩期を中心とする墓域から多くの人骨が出土し、土器や骨角器、食べ物の残りも見つかっています。",
       "category": "遺跡図鑑",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/sites--site-028.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-028.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-028.html#references",
+      "keywords": [
+        "骨角器",
+        "土器"
+      ]
     },
     {
       "path": "sites/site-029.html",
@@ -4363,26 +4901,35 @@
       "url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-033.html",
       "title": "水子貝塚 | 縄文・弥生の教科書 MINA",
       "heading": "水子貝塚",
-      "description": "水子貝塚。公園の白い輪をたどっていくと、貝塚の広がりがわかります。",
+      "description": "水子貝塚。園内で輪のように並んでいる白いかけらは、貝塚の位置を示すために置いた陶片です。竪穴住居が復元され、実際に出土した貝殻や動物の骨、木の実、土器、石器も展示されています。",
       "category": "遺跡図鑑",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/sites--site-033.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-033.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-033.html#references",
+      "keywords": [
+        "土器",
+        "石器"
+      ]
     },
     {
       "path": "sites/site-034.html",
       "url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-034.html",
       "title": "大森貝塚 | 縄文・弥生の教科書 MINA",
       "heading": "大森貝塚",
-      "description": "大森貝塚。海の生き物を調べに来た学者が、汽車の窓から貝塚を見つけました。",
+      "description": "大森貝塚。1877年、動物学者エドワード・S・モースが汽車の窓から貝の層を発見し、発掘につながりました。貝殻のほか土器や石器、動物の骨が出土しています。",
       "category": "遺跡図鑑",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/sites--site-034.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-034.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-034.html#references",
+      "keywords": [
+        "エドワード・S・モース",
+        "土器",
+        "石器"
+      ]
     },
     {
       "path": "sites/site-035.html",
@@ -4441,39 +4988,49 @@
       "url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-039.html",
       "title": "笹山遺跡 | 縄文・弥生の教科書 MINA",
       "heading": "笹山遺跡",
-      "description": "笹山遺跡。火焔型土器で知られる笹山には、植物の種が粘土に残した小さなくぼみもあります。",
+      "description": "笹山遺跡。縄文時代の炉や土器、石器が見つかった遺跡です。火焔型土器などは国宝になりました。ここでは植物の種そのものに加え、土器の表面に種が押しつけられた跡、いわゆる「種子圧痕」も見つかっています。",
       "category": "遺跡図鑑",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/sites--site-039.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-039.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-039.html#references",
+      "keywords": [
+        "縄文時代",
+        "石器"
+      ]
     },
     {
       "path": "sites/site-040.html",
       "url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-040.html",
       "title": "真脇遺跡 | 縄文・弥生の教科書 MINA",
       "heading": "真脇遺跡",
-      "description": "真脇遺跡。大量のイルカの骨と、大きなクリの柱の輪。二つの間には、長い時間が流れています。",
+      "description": "真脇遺跡。能登の真脇には、縄文時代の長い年月にわたる暮らしの跡があります。なかでも目を引くのが、数多くのイルカの骨と、クリの木の柱を輪の形に並べた跡です。",
       "category": "遺跡図鑑",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/sites--site-040.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-040.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-040.html#references",
+      "keywords": [
+        "縄文時代"
+      ]
     },
     {
       "path": "sites/site-041.html",
       "url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-041.html",
       "title": "鳥浜貝塚 | 縄文・弥生の教科書 MINA",
       "heading": "鳥浜貝塚",
-      "description": "鳥浜貝塚。丸木舟から小さな櫛まで、三方五湖の近くの湿った土が残してくれたもの。",
+      "description": "鳥浜貝塚。三方五湖近くの低湿地の貝塚から、木製の弓、丸木舟、櫛、漆を使った土器、植物の種子などが出土しました。縄文草創期と前期の資料が知られます。",
       "category": "遺跡図鑑",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/sites--site-041.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-041.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-041.html#references",
+      "keywords": [
+        "土器"
+      ]
     },
     {
       "path": "sites/site-042.html",
@@ -4486,7 +5043,11 @@
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/sites--site-042.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-042.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-042.html#references",
+      "keywords": [
+        "井戸尻考古館",
+        "石器"
+      ]
     },
     {
       "path": "sites/site-043.html",
@@ -4506,13 +5067,16 @@
       "url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-044.html",
       "title": "荒城神社遺跡 | 縄文・弥生の教科書 MINA",
       "heading": "荒城神社遺跡",
-      "description": "荒城神社遺跡。家の中に石組みの炉。入り口のそばには、地面に埋めた土器がありました。",
+      "description": "荒城神社遺跡。川沿いの段丘などで、縄文中期と後期の竪穴建物が二軒ずつ見つかりました。石組みの炉や、土器を埋めた「埋甕」のほか、糸魚川産のヒスイで作った装身具も出土しています。",
       "category": "遺跡図鑑",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/sites--site-044.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-044.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-044.html#references",
+      "keywords": [
+        "竪穴建物"
+      ]
     },
     {
       "path": "sites/site-045.html",
@@ -4545,13 +5109,17 @@
       "url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-047.html",
       "title": "安満遺跡 | 縄文・弥生の教科書 MINA",
       "heading": "安満遺跡",
-      "description": "安満遺跡。村から南へ向かえば田んぼへ。東と西には墓地がありました。",
+      "description": "安満遺跡。環濠を備えた住居群、水路のある水田、墓地が確認されました。土器、木製農具、漆を使った装身具なども見つかっています。",
       "category": "遺跡図鑑",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/sites--site-047.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-047.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-047.html#references",
+      "keywords": [
+        "土器",
+        "水路"
+      ]
     },
     {
       "path": "sites/site-048.html",
@@ -4571,52 +5139,69 @@
       "url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-049.html",
       "title": "板付遺跡 | 縄文・弥生の教科書 MINA",
       "heading": "板付遺跡",
-      "description": "板付遺跡。田んぼに残ったのは、農具と、水をせき止める堰と、人の足跡。",
+      "description": "板付遺跡。台地上に環濠集落、周囲の低地には水田跡があります。木製農具、石包丁、水量を調節する堰、水田に残った足跡も確認されています。",
       "category": "遺跡図鑑",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/sites--site-049.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-049.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-049.html#references",
+      "keywords": [
+        "環濠集落",
+        "石包丁"
+      ]
     },
     {
       "path": "sites/site-050.html",
       "url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-050.html",
       "title": "須玖岡本遺跡 | 縄文・弥生の教科書 MINA",
       "heading": "須玖岡本遺跡",
-      "description": "須玖岡本遺跡。一つの墓に前漢の鏡が約30面。北へ行くと、青銅器を作った跡があります。",
+      "description": "須玖岡本遺跡。甕棺墓から中国の前漢鏡、銅製の武器形製品、ガラスや石の装身具が出土しました。周辺には青銅器鋳造に関わる遺構や遺物もあります。",
       "category": "遺跡図鑑",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/sites--site-050.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-050.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-050.html#references",
+      "keywords": [
+        "甕棺墓",
+        "遺構",
+        "遺物"
+      ]
     },
     {
       "path": "sites/site-051.html",
       "url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-051.html",
       "title": "平原遺跡 | 縄文・弥生の教科書 MINA",
       "heading": "平原遺跡",
-      "description": "平原遺跡。直径46.5センチメートルもの鏡が、一つの墓に五枚もありました。",
+      "description": "平原遺跡。1965年に見つかった弥生終末期の一号墓では木棺の跡や銅鏡40枚、装身具が確認されました。そのうち五枚は直径46.5センチメートルの内行花文鏡です。",
       "category": "遺跡図鑑",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/sites--site-051.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-051.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-051.html#references",
+      "keywords": [
+        "銅鏡"
+      ]
     },
     {
       "path": "sites/site-052.html",
       "url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-052.html",
       "title": "西ノ前遺跡 | 縄文・弥生の教科書 MINA",
       "heading": "西ノ前遺跡",
-      "description": "西ノ前遺跡。小国川のそばの村から、背丈が約45センチもある「縄文の女神」が出てきました。",
+      "description": "西ノ前遺跡。小国川近くの段丘で、縄文中期の住居跡や土器、石器が見つかりました。1992年の調査で出土した高さ約45センチの土偶は「縄文の女神」と呼ばれ、2012年に国宝となりました。",
       "category": "遺跡図鑑",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/sites--site-052.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-052.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-052.html#references",
+      "keywords": [
+        "土偶",
+        "土器",
+        "石器"
+      ]
     },
     {
       "path": "sites/site-053.html",
@@ -4649,117 +5234,150 @@
       "url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-055.html",
       "title": "桜町遺跡 | 縄文・弥生の教科書 MINA",
       "heading": "桜町遺跡",
-      "description": "桜町遺跡。かつて川が流れていた場所から、家の一部らしい木材が出てきました。",
+      "description": "桜町遺跡。縄文時代から後世までの複合遺跡です。縄文期の川跡から加工された木材が多く見つかり、建築の部材とみられるもののほか、石斧の柄や漆を塗った鉢も確認されています。",
       "category": "遺跡図鑑",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/sites--site-055.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-055.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-055.html#references",
+      "keywords": [
+        "縄文時代"
+      ]
     },
     {
       "path": "sites/site-056.html",
       "url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-056.html",
       "title": "釈迦堂遺跡 | 縄文・弥生の教科書 MINA",
       "heading": "釈迦堂遺跡",
-      "description": "釈迦堂遺跡。離れた場所から出た土偶のかけらが、ぴたりと合うことがあります。",
+      "description": "釈迦堂遺跡。中央自動車道の建設に先立つ調査で、縄文中期を中心に、おびただしい数の品が出土しました。山梨県の解説によれば土偶だけで1116点。複雑な形をした水煙文土器でも知られています。",
       "category": "遺跡図鑑",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/sites--site-056.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-056.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-056.html#references",
+      "keywords": [
+        "土器"
+      ]
     },
     {
       "path": "sites/site-057.html",
       "url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-057.html",
       "title": "貝殻山貝塚 | 縄文・弥生の教科書 MINA",
       "heading": "貝殻山貝塚",
-      "description": "貝殻山貝塚。遠賀川系土器と条痕文土器。二つの流れが東海地方で出会います。",
+      "description": "貝殻山貝塚。朝日遺跡の一部にあたる国指定史跡です。貝塚には弥生前期と中期の品が、周囲の地層には後期までの品が残ります。ここで見つかったのが、遠賀川系土器と、縄文土器の流れをくむ条痕文土器です。",
       "category": "遺跡図鑑",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/sites--site-057.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-057.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-057.html#references",
+      "keywords": [
+        "遺跡"
+      ]
     },
     {
       "path": "sites/site-058.html",
       "url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-058.html",
       "title": "天白遺跡 | 縄文・弥生の教科書 MINA",
       "heading": "天白遺跡",
-      "description": "天白遺跡。石の並びが大きな輪を描いている。地中を探るレーダーが捉えた形です。",
+      "description": "天白遺跡。中村川に近い段丘で、石を並べた跡が30基、地面に埋めた土器が26基、火で土が焼けた跡が30基見つかりました。縄文後期から晩期の初めにかけてのものです。松阪市によると、住居跡はまだ見つかっていません。",
       "category": "遺跡図鑑",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/sites--site-058.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-058.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-058.html#references",
+      "keywords": [
+        "土器"
+      ]
     },
     {
       "path": "sites/site-059.html",
       "url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-059.html",
       "title": "大中の湖南遺跡 | 縄文・弥生の教科書 MINA",
       "heading": "大中の湖南遺跡",
-      "description": "大中の湖南遺跡。琵琶湖の東岸で、田と田の境に木の板や杭が残っていました。",
+      "description": "大中の湖南遺跡。琵琶湖の東岸を干拓するときに見つかった、弥生時代の村です。住まいや水田の跡のほかに大きな溝があり、そこから木製の農具などが出土しました。",
       "category": "遺跡図鑑",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/sites--site-059.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-059.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-059.html#references",
+      "keywords": [
+        "弥生時代"
+      ]
     },
     {
       "path": "sites/site-060.html",
       "url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-060.html",
       "title": "桑飼下遺跡 | 縄文・弥生の教科書 MINA",
       "heading": "桑飼下遺跡",
-      "description": "桑飼下遺跡。由良川のほとりに残る43基の炉。粘土の層にはドングリやトチの実も。",
+      "description": "桑飼下遺跡。由良川の下流を1973年に発掘したところ、土器や石器とともに、火をたいた炉の跡が43基も見つかりました。ドングリやトチの実も残っていました。",
       "category": "遺跡図鑑",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/sites--site-060.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-060.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-060.html#references",
+      "keywords": [
+        "土器",
+        "石器"
+      ]
     },
     {
       "path": "sites/site-061.html",
       "url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-061.html",
       "title": "鳴神貝塚 | 縄文・弥生の教科書 MINA",
       "heading": "鳴神貝塚",
-      "description": "鳴神貝塚。ハマグリの殻に魚の骨、シカの骨。紀ノ川の南岸に集まったものです。",
+      "description": "鳴神貝塚。花山の西側にあり、1895年に発見されました。ハマグリを中心とした貝殻や魚、シカなどの骨のほか、石器や骨製品、装身具が確認されています。人を埋葬した跡もあります。",
       "category": "遺跡図鑑",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/sites--site-061.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-061.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-061.html#references",
+      "keywords": [
+        "石器"
+      ]
     },
     {
       "path": "sites/site-062.html",
       "url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-062.html",
       "title": "青谷上寺地遺跡 | 縄文・弥生の教科書 MINA",
       "heading": "青谷上寺地遺跡",
-      "description": "青谷上寺地遺跡。青谷の溝から、木や骨でこしらえた弥生の道具が次々に出てきました。",
+      "description": "青谷上寺地遺跡。日本海側の青谷平野で見つかった集落跡です。掘立柱建物や貝塚、ものづくりに使われた道具があり、溝から木器や骨角器、人骨が多数見つかりました。中国大陸や朝鮮半島で作られた金属製品も確認されています。",
       "category": "遺跡図鑑",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/sites--site-062.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-062.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-062.html#references",
+      "keywords": [
+        "掘立柱建物",
+        "骨角器",
+        "貝塚"
+      ]
     },
     {
       "path": "sites/site-063.html",
       "url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-063.html",
       "title": "荒神谷遺跡 | 縄文・弥生の教科書 MINA",
       "heading": "荒神谷遺跡",
-      "description": "荒神谷遺跡。谷の斜面の一か所に、それまで全国で見つかっていた数よりも多くの品が納められていました。",
+      "description": "荒神谷遺跡。1984年に谷の斜面から銅剣358本が見つかり、翌年の調査では少し離れた場所から銅鐸6個と銅矛16本が出土しました。青銅器がまとまって地面に納められていた状況が発掘で確認されています。",
       "category": "遺跡図鑑",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/sites--site-063.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-063.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-063.html#references",
+      "keywords": [
+        "青銅器",
+        "銅剣",
+        "銅矛",
+        "銅鐸"
+      ]
     },
     {
       "path": "sites/site-064.html",
@@ -4772,7 +5390,11 @@
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/sites--site-064.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-064.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-064.html#references",
+      "keywords": [
+        "弥生時代",
+        "稲作"
+      ]
     },
     {
       "path": "sites/site-065.html",
@@ -4792,52 +5414,70 @@
       "url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-066.html",
       "title": "紫雲出山遺跡 | 縄文・弥生の教科書 MINA",
       "heading": "紫雲出山遺跡",
-      "description": "紫雲出山遺跡。瀬戸内海を一望できる山の上。ここで毎日使う水はどうしたのだろう。",
+      "description": "紫雲出山遺跡。荘内半島の高台にあった弥生時代の村です。住まいの跡や弥生土器、石器が出土しました。こうした高い土地の村を「高地性集落」と呼びます。2019年、国の史跡に指定されました。",
       "category": "遺跡図鑑",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/sites--site-066.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-066.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-066.html#references",
+      "keywords": [
+        "弥生時代",
+        "土器",
+        "石器"
+      ]
     },
     {
       "path": "sites/site-067.html",
       "url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-067.html",
       "title": "上黒岩岩陰遺跡 | 縄文・弥生の教科書 MINA",
       "heading": "上黒岩岩陰遺跡",
-      "description": "上黒岩岩陰遺跡。石灰岩の岩陰で、人の姿にも見える線を刻んだ小石が見つかりました。",
+      "description": "上黒岩岩陰遺跡。久万川沿いの石灰岩の岩陰にあり、1961年に発見されました。古い地層から隆起した細い線のある土器、有舌尖頭器、人の姿を線で表したと解釈される小石が見つかりました。別の層には縄文早期の人骨もありました。",
       "category": "遺跡図鑑",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/sites--site-067.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-067.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-067.html#references",
+      "keywords": [
+        "土器"
+      ]
     },
     {
       "path": "sites/site-068.html",
       "url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-068.html",
       "title": "居徳遺跡群 | 縄文・弥生の教科書 MINA",
       "heading": "居徳遺跡群",
-      "description": "居徳遺跡群。縄文から弥生へ。かつて川が流れていた場所に、漆の器や木の農具が残りました。",
+      "description": "居徳遺跡群。丘の斜面や昔の川筋で、土偶や土器、漆を塗った木の器、木の農具が見つかりました。かつての川筋は、発掘資料では「自然流路」と呼ばれます。ここに縄文晩期から弥生前期にかけての品が残っていました。",
       "category": "遺跡図鑑",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/sites--site-068.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-068.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-068.html#references",
+      "keywords": [
+        "土偶",
+        "土器"
+      ]
     },
     {
       "path": "sites/site-069.html",
       "url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-069.html",
       "title": "上野原遺跡 | 縄文・弥生の教科書 MINA",
       "heading": "上野原遺跡",
-      "description": "上野原遺跡。同じ台地の北と南。二つの地区の間には約2000年の開きがあります。",
+      "description": "上野原遺跡。霧島市の台地に、いくつもの時代の跡が重なっています。北側にあったのは約10600年前の竪穴住居跡。南側からは約8600年前の土器、石器、土偶や耳飾りが出土しました。南九州でいつごろから定住が進んだのかを探れる遺跡です。",
       "category": "遺跡図鑑",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/sites--site-069.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-069.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-069.html#references",
+      "keywords": [
+        "土偶",
+        "土器",
+        "石器",
+        "耳飾"
+      ]
     },
     {
       "path": "sites/site-070.html",
@@ -4857,26 +5497,34 @@
       "url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-071.html",
       "title": "矢野遺跡 | 縄文・弥生の教科書 MINA",
       "heading": "矢野遺跡",
-      "description": "矢野遺跡。土の仮面は縄文、青銅の鐘は弥生。同じ土地に違う時代の村がありました。",
+      "description": "矢野遺跡。徳島市国府町で、縄文時代の多くの竪穴住居跡や土製仮面が見つかりました。道路建設に伴う調査では弥生時代の大規模な集落も確認されました。縄文の土製品や弥生の銅鐸はそれぞれ重要文化財に指定されています。",
       "category": "遺跡図鑑",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/sites--site-071.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-071.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-071.html#references",
+      "keywords": [
+        "弥生時代",
+        "縄文時代",
+        "銅鐸"
+      ]
     },
     {
       "path": "sites/site-072.html",
       "url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-072.html",
       "title": "寄倉岩陰遺跡 | 縄文・弥生の教科書 MINA",
       "heading": "寄倉岩陰遺跡",
-      "description": "寄倉岩陰遺跡。帝釈川を望む岩陰に、縄文から鎌倉までの品が重なっています。",
+      "description": "寄倉岩陰遺跡。帝釈川に面した石灰岩の岩陰に、縄文時代から鎌倉時代に及ぶ資料が残ります。縄文時代の地層が特に厚く、早期から晩期までの道具が順を追って見つかっています。後期から晩期頃の人骨も出土しました。",
       "category": "遺跡図鑑",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/sites--site-072.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-072.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-072.html#references",
+      "keywords": [
+        "縄文時代"
+      ]
     },
     {
       "path": "sites/site-073.html",
@@ -4896,104 +5544,136 @@
       "url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-074.html",
       "title": "本野原遺跡 | 縄文・弥生の教科書 MINA",
       "heading": "本野原遺跡",
-      "description": "本野原遺跡。南九州の台地を広く掘り下げ、真ん中をあけて家を建てた人たちがいます。",
+      "description": "本野原遺跡。宮崎市田野町の台地で、縄文時代の竪穴住居跡が113軒確認されました。後期に属するものが多く、大きな掘立柱建物跡も3棟見つかっています。盛り土や道の跡、円を描くように配置された穴も確認されています。",
       "category": "遺跡図鑑",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/sites--site-074.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-074.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-074.html#references",
+      "keywords": [
+        "掘立柱建物",
+        "縄文時代"
+      ]
     },
     {
       "path": "sites/site-075.html",
       "url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-075.html",
       "title": "阿高・黒橋貝塚 | 縄文・弥生の教科書 MINA",
       "heading": "阿高・黒橋貝塚",
-      "description": "阿高・黒橋貝塚。浜戸川の両岸にある貝塚。黒橋の側で発見のきっかけになったのは水害でした。",
+      "description": "阿高・黒橋貝塚。浜戸川の両側にある二つの貝塚が一つの史跡として指定されています。阿高地点では1916年に土器や石器、数多くの人骨が見つかりました。黒橋地点は1972年の水害をきっかけに発見されました。阿高式土器は縄文中期の土器を比べる基準になります。",
       "category": "遺跡図鑑",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/sites--site-075.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-075.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-075.html#references",
+      "keywords": [
+        "土器",
+        "石器"
+      ]
     },
     {
       "path": "sites/site-076.html",
       "url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-076.html",
       "title": "福井洞窟 | 縄文・弥生の教科書 MINA",
       "heading": "福井洞窟",
-      "description": "福井洞窟。洞窟の地層を下からたどると、あるところで土器のかけらが加わります。",
+      "description": "福井洞窟。福井川の流れが削った砂岩の洞窟で、旧石器時代末の小さな石の刃や、縄文時代の初め頃の土器片が地層ごとに発見されました。2024年10月11日には国の特別史跡に指定されています。",
       "category": "遺跡図鑑",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/sites--site-076.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-076.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-076.html#references",
+      "keywords": [
+        "旧石器時代",
+        "縄文時代"
+      ]
     },
     {
       "path": "sites/site-077.html",
       "url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-077.html",
       "title": "菜畑遺跡 | 縄文・弥生の教科書 MINA",
       "heading": "菜畑遺跡",
-      "description": "菜畑遺跡。炭になった米粒と田んぼの跡。菜畑には両方が残っていました。",
+      "description": "菜畑遺跡。唐津市菜畑で古い水田の跡が確認されました。出土した炭化米や石庖丁、農具などは末盧館で展示されています。水田跡は日本列島で水稲耕作が始まった時期を考える重要な資料で、遺跡は1983年に国の史跡に指定されました。",
       "category": "遺跡図鑑",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/sites--site-077.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-077.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-077.html#references",
+      "keywords": [
+        "炭化米"
+      ]
     },
     {
       "path": "sites/site-078.html",
       "url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-078.html",
       "title": "纒向遺跡 | 縄文・弥生の教科書 MINA",
       "heading": "纒向遺跡",
-      "description": "纒向遺跡。三世紀ごろの大きな建物が見つかった纒向。地面の穴からは、約2700個もの桃の種が出てきました。",
+      "description": "纒向遺跡。桜井市の辻地区では、三世紀頃の掘立柱建物跡が複数見つかりました。大きな穴からは約2700個の桃の種のほか、土器や木製品などが出土しています。現在は建物3棟の柱が復元されています。",
       "category": "遺跡図鑑",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/sites--site-078.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-078.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-078.html#references",
+      "keywords": [
+        "掘立柱建物",
+        "土器"
+      ]
     },
     {
       "path": "sites/site-079.html",
       "url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-079.html",
       "title": "田能遺跡 | 縄文・弥生の教科書 MINA",
       "heading": "田能遺跡",
-      "description": "田能遺跡。木の棺、地面に掘った穴、大きな土器。田能の村にはいろいろな墓がありました。",
+      "description": "田能遺跡。1965年に工業用水施設の建設工事中に発見された遺跡です。弥生時代の住居跡のほか、木の棺を使った墓、土を掘った墓、大きな土器を棺とした墓などが確認されました。碧玉の管玉や白銅の腕輪を伴う墓も見つかっています。",
       "category": "遺跡図鑑",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/sites--site-079.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-079.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-079.html#references",
+      "keywords": [
+        "弥生時代",
+        "管玉"
+      ]
     },
     {
       "path": "sites/site-080.html",
       "url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-080.html",
       "title": "東奈良遺跡 | 縄文・弥生の教科書 MINA",
       "heading": "東奈良遺跡",
-      "description": "東奈良遺跡。青銅の鐘を作った石の型が、片面ほぼ丸ごと残っていました。",
+      "description": "東奈良遺跡。弥生時代の集落から銅鐸をつくる石の鋳型や、炉に空気を送る管などが見つかっています。1973年から翌年の調査で発見された鋳造関係の資料群は国の重要文化財です。片面がほぼ完全な形をとどめた鋳型もあります。",
       "category": "遺跡図鑑",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/sites--site-080.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-080.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-080.html#references",
+      "keywords": [
+        "弥生時代",
+        "銅鐸",
+        "鋳型"
+      ]
     },
     {
       "path": "sites/site-081.html",
       "url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-081.html",
       "title": "御領貝塚 | 縄文・弥生の教科書 MINA",
       "heading": "御領貝塚",
-      "description": "御領貝塚。熊本平野の貝塚で、たくさん出てきたのは淡水の貝でした。",
+      "description": "御領貝塚。熊本平野南部の台地にある貝塚で、淡水にすむ貝の殻が多く含まれます。御領式土器、石斧、土偶のほか、歯を抜いた跡のある人骨や子どもを葬ったと考えられる土器の棺も発見されています。",
       "category": "遺跡図鑑",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/sites--site-081.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-081.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-081.html#references",
+      "keywords": [
+        "土偶",
+        "土器"
+      ]
     },
     {
       "path": "sites/site-082.html",
@@ -5013,65 +5693,85 @@
       "url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-083.html",
       "title": "妻木晩田遺跡 | 縄文・弥生の教科書 MINA",
       "heading": "妻木晩田遺跡",
-      "description": "妻木晩田遺跡。日本海を望む丘で、約300年にわたる村の移り変わりをたどれます。",
+      "description": "妻木晩田遺跡。大山のふもとの丘陵に、いくつもの集落が広がっていました。鳥取県によれば、竪穴住居跡約400棟、掘立柱建物跡約500棟のほか、墓も見つかりました。人々の営みは約300年間に及びます。",
       "category": "遺跡図鑑",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/sites--site-083.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-083.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-083.html#references",
+      "keywords": [
+        "掘立柱建物"
+      ]
     },
     {
       "path": "sites/site-084.html",
       "url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-084.html",
       "title": "下那珂遺跡 | 縄文・弥生の教科書 MINA",
       "heading": "下那珂遺跡",
-      "description": "下那珂遺跡。鉄の品がある時代にも、石の道具はまだ現役でした。",
+      "description": "下那珂遺跡。宮崎市佐土原町の石崎川左岸にある遺跡です。旧石器時代の石器、縄文早期の石を集めた跡や土器、弥生時代の竪穴建物跡が確認されています。弥生の資料には石包丁や鉄製品、鏡の破片、勾玉などもあります。",
       "category": "遺跡図鑑",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/sites--site-084.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-084.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-084.html#references",
+      "keywords": [
+        "旧石器時代",
+        "弥生時代",
+        "竪穴建物",
+        "石包丁",
+        "勾玉",
+        "土器"
+      ]
     },
     {
       "path": "sites/site-085.html",
       "url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-085.html",
       "title": "忍路環状列石 | 縄文・弥生の教科書 MINA",
       "heading": "忍路環状列石",
-      "description": "忍路環状列石。石の輪を一つつくるために、約9キロメートル先の岬からも石を運びました。",
+      "description": "忍路環状列石。忍路の河岸段丘で、大小の石を楕円形に並べた遺構が見つかっています。小樽市の解説によれば、南北約33メートル、東西約22メートルの規模があり、約9キロメートル離れたシリパ岬から運ばれた石もあります。周囲では木柱跡も確認されています。",
       "category": "遺跡図鑑",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/sites--site-085.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-085.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-085.html#references",
+      "keywords": [
+        "遺構"
+      ]
     },
     {
       "path": "sites/site-086.html",
       "url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-086.html",
       "title": "地鎮山環状列石 | 縄文・弥生の教科書 MINA",
       "heading": "地鎮山環状列石",
-      "description": "地鎮山環状列石。地上に見えるのは楕円形。敷石の下には四角く掘った跡がありました。",
+      "description": "地鎮山環状列石。忍路環状列石の西方の丘にある北海道指定史跡です。約10メートル×8メートルの楕円形に立石が並びます。1949年の発掘では、内側に敷かれた石と、その下に掘られた方形の部分が確認されました。",
       "category": "遺跡図鑑",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/sites--site-086.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-086.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-086.html#references",
+      "keywords": [
+        "忍路環状列石"
+      ]
     },
     {
       "path": "sites/site-087.html",
       "url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-087.html",
       "title": "樺山遺跡 | 縄文・弥生の教科書 MINA",
       "heading": "樺山遺跡",
-      "description": "樺山遺跡。上の段には家が並び、下の段には石が並んでいました。",
+      "description": "樺山遺跡。北上川の左岸、山のふもとに二段になった土地があります。上段には竪穴住居の跡。下段には石を敷き、そのそばに石を立てたものなど、30基以上の配石遺構が残っています。",
       "category": "遺跡図鑑",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/sites--site-087.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-087.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-087.html#references",
+      "keywords": [
+        "遺構"
+      ]
     },
     {
       "path": "sites/site-088.html",
@@ -5091,39 +5791,52 @@
       "url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-089.html",
       "title": "地蔵田遺跡 | 縄文・弥生の教科書 MINA",
       "heading": "地蔵田遺跡",
-      "description": "地蔵田遺跡。秋田の台地で、北九州の土器の流れをくむ器が見つかりました。",
+      "description": "地蔵田遺跡。御所野台地で、旧石器時代から弥生時代までの資料が見つかっています。特に弥生前期の木柵で囲まれた集落が重要で、竪穴住居跡4軒、土器棺墓25基などが確認されました。北九州の土器に系譜を持つ遠賀川系土器も出土しています。",
       "category": "遺跡図鑑",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/sites--site-089.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-089.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-089.html#references",
+      "keywords": [
+        "旧石器時代",
+        "弥生時代"
+      ]
     },
     {
       "path": "sites/site-090.html",
       "url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-090.html",
       "title": "山王囲遺跡 | 縄文・弥生の教科書 MINA",
       "heading": "山王囲遺跡",
-      "description": "山王囲遺跡。かごに塗った漆も、編んだ布も、木の実の皮も残る川辺です。",
+      "description": "山王囲遺跡。川沿いの自然堤防にある遺跡です。縄文晩期から弥生中期の資料が重なる地層から、土器や石器に加えて、漆を塗ったかご、くし、編んだ布、木の実の皮などが見つかりました。",
       "category": "遺跡図鑑",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/sites--site-090.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-090.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-090.html#references",
+      "keywords": [
+        "土器",
+        "石器"
+      ]
     },
     {
       "path": "sites/site-091.html",
       "url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-091.html",
       "title": "寺野東遺跡 | 縄文・弥生の教科書 MINA",
       "heading": "寺野東遺跡",
-      "description": "寺野東遺跡。直径約165メートルの土の輪ができるまで、およそ千年かかったといいます。",
+      "description": "寺野東遺跡。田川西岸の台地で、縄文時代を含む複数の時代の資料が見つかりました。縄文後期から晩期の環状盛土は直径約165メートル。木の実を水にさらすために使ったと考えられる水場の遺構も確認されています。",
       "category": "遺跡図鑑",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/sites--site-091.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-091.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-091.html#references",
+      "keywords": [
+        "縄文時代",
+        "盛土",
+        "遺構"
+      ]
     },
     {
       "path": "sites/site-092.html",
@@ -5143,52 +5856,68 @@
       "url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-093.html",
       "title": "真福寺貝塚 | 縄文・弥生の教科書 MINA",
       "heading": "真福寺貝塚",
-      "description": "真福寺貝塚。台地の貝塚から低地へ。足元の土が変わると、残っているものも変わります。",
+      "description": "真福寺貝塚。岩槻区の台地と低地に広がる国指定史跡です。貝塚や住居の跡から土器、石器、土偶、動物の骨が見つかり、低地の泥炭層にはクリやクルミなどの植物資料が残りました。",
       "category": "遺跡図鑑",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/sites--site-093.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-093.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-093.html#references",
+      "keywords": [
+        "土偶",
+        "土器",
+        "石器"
+      ]
     },
     {
       "path": "sites/site-094.html",
       "url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-094.html",
       "title": "大塚・歳勝土遺跡 | 縄文・弥生の教科書 MINA",
       "heading": "大塚・歳勝土遺跡",
-      "description": "大塚・歳勝土遺跡。大塚に住み、歳勝土に葬る。横浜の台地に、弥生の村と墓地が残っています。",
+      "description": "大塚・歳勝土遺跡。早渕川北側の台地には溝で囲まれた大塚の集落と、歳勝土の墓地がありました。墓には四角く区切った盛土を溝で囲む方形周溝墓が確認されています。遺跡公園には住居や墓などの復元が展示されています。",
       "category": "遺跡図鑑",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/sites--site-094.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-094.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-094.html#references",
+      "keywords": [
+        "方形周溝墓",
+        "盛土"
+      ]
     },
     {
       "path": "sites/site-095.html",
       "url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-095.html",
       "title": "蜆塚遺跡 | 縄文・弥生の教科書 MINA",
       "heading": "蜆塚遺跡",
-      "description": "蜆塚遺跡。蜆塚という地名は、貝塚に残ったシジミに由来します。",
+      "description": "蜆塚遺跡。佐鳴湖の東側にある縄文の集落跡です。大小四つの貝塚と住居跡があり、貝の多くはヤマトシジミです。貝類だけでなく魚や動物の骨、土器や骨角器なども見つかっています。",
       "category": "遺跡図鑑",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/sites--site-095.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-095.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-095.html#references",
+      "keywords": [
+        "骨角器",
+        "土器"
+      ]
     },
     {
       "path": "sites/site-096.html",
       "url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-096.html",
       "title": "チカモリ遺跡 | 縄文・弥生の教科書 MINA",
       "heading": "チカモリ遺跡",
-      "description": "チカモリ遺跡。太いクリの幹を縦に割り、平らな面を外へ向けて立てていました。",
+      "description": "チカモリ遺跡。金沢市南西部の集落跡で、1980年の調査で349点の木柱根が発掘されました。大きなクリの木を縦に割った部材を円形に並べた遺構があり、直径約7メートルの輪が確認されています。",
       "category": "遺跡図鑑",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/sites--site-096.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-096.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-096.html#references",
+      "keywords": [
+        "遺構"
+      ]
     },
     {
       "path": "sites/site-097.html",
@@ -5208,39 +5937,49 @@
       "url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-098.html",
       "title": "加茂岩倉遺跡 | 縄文・弥生の教科書 MINA",
       "heading": "加茂岩倉遺跡",
-      "description": "加茂岩倉遺跡。谷の斜面に埋もれていた銅鐸は、合わせて39個。発見のきっかけは農道の工事でした。",
+      "description": "加茂岩倉遺跡。1996年、農道工事の現場から現れたのは、青銅で作った鐘の形の品、銅鐸です。埋めた穴の一部も調査で確かめられました。39個の銅鐸は国宝に指定されています。近くには荒神谷遺跡もあります。",
       "category": "遺跡図鑑",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/sites--site-098.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-098.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-098.html#references",
+      "keywords": [
+        "荒神谷遺跡"
+      ]
     },
     {
       "path": "sites/site-099.html",
       "url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-099.html",
       "title": "東名遺跡 | 縄文・弥生の教科書 MINA",
       "heading": "東名遺跡",
-      "description": "東名遺跡。約8000年前に編んだかごが、湿った土の中に残っていました。",
+      "description": "東名遺跡。佐賀市金立町で、村や墓の跡とともに六つの貝塚が見つかりました。湿地には木の道具や骨、木の実が残り、編みかごは700点以上も出土しています。",
       "category": "遺跡図鑑",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/sites--site-099.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-099.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-099.html#references",
+      "keywords": [
+        "貝塚"
+      ]
     },
     {
       "path": "sites/site-100.html",
       "url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-100.html",
       "title": "荻堂貝塚 | 縄文・弥生の教科書 MINA",
       "heading": "荻堂貝塚",
-      "description": "荻堂貝塚。中城湾を見渡す丘の岩陰に、厚いところで1.2メートルも貝殻が積もっていました。",
+      "description": "荻堂貝塚。中城湾を望む丘の岩陰から、貝殻や魚、動物の骨とともに、石器、土器、貝で作った品が出土しました。1919年に東京帝国大学が発掘し、沖縄の先史文化を調べる研究が進みました。",
       "category": "遺跡図鑑",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/sites--site-100.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-100.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/sites/site-100.html#references",
+      "keywords": [
+        "土器",
+        "石器"
+      ]
     },
     {
       "path": "terms/index.html",
@@ -6618,7 +7357,11 @@
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/themes--theme-004.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/themes/theme-004.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/themes/theme-004.html#references",
+      "keywords": [
+        "蛍光X線分析",
+        "縄文時代"
+      ]
     },
     {
       "path": "themes/theme-005.html",
@@ -6755,26 +7498,33 @@
       "url": "https://djnaoyaman.github.io/jomon-yayoi/themes/theme-015.html",
       "title": "水に浮かべて小さな種を見つける | 縄文・弥生の教科書 MINA",
       "heading": "水に浮かべて小さな種を見つける",
-      "description": "水に浮かべて小さな種を見つける。フローテーション法と炭化種実。",
+      "description": "水に浮かべて小さな種を見つける。発掘のときに目で探していたら、見逃してしまいそうな小さな種。火にあたって炭になり、軽くなった種や実のかけらは、土ごと水に入れると浮くことがあります。居家以岩陰遺跡の研究チームは、このフローテーション法でクルミやクリ、ドングリの殻のほか、小さな種を見つけました。調査途中の報告です。",
       "category": "テーマ別解説",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/themes--theme-015.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/themes/theme-015.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/themes/theme-015.html#references",
+      "keywords": [
+        "遺跡",
+        "炭化種実"
+      ]
     },
     {
       "path": "themes/theme-016.html",
       "url": "https://djnaoyaman.github.io/jomon-yayoi/themes/theme-016.html",
       "title": "動物の骨から道具と食料を分けて考える | 縄文・弥生の教科書 MINA",
       "heading": "動物の骨から道具と食料を分けて考える",
-      "description": "動物の骨から道具と食料を分けて考える。石川県の八日市地方遺跡で見つかった動物の骨や角には、道具になったものがありました。水分の多い低地で、こうした品が残ったのです。",
+      "description": "動物の骨から道具と食料を分けて考える。石川県の八日市地方遺跡で見つかった動物の骨や角には、道具になったものがありました。水分の多い低地で、こうした品が残ったのです。石川県埋蔵文化財センターの資料には、イノシシやニホンジカのほか、海の動物も登場します。動物の種類を知るには、まず、体のどこの骨かを見分けて形を比べます。",
       "category": "テーマ別解説",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/themes--theme-016.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/themes/theme-016.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/themes/theme-016.html#references",
+      "keywords": [
+        "石川県埋蔵文化財センター"
+      ]
     },
     {
       "path": "themes/theme-017.html",
@@ -6924,13 +7674,16 @@
       "url": "https://djnaoyaman.github.io/jomon-yayoi/themes/theme-028.html",
       "title": "地図を重ねて集落の立地を考える | 縄文・弥生の教科書 MINA",
       "heading": "地図を重ねて集落の立地を考える",
-      "description": "地図を重ねて集落の立地を考える。地理情報システム（GIS）。",
+      "description": "地図を重ねて集落の立地を考える。川の流れ、土地の高さ、遺跡の位置。それぞれを描いた地図を、同じ場所がぴたりと合うように重ねて調べるのが、地理情報システム（GIS）の使い方の一つです。津村宏臣らは2003年の日本文化財科学会大会で、縄文中期の集落がどこに分布したかを、空間情報科学の方法で調べた研究を発表しました。",
       "category": "テーマ別解説",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/themes--theme-028.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/themes/theme-028.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/themes/theme-028.html#references",
+      "keywords": [
+        "遺跡"
+      ]
     },
     {
       "path": "themes/theme-029.html",
@@ -6976,13 +7729,17 @@
       "url": "https://djnaoyaman.github.io/jomon-yayoi/unresolved/unresolved-001.html",
       "title": "土器が生まれた時、人は定住していたのか | 縄文・弥生の教科書 MINA",
       "heading": "土器が生まれた時、人は定住していたのか",
-      "description": "土器が生まれた時、人は定住していたのか。重くて割れやすい鍋を、旅のたびに持ち歩くだろうか。来年もここへ戻るなら、置いていく手もあります。",
+      "description": "土器が生まれた時、人は定住していたのか。青森県の大平山元遺跡で見つかった土器のかけらに、黒い炭化物がこびりついていました。これを測って得られた年代は、約1万5000年前。ここで出土した石器には、旧石器時代から続く特徴も残っています。",
       "category": "未解決問題",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/unresolved--unresolved-001.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/unresolved/unresolved-001.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/unresolved/unresolved-001.html#references",
+      "keywords": [
+        "大平山元遺跡",
+        "旧石器時代"
+      ]
     },
     {
       "path": "unresolved/unresolved-002.html",
@@ -7008,33 +7765,43 @@
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/unresolved--unresolved-003.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/unresolved/unresolved-003.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/unresolved/unresolved-003.html#references",
+      "keywords": [
+        "三内丸山遺跡"
+      ]
     },
     {
       "path": "unresolved/unresolved-004.html",
       "url": "https://djnaoyaman.github.io/jomon-yayoi/unresolved/unresolved-004.html",
       "title": "犬を葬ったのは狩猟の仲間だったからか | 縄文・弥生の教科書 MINA",
       "heading": "犬を葬ったのは狩猟の仲間だったからか",
-      "description": "犬を葬ったのは狩猟の仲間だったからか。歯に残った傷から、犬の働きぶりはどこまでわかるのでしょう。",
+      "description": "犬を葬ったのは狩猟の仲間だったからか。愛媛県の上黒岩岩陰遺跡に葬られた犬を調べた2015年の研究で、猟と関わりがあるかもしれない歯の傷が報告されました。翌年、Perri（2016）は縄文時代の犬の埋葬と、森での狩猟との関わりを論じています。",
       "category": "未解決問題",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/unresolved--unresolved-004.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/unresolved/unresolved-004.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/unresolved/unresolved-004.html#references",
+      "keywords": [
+        "上黒岩岩陰遺跡",
+        "縄文時代"
+      ]
     },
     {
       "path": "unresolved/unresolved-005.html",
       "url": "https://djnaoyaman.github.io/jomon-yayoi/unresolved/unresolved-005.html",
       "title": "骨の傷で争いの少なさを測れるか | 縄文・弥生の教科書 MINA",
       "heading": "骨の傷で争いの少なさを測れるか",
-      "description": "骨の傷で争いの少なさを測れるか。百人が暮らした村で、もし二十人分の骨しか見つからなかったら。残りの八十人をどう扱うかで、数字の読み方が変わります。",
+      "description": "骨の傷で争いの少なさを測れるか。Nakaoら（2016）は、縄文時代の人骨に残った傷の位置や、治った跡などを調べました。暴力による死亡を示す例は少なく、見つかった時期や地域も限られていたと報告しています。",
       "category": "未解決問題",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/unresolved--unresolved-005.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/unresolved/unresolved-005.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/unresolved/unresolved-005.html#references",
+      "keywords": [
+        "縄文時代"
+      ]
     },
     {
       "path": "unresolved/unresolved-006.html",
@@ -7067,13 +7834,16 @@
       "url": "https://djnaoyaman.github.io/jomon-yayoi/unresolved/unresolved-008.html",
       "title": "三内丸山のクリ林は人が作ったのか | 縄文・弥生の教科書 MINA",
       "heading": "三内丸山のクリ林は人が作ったのか",
-      "description": "三内丸山のクリ林は人が作ったのか。クリの木を植えたのか。それとも、クリの木だけを切らずに残したのか。どちらにしても、やがてクリの多い林ができます。",
+      "description": "三内丸山のクリ林は人が作ったのか。吉川昌伸（2011）は、今のクリ林で花粉がどこまで飛ぶかを調べました。遠くへはあまり届かないという結果をもとに、三内丸山遺跡のすぐ近くに、クリがまとまって生える林があったと推定しました。",
       "category": "未解決問題",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/unresolved--unresolved-008.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/unresolved/unresolved-008.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/unresolved/unresolved-008.html#references",
+      "keywords": [
+        "三内丸山遺跡"
+      ]
     },
     {
       "path": "unresolved/unresolved-009.html",
@@ -7086,20 +7856,26 @@
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/unresolved--unresolved-009.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/unresolved/unresolved-009.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/unresolved/unresolved-009.html#references",
+      "keywords": [
+        "鳥浜貝塚"
+      ]
     },
     {
       "path": "unresolved/unresolved-010.html",
       "url": "https://djnaoyaman.github.io/jomon-yayoi/unresolved/unresolved-010.html",
       "title": "土器にマメを埋め込んだのはなぜか | 縄文・弥生の教科書 MINA",
       "heading": "土器にマメを埋め込んだのはなぜか",
-      "description": "土器にマメを埋め込んだのはなぜか。盛り上がった飾りに豆の跡が七つ。器の本体を調べると、一つもありませんでした。",
+      "description": "土器にマメを埋め込んだのはなぜか。東京都府中市の清水が丘遺跡で見つかった土器には、ダイズ属の種の跡が残っていました。2024年に公表された研究によると、その大きさは栽培ダイズに近く、跡は粘土を盛り上げた飾りの部分に集中しています。",
       "category": "未解決問題",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/unresolved--unresolved-010.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/unresolved/unresolved-010.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/unresolved/unresolved-010.html#references",
+      "keywords": [
+        "遺跡"
+      ]
     },
     {
       "path": "unresolved/unresolved-011.html",
@@ -7119,52 +7895,68 @@
       "url": "https://djnaoyaman.github.io/jomon-yayoi/unresolved/unresolved-012.html",
       "title": "弥生の始まりを一つの年で決められるか | 縄文・弥生の教科書 MINA",
       "heading": "弥生の始まりを一つの年で決められるか",
-      "description": "弥生の始まりを一つの年で決められるか。初めて米を食べた日、初めて田をつくった日、米づくりで村の暮らしが成り立つようになったころ。どこに線を引きますか。",
+      "description": "弥生の始まりを一つの年で決められるか。国立歴史民俗博物館は2007年の企画展で、弥生文化の始まりをどう調べるかを紹介しました。炭素14年代法で測った年代、木の年輪から読んだ年代、土器の形の移り変わりを突き合わせる方法です。",
       "category": "未解決問題",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/unresolved--unresolved-012.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/unresolved/unresolved-012.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/unresolved/unresolved-012.html#references",
+      "keywords": [
+        "国立歴史民俗博物館",
+        "炭素14",
+        "土器"
+      ]
     },
     {
       "path": "unresolved/unresolved-013.html",
       "url": "https://djnaoyaman.github.io/jomon-yayoi/unresolved/unresolved-013.html",
       "title": "塩は専門の作り手が生産していたのか | 縄文・弥生の教科書 MINA",
       "heading": "塩は専門の作り手が生産していたのか",
-      "description": "塩は専門の作り手が生産していたのか。塩づくりの場所が見つかりました。ここに通った人は、塩を作らない季節には何をしていたのでしょう。",
+      "description": "塩は専門の作り手が生産していたのか。茨城県の法堂遺跡では、灰が厚く積もり、塩づくりに使った土器が大量に見つかりました。明治大学博物館の解説によると、関東にはこの製塩土器がたくさん出る遺跡と、わずかしか出ない遺跡があります。",
       "category": "未解決問題",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/unresolved--unresolved-013.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/unresolved/unresolved-013.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/unresolved/unresolved-013.html#references",
+      "keywords": [
+        "土器",
+        "遺跡"
+      ]
     },
     {
       "path": "unresolved/unresolved-014.html",
       "url": "https://djnaoyaman.github.io/jomon-yayoi/unresolved/unresolved-014.html",
       "title": "神津島の黒曜石はだれが運んだのか | 縄文・弥生の教科書 MINA",
       "heading": "神津島の黒曜石はだれが運んだのか",
-      "description": "神津島の黒曜石はだれが運んだのか。御蔵島では黒曜石が採れません。ところが、島の二つの遺跡から、黒曜石でできた品がいくつも出てきました。",
+      "description": "神津島の黒曜石はだれが運んだのか。東京都環境局によると、御蔵島の縄文時代の遺跡「ゾウ」から、黒曜石の矢じりが数多く見つかりました。島にない石ですから、どこかで誰かが海を越えて運んできたことになります。",
       "category": "未解決問題",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/unresolved--unresolved-014.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/unresolved/unresolved-014.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/unresolved/unresolved-014.html#references",
+      "keywords": [
+        "縄文時代"
+      ]
     },
     {
       "path": "unresolved/unresolved-015.html",
       "url": "https://djnaoyaman.github.io/jomon-yayoi/unresolved/unresolved-015.html",
       "title": "抜歯の形は所属する集団を表したのか | 縄文・弥生の教科書 MINA",
       "heading": "抜歯の形は所属する集団を表したのか",
-      "description": "抜歯の形は所属する集団を表したのか。同じ位置の歯を抜いた人が何人もいたら、同じ仲間の印だったと考えていいでしょうか。",
+      "description": "抜歯の形は所属する集団を表したのか。縄文時代の人骨には、わざわざ歯を抜いたらしい例があります。廣瀬・松尾（2026）が調べたのは、長野県の大明神遺跡で見つかった、縄文後期から晩期とみられる顎の骨17点です。",
       "category": "未解決問題",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/unresolved--unresolved-015.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/unresolved/unresolved-015.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/unresolved/unresolved-015.html#references",
+      "keywords": [
+        "縄文時代",
+        "遺跡"
+      ]
     },
     {
       "path": "unresolved/unresolved-016.html",
@@ -7177,46 +7969,58 @@
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/unresolved--unresolved-016.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/unresolved/unresolved-016.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/unresolved/unresolved-016.html#references",
+      "keywords": [
+        "遺跡"
+      ]
     },
     {
       "path": "unresolved/unresolved-017.html",
       "url": "https://djnaoyaman.github.io/jomon-yayoi/unresolved/unresolved-017.html",
       "title": "環状列石は暦としても使われたのか | 縄文・弥生の教科書 MINA",
       "heading": "環状列石は暦としても使われたのか",
-      "description": "環状列石は暦としても使われたのか。夏至に日が沈む方角と、二つの石の輪を結ぶ方角が、ほぼ重なります。そこから、一年の日数まで数えたといえるでしょうか。",
+      "description": "環状列石は暦としても使われたのか。秋田県の大湯環状列石には、野中堂と万座という二つの大きな石の輪があります。鹿角市は、夏至の日没や冬至の日の出の方角と重なる石の配置を紹介しています。ここでは墓に関わる資料も見つかりました。",
       "category": "未解決問題",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/unresolved--unresolved-017.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/unresolved/unresolved-017.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/unresolved/unresolved-017.html#references",
+      "keywords": [
+        "大湯環状列石"
+      ]
     },
     {
       "path": "unresolved/unresolved-018.html",
       "url": "https://djnaoyaman.github.io/jomon-yayoi/unresolved/unresolved-018.html",
       "title": "貝塚の季節から一年の暮らしを復元できるか | 縄文・弥生の教科書 MINA",
       "heading": "貝塚の季節から一年の暮らしを復元できるか",
-      "description": "貝塚の季節から一年の暮らしを復元できるか。貝を採ったのは冬。では春になると、人は村からいなくなったのでしょうか。",
+      "description": "貝塚の季節から一年の暮らしを復元できるか。小池裕子は、貝殻に残る成長線を読んで、関東の遺跡で人々がいつ貝を採り、貝殻がどのように積もったかを調べました。下総台地の縄文後期の研究でも、貝をよく利用した季節が遺跡によって違うと報告されています。",
       "category": "未解決問題",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/unresolved--unresolved-018.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/unresolved/unresolved-018.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/unresolved/unresolved-018.html#references",
+      "keywords": [
+        "遺跡"
+      ]
     },
     {
       "path": "unresolved/unresolved-019.html",
       "url": "https://djnaoyaman.github.io/jomon-yayoi/unresolved/unresolved-019.html",
       "title": "土器の模様が似ていると人も移住したのか | 縄文・弥生の教科書 MINA",
       "heading": "土器の模様が似ていると人も移住したのか",
-      "description": "土器の模様が似ていると人も移住したのか。旅をしたのは、器か、作り手か。見た人が模様を覚えて帰るだけでも、遠くの村によく似た土器が生まれます。",
+      "description": "土器の模様が似ていると人も移住したのか。千葉市立加曽利貝塚博物館の解説では、縄文前期の諸磯b式のころに、東西で作られた土器を比べています。器が運ばれた、見た人がまねた、作った人が移り住んだ。どの筋書きでも、遠くの土器が似てくる理由を説明できます。",
       "category": "未解決問題",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/unresolved--unresolved-019.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/unresolved/unresolved-019.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/unresolved/unresolved-019.html#references",
+      "keywords": [
+        "加曽利貝塚"
+      ]
     },
     {
       "path": "unresolved/unresolved-020.html",
@@ -7229,20 +8033,26 @@
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/unresolved--unresolved-020.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/unresolved/unresolved-020.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/unresolved/unresolved-020.html#references",
+      "keywords": [
+        "静岡市立登呂博物館"
+      ]
     },
     {
       "path": "unresolved/unresolved-021.html",
       "url": "https://djnaoyaman.github.io/jomon-yayoi/unresolved/unresolved-021.html",
       "title": "環濠はすべて戦いに備えた溝だったのか | 縄文・弥生の教科書 MINA",
       "heading": "環濠はすべて戦いに備えた溝だったのか",
-      "description": "環濠はすべて戦いに備えた溝だったのか。吉野ヶ里の村を囲む溝には、外側のものと内側のものがあります。両方とも同じ用事で掘ったのでしょうか。",
+      "description": "環濠はすべて戦いに備えた溝だったのか。吉野ヶ里遺跡では、村の様子が時代とともに変わり、集落をぐるりと囲んで掘った溝「環濠」が見つかっています。藤原哲（2011）は、村を守るという説明が当てはまらない例や、集落以外の場所を囲む溝も取り上げています。",
       "category": "未解決問題",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/unresolved--unresolved-021.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/unresolved/unresolved-021.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/unresolved/unresolved-021.html#references",
+      "keywords": [
+        "吉野ヶ里遺跡"
+      ]
     },
     {
       "path": "unresolved/unresolved-022.html",
@@ -7255,20 +8065,27 @@
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/unresolved--unresolved-022.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/unresolved/unresolved-022.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/unresolved/unresolved-022.html#references",
+      "keywords": [
+        "遺跡",
+        "銅鏡"
+      ]
     },
     {
       "path": "unresolved/unresolved-023.html",
       "url": "https://djnaoyaman.github.io/jomon-yayoi/unresolved/unresolved-023.html",
       "title": "絹の服は弥生の身分を示す目印だったのか | 縄文・弥生の教科書 MINA",
       "heading": "絹の服は弥生の身分を示す目印だったのか",
-      "description": "絹の服は弥生の身分を示す目印だったのか。絹の袖を縫い合わせたらしい跡が残っていました。その服を、持ち主はどんな日に着たのでしょう。",
+      "description": "絹の服は弥生の身分を示す目印だったのか。吉野ヶ里遺跡で、大きな甕を棺にした墓から、きめ細かく織られた絹の布が出ました。弥生ミュージアムは、縫い目や染めた跡から、身分の高い人々が着た服の姿を探っています。",
       "category": "未解決問題",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/unresolved--unresolved-023.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/unresolved/unresolved-023.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/unresolved/unresolved-023.html#references",
+      "keywords": [
+        "吉野ヶ里遺跡"
+      ]
     },
     {
       "path": "unresolved/unresolved-024.html",
@@ -7281,20 +8098,27 @@
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/unresolved--unresolved-024.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/unresolved/unresolved-024.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/unresolved/unresolved-024.html#references",
+      "keywords": [
+        "遺跡"
+      ]
     },
     {
       "path": "unresolved/unresolved-025.html",
       "url": "https://djnaoyaman.github.io/jomon-yayoi/unresolved/unresolved-025.html",
       "title": "石棒はどんなまつりに使われたのか | 縄文・弥生の教科書 MINA",
       "heading": "石棒はどんなまつりに使われたのか",
-      "description": "石棒はどんなまつりに使われたのか。きれいに磨いた石の棒が、いくつにも割れて出てきます。まつりのあとで、どう扱われたのでしょう。",
+      "description": "石棒はどんなまつりに使われたのか。青森県史によると、三内丸山遺跡では縄文中期の棒状の石器が数多く出土しています。表面を磨いた石棒で、破片で見つかるものも少なくありません。まつりの道具だったと考えられています。",
       "category": "未解決問題",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/unresolved--unresolved-025.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/unresolved/unresolved-025.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/unresolved/unresolved-025.html#references",
+      "keywords": [
+        "三内丸山遺跡",
+        "石器"
+      ]
     },
     {
       "path": "unresolved/unresolved-026.html",
@@ -7307,33 +8131,46 @@
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/unresolved-026-evidence-v1.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/unresolved/unresolved-026.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/unresolved/unresolved-026.html#references",
+      "keywords": [
+        "三内丸山遺跡",
+        "柱穴"
+      ]
     },
     {
       "path": "unresolved/unresolved-027.html",
       "url": "https://djnaoyaman.github.io/jomon-yayoi/unresolved/unresolved-027.html",
       "title": "なぜ子どもと大人で墓の形を変えたのか | 縄文・弥生の教科書 MINA",
       "heading": "なぜ子どもと大人で墓の形を変えたのか",
-      "description": "なぜ子どもと大人で墓の形を変えたのか。大きな土器を棺にした墓がある。中に眠っているのは、子どもでしょうか、大人でしょうか。",
+      "description": "なぜ子どもと大人で墓の形を変えたのか。縄文時代の三内丸山遺跡では、大人は地面に掘った穴に、幼い子どもは土器に納めて葬ったと考えられています。ところが時代も土地も違う弥生時代の吉野ヶ里では、大きな甕を棺にした墓から大人の骨も出ています。",
       "category": "未解決問題",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/unresolved--unresolved-027.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/unresolved/unresolved-027.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/unresolved/unresolved-027.html#references",
+      "keywords": [
+        "三内丸山遺跡",
+        "弥生時代"
+      ]
     },
     {
       "path": "unresolved/unresolved-028.html",
       "url": "https://djnaoyaman.github.io/jomon-yayoi/unresolved/unresolved-028.html",
       "title": "水田に残った足跡から働いた人数は分かるのか | 縄文・弥生の教科書 MINA",
       "heading": "水田に残った足跡から働いた人数は分かるのか",
-      "description": "水田に残った足跡から働いた人数は分かるのか。ぬかるんだ田を一人で往復する。二人が片道ずつ歩く。泥の上に残る足跡は、どれくらい違うでしょう。",
+      "description": "水田に残った足跡から働いた人数は分かるのか。福岡市の板付遺跡では、弥生時代早期の田んぼに人の足跡が残っていました。山梨県立考古博物館にも、身洗沢遺跡の水田に残った足跡の型が展示されています。",
       "category": "未解決問題",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/unresolved--unresolved-028.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/unresolved/unresolved-028.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/unresolved/unresolved-028.html#references",
+      "keywords": [
+        "山梨県立考古博物館",
+        "弥生時代",
+        "板付遺跡"
+      ]
     },
     {
       "path": "unresolved/unresolved-029.html",
@@ -7346,20 +8183,27 @@
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/unresolved--unresolved-029.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/unresolved/unresolved-029.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/unresolved/unresolved-029.html#references",
+      "keywords": [
+        "甕棺墓"
+      ]
     },
     {
       "path": "unresolved/unresolved-030.html",
       "url": "https://djnaoyaman.github.io/jomon-yayoi/unresolved/unresolved-030.html",
       "title": "縄文の盛土はごみ捨て場だったのか | 縄文・弥生の教科書 MINA",
       "heading": "縄文の盛土はごみ捨て場だったのか",
-      "description": "縄文の盛土はごみ捨て場だったのか。灰も、割れた土器も、ヒスイも出てくる。三内丸山の人たちは、ここへ何を運んできたのでしょう。",
+      "description": "縄文の盛土はごみ捨て場だったのか。文化庁の解説によると、三内丸山遺跡には物を捨てた場所のほかに、土を積み上げた「盛土」があります。盛土の中からは、土偶や小さな土器も出てきました。",
       "category": "未解決問題",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/unresolved--unresolved-030.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/unresolved/unresolved-030.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/unresolved/unresolved-030.html#references",
+      "keywords": [
+        "三内丸山遺跡",
+        "土偶"
+      ]
     },
     {
       "path": "world/index.html",
@@ -7379,13 +8223,16 @@
       "url": "https://djnaoyaman.github.io/jomon-yayoi/world/world-001.html",
       "title": "チャタル・ヒュユクと縄文の集落 | 縄文・弥生の教科書 MINA",
       "heading": "チャタル・ヒュユクと縄文の集落",
-      "description": "チャタル・ヒュユクと縄文の集落。隣の家へ行くには、まず屋根に上がる。そんな村に、人は長く住み続けました。",
+      "description": "チャタル・ヒュユクと縄文の集落。今のトルコにあるチャタル・ヒュユク。東の丘には、紀元前7400〜6200年ごろ、新石器時代の人々が暮らした跡が何層も重なっています。家と家がぴったり並び、出入り口は屋根の上。遠く離れた北日本の縄文集落にも、同じ土地に長く住んだ跡があります。",
       "category": "世界史比較",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/world--world-001.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/world/world-001.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/world/world-001.html#references",
+      "keywords": [
+        "石器"
+      ]
     },
     {
       "path": "world/world-002.html",
@@ -7398,163 +8245,215 @@
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/world--world-002.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/world/world-002.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/world/world-002.html#references",
+      "keywords": [
+        "青銅器",
+        "石器",
+        "遺跡"
+      ]
     },
     {
       "path": "world/world-003.html",
       "url": "https://djnaoyaman.github.io/jomon-yayoi/world/world-003.html",
       "title": "良渚の水利と弥生の水田 | 縄文・弥生の教科書 MINA",
       "heading": "良渚の水利と弥生の水田",
-      "description": "良渚の水利と弥生の水田。一枚の田へ引く水と、町の周りを流れる水。地図をどこまで広げれば、水の来た道をたどれるでしょう。",
+      "description": "良渚の水利と弥生の水田。中国、長江の下流にある良渚は、紀元前3300〜2300年ごろに栄えた稲作を土台とする都市です。大がかりな水利施設や市街の区画が残り、墓にも差が見られます。日本の板付遺跡には、稲作が始まったころの水田が残りました。",
       "category": "世界史比較",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/world--world-003.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/world/world-003.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/world/world-003.html#references",
+      "keywords": [
+        "板付遺跡",
+        "稲作"
+      ]
     },
     {
       "path": "world/world-004.html",
       "url": "https://djnaoyaman.github.io/jomon-yayoi/world/world-004.html",
       "title": "ギョベクリ・テペと縄文の共同作業 | 縄文・弥生の教科書 MINA",
       "heading": "ギョベクリ・テペと縄文の共同作業",
-      "description": "ギョベクリ・テペと縄文の共同作業。大きな石の柱に野生動物を彫った人。その石を運んだ人。作業には何人が加わったのでしょう。",
+      "description": "ギョベクリ・テペと縄文の共同作業。トルコ南東部のギョベクリ・テペに残るのは、紀元前9600〜8200年ごろの石造建築です。動物を刻んだＴ字形の柱が目を引きます。北日本の縄文遺跡にも、大勢が力を合わせて造ったと考えられる石の施設があります。",
       "category": "世界史比較",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/world--world-004.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/world/world-004.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/world/world-004.html#references",
+      "keywords": [
+        "遺跡"
+      ]
     },
     {
       "path": "world/world-005.html",
       "url": "https://djnaoyaman.github.io/jomon-yayoi/world/world-005.html",
       "title": "アルプスの湖畔集落と縄文の低湿地遺跡 | 縄文・弥生の教科書 MINA",
       "heading": "アルプスの湖畔集落と縄文の低湿地遺跡",
-      "description": "アルプスの湖畔集落と縄文の低湿地遺跡。木のかごが一つも出ない村と、編み物まで残る村。違いは、足もとの土にあるかもしれません。",
+      "description": "アルプスの湖畔集落と縄文の低湿地遺跡。アルプス周辺の湖岸や湿地には、紀元前5000〜500年ごろの杭上住居の跡が残ります。建物や農耕の様子を調べるのに役立つのが、水を含む地層に残った木材などです。青森の三内丸山遺跡でも木製品や植物を編んだ品が出ています。",
       "category": "世界史比較",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/world--world-005.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/world/world-005.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/world/world-005.html#references",
+      "keywords": [
+        "三内丸山遺跡"
+      ]
     },
     {
       "path": "world/world-006.html",
       "url": "https://djnaoyaman.github.io/jomon-yayoi/world/world-006.html",
       "title": "ポヴァティ・ポイントと縄文の盛土 | 縄文・弥生の教科書 MINA",
       "heading": "ポヴァティ・ポイントと縄文の盛土",
-      "description": "ポヴァティ・ポイントと縄文の盛土。アメリカ南部では、上から見ると六重の弧。青森では、断面に灰や土器のかけら。「盛土」という一語で、ずいぶん違う跡を呼んでいます。",
+      "description": "ポヴァティ・ポイントと縄文の盛土。アメリカ南部のポヴァティ・ポイントでは、約3700〜3100年前、狩りや漁、採集で暮らす人々が土を盛り、広場や塚を造りました。青森の三内丸山遺跡にも長い時間をかけてできた盛土があります。",
       "category": "世界史比較",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/world--world-006.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/world/world-006.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/world/world-006.html#references",
+      "keywords": [
+        "三内丸山遺跡",
+        "土器"
+      ]
     },
     {
       "path": "world/world-007.html",
       "url": "https://djnaoyaman.github.io/jomon-yayoi/world/world-007.html",
       "title": "朝鮮半島の支石墓と弥生の墓 | 縄文・弥生の教科書 MINA",
       "heading": "朝鮮半島の支石墓と弥生の墓",
-      "description": "朝鮮半島の支石墓と弥生の墓。大きな石の板でふたをする。土を積み上げて丘を築く。どちらも、亡くなった人を葬るための仕事です。",
+      "description": "朝鮮半島の支石墓と弥生の墓。韓国の高敞・和順・江華には、大きな石板を組み合わせた支石墓が数百基残っています。主に紀元前1千年紀の墓です。佐賀県の吉野ヶ里では、弥生中期に土を盛って北墳丘墓を築きました。",
       "category": "世界史比較",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/world--world-007.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/world/world-007.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/world/world-007.html#references",
+      "keywords": [
+        "墳丘墓"
+      ]
     },
     {
       "path": "world/world-008.html",
       "url": "https://djnaoyaman.github.io/jomon-yayoi/world/world-008.html",
       "title": "バーンチエンの金属器と弥生の道具 | 縄文・弥生の教科書 MINA",
       "heading": "バーンチエンの金属器と弥生の道具",
-      "description": "バーンチエンの金属器と弥生の道具。農耕と金属の道具が出会うまで、どれくらいの時間があったのでしょう。",
+      "description": "バーンチエンの金属器と弥生の道具。タイ東北部のバーンチエンでは、土器や農耕の跡とともに、青銅器を作っていたことを示す資料が見つかりました。弥生時代の日本では、稲作に使う新しい石器が広まり、その一部がのちに鉄器へ替わりました。",
       "category": "世界史比較",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/world--world-008.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/world/world-008.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/world/world-008.html#references",
+      "keywords": [
+        "弥生時代",
+        "青銅器",
+        "土器",
+        "石器",
+        "稲作",
+        "鉄器"
+      ]
     },
     {
       "path": "world/world-009.html",
       "url": "https://djnaoyaman.github.io/jomon-yayoi/world/world-009.html",
       "title": "スカラ・ブレイと縄文の家 | 縄文・弥生の教科書 MINA",
       "heading": "スカラ・ブレイと縄文の家",
-      "description": "スカラ・ブレイと縄文の家。壁が残る家と、柱のあった穴が残る家。間取りを描くのが難しそうなのは、どちらですか。",
+      "description": "スカラ・ブレイと縄文の家。スコットランドの北、オークニー諸島のスカラ・ブレイには、約5000年前の石造りの家がよく残っています。三内丸山の縄文集落から出てきたのは、地面を掘り下げた竪穴建物や、柱を地中に立てた掘立柱建物の跡です。",
       "category": "世界史比較",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/world--world-009.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/world/world-009.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/world/world-009.html#references",
+      "keywords": [
+        "掘立柱建物",
+        "竪穴建物"
+      ]
     },
     {
       "path": "world/world-010.html",
       "url": "https://djnaoyaman.github.io/jomon-yayoi/world/world-010.html",
       "title": "カラルの広場と縄文の共同空間 | 縄文・弥生の教科書 MINA",
       "heading": "カラルの広場と縄文の共同空間",
-      "description": "カラルの広場と縄文の共同空間。地面を丸く掘り下げた広場があります。大勢が集まれそうです。さて、そこへ入れたのは誰でしょう。",
+      "description": "カラルの広場と縄文の共同空間。南米ペルーのカラルは、紀元前3000〜1800年ごろの都市遺跡です。土や石を積んだ台のような建物や、円形のくぼんだ広場が残ります。三内丸山では、道路や墓、大型建物、住居がどんな位置関係にあったかがわかっています。",
       "category": "世界史比較",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/world--world-010.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/world/world-010.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/world/world-010.html#references",
+      "keywords": [
+        "遺跡"
+      ]
     },
     {
       "path": "world/world-011.html",
       "url": "https://djnaoyaman.github.io/jomon-yayoi/world/world-011.html",
       "title": "ドーラビーラの貯水と弥生の用水 | 縄文・弥生の教科書 MINA",
       "heading": "ドーラビーラの貯水と弥生の用水",
-      "description": "ドーラビーラの貯水と弥生の用水。来た水を逃がしたくない町と、田んぼまで水を届けたい村。それぞれ、水の通り道に何を造ったのでしょう。",
+      "description": "ドーラビーラの貯水と弥生の用水。インド西部のドーラビーラは、紀元前3000〜1500年ごろのハラッパー文化の都市です。乾燥した土地に水をためる施設が残ります。一方、福岡市の板付遺跡では、田に水を引く水路と、流れをせき止める井堰が見つかりました。",
       "category": "世界史比較",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/world--world-011.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/world/world-011.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/world/world-011.html#references",
+      "keywords": [
+        "板付遺跡",
+        "水路"
+      ]
     },
     {
       "path": "world/world-012.html",
       "url": "https://djnaoyaman.github.io/jomon-yayoi/world/world-012.html",
       "title": "チンチョーロの葬送と縄文の墓 | 縄文・弥生の教科書 MINA",
       "heading": "チンチョーロの葬送と縄文の墓",
-      "description": "チンチョーロの葬送と縄文の墓。チリ北部の墓地には、人の手を加えなくても、土地の乾燥で遺体が残った例があります。",
+      "description": "チンチョーロの葬送と縄文の墓。南米の乾いた海岸で、チンチョーロの人々は漁や採集をして暮らしました。紀元前5450〜890年ごろの遺跡に残る墓地には、人の手で保存処理を施した遺体もあります。青森の亀ヶ岡にも、長く使われた墓地がありました。",
       "category": "世界史比較",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/world--world-012.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/world/world-012.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/world/world-012.html#references",
+      "keywords": [
+        "採集",
+        "遺跡"
+      ]
     },
     {
       "path": "world/world-013.html",
       "url": "https://djnaoyaman.github.io/jomon-yayoi/world/world-013.html",
       "title": "マルタの石造建築と縄文のまつり | 縄文・弥生の教科書 MINA",
       "heading": "マルタの石造建築と縄文のまつり",
-      "description": "マルタの石造建築と縄文のまつり。石の壁に沿って奥へ進む人と、野外の石の輪に近づく人とでは、まず目に入るものから違いそうです。",
+      "description": "マルタの石造建築と縄文のまつり。地中海のマルタ島とゴゾ島には、紀元前4千年紀から3千年紀にかけての大きな石造建築が残っています。秋田県の大湯環状列石は紀元前2000〜1500年ごろのもので、川原石を組み合わせた二つの輪があります。",
       "category": "世界史比較",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/world--world-013.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/world/world-013.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/world/world-013.html#references",
+      "keywords": [
+        "大湯環状列石"
+      ]
     },
     {
       "path": "world/world-014.html",
       "url": "https://djnaoyaman.github.io/jomon-yayoi/world/world-014.html",
       "title": "トロイの伝承と邪馬台国の考え方 | 縄文・弥生の教科書 MINA",
       "heading": "トロイの伝承と邪馬台国の考え方",
-      "description": "トロイの伝承と邪馬台国の考え方。探していた町の跡が見つかった。ところが、その下からもっと古い町の跡が現れたら、どちらが本で読んだ町でしょう。",
+      "description": "トロイの伝承と邪馬台国の考え方。トルコのトロイ遺跡には、いくつもの時代の集落が重なっています。研究者たちは古代ギリシャの叙事詩とこの遺跡を結びつけてきました。日本でも、弥生時代の社会を知るために、吉野ヶ里などの大集落が調べられています。",
       "category": "世界史比較",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/world--world-014.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/world/world-014.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/world/world-014.html#references",
+      "keywords": [
+        "弥生時代",
+        "遺跡"
+      ]
     },
     {
       "path": "world/world-015.html",
@@ -7593,7 +8492,10 @@
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/world--world-017.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/world/world-017.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/world/world-017.html#references",
+      "keywords": [
+        "環壕集落"
+      ]
     },
     {
       "path": "world/world-018.html",
@@ -7606,33 +8508,44 @@
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/world--world-018.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/world/world-018.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/world/world-018.html#references",
+      "keywords": [
+        "弥生時代",
+        "遺跡"
+      ]
     },
     {
       "path": "world/world-019.html",
       "url": "https://djnaoyaman.github.io/jomon-yayoi/world/world-019.html",
       "title": "スピエンヌの石材採掘と縄文の交易 | 縄文・弥生の教科書 MINA",
       "heading": "スピエンヌの石材採掘と縄文の交易",
-      "description": "スピエンヌの石材採掘と縄文の交易。ベルギーのスピエンヌには石を掘った人の跡が、青森の三内丸山には遠くから届いた石が残っています。",
+      "description": "スピエンヌの石材採掘と縄文の交易。新石器時代のスピエンヌでは、地下から火打石を掘り出していました。縦穴や坑道、石器を作ったときの破片が残っています。三内丸山で見つかったのは、遠くの土地で採れる黒曜石やヒスイなどです。",
       "category": "世界史比較",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/world--world-019.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/world/world-019.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/world/world-019.html#references",
+      "keywords": [
+        "黒曜石",
+        "石器"
+      ]
     },
     {
       "path": "world/world-020.html",
       "url": "https://djnaoyaman.github.io/jomon-yayoi/world/world-020.html",
       "title": "チャコ文化と縄文の遠隔地交流 | 縄文・弥生の教科書 MINA",
       "heading": "チャコ文化と縄文の遠隔地交流",
-      "description": "チャコ文化と縄文の遠隔地交流。遠くの石が一つの村に届いた。その道筋は、村と産地を一本の線で結んだとおりだったのでしょうか。",
+      "description": "チャコ文化と縄文の遠隔地交流。北米南西部のチャコ・キャニオンは、西暦850〜1250年ごろ、人々が行き交う中心地でした。公共の建物や儀礼に使ったとされる大きな建物が残ります。青森の三内丸山では、遠くから来た黒曜石やヒスイなどが見つかっています。",
       "category": "世界史比較",
       "indexable": true,
       "kind": "article",
       "image": "https://djnaoyaman.github.io/jomon-yayoi/assets/social/world--world-020.png",
       "date_modified": "2026-12-16",
-      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/world/world-020.html#references"
+      "sources_url": "https://djnaoyaman.github.io/jomon-yayoi/world/world-020.html#references",
+      "keywords": [
+        "黒曜石"
+      ]
     }
   ]
 }

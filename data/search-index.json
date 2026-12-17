@@ -3,121 +3,247 @@
     "id": "page-features-yamatai",
     "title": "邪馬台国はどこにあったのか？",
     "url": "features/yamatai.html",
-    "category": "邪馬台国はどこにあったのか？"
+    "category": "邪馬台国はどこにあったのか？",
+    "keywords": [
+      "銅鏡"
+    ]
   },
   {
     "id": "page-chapters-01-02",
     "title": "『三国志』と陳寿（ちんじゅ）",
     "url": "chapters/01-02.html",
-    "category": "邪馬台国はどこにあったのか？"
+    "category": "邪馬台国はどこにあったのか？",
+    "keywords": [
+      "魏志倭人伝",
+      "陳寿",
+      "魏書",
+      "三国志"
+    ],
+    "searchTitle": "陳寿と『三国志』・魏志倭人伝 ― 海をわたった人、本にまとめた人"
   },
   {
     "id": "page-chapters-01-03",
     "title": "魏志倭人伝の底本（ていほん）と異文（いぶん）",
     "url": "chapters/01-03.html",
-    "category": "邪馬台国はどこにあったのか？"
+    "category": "邪馬台国はどこにあったのか？",
+    "keywords": [
+      "魏志倭人伝",
+      "後漢書",
+      "底本",
+      "異文"
+    ],
+    "searchTitle": "魏志倭人伝の底本と異文 ― 同じような名前に、ちがう一字"
   },
   {
     "id": "page-chapters-01-04",
     "title": "原文と現代語訳 I 道のり",
     "url": "chapters/01-04.html",
-    "category": "邪馬台国はどこにあったのか？"
+    "category": "邪馬台国はどこにあったのか？",
+    "keywords": [
+      "現代語訳",
+      "一大国",
+      "伊都国",
+      "対馬国",
+      "帯方郡",
+      "末廬国",
+      "原文"
+    ],
+    "searchTitle": "魏志倭人伝の道のり・原文と現代語訳 ― 地名より先に、「進む」をさがす"
   },
   {
     "id": "page-chapters-01-05",
     "title": "原文と現代語訳 II 倭の社会",
     "url": "chapters/01-05.html",
-    "category": "邪馬台国はどこにあったのか？"
+    "category": "邪馬台国はどこにあったのか？",
+    "keywords": [
+      "現代語訳",
+      "倭人条",
+      "原文",
+      "葬送"
+    ],
+    "searchTitle": "倭人条にみる倭の社会 ― 昔の買い物は、どこでしていた?"
   },
   {
     "id": "page-chapters-01-06",
     "title": "原文と現代語訳 III 卑弥呼と外交",
     "url": "chapters/01-06.html",
-    "category": "邪馬台国はどこにあったのか？"
+    "category": "邪馬台国はどこにあったのか？",
+    "keywords": [
+      "現代語訳",
+      "倭人条",
+      "卑弥呼",
+      "原文",
+      "外交"
+    ],
+    "searchTitle": "卑弥呼と魏への外交 ― 女王が人を送り、海の向こうから返事が来た"
   },
   {
     "id": "page-chapters-01-07",
     "title": "里数と方角をどう読むか",
     "url": "chapters/01-07.html",
-    "category": "邪馬台国はどこにあったのか？"
+    "category": "邪馬台国はどこにあったのか？",
+    "keywords": [
+      "方角",
+      "里数"
+    ],
+    "searchTitle": "邪馬台国の里数と方角 ― 百里と百里、いつでも足せる?"
   },
   {
     "id": "page-chapters-01-08",
     "title": "日数と航路をどう読むか",
     "url": "chapters/01-08.html",
-    "category": "邪馬台国はどこにあったのか？"
+    "category": "邪馬台国はどこにあったのか？",
+    "keywords": [
+      "投馬国",
+      "水行",
+      "航路",
+      "陸行"
+    ],
+    "searchTitle": "投馬国・女王国への日数と航路 ― その「十日」は、いつから数える?"
   },
   {
     "id": "page-chapters-01-09",
     "title": "朝鮮半島・対馬・壱岐との関係",
     "url": "chapters/01-09.html",
-    "category": "邪馬台国はどこにあったのか？"
+    "category": "邪馬台国はどこにあったのか？",
+    "keywords": [
+      "一大国",
+      "倭人条",
+      "対馬国"
+    ],
+    "searchTitle": "朝鮮半島・対馬・壱岐の航路 ― 海の上には、二つの道がある"
   },
   {
     "id": "page-chapters-01-10",
     "title": "九州説の研究史",
     "url": "chapters/01-10.html",
-    "category": "邪馬台国はどこにあったのか？"
+    "category": "邪馬台国はどこにあったのか？",
+    "keywords": [
+      "九州説",
+      "白鳥庫吉"
+    ],
+    "searchTitle": "白鳥庫吉と邪馬台国九州説 ― 答えを開く前に、白鳥の読み方を見る"
   },
   {
     "id": "page-chapters-01-11",
     "title": "九州の候補地を比較する",
     "url": "chapters/01-11.html",
-    "category": "邪馬台国はどこにあったのか？"
+    "category": "邪馬台国はどこにあったのか？",
+    "keywords": [
+      "平原遺跡",
+      "弥生時代",
+      "伊都国",
+      "銅鏡"
+    ],
+    "searchTitle": "邪馬台国九州説の候補地比較 ― 墓と仕事場では、出てくる物がちがう"
   },
   {
     "id": "page-chapters-01-12",
     "title": "畿内説の研究史",
     "url": "chapters/01-12.html",
-    "category": "邪馬台国はどこにあったのか？"
+    "category": "邪馬台国はどこにあったのか？",
+    "keywords": [
+      "内藤湖南",
+      "卑弥呼",
+      "畿内説"
+    ],
+    "searchTitle": "内藤湖南と邪馬台国畿内説 ― 「大和にあった」という考えはいつ生まれた?"
   },
   {
     "id": "page-chapters-01-13",
     "title": "纒向（まきむく）遺跡と3世紀",
     "url": "chapters/01-13.html",
-    "category": "邪馬台国はどこにあったのか？"
+    "category": "邪馬台国はどこにあったのか？",
+    "keywords": [
+      "纒向遺跡",
+      "土坑",
+      "柱穴"
+    ],
+    "searchTitle": "纒向遺跡と3世紀の建物跡 ― 本当に残っていたのは柱? 穴?"
   },
   {
     "id": "page-chapters-01-14",
     "title": "吉野ヶ里（よしのがり）遺跡とクニの形成",
     "url": "chapters/01-14.html",
-    "category": "邪馬台国はどこにあったのか？"
+    "category": "邪馬台国はどこにあったのか？",
+    "keywords": [
+      "吉野ヶ里遺跡",
+      "弥生時代",
+      "環壕集落"
+    ],
+    "searchTitle": "吉野ヶ里遺跡と弥生時代の環壕集落 ― 今立っている建物は、いつの町?"
   },
   {
     "id": "page-chapters-01-15",
     "title": "その他の所在地説・移動説",
     "url": "chapters/01-15.html",
-    "category": "邪馬台国はどこにあったのか？"
+    "category": "邪馬台国はどこにあったのか？",
+    "keywords": [
+      "ヤマト王権",
+      "邪馬台国"
+    ],
+    "searchTitle": "邪馬台国の所在地・ヤマト王権と移動説 ― 動いたのは、物? 作り方? 人?"
   },
   {
     "id": "page-chapters-01-16",
     "title": "銅鏡は何を語るか",
     "url": "chapters/01-16.html",
-    "category": "邪馬台国はどこにあったのか？"
+    "category": "邪馬台国はどこにあったのか？",
+    "keywords": [
+      "三角縁神獣鏡",
+      "倭人条",
+      "銅鏡"
+    ],
+    "searchTitle": "銅鏡と三角縁神獣鏡 ― 鏡のうらで、読めない字をさがす"
   },
   {
     "id": "page-chapters-01-17",
     "title": "鉄器・交易・生産",
     "url": "chapters/01-17.html",
-    "category": "邪馬台国はどこにあったのか？"
+    "category": "邪馬台国はどこにあったのか？",
+    "keywords": [
+      "弥生時代",
+      "交易",
+      "鉄器"
+    ],
+    "searchTitle": "弥生時代の鉄器・交易・生産 ― 矢じりを見つけた。ここで作った?"
   },
   {
     "id": "page-chapters-01-18",
     "title": "墓制と箸墓古墳の年代",
     "url": "chapters/01-18.html",
-    "category": "邪馬台国はどこにあったのか？"
+    "category": "邪馬台国はどこにあったのか？",
+    "keywords": [
+      "箸墓古墳",
+      "墓制",
+      "盛土"
+    ],
+    "searchTitle": "箸墓古墳の墓制・内濠と盛土 ― 積んだ土は、溝の向こうまで続いていた?"
   },
   {
     "id": "page-chapters-01-19",
     "title": "東アジアの政治と外交",
     "url": "chapters/01-19.html",
-    "category": "邪馬台国はどこにあったのか？"
+    "category": "邪馬台国はどこにあったのか？",
+    "keywords": [
+      "親魏倭王",
+      "倭人条",
+      "卑弥呼",
+      "帯方郡",
+      "外交"
+    ],
+    "searchTitle": "卑弥呼と親魏倭王・東アジアの外交 ― 使者の話と、迎えた町の話"
   },
   {
     "id": "page-chapters-01-20",
     "title": "学説横断比較と残された問い",
     "url": "chapters/01-20.html",
-    "category": "邪馬台国はどこにあったのか？"
+    "category": "邪馬台国はどこにあったのか？",
+    "keywords": [
+      "遺跡",
+      "邪馬台国"
+    ],
+    "searchTitle": "邪馬台国論争・学説比較と残された問い ― 明日、名前のある木の板が出たら"
   },
   {
     "id": "page-features-transition",
@@ -129,37 +255,62 @@
     "id": "page-chapters-02-02",
     "title": "年代（ねんだい）をどう決めるか",
     "url": "chapters/02-02.html",
-    "category": "縄文時代と弥生時代の決定的な違い。"
+    "category": "縄文時代と弥生時代の決定的な違い。",
+    "keywords": [
+      "炭素14",
+      "土器"
+    ],
+    "searchTitle": "炭素14・年輪・土器から年代をどう決めるか"
   },
   {
     "id": "page-chapters-02-04",
     "title": "狩猟（しゅりょう）・漁労（ぎょろう）・採集（さいしゅう）",
     "url": "chapters/02-04.html",
-    "category": "縄文時代と弥生時代の決定的な違い。"
+    "category": "縄文時代と弥生時代の決定的な違い。",
+    "keywords": [
+      "三内丸山遺跡"
+    ]
   },
   {
     "id": "page-chapters-02-06",
     "title": "水田稲作（すいでんいなさく）の伝来",
     "url": "chapters/02-06.html",
-    "category": "縄文時代と弥生時代の決定的な違い。"
+    "category": "縄文時代と弥生時代の決定的な違い。",
+    "keywords": [
+      "国立歴史民俗博物館",
+      "弥生時代"
+    ]
   },
   {
     "id": "page-chapters-02-08",
     "title": "住居と集落",
     "url": "chapters/02-08.html",
-    "category": "縄文時代と弥生時代の決定的な違い。"
+    "category": "縄文時代と弥生時代の決定的な違い。",
+    "keywords": [
+      "垣ノ島遺跡",
+      "竪穴建物"
+    ]
   },
   {
     "id": "page-chapters-02-09",
     "title": "道具と生産技術",
     "url": "chapters/02-09.html",
-    "category": "縄文時代と弥生時代の決定的な違い。"
+    "category": "縄文時代と弥生時代の決定的な違い。",
+    "keywords": [
+      "三内丸山遺跡",
+      "骨角器",
+      "石器",
+      "弥生時代"
+    ]
   },
   {
     "id": "page-chapters-02-15",
     "title": "人々の移動と遺伝的研究",
     "url": "chapters/02-15.html",
-    "category": "縄文時代と弥生時代の決定的な違い。"
+    "category": "縄文時代と弥生時代の決定的な違い。",
+    "keywords": [
+      "弥生時代"
+    ]
   },
   {
     "id": "page-chapters-02-18",
@@ -177,37 +328,58 @@
     "id": "page-chapters-03-02",
     "title": "資料から心を読むということ",
     "url": "chapters/03-02.html",
-    "category": "現代にも受け継がれる縄文思想。"
+    "category": "現代にも受け継がれる縄文思想。",
+    "keywords": [
+      "垣ノ島遺跡",
+      "土版"
+    ]
   },
   {
     "id": "page-chapters-03-03",
     "title": "自然と資源の利用",
     "url": "chapters/03-03.html",
-    "category": "現代にも受け継がれる縄文思想。"
+    "category": "現代にも受け継がれる縄文思想。",
+    "keywords": [
+      "鳥浜貝塚",
+      "土器"
+    ]
   },
   {
     "id": "page-chapters-03-06",
     "title": "墓と埋葬（まいそう）",
     "url": "chapters/03-06.html",
-    "category": "現代にも受け継がれる縄文思想。"
+    "category": "現代にも受け継がれる縄文思想。",
+    "keywords": [
+      "垣ノ島遺跡",
+      "土版"
+    ]
   },
   {
     "id": "page-chapters-03-07",
     "title": "環状列石（かんじょうれっせき）と祭祀（さいし）",
     "url": "chapters/03-07.html",
-    "category": "現代にも受け継がれる縄文思想。"
+    "category": "現代にも受け継がれる縄文思想。",
+    "keywords": [
+      "大湯環状列石"
+    ]
   },
   {
     "id": "page-chapters-03-08",
     "title": "土偶をめぐる諸説",
     "url": "chapters/03-08.html",
-    "category": "現代にも受け継がれる縄文思想。"
+    "category": "現代にも受け継がれる縄文思想。",
+    "keywords": [
+      "遺跡"
+    ]
   },
   {
     "id": "page-chapters-03-09",
     "title": "縄文土器の造形（ぞうけい）",
     "url": "chapters/03-09.html",
-    "category": "現代にも受け継がれる縄文思想。"
+    "category": "現代にも受け継がれる縄文思想。",
+    "keywords": [
+      "大平山元遺跡"
+    ]
   },
   {
     "id": "page-chapters-03-16",
@@ -225,7 +397,11 @@
     "id": "page-chapters-03-20",
     "title": "変わったものは戻せない——未来への問い",
     "url": "chapters/03-20.html",
-    "category": "現代にも受け継がれる縄文思想。"
+    "category": "現代にも受け継がれる縄文思想。",
+    "keywords": [
+      "遺跡",
+      "土器"
+    ]
   },
   {
     "id": "page-history-h-01",
@@ -237,7 +413,11 @@
     "id": "page-history-h-02",
     "title": "縄文草創期（そうそうき）｜土器が現れた",
     "url": "history/h-02.html",
-    "category": "通史"
+    "category": "通史",
+    "keywords": [
+      "大平山元遺跡",
+      "旧石器時代"
+    ]
   },
   {
     "id": "page-history-h-03",
@@ -255,7 +435,10 @@
     "id": "page-chapters-N-01",
     "title": "九州国立博物館「卑弥呼の鏡」展",
     "url": "chapters/N-01.html",
-    "category": "考古学ニュース"
+    "category": "考古学ニュース",
+    "keywords": [
+      "ヤマト王権"
+    ]
   },
   {
     "id": "page-atlas",
@@ -268,7 +451,10 @@
     "title": "気候と環境",
     "url": "chapters/02-03.html",
     "category": "縄文時代と弥生時代の決定的な違い。",
-    "terms": "海岸線は、昔から今の場所にあったわけではありません。"
+    "terms": "海岸線は、昔から今の場所にあったわけではありません。",
+    "keywords": [
+      "縄文時代"
+    ]
   },
   {
     "id": "02-05",
@@ -282,28 +468,44 @@
     "title": "食べ物と栄養",
     "url": "chapters/02-07.html",
     "category": "縄文時代と弥生時代の決定的な違い。",
-    "terms": "食べたものの痕跡は、ごみだけでなく人の骨にも残ります。"
+    "terms": "食べたものの痕跡は、ごみだけでなく人の骨にも残ります。",
+    "keywords": [
+      "三内丸山遺跡",
+      "弥生時代"
+    ]
   },
   {
     "id": "02-10",
     "title": "保存と備蓄",
     "url": "chapters/02-10.html",
     "category": "縄文時代と弥生時代の決定的な違い。",
-    "terms": "秋にとれた食料を、春まで残すにはどうしたらよいでしょう。"
+    "terms": "秋にとれた食料を、春まで残すにはどうしたらよいでしょう。",
+    "keywords": [
+      "登呂遺跡",
+      "貯蔵穴"
+    ]
   },
   {
     "id": "02-11",
     "title": "季節と労働時間",
     "url": "chapters/02-11.html",
     "category": "縄文時代と弥生時代の決定的な違い。",
-    "terms": "季節によって、仕事の内容も変わります。"
+    "terms": "季節によって、仕事の内容も変わります。",
+    "keywords": [
+      "稲作"
+    ]
   },
   {
     "id": "02-12",
     "title": "土地と水の管理",
     "url": "chapters/02-12.html",
     "category": "縄文時代と弥生時代の決定的な違い。",
-    "terms": "水は、食料を作るためにも、暮らすためにも必要でした。"
+    "terms": "水は、食料を作るためにも、暮らすためにも必要でした。",
+    "keywords": [
+      "寺野東遺跡",
+      "登呂遺跡",
+      "水路"
+    ]
   },
   {
     "id": "02-13",
@@ -317,7 +519,12 @@
     "title": "交易と海の道",
     "url": "chapters/02-14.html",
     "category": "縄文時代と弥生時代の決定的な違い。",
-    "terms": "海は人々を分けるだけではなく、つないでいました。"
+    "terms": "海は人々を分けるだけではなく、つないでいました。",
+    "keywords": [
+      "原の辻遺跡",
+      "弥生時代",
+      "石器"
+    ]
   },
   {
     "id": "02-16",
@@ -331,14 +538,22 @@
     "title": "社会階層と権力",
     "url": "chapters/02-17.html",
     "category": "縄文時代と弥生時代の決定的な違い。",
-    "terms": "同じ集落でも、墓の作り方や納められた品に違いがあります。"
+    "terms": "同じ集落でも、墓の作り方や納められた品に違いがあります。",
+    "keywords": [
+      "墳丘墓",
+      "管玉",
+      "銅剣"
+    ]
   },
   {
     "id": "02-19",
     "title": "墓制と信仰の変化",
     "url": "chapters/02-19.html",
     "category": "縄文時代と弥生時代の決定的な違い。",
-    "terms": "死者をどこに、どんな形で葬るかにも時代と地域の違いがあります。"
+    "terms": "死者をどこに、どんな形で葬るかにも時代と地域の違いがあります。",
+    "keywords": [
+      "墳丘墓"
+    ]
   },
   {
     "id": "02-20",
@@ -366,7 +581,10 @@
     "title": "装飾と身体",
     "url": "chapters/03-10.html",
     "category": "現代にも受け継がれる縄文思想。",
-    "terms": "耳や髪に付けた小さな飾りにも、身体をめぐる歴史が残ります。"
+    "terms": "耳や髪に付けた小さな飾りにも、身体をめぐる歴史が残ります。",
+    "keywords": [
+      "遺跡"
+    ]
   },
   {
     "id": "03-11",
@@ -387,7 +605,10 @@
     "title": "食と保存の知恵",
     "url": "chapters/03-13.html",
     "category": "現代にも受け継がれる縄文思想。",
-    "terms": "食べられないものを食べられるようにすることも、食料を手に入れる知恵です。"
+    "terms": "食べられないものを食べられるようにすることも、食料を手に入れる知恵です。",
+    "keywords": [
+      "土器"
+    ]
   },
   {
     "id": "03-14",
@@ -408,14 +629,20 @@
     "title": "民藝・現代美術と縄文の受容",
     "url": "chapters/03-17.html",
     "category": "現代にも受け継がれる縄文思想。",
-    "terms": "縄文土器は、現代の美術を見る目まで変えてきました。"
+    "terms": "縄文土器は、現代の美術を見る目まで変えてきました。",
+    "keywords": [
+      "深鉢"
+    ]
   },
   {
     "id": "03-19",
     "title": "環境思想・持続可能性との対話",
     "url": "chapters/03-19.html",
     "category": "現代にも受け継がれる縄文思想。",
-    "terms": "長く続いた暮らしは、変わらなかった暮らしではありません。"
+    "terms": "長く続いた暮らしは、変わらなかった暮らしではありません。",
+    "keywords": [
+      "遺跡"
+    ]
   },
   {
     "id": "H-05",
@@ -429,7 +656,10 @@
     "title": "旧石器時代の石器と生活",
     "url": "history/h-06.html",
     "category": "通史",
-    "terms": "石の割れ方には、人の技術が刻まれています。"
+    "terms": "石の割れ方には、人の技術が刻まれています。",
+    "keywords": [
+      "黒曜石"
+    ]
   },
   {
     "id": "H-07",
@@ -443,14 +673,21 @@
     "title": "縄文草創期の地域差",
     "url": "history/h-08.html",
     "category": "通史",
-    "terms": "土器の始まりは、列島の各地で同じ風景だったわけではありません。"
+    "terms": "土器の始まりは、列島の各地で同じ風景だったわけではありません。",
+    "keywords": [
+      "大平山元遺跡",
+      "旧石器時代"
+    ]
   },
   {
     "id": "H-09",
     "title": "縄文早期の定住と資源",
     "url": "history/h-09.html",
     "category": "通史",
-    "terms": "家を建てることと、一年中同じ場所に住むことには違いがあります。"
+    "terms": "家を建てることと、一年中同じ場所に住むことには違いがあります。",
+    "keywords": [
+      "上野原遺跡"
+    ]
   },
   {
     "id": "H-10",
@@ -464,63 +701,108 @@
     "title": "縄文中期の集落と造形",
     "url": "history/h-11.html",
     "category": "通史",
-    "terms": "大きな集落は、人の技術と時間の積み重ねで生まれます。"
+    "terms": "大きな集落は、人の技術と時間の積み重ねで生まれます。",
+    "keywords": [
+      "三内丸山遺跡",
+      "土器",
+      "盛土",
+      "土偶"
+    ]
   },
   {
     "id": "H-12",
     "title": "縄文後期の地域文化",
     "url": "history/h-12.html",
     "category": "通史",
-    "terms": "石を並べる場所にも、地域ごとの時間が刻まれています。"
+    "terms": "石を並べる場所にも、地域ごとの時間が刻まれています。",
+    "keywords": [
+      "環状列石",
+      "土器"
+    ]
   },
   {
     "id": "H-13",
     "title": "縄文晩期の技術と社会",
     "url": "history/h-13.html",
     "category": "通史",
-    "terms": "器に表れた細かな線から、長い技術の伝統が見えてきます。"
+    "terms": "器に表れた細かな線から、長い技術の伝統が見えてきます。",
+    "keywords": [
+      "亀ヶ岡石器時代遺跡",
+      "土偶"
+    ]
   },
   {
     "id": "H-14",
     "title": "北日本の縄文文化",
     "url": "history/h-14.html",
     "category": "通史",
-    "terms": "津軽海峡は、文化の境目であると同時に交流の道でもありました。"
+    "terms": "津軽海峡は、文化の境目であると同時に交流の道でもありました。",
+    "keywords": [
+      "田小屋野貝塚",
+      "黒曜石",
+      "貝輪",
+      "遺跡"
+    ]
   },
   {
     "id": "H-15",
     "title": "西日本の縄文文化",
     "url": "history/h-15.html",
     "category": "通史",
-    "terms": "西日本の縄文文化を、東日本の小さな写しとして見てはいけません。"
+    "terms": "西日本の縄文文化を、東日本の小さな写しとして見てはいけません。",
+    "keywords": [
+      "上野原遺跡",
+      "鳥浜貝塚",
+      "縄文時代",
+      "土器",
+      "石器"
+    ]
   },
   {
     "id": "H-16",
     "title": "南島の文化",
     "url": "history/h-16.html",
     "category": "通史",
-    "terms": "沖縄の島々には、本土とは異なる時間の区切りがあります。"
+    "terms": "沖縄の島々には、本土とは異なる時間の区切りがあります。",
+    "keywords": [
+      "土器",
+      "石器",
+      "編年"
+    ]
   },
   {
     "id": "H-17",
     "title": "縄文から弥生への地域別移行",
     "url": "history/h-17.html",
     "category": "通史",
-    "terms": "ある地域の新時代が、別の地域ではまだ始まっていないことがあります。"
+    "terms": "ある地域の新時代が、別の地域ではまだ始まっていないことがあります。",
+    "keywords": [
+      "弥生時代",
+      "板付遺跡"
+    ]
   },
   {
     "id": "H-18",
     "title": "朝鮮半島との交流",
     "url": "history/h-18.html",
     "category": "通史",
-    "terms": "海峡を渡ったのは、人だけではありません。"
+    "terms": "海峡を渡ったのは、人だけではありません。",
+    "keywords": [
+      "土井ヶ浜遺跡",
+      "原の辻遺跡"
+    ]
   },
   {
     "id": "H-19",
     "title": "弥生早期と前期",
     "url": "history/h-19.html",
     "category": "通史",
-    "terms": "水を管理する技術は、暮らしの地図も変えていきました。"
+    "terms": "水を管理する技術は、暮らしの地図も変えていきました。",
+    "keywords": [
+      "板付遺跡",
+      "水田稲作",
+      "菜畑遺跡"
+    ]
   },
   {
     "id": "H-20",
@@ -541,7 +823,10 @@
     "title": "水田稲作の広がり",
     "url": "history/h-22.html",
     "category": "通史",
-    "terms": "田んぼは、ただ水がたまった土地ではありません。"
+    "terms": "田んぼは、ただ水がたまった土地ではありません。",
+    "keywords": [
+      "登呂遺跡"
+    ]
   },
   {
     "id": "H-23",
@@ -555,14 +840,23 @@
     "title": "交易と交通",
     "url": "history/h-24.html",
     "category": "通史",
-    "terms": "離れた地域を結ぶ道は、物の分布から姿を現します。"
+    "terms": "離れた地域を結ぶ道は、物の分布から姿を現します。",
+    "keywords": [
+      "原の辻遺跡",
+      "土器",
+      "遺構"
+    ]
   },
   {
     "id": "H-25",
     "title": "墓と身分の変化",
     "url": "history/h-25.html",
     "category": "通史",
-    "terms": "死者のためにつくられた場所から、生きた社会の一面が見えます。"
+    "terms": "死者のためにつくられた場所から、生きた社会の一面が見えます。",
+    "keywords": [
+      "墳丘墓",
+      "盛土"
+    ]
   },
   {
     "id": "H-26",
@@ -576,42 +870,65 @@
     "title": "卑弥呼と対外関係",
     "url": "history/h-27.html",
     "category": "通史",
-    "terms": "卑弥呼の時代は、東アジアの政治の中にありました。"
+    "terms": "卑弥呼の時代は、東アジアの政治の中にありました。",
+    "keywords": [
+      "魏志倭人伝",
+      "三国志",
+      "遺跡"
+    ]
   },
   {
     "id": "H-28",
     "title": "北海道の続縄文文化",
     "url": "history/h-28.html",
     "category": "通史",
-    "terms": "本州で弥生時代が進むころ、北海道では別の歴史が続いていました。"
+    "terms": "本州で弥生時代が進むころ、北海道では別の歴史が続いていました。",
+    "keywords": [
+      "縄文時代",
+      "骨角器",
+      "石器",
+      "弥生時代"
+    ]
   },
   {
     "id": "H-29",
     "title": "沖縄の貝塚文化",
     "url": "history/h-29.html",
     "category": "通史",
-    "terms": "小さな貝殻が、遠い島と九州を結んでいました。"
+    "terms": "小さな貝殻が、遠い島と九州を結んでいました。",
+    "keywords": [
+      "弥生時代"
+    ]
   },
   {
     "id": "H-30",
     "title": "古墳時代への移行",
     "url": "history/h-30.html",
     "category": "通史",
-    "terms": "新しい時代の始まりは、古い暮らしが一日で消えることではありません。"
+    "terms": "新しい時代の始まりは、古い暮らしが一日で消えることではありません。",
+    "keywords": [
+      "纒向遺跡"
+    ]
   },
   {
     "id": "1632-001",
     "title": "大平山元遺跡",
     "url": "sites/1632-001.html",
     "category": "遺跡図鑑",
-    "terms": "土器の始まりを伝える、津軽半島の小さな破片。"
+    "terms": "土器の始まりを伝える、津軽半島の小さな破片。",
+    "keywords": [
+      "石器"
+    ]
   },
   {
     "id": "1632-002",
     "title": "垣ノ島遺跡",
     "url": "sites/1632-002.html",
     "category": "遺跡図鑑",
-    "terms": "海の近くで暮らした人々は、足形を土に残しました。"
+    "terms": "海の近くで暮らした人々は、足形を土に残しました。",
+    "keywords": [
+      "土版"
+    ]
   },
   {
     "id": "1632-003",
@@ -639,21 +956,30 @@
     "title": "二ツ森貝塚",
     "url": "sites/1632-006.html",
     "category": "遺跡図鑑",
-    "terms": "貝殻の層が、変化した水辺を教えてくれます。"
+    "terms": "貝殻の層が、変化した水辺を教えてくれます。",
+    "keywords": [
+      "遺跡"
+    ]
   },
   {
     "id": "1632-007",
     "title": "三内丸山遺跡",
     "url": "sites/1632-007.html",
     "category": "遺跡図鑑",
-    "terms": "何世代にもわたる集落の痕跡を、一度に見ることができる場所。"
+    "terms": "何世代にもわたる集落の痕跡を、一度に見ることができる場所。",
+    "keywords": [
+      "盛土"
+    ]
   },
   {
     "id": "1632-008",
     "title": "大船遺跡",
     "url": "sites/1632-008.html",
     "category": "遺跡図鑑",
-    "terms": "深い住居跡が語る、海辺の暮らし。"
+    "terms": "深い住居跡が語る、海辺の暮らし。",
+    "keywords": [
+      "竪穴建物"
+    ]
   },
   {
     "id": "1632-009",
@@ -681,7 +1007,11 @@
     "title": "小牧野遺跡",
     "url": "sites/1632-012.html",
     "category": "遺跡図鑑",
-    "terms": "青森県青森市 縄文 こまきのいせき 石を並べる前に、土地を整えた人々。"
+    "terms": "青森県青森市 縄文 こまきのいせき 石を並べる前に、土地を整えた人々。",
+    "keywords": [
+      "環状列石",
+      "遺構"
+    ]
   },
   {
     "id": "1632-013",
@@ -730,7 +1060,10 @@
     "title": "鷲ノ木遺跡",
     "url": "sites/site-019.html",
     "category": "遺跡図鑑",
-    "terms": "北海道森町 縄文 わしのきいせき 火山灰が守った石の配置。"
+    "terms": "北海道森町 縄文 わしのきいせき 火山灰が守った石の配置。",
+    "keywords": [
+      "環状列石"
+    ]
   },
   {
     "id": "site-020",
@@ -758,7 +1091,11 @@
     "title": "曽根遺跡",
     "url": "sites/site-023.html",
     "category": "遺跡図鑑",
-    "terms": "長野県諏訪市 縄文 そねいせき 今は湖の底にある、縄文の初めの遺跡。"
+    "terms": "長野県諏訪市 縄文 そねいせき 今は湖の底にある、縄文の初めの遺跡。",
+    "keywords": [
+      "縄文時代",
+      "採集"
+    ]
   },
   {
     "id": "site-024",
@@ -772,21 +1109,31 @@
     "title": "吉野ヶ里遺跡",
     "url": "sites/site-025.html",
     "category": "遺跡図鑑",
-    "terms": "佐賀県吉野ヶ里町・神埼市 弥生 よしのがりいせき 長い時間をかけて大きくなった環壕集落。"
+    "terms": "佐賀県吉野ヶ里町・神埼市 弥生 よしのがりいせき 長い時間をかけて大きくなった環壕集落。",
+    "keywords": [
+      "弥生時代"
+    ]
   },
   {
     "id": "site-026",
     "title": "原の辻遺跡",
     "url": "sites/site-026.html",
     "category": "遺跡図鑑",
-    "terms": "長崎県壱岐市 弥生 はるのつじいせき 島の交流と、海を渡る人々の拠点。"
+    "terms": "長崎県壱岐市 弥生 はるのつじいせき 島の交流と、海を渡る人々の拠点。",
+    "keywords": [
+      "環濠集落"
+    ]
   },
   {
     "id": "site-027",
     "title": "唐古・鍵遺跡",
     "url": "sites/site-027.html",
     "category": "遺跡図鑑",
-    "terms": "奈良県田原本町 弥生 からこ・かぎいせき 土器の絵から、建物の姿を考える。"
+    "terms": "奈良県田原本町 弥生 からこ・かぎいせき 土器の絵から、建物の姿を考える。",
+    "keywords": [
+      "環濠集落",
+      "青銅器"
+    ]
   },
   {
     "id": "page-site-028",
@@ -794,7 +1141,11 @@
     "url": "sites/site-028.html",
     "category": "遺跡図鑑",
     "reading": "さとはまかいづか",
-    "area": "宮城県東松島市"
+    "area": "宮城県東松島市",
+    "keywords": [
+      "骨角器",
+      "土器"
+    ]
   },
   {
     "id": "page-site-029",
@@ -834,7 +1185,11 @@
     "url": "sites/site-033.html",
     "category": "遺跡図鑑",
     "reading": "みずこかいづか",
-    "area": "埼玉県富士見市"
+    "area": "埼玉県富士見市",
+    "keywords": [
+      "土器",
+      "石器"
+    ]
   },
   {
     "id": "page-site-034",
@@ -842,7 +1197,12 @@
     "url": "sites/site-034.html",
     "category": "遺跡図鑑",
     "reading": "おおもりかいづか",
-    "area": "東京都品川区・大田区"
+    "area": "東京都品川区・大田区",
+    "keywords": [
+      "エドワード・S・モース",
+      "土器",
+      "石器"
+    ]
   },
   {
     "id": "page-site-035",
@@ -882,7 +1242,11 @@
     "url": "sites/site-039.html",
     "category": "遺跡図鑑",
     "reading": "ささやまいせき",
-    "area": "新潟県十日町市"
+    "area": "新潟県十日町市",
+    "keywords": [
+      "縄文時代",
+      "石器"
+    ]
   },
   {
     "id": "page-site-040",
@@ -890,7 +1254,10 @@
     "url": "sites/site-040.html",
     "category": "遺跡図鑑",
     "reading": "まわきいせき",
-    "area": "石川県能登町"
+    "area": "石川県能登町",
+    "keywords": [
+      "縄文時代"
+    ]
   },
   {
     "id": "page-site-041",
@@ -898,7 +1265,10 @@
     "url": "sites/site-041.html",
     "category": "遺跡図鑑",
     "reading": "とりはまかいづか",
-    "area": "福井県若狭町"
+    "area": "福井県若狭町",
+    "keywords": [
+      "土器"
+    ]
   },
   {
     "id": "page-site-042",
@@ -906,7 +1276,11 @@
     "url": "sites/site-042.html",
     "category": "遺跡図鑑",
     "reading": "いどじりいせき",
-    "area": "長野県富士見町"
+    "area": "長野県富士見町",
+    "keywords": [
+      "井戸尻考古館",
+      "石器"
+    ]
   },
   {
     "id": "page-site-043",
@@ -922,7 +1296,10 @@
     "url": "sites/site-044.html",
     "category": "遺跡図鑑",
     "reading": "あらきじんじゃいせき",
-    "area": "岐阜県高山市"
+    "area": "岐阜県高山市",
+    "keywords": [
+      "竪穴建物"
+    ]
   },
   {
     "id": "page-site-045",
@@ -946,7 +1323,11 @@
     "url": "sites/site-047.html",
     "category": "遺跡図鑑",
     "reading": "あまいせき",
-    "area": "大阪府高槻市"
+    "area": "大阪府高槻市",
+    "keywords": [
+      "土器",
+      "水路"
+    ]
   },
   {
     "id": "page-site-048",
@@ -962,7 +1343,11 @@
     "url": "sites/site-049.html",
     "category": "遺跡図鑑",
     "reading": "いたづけいせき",
-    "area": "福岡県福岡市"
+    "area": "福岡県福岡市",
+    "keywords": [
+      "環濠集落",
+      "石包丁"
+    ]
   },
   {
     "id": "page-site-050",
@@ -970,7 +1355,12 @@
     "url": "sites/site-050.html",
     "category": "遺跡図鑑",
     "reading": "すぐおかもといせき",
-    "area": "福岡県春日市"
+    "area": "福岡県春日市",
+    "keywords": [
+      "甕棺墓",
+      "遺構",
+      "遺物"
+    ]
   },
   {
     "id": "page-site-051",
@@ -978,7 +1368,10 @@
     "url": "sites/site-051.html",
     "category": "遺跡図鑑",
     "reading": "ひらばるいせき",
-    "area": "福岡県糸島市"
+    "area": "福岡県糸島市",
+    "keywords": [
+      "銅鏡"
+    ]
   },
   {
     "id": "page-site-052",
@@ -986,7 +1379,12 @@
     "url": "sites/site-052.html",
     "category": "遺跡図鑑",
     "reading": "にしのまえいせき",
-    "area": "山形県舟形町"
+    "area": "山形県舟形町",
+    "keywords": [
+      "土偶",
+      "土器",
+      "石器"
+    ]
   },
   {
     "id": "page-site-053",
@@ -1010,7 +1408,10 @@
     "url": "sites/site-055.html",
     "category": "遺跡図鑑",
     "reading": "さくらまちいせき",
-    "area": "富山県小矢部市"
+    "area": "富山県小矢部市",
+    "keywords": [
+      "縄文時代"
+    ]
   },
   {
     "id": "page-site-056",
@@ -1018,7 +1419,10 @@
     "url": "sites/site-056.html",
     "category": "遺跡図鑑",
     "reading": "しゃかどういせき",
-    "area": "山梨県笛吹市・甲州市"
+    "area": "山梨県笛吹市・甲州市",
+    "keywords": [
+      "土器"
+    ]
   },
   {
     "id": "page-site-057",
@@ -1026,7 +1430,10 @@
     "url": "sites/site-057.html",
     "category": "遺跡図鑑",
     "reading": "かいがらやまかいづか",
-    "area": "愛知県清須市"
+    "area": "愛知県清須市",
+    "keywords": [
+      "遺跡"
+    ]
   },
   {
     "id": "page-site-058",
@@ -1034,7 +1441,10 @@
     "url": "sites/site-058.html",
     "category": "遺跡図鑑",
     "reading": "てんぱくいせき",
-    "area": "三重県松阪市"
+    "area": "三重県松阪市",
+    "keywords": [
+      "土器"
+    ]
   },
   {
     "id": "page-site-059",
@@ -1042,7 +1452,10 @@
     "url": "sites/site-059.html",
     "category": "遺跡図鑑",
     "reading": "だいなかのこみなみいせき",
-    "area": "滋賀県近江八幡市（旧安土町）"
+    "area": "滋賀県近江八幡市（旧安土町）",
+    "keywords": [
+      "弥生時代"
+    ]
   },
   {
     "id": "page-site-060",
@@ -1050,7 +1463,11 @@
     "url": "sites/site-060.html",
     "category": "遺跡図鑑",
     "reading": "くわがいしもいせき",
-    "area": "京都府舞鶴市"
+    "area": "京都府舞鶴市",
+    "keywords": [
+      "土器",
+      "石器"
+    ]
   },
   {
     "id": "page-site-061",
@@ -1058,7 +1475,10 @@
     "url": "sites/site-061.html",
     "category": "遺跡図鑑",
     "reading": "なるかみかいづか",
-    "area": "和歌山県和歌山市"
+    "area": "和歌山県和歌山市",
+    "keywords": [
+      "石器"
+    ]
   },
   {
     "id": "page-site-062",
@@ -1066,7 +1486,12 @@
     "url": "sites/site-062.html",
     "category": "遺跡図鑑",
     "reading": "あおやかみじちいせき",
-    "area": "鳥取県鳥取市"
+    "area": "鳥取県鳥取市",
+    "keywords": [
+      "掘立柱建物",
+      "骨角器",
+      "貝塚"
+    ]
   },
   {
     "id": "page-site-063",
@@ -1074,7 +1499,13 @@
     "url": "sites/site-063.html",
     "category": "遺跡図鑑",
     "reading": "こうじんだにいせき",
-    "area": "島根県出雲市"
+    "area": "島根県出雲市",
+    "keywords": [
+      "青銅器",
+      "銅剣",
+      "銅矛",
+      "銅鐸"
+    ]
   },
   {
     "id": "page-site-064",
@@ -1082,7 +1513,11 @@
     "url": "sites/site-064.html",
     "category": "遺跡図鑑",
     "reading": "つしまいせき",
-    "area": "岡山県岡山市"
+    "area": "岡山県岡山市",
+    "keywords": [
+      "弥生時代",
+      "稲作"
+    ]
   },
   {
     "id": "page-site-065",
@@ -1098,7 +1533,12 @@
     "url": "sites/site-066.html",
     "category": "遺跡図鑑",
     "reading": "しゅうでやまいせき",
-    "area": "香川県三豊市"
+    "area": "香川県三豊市",
+    "keywords": [
+      "弥生時代",
+      "土器",
+      "石器"
+    ]
   },
   {
     "id": "page-site-067",
@@ -1106,7 +1546,10 @@
     "url": "sites/site-067.html",
     "category": "遺跡図鑑",
     "reading": "かみくろいわいわかげいせき",
-    "area": "愛媛県久万高原町"
+    "area": "愛媛県久万高原町",
+    "keywords": [
+      "土器"
+    ]
   },
   {
     "id": "page-site-068",
@@ -1114,7 +1557,11 @@
     "url": "sites/site-068.html",
     "category": "遺跡図鑑",
     "reading": "いとくいせきぐん",
-    "area": "高知県土佐市"
+    "area": "高知県土佐市",
+    "keywords": [
+      "土偶",
+      "土器"
+    ]
   },
   {
     "id": "page-site-069",
@@ -1122,7 +1569,13 @@
     "url": "sites/site-069.html",
     "category": "遺跡図鑑",
     "reading": "うえのはらいせき",
-    "area": "鹿児島県霧島市"
+    "area": "鹿児島県霧島市",
+    "keywords": [
+      "土偶",
+      "土器",
+      "石器",
+      "耳飾"
+    ]
   },
   {
     "id": "page-site-070",
@@ -1138,7 +1591,12 @@
     "url": "sites/site-071.html",
     "category": "遺跡図鑑",
     "reading": "やのいせき",
-    "area": "徳島県徳島市"
+    "area": "徳島県徳島市",
+    "keywords": [
+      "弥生時代",
+      "縄文時代",
+      "銅鐸"
+    ]
   },
   {
     "id": "page-site-072",
@@ -1146,7 +1604,10 @@
     "url": "sites/site-072.html",
     "category": "遺跡図鑑",
     "reading": "よせくらいわかげいせき",
-    "area": "広島県庄原市"
+    "area": "広島県庄原市",
+    "keywords": [
+      "縄文時代"
+    ]
   },
   {
     "id": "page-site-073",
@@ -1162,7 +1623,11 @@
     "url": "sites/site-074.html",
     "category": "遺跡図鑑",
     "reading": "もとのばるいせき",
-    "area": "宮崎県宮崎市"
+    "area": "宮崎県宮崎市",
+    "keywords": [
+      "掘立柱建物",
+      "縄文時代"
+    ]
   },
   {
     "id": "page-site-075",
@@ -1170,7 +1635,11 @@
     "url": "sites/site-075.html",
     "category": "遺跡図鑑",
     "reading": "あだか・くろばしかいづか",
-    "area": "熊本県熊本市"
+    "area": "熊本県熊本市",
+    "keywords": [
+      "土器",
+      "石器"
+    ]
   },
   {
     "id": "page-site-076",
@@ -1178,7 +1647,11 @@
     "url": "sites/site-076.html",
     "category": "遺跡図鑑",
     "reading": "ふくいどうくつ",
-    "area": "長崎県佐世保市"
+    "area": "長崎県佐世保市",
+    "keywords": [
+      "旧石器時代",
+      "縄文時代"
+    ]
   },
   {
     "id": "page-site-077",
@@ -1186,7 +1659,10 @@
     "url": "sites/site-077.html",
     "category": "遺跡図鑑",
     "reading": "なばたけいせき",
-    "area": "佐賀県唐津市"
+    "area": "佐賀県唐津市",
+    "keywords": [
+      "炭化米"
+    ]
   },
   {
     "id": "page-site-078",
@@ -1194,7 +1670,11 @@
     "url": "sites/site-078.html",
     "category": "遺跡図鑑",
     "reading": "まきむくいせき",
-    "area": "奈良県桜井市"
+    "area": "奈良県桜井市",
+    "keywords": [
+      "掘立柱建物",
+      "土器"
+    ]
   },
   {
     "id": "page-site-079",
@@ -1202,7 +1682,11 @@
     "url": "sites/site-079.html",
     "category": "遺跡図鑑",
     "reading": "たのいせき",
-    "area": "兵庫県尼崎市・伊丹市"
+    "area": "兵庫県尼崎市・伊丹市",
+    "keywords": [
+      "弥生時代",
+      "管玉"
+    ]
   },
   {
     "id": "page-site-080",
@@ -1210,7 +1694,12 @@
     "url": "sites/site-080.html",
     "category": "遺跡図鑑",
     "reading": "ひがしならいせき",
-    "area": "大阪府茨木市"
+    "area": "大阪府茨木市",
+    "keywords": [
+      "弥生時代",
+      "銅鐸",
+      "鋳型"
+    ]
   },
   {
     "id": "page-site-081",
@@ -1218,7 +1707,11 @@
     "url": "sites/site-081.html",
     "category": "遺跡図鑑",
     "reading": "ごりょうかいづか",
-    "area": "熊本県熊本市"
+    "area": "熊本県熊本市",
+    "keywords": [
+      "土偶",
+      "土器"
+    ]
   },
   {
     "id": "page-site-082",
@@ -1234,7 +1727,10 @@
     "url": "sites/site-083.html",
     "category": "遺跡図鑑",
     "reading": "むきばんだいせき",
-    "area": "鳥取県米子市・大山町"
+    "area": "鳥取県米子市・大山町",
+    "keywords": [
+      "掘立柱建物"
+    ]
   },
   {
     "id": "page-site-084",
@@ -1242,7 +1738,15 @@
     "url": "sites/site-084.html",
     "category": "遺跡図鑑",
     "reading": "しもなかいせき",
-    "area": "宮崎県宮崎市"
+    "area": "宮崎県宮崎市",
+    "keywords": [
+      "旧石器時代",
+      "弥生時代",
+      "竪穴建物",
+      "石包丁",
+      "勾玉",
+      "土器"
+    ]
   },
   {
     "id": "page-site-085",
@@ -1250,7 +1754,10 @@
     "url": "sites/site-085.html",
     "category": "遺跡図鑑",
     "reading": "おしょろかんじょうれっせき",
-    "area": "北海道小樽市"
+    "area": "北海道小樽市",
+    "keywords": [
+      "遺構"
+    ]
   },
   {
     "id": "page-site-086",
@@ -1258,7 +1765,10 @@
     "url": "sites/site-086.html",
     "category": "遺跡図鑑",
     "reading": "じちんやまかんじょうれっせき",
-    "area": "北海道小樽市"
+    "area": "北海道小樽市",
+    "keywords": [
+      "忍路環状列石"
+    ]
   },
   {
     "id": "page-site-087",
@@ -1266,7 +1776,10 @@
     "url": "sites/site-087.html",
     "category": "遺跡図鑑",
     "reading": "かばやまいせき",
-    "area": "岩手県北上市"
+    "area": "岩手県北上市",
+    "keywords": [
+      "遺構"
+    ]
   },
   {
     "id": "page-site-088",
@@ -1282,7 +1795,11 @@
     "url": "sites/site-089.html",
     "category": "遺跡図鑑",
     "reading": "じぞうでんいせき",
-    "area": "秋田県秋田市"
+    "area": "秋田県秋田市",
+    "keywords": [
+      "旧石器時代",
+      "弥生時代"
+    ]
   },
   {
     "id": "page-site-090",
@@ -1290,7 +1807,11 @@
     "url": "sites/site-090.html",
     "category": "遺跡図鑑",
     "reading": "さんのうがこいいせき",
-    "area": "宮城県栗原市"
+    "area": "宮城県栗原市",
+    "keywords": [
+      "土器",
+      "石器"
+    ]
   },
   {
     "id": "page-site-091",
@@ -1298,7 +1819,12 @@
     "url": "sites/site-091.html",
     "category": "遺跡図鑑",
     "reading": "てらのひがしいせき",
-    "area": "栃木県小山市"
+    "area": "栃木県小山市",
+    "keywords": [
+      "縄文時代",
+      "盛土",
+      "遺構"
+    ]
   },
   {
     "id": "page-site-092",
@@ -1314,7 +1840,12 @@
     "url": "sites/site-093.html",
     "category": "遺跡図鑑",
     "reading": "しんぷくじかいづか",
-    "area": "埼玉県さいたま市"
+    "area": "埼玉県さいたま市",
+    "keywords": [
+      "土偶",
+      "土器",
+      "石器"
+    ]
   },
   {
     "id": "page-site-094",
@@ -1322,7 +1853,11 @@
     "url": "sites/site-094.html",
     "category": "遺跡図鑑",
     "reading": "おおつか・さいかちどいせき",
-    "area": "神奈川県横浜市"
+    "area": "神奈川県横浜市",
+    "keywords": [
+      "方形周溝墓",
+      "盛土"
+    ]
   },
   {
     "id": "page-site-095",
@@ -1330,7 +1865,11 @@
     "url": "sites/site-095.html",
     "category": "遺跡図鑑",
     "reading": "しじみづかいせき",
-    "area": "静岡県浜松市"
+    "area": "静岡県浜松市",
+    "keywords": [
+      "骨角器",
+      "土器"
+    ]
   },
   {
     "id": "page-site-096",
@@ -1338,7 +1877,10 @@
     "url": "sites/site-096.html",
     "category": "遺跡図鑑",
     "reading": "ちかもりいせき",
-    "area": "石川県金沢市"
+    "area": "石川県金沢市",
+    "keywords": [
+      "遺構"
+    ]
   },
   {
     "id": "page-site-097",
@@ -1354,7 +1896,10 @@
     "url": "sites/site-098.html",
     "category": "遺跡図鑑",
     "reading": "かもいわくらいせき",
-    "area": "島根県雲南市"
+    "area": "島根県雲南市",
+    "keywords": [
+      "荒神谷遺跡"
+    ]
   },
   {
     "id": "page-site-099",
@@ -1362,7 +1907,10 @@
     "url": "sites/site-099.html",
     "category": "遺跡図鑑",
     "reading": "ひがしみょういせき",
-    "area": "佐賀県佐賀市"
+    "area": "佐賀県佐賀市",
+    "keywords": [
+      "貝塚"
+    ]
   },
   {
     "id": "page-site-100",
@@ -1370,7 +1918,11 @@
     "url": "sites/site-100.html",
     "category": "遺跡図鑑",
     "reading": "おぎどうかいづか",
-    "area": "沖縄県北中城村"
+    "area": "沖縄県北中城村",
+    "keywords": [
+      "土器",
+      "石器"
+    ]
   },
   {
     "id": "page-object-001",
@@ -1386,7 +1938,11 @@
     "url": "objects/object-002.html",
     "category": "出土品図鑑",
     "reading": "かめんのめがみ",
-    "area": "長野県茅野市・中ッ原遺跡"
+    "area": "長野県茅野市・中ッ原遺跡",
+    "keywords": [
+      "土偶",
+      "遺跡"
+    ]
   },
   {
     "id": "page-object-003",
@@ -1394,7 +1950,11 @@
     "url": "objects/object-003.html",
     "category": "出土品図鑑",
     "reading": "じょうもんのめがみ",
-    "area": "山形県舟形町・西ノ前遺跡"
+    "area": "山形県舟形町・西ノ前遺跡",
+    "keywords": [
+      "西ノ前遺跡",
+      "土偶"
+    ]
   },
   {
     "id": "page-object-004",
@@ -1410,7 +1970,10 @@
     "url": "objects/object-005.html",
     "category": "出土品図鑑",
     "reading": "がっしょうどぐう",
-    "area": "青森県八戸市・風張1遺跡"
+    "area": "青森県八戸市・風張1遺跡",
+    "keywords": [
+      "遺跡"
+    ]
   },
   {
     "id": "page-object-006",
@@ -1426,7 +1989,10 @@
     "url": "objects/object-007.html",
     "category": "出土品図鑑",
     "reading": "ひがしみょういせきしゅつどあみかご",
-    "area": "佐賀県佐賀市・東名遺跡"
+    "area": "佐賀県佐賀市・東名遺跡",
+    "keywords": [
+      "貝塚"
+    ]
   },
   {
     "id": "page-object-008",
@@ -1442,7 +2008,10 @@
     "url": "objects/object-009.html",
     "category": "出土品図鑑",
     "reading": "きんいん（かんのわのなのこくおう）",
-    "area": "福岡県福岡市・志賀島で発見されたと伝わる"
+    "area": "福岡県福岡市・志賀島で発見されたと伝わる",
+    "keywords": [
+      "福岡市博物館"
+    ]
   },
   {
     "id": "page-object-010",
@@ -1466,7 +2035,10 @@
     "url": "objects/object-012.html",
     "category": "出土品図鑑",
     "reading": "どばん",
-    "area": "青森県八戸市・荒谷遺跡"
+    "area": "青森県八戸市・荒谷遺跡",
+    "keywords": [
+      "九州国立博物館"
+    ]
   },
   {
     "id": "page-object-013",
@@ -1482,7 +2054,10 @@
     "url": "objects/object-014.html",
     "category": "出土品図鑑",
     "reading": "せきぼう",
-    "area": "東京都国立市・緑川東遺跡"
+    "area": "東京都国立市・緑川東遺跡",
+    "keywords": [
+      "遺構"
+    ]
   },
   {
     "id": "page-object-015",
@@ -1490,7 +2065,10 @@
     "url": "objects/object-015.html",
     "category": "出土品図鑑",
     "reading": "せっかん",
-    "area": "東日本（詳細な出土地は掲載資料に記載なし）"
+    "area": "東日本（詳細な出土地は掲載資料に記載なし）",
+    "keywords": [
+      "九州国立博物館"
+    ]
   },
   {
     "id": "page-object-016",
@@ -1498,7 +2076,10 @@
     "url": "objects/object-016.html",
     "category": "出土品図鑑",
     "reading": "いしさじ",
-    "area": "青森県弘前市・十腰内"
+    "area": "青森県弘前市・十腰内",
+    "keywords": [
+      "石器"
+    ]
   },
   {
     "id": "page-object-017",
@@ -1522,7 +2103,10 @@
     "url": "objects/object-019.html",
     "category": "出土品図鑑",
     "reading": "かりんばいせきしゅつどうるしせいそうしんぐ",
-    "area": "北海道恵庭市・カリンバ遺跡"
+    "area": "北海道恵庭市・カリンバ遺跡",
+    "keywords": [
+      "耳飾"
+    ]
   },
   {
     "id": "page-object-020",
@@ -1530,7 +2114,11 @@
     "url": "objects/object-020.html",
     "category": "出土品図鑑",
     "reading": "ところがわかこういせきぼこうしゅつどひん",
-    "area": "北海道北見市・常呂川河口遺跡"
+    "area": "北海道北見市・常呂川河口遺跡",
+    "keywords": [
+      "土器",
+      "石器"
+    ]
   },
   {
     "id": "page-object-021",
@@ -1546,7 +2134,10 @@
     "url": "objects/object-022.html",
     "category": "出土品図鑑",
     "reading": "さけのみばいせきしゅつどどきぐん",
-    "area": "山梨県北杜市・酒呑場遺跡"
+    "area": "山梨県北杜市・酒呑場遺跡",
+    "keywords": [
+      "石器"
+    ]
   },
   {
     "id": "page-object-023",
@@ -1578,7 +2169,11 @@
     "url": "objects/object-026.html",
     "category": "出土品図鑑",
     "reading": "なかざといせきしゅつどもくせいのうぐ・せっき",
-    "area": "神奈川県小田原市・中里遺跡"
+    "area": "神奈川県小田原市・中里遺跡",
+    "keywords": [
+      "磨製石斧",
+      "土器"
+    ]
   },
   {
     "id": "page-object-027",
@@ -1586,7 +2181,10 @@
     "url": "objects/object-027.html",
     "category": "出土品図鑑",
     "reading": "あさひいせきしゅつどえんそうつきどき・かんれんしりょう",
-    "area": "愛知県清須市周辺・朝日遺跡"
+    "area": "愛知県清須市周辺・朝日遺跡",
+    "keywords": [
+      "青銅器"
+    ]
   },
   {
     "id": "page-object-028",
@@ -1618,7 +2216,10 @@
     "url": "objects/object-031.html",
     "category": "出土品図鑑",
     "reading": "どうたく",
-    "area": "和歌山県みなべ町・西本庄"
+    "area": "和歌山県みなべ町・西本庄",
+    "keywords": [
+      "弥生時代"
+    ]
   },
   {
     "id": "page-object-032",
@@ -1626,7 +2227,11 @@
     "url": "objects/object-032.html",
     "category": "出土品図鑑",
     "reading": "なかぼそがたどうほこ",
-    "area": "香川県善通寺市・瓦谷"
+    "area": "香川県善通寺市・瓦谷",
+    "keywords": [
+      "銅剣",
+      "青銅器"
+    ]
   },
   {
     "id": "page-object-033",
@@ -1690,7 +2295,12 @@
     "url": "objects/object-040.html",
     "category": "出土品図鑑",
     "reading": "といかいづかしゅつどこっかくき・かんれんしりょう",
-    "area": "北海道函館市・戸井貝塚"
+    "area": "北海道函館市・戸井貝塚",
+    "keywords": [
+      "土器",
+      "石器",
+      "釣針"
+    ]
   },
   {
     "id": "page-object-041",
@@ -1698,7 +2308,12 @@
     "url": "objects/object-041.html",
     "category": "出土品図鑑",
     "reading": "いりえかいづかしゅつどこっかくがかいせいひん",
-    "area": "北海道洞爺湖町・入江貝塚"
+    "area": "北海道洞爺湖町・入江貝塚",
+    "keywords": [
+      "管玉",
+      "釣針",
+      "銛頭"
+    ]
   },
   {
     "id": "page-object-042",
@@ -1706,7 +2321,11 @@
     "url": "objects/object-042.html",
     "category": "出土品図鑑",
     "reading": "せきぞくぐん",
-    "area": "青森県むつ市大畑町ほか"
+    "area": "青森県むつ市大畑町ほか",
+    "keywords": [
+      "九州国立博物館",
+      "土偶"
+    ]
   },
   {
     "id": "page-object-043",
@@ -1738,7 +2357,10 @@
     "url": "objects/object-046.html",
     "category": "出土品図鑑",
     "reading": "おじめがたたいしゅのはへん",
-    "area": "青森県五戸町切谷内タキヤ"
+    "area": "青森県五戸町切谷内タキヤ",
+    "keywords": [
+      "翡翠"
+    ]
   },
   {
     "id": "page-object-047",
@@ -1754,7 +2376,10 @@
     "url": "objects/object-048.html",
     "category": "出土品図鑑",
     "reading": "まるきぶね",
-    "area": "千葉県匝瑳市・栗山川周辺"
+    "area": "千葉県匝瑳市・栗山川周辺",
+    "keywords": [
+      "土器"
+    ]
   },
   {
     "id": "page-object-049",
@@ -1778,7 +2403,10 @@
     "url": "objects/object-051.html",
     "category": "出土品図鑑",
     "reading": "とろいせきしゅつどのうこうぐ・けんちくぶざい",
-    "area": "静岡県静岡市・登呂遺跡"
+    "area": "静岡県静岡市・登呂遺跡",
+    "keywords": [
+      "土器"
+    ]
   },
   {
     "id": "page-object-052",
@@ -1786,7 +2414,10 @@
     "url": "objects/object-052.html",
     "category": "出土品図鑑",
     "reading": "せきさいつぼ",
-    "area": "三重県明和町金剛坂"
+    "area": "三重県明和町金剛坂",
+    "keywords": [
+      "土器"
+    ]
   },
   {
     "id": "page-object-053",
@@ -1826,7 +2457,10 @@
     "url": "objects/object-057.html",
     "category": "出土品図鑑",
     "reading": "さくらがおかしゅつどどうか",
-    "area": "兵庫県神戸市灘区桜ヶ丘"
+    "area": "兵庫県神戸市灘区桜ヶ丘",
+    "keywords": [
+      "青銅器"
+    ]
   },
   {
     "id": "page-object-058",
@@ -1898,7 +2532,11 @@
     "url": "objects/object-066.html",
     "category": "出土品図鑑",
     "reading": "まくまえいせきしゅつどひん",
-    "area": "岩手県一戸町・蒔前遺跡"
+    "area": "岩手県一戸町・蒔前遺跡",
+    "keywords": [
+      "土器",
+      "石器"
+    ]
   },
   {
     "id": "page-object-067",
@@ -1914,7 +2552,12 @@
     "url": "objects/object-068.html",
     "category": "出土品図鑑",
     "reading": "こうじんだにいせきしゅつどせいどうきぐん",
-    "area": "島根県出雲市・荒神谷遺跡"
+    "area": "島根県出雲市・荒神谷遺跡",
+    "keywords": [
+      "銅剣",
+      "銅矛",
+      "銅鐸"
+    ]
   },
   {
     "id": "page-object-069",
@@ -1954,7 +2597,10 @@
     "url": "objects/object-073.html",
     "category": "出土品図鑑",
     "reading": "ないこうかもんきょう",
-    "area": "福岡県筑前町東小田峰"
+    "area": "福岡県筑前町東小田峰",
+    "keywords": [
+      "銅鏡"
+    ]
   },
   {
     "id": "page-object-074",
@@ -1970,7 +2616,10 @@
     "url": "objects/object-075.html",
     "category": "出土品図鑑",
     "reading": "いばいせきぐんしゅつどもっこう",
-    "area": "静岡県浜松市・伊場遺跡群"
+    "area": "静岡県浜松市・伊場遺跡群",
+    "keywords": [
+      "土器"
+    ]
   },
   {
     "id": "page-object-076",
@@ -1986,7 +2635,10 @@
     "url": "objects/object-077.html",
     "category": "出土品図鑑",
     "reading": "ゆうきゃくいしざら",
-    "area": "青森県むつ市田名部二又・松山町"
+    "area": "青森県むつ市田名部二又・松山町",
+    "keywords": [
+      "九州国立博物館"
+    ]
   },
   {
     "id": "page-object-078",
@@ -2002,7 +2654,10 @@
     "url": "objects/object-079.html",
     "category": "出土品図鑑",
     "reading": "どうぶつがたどせいひん",
-    "area": "岩手県葛巻町江刈五日市"
+    "area": "岩手県葛巻町江刈五日市",
+    "keywords": [
+      "九州国立博物館"
+    ]
   },
   {
     "id": "page-object-080",
@@ -2018,7 +2673,11 @@
     "url": "objects/object-081.html",
     "category": "出土品図鑑",
     "reading": "のうまんかみこかいづかしゅつどどうぶつがたどせいひん",
-    "area": "千葉県市原市・能満上小貝塚"
+    "area": "千葉県市原市・能満上小貝塚",
+    "keywords": [
+      "土偶",
+      "土版"
+    ]
   },
   {
     "id": "page-object-082",
@@ -2034,7 +2693,10 @@
     "url": "objects/object-083.html",
     "category": "出土品図鑑",
     "reading": "おしがたもんはちがたどき",
-    "area": "福岡県久留米市荒木町（伝出土地）"
+    "area": "福岡県久留米市荒木町（伝出土地）",
+    "keywords": [
+      "九州国立博物館"
+    ]
   },
   {
     "id": "page-object-084",
@@ -2050,7 +2712,10 @@
     "url": "objects/object-085.html",
     "category": "出土品図鑑",
     "reading": "あんどうじいせきしゅつどすいえんもんどき",
-    "area": "山梨県・安道寺遺跡"
+    "area": "山梨県・安道寺遺跡",
+    "keywords": [
+      "土坑"
+    ]
   },
   {
     "id": "page-object-086",
@@ -2098,7 +2763,10 @@
     "url": "objects/object-091.html",
     "category": "出土品図鑑",
     "reading": "けつじょうみみかざり",
-    "area": "青森県五戸町大窪・東通村浦野沢石持"
+    "area": "青森県五戸町大窪・東通村浦野沢石持",
+    "keywords": [
+      "九州国立博物館"
+    ]
   },
   {
     "id": "page-object-092",
@@ -2114,7 +2782,10 @@
     "url": "objects/object-093.html",
     "category": "出土品図鑑",
     "reading": "しとつもんのあるぼうすいしゃ",
-    "area": "関東地方に分布する型（個別出土地は公開目録未記載）"
+    "area": "関東地方に分布する型（個別出土地は公開目録未記載）",
+    "keywords": [
+      "九州国立博物館"
+    ]
   },
   {
     "id": "page-object-094",
@@ -2146,7 +2817,10 @@
     "url": "objects/object-097.html",
     "category": "出土品図鑑",
     "reading": "にぬりまけんがめ",
-    "area": "福岡県春日市岡本（伝出土地）"
+    "area": "福岡県春日市岡本（伝出土地）",
+    "keywords": [
+      "九州国立博物館"
+    ]
   },
   {
     "id": "page-object-098",
@@ -2154,7 +2828,11 @@
     "url": "objects/object-098.html",
     "category": "出土品図鑑",
     "reading": "たのいせきしゅつどどうけんいがた",
-    "area": "兵庫県尼崎市・田能遺跡"
+    "area": "兵庫県尼崎市・田能遺跡",
+    "keywords": [
+      "土器",
+      "土坑"
+    ]
   },
   {
     "id": "page-object-099",
@@ -2198,7 +2876,11 @@
     "title": "黒曜石の成分を地図につなぐ",
     "url": "themes/theme-004.html",
     "category": "テーマ別解説",
-    "reading": "こくようせきのせいぶんをちずにつなぐ"
+    "reading": "こくようせきのせいぶんをちずにつなぐ",
+    "keywords": [
+      "蛍光X線分析",
+      "縄文時代"
+    ]
   },
   {
     "id": "page-theme-005",
@@ -2275,14 +2957,21 @@
     "title": "水に浮かべて小さな種を見つける",
     "url": "themes/theme-015.html",
     "category": "テーマ別解説",
-    "reading": "みずにうかべてちいさなたねをみつける"
+    "reading": "みずにうかべてちいさなたねをみつける",
+    "keywords": [
+      "遺跡",
+      "炭化種実"
+    ]
   },
   {
     "id": "page-theme-016",
     "title": "動物の骨から道具と食料を分けて考える",
     "url": "themes/theme-016.html",
     "category": "テーマ別解説",
-    "reading": "どうぶつのほねからどうぐとしょくりょうをわけてかんがえる"
+    "reading": "どうぶつのほねからどうぐとしょくりょうをわけてかんがえる",
+    "keywords": [
+      "石川県埋蔵文化財センター"
+    ]
   },
   {
     "id": "page-theme-017",
@@ -2366,7 +3055,10 @@
     "title": "地図を重ねて集落の立地を考える",
     "url": "themes/theme-028.html",
     "category": "テーマ別解説",
-    "reading": "ちずをかさねてしゅうらくのりっちをかんがえる"
+    "reading": "ちずをかさねてしゅうらくのりっちをかんがえる",
+    "keywords": [
+      "遺跡"
+    ]
   },
   {
     "id": "page-theme-029",
@@ -2513,7 +3205,10 @@
     "title": "篠田謙一",
     "url": "researchers/researcher-019.html",
     "category": "研究者図鑑",
-    "reading": "しのだけんいち"
+    "reading": "しのだけんいち",
+    "keywords": [
+      "古代DNA"
+    ]
   },
   {
     "id": "page-researcher-020",
@@ -2527,7 +3222,10 @@
     "title": "山田康弘",
     "url": "researchers/researcher-021.html",
     "category": "研究者図鑑",
-    "reading": "やまだやすひろ"
+    "reading": "やまだやすひろ",
+    "keywords": [
+      "弥生時代"
+    ]
   },
   {
     "id": "page-researcher-022",
@@ -2569,7 +3267,10 @@
     "title": "武末純一",
     "url": "researchers/researcher-027.html",
     "category": "研究者図鑑",
-    "reading": "たけすえじゅんいち"
+    "reading": "たけすえじゅんいち",
+    "keywords": [
+      "土器"
+    ]
   },
   {
     "id": "page-researcher-028",
@@ -2604,14 +3305,22 @@
     "title": "函館市縄文文化交流センター",
     "url": "museums/museum-002.html",
     "category": "博物館図鑑",
-    "reading": "はこだてしじょうもんぶんかこうりゅうセンター"
+    "reading": "はこだてしじょうもんぶんかこうりゅうセンター",
+    "keywords": [
+      "土器",
+      "石器",
+      "遺跡"
+    ]
   },
   {
     "id": "page-museum-003",
     "title": "三内丸山遺跡センター（縄文時遊館）",
     "url": "museums/museum-003.html",
     "category": "博物館図鑑",
-    "reading": "さんないまるやまいせきセンター"
+    "reading": "さんないまるやまいせきセンター",
+    "keywords": [
+      "土偶"
+    ]
   },
   {
     "id": "page-museum-004",
@@ -2625,7 +3334,10 @@
     "title": "大湯ストーンサークル館",
     "url": "museums/museum-005.html",
     "category": "博物館図鑑",
-    "reading": "おおゆストーンサークルかん"
+    "reading": "おおゆストーンサークルかん",
+    "keywords": [
+      "遺跡"
+    ]
   },
   {
     "id": "page-museum-006",
@@ -2660,14 +3372,22 @@
     "title": "茅野市尖石縄文考古館",
     "url": "museums/museum-010.html",
     "category": "博物館図鑑",
-    "reading": "ちのしとがりいしじょうもんこうこかん"
+    "reading": "ちのしとがりいしじょうもんこうこかん",
+    "keywords": [
+      "尖石遺跡",
+      "土器",
+      "石器"
+    ]
   },
   {
     "id": "page-museum-011",
     "title": "山梨県立考古博物館",
     "url": "museums/museum-011.html",
     "category": "博物館図鑑",
-    "reading": "やまなしけんりつこうこはくぶつかん"
+    "reading": "やまなしけんりつこうこはくぶつかん",
+    "keywords": [
+      "遺跡"
+    ]
   },
   {
     "id": "page-museum-012",
@@ -2716,7 +3436,11 @@
     "title": "国立歴史民俗博物館",
     "url": "museums/museum-018.html",
     "category": "博物館図鑑",
-    "reading": "こくりつれきしみんぞくはくぶつかん"
+    "reading": "こくりつれきしみんぞくはくぶつかん",
+    "keywords": [
+      "水田稲作",
+      "石棒"
+    ]
   },
   {
     "id": "page-museum-019",
@@ -2765,7 +3489,10 @@
     "title": "長野県立歴史館",
     "url": "museums/museum-025.html",
     "category": "博物館図鑑",
-    "reading": "ながのけんりつれきしかん"
+    "reading": "ながのけんりつれきしかん",
+    "keywords": [
+      "遺跡"
+    ]
   },
   {
     "id": "page-museum-026",
@@ -2828,7 +3555,11 @@
     "title": "群馬県立歴史博物館",
     "url": "museums/museum-034.html",
     "category": "博物館図鑑",
-    "reading": "ぐんまけんりつれきしはくぶつかん"
+    "reading": "ぐんまけんりつれきしはくぶつかん",
+    "keywords": [
+      "土偶",
+      "耳飾"
+    ]
   },
   {
     "id": "page-museum-035",
@@ -2898,7 +3629,10 @@
     "title": "じょーもぴあ宮畑",
     "url": "museums/museum-044.html",
     "category": "博物館図鑑",
-    "reading": "じょーもぴあみやはた"
+    "reading": "じょーもぴあみやはた",
+    "keywords": [
+      "宮畑遺跡"
+    ]
   },
   {
     "id": "page-museum-045",
@@ -3647,7 +4381,11 @@
     "title": "土器が生まれた時、人は定住していたのか",
     "url": "unresolved/unresolved-001.html",
     "category": "未解決問題",
-    "reading": "どきがうまれたとき、ひとはていじゅうしていたのか"
+    "reading": "どきがうまれたとき、ひとはていじゅうしていたのか",
+    "keywords": [
+      "大平山元遺跡",
+      "旧石器時代"
+    ]
   },
   {
     "id": "page-unresolved-002",
@@ -3661,21 +4399,31 @@
     "title": "三内丸山の集落縮小は寒冷化だけが原因か",
     "url": "unresolved/unresolved-003.html",
     "category": "未解決問題",
-    "reading": "さんないまるやまのしゅうらくしゅくしょうはかんれいかだけがげんいんか"
+    "reading": "さんないまるやまのしゅうらくしゅくしょうはかんれいかだけがげんいんか",
+    "keywords": [
+      "三内丸山遺跡"
+    ]
   },
   {
     "id": "page-unresolved-004",
     "title": "犬を葬ったのは狩猟の仲間だったからか",
     "url": "unresolved/unresolved-004.html",
     "category": "未解決問題",
-    "reading": "いぬをほうむったのはしゅりょうのなかまだったからか"
+    "reading": "いぬをほうむったのはしゅりょうのなかまだったからか",
+    "keywords": [
+      "上黒岩岩陰遺跡",
+      "縄文時代"
+    ]
   },
   {
     "id": "page-unresolved-005",
     "title": "骨の傷で争いの少なさを測れるか",
     "url": "unresolved/unresolved-005.html",
     "category": "未解決問題",
-    "reading": "ほねのきずであらそいのすくなさをはかれるか"
+    "reading": "ほねのきずであらそいのすくなさをはかれるか",
+    "keywords": [
+      "縄文時代"
+    ]
   },
   {
     "id": "page-unresolved-006",
@@ -3696,21 +4444,30 @@
     "title": "三内丸山のクリ林は人が作ったのか",
     "url": "unresolved/unresolved-008.html",
     "category": "未解決問題",
-    "reading": "さんないまるやまのくりばやしはひとがつくったのか"
+    "reading": "さんないまるやまのくりばやしはひとがつくったのか",
+    "keywords": [
+      "三内丸山遺跡"
+    ]
   },
   {
     "id": "page-unresolved-009",
     "title": "漆の技術は列島で独自に生まれたのか",
     "url": "unresolved/unresolved-009.html",
     "category": "未解決問題",
-    "reading": "うるしのぎじゅつはれっとうでどくじにうまれたのか"
+    "reading": "うるしのぎじゅつはれっとうでどくじにうまれたのか",
+    "keywords": [
+      "鳥浜貝塚"
+    ]
   },
   {
     "id": "page-unresolved-010",
     "title": "土器にマメを埋め込んだのはなぜか",
     "url": "unresolved/unresolved-010.html",
     "category": "未解決問題",
-    "reading": "どきにまめをうめこんだのはなぜか"
+    "reading": "どきにまめをうめこんだのはなぜか",
+    "keywords": [
+      "遺跡"
+    ]
   },
   {
     "id": "page-unresolved-011",
@@ -3724,231 +4481,354 @@
     "title": "弥生の始まりを一つの年で決められるか",
     "url": "unresolved/unresolved-012.html",
     "category": "未解決問題",
-    "reading": "やよいのはじまりをひとつのとしできめられるか"
+    "reading": "やよいのはじまりをひとつのとしできめられるか",
+    "keywords": [
+      "国立歴史民俗博物館",
+      "炭素14",
+      "土器"
+    ]
   },
   {
     "id": "page-unresolved-013",
     "title": "塩は専門の作り手が生産していたのか",
     "url": "unresolved/unresolved-013.html",
     "category": "未解決問題",
-    "reading": "しおはせんもんのつくりてがせいさんしていたのか"
+    "reading": "しおはせんもんのつくりてがせいさんしていたのか",
+    "keywords": [
+      "土器",
+      "遺跡"
+    ]
   },
   {
     "id": "page-unresolved-014",
     "title": "神津島の黒曜石はだれが運んだのか",
     "url": "unresolved/unresolved-014.html",
     "category": "未解決問題",
-    "reading": "こうづしまのこくようせきはだれがはこんだのか"
+    "reading": "こうづしまのこくようせきはだれがはこんだのか",
+    "keywords": [
+      "縄文時代"
+    ]
   },
   {
     "id": "page-unresolved-015",
     "title": "抜歯の形は所属する集団を表したのか",
     "url": "unresolved/unresolved-015.html",
     "category": "未解決問題",
-    "reading": "ばっしのかたちはしょぞくするしゅうだんをあらわしたのか"
+    "reading": "ばっしのかたちはしょぞくするしゅうだんをあらわしたのか",
+    "keywords": [
+      "縄文時代",
+      "遺跡"
+    ]
   },
   {
     "id": "page-unresolved-016",
     "title": "ヒスイの玉は原石で旅をしたのか",
     "url": "unresolved/unresolved-016.html",
     "category": "未解決問題",
-    "reading": "ひすいのたまはげんせきでたびをしたのか"
+    "reading": "ひすいのたまはげんせきでたびをしたのか",
+    "keywords": [
+      "遺跡"
+    ]
   },
   {
     "id": "page-unresolved-017",
     "title": "環状列石は暦としても使われたのか",
     "url": "unresolved/unresolved-017.html",
     "category": "未解決問題",
-    "reading": "かんじょうれっせきはこよみとしてもつかわれたのか"
+    "reading": "かんじょうれっせきはこよみとしてもつかわれたのか",
+    "keywords": [
+      "大湯環状列石"
+    ]
   },
   {
     "id": "page-unresolved-018",
     "title": "貝塚の季節から一年の暮らしを復元できるか",
     "url": "unresolved/unresolved-018.html",
     "category": "未解決問題",
-    "reading": "かいづかのきせつからいちねんのくらしをふくげんできるか"
+    "reading": "かいづかのきせつからいちねんのくらしをふくげんできるか",
+    "keywords": [
+      "遺跡"
+    ]
   },
   {
     "id": "page-unresolved-019",
     "title": "土器の模様が似ていると人も移住したのか",
     "url": "unresolved/unresolved-019.html",
     "category": "未解決問題",
-    "reading": "どきのもようがにているとひともいじゅうしたのか"
+    "reading": "どきのもようがにているとひともいじゅうしたのか",
+    "keywords": [
+      "加曽利貝塚"
+    ]
   },
   {
     "id": "page-unresolved-020",
     "title": "登呂の水田はだれが管理したのか",
     "url": "unresolved/unresolved-020.html",
     "category": "未解決問題",
-    "reading": "とろのすいでんはだれがかんりしたのか"
+    "reading": "とろのすいでんはだれがかんりしたのか",
+    "keywords": [
+      "静岡市立登呂博物館"
+    ]
   },
   {
     "id": "page-unresolved-021",
     "title": "環濠はすべて戦いに備えた溝だったのか",
     "url": "unresolved/unresolved-021.html",
     "category": "未解決問題",
-    "reading": "かんごうはすべてたたかいにそなえたみぞだったのか"
+    "reading": "かんごうはすべてたたかいにそなえたみぞだったのか",
+    "keywords": [
+      "吉野ヶ里遺跡"
+    ]
   },
   {
     "id": "page-unresolved-022",
     "title": "鏡の破片はなぜ大切にされたのか",
     "url": "unresolved/unresolved-022.html",
     "category": "未解決問題",
-    "reading": "かがみのはへんはなぜたいせつにされたのか"
+    "reading": "かがみのはへんはなぜたいせつにされたのか",
+    "keywords": [
+      "遺跡",
+      "銅鏡"
+    ]
   },
   {
     "id": "page-unresolved-023",
     "title": "絹の服は弥生の身分を示す目印だったのか",
     "url": "unresolved/unresolved-023.html",
     "category": "未解決問題",
-    "reading": "きぬのふくはやよいのみぶんをしめすめじるしだったのか"
+    "reading": "きぬのふくはやよいのみぶんをしめすめじるしだったのか",
+    "keywords": [
+      "吉野ヶ里遺跡"
+    ]
   },
   {
     "id": "page-unresolved-024",
     "title": "丸木舟の形から海の航路は分かるのか",
     "url": "unresolved/unresolved-024.html",
     "category": "未解決問題",
-    "reading": "まるきぶねのかたちからうみのこうろはわかるのか"
+    "reading": "まるきぶねのかたちからうみのこうろはわかるのか",
+    "keywords": [
+      "遺跡"
+    ]
   },
   {
     "id": "page-unresolved-025",
     "title": "石棒はどんなまつりに使われたのか",
     "url": "unresolved/unresolved-025.html",
     "category": "未解決問題",
-    "reading": "せきぼうはどんなまつりにつかわれたのか"
+    "reading": "せきぼうはどんなまつりにつかわれたのか",
+    "keywords": [
+      "三内丸山遺跡",
+      "石器"
+    ]
   },
   {
     "id": "page-unresolved-026",
     "title": "三内丸山の六本柱は何のために立てられたのか",
     "url": "unresolved/unresolved-026.html",
     "category": "未解決問題",
-    "reading": "さんないまるやまのろっぽんばしらはなんのためにたてられたのか"
+    "reading": "さんないまるやまのろっぽんばしらはなんのためにたてられたのか",
+    "keywords": [
+      "三内丸山遺跡",
+      "柱穴"
+    ]
   },
   {
     "id": "page-unresolved-027",
     "title": "なぜ子どもと大人で墓の形を変えたのか",
     "url": "unresolved/unresolved-027.html",
     "category": "未解決問題",
-    "reading": "なぜこどもとおとなではかのかたちをかえたのか"
+    "reading": "なぜこどもとおとなではかのかたちをかえたのか",
+    "keywords": [
+      "三内丸山遺跡",
+      "弥生時代"
+    ]
   },
   {
     "id": "page-unresolved-028",
     "title": "水田に残った足跡から働いた人数は分かるのか",
     "url": "unresolved/unresolved-028.html",
     "category": "未解決問題",
-    "reading": "すいでんにのこったあしあとからはたらいたにんずうはわかるのか"
+    "reading": "すいでんにのこったあしあとからはたらいたにんずうはわかるのか",
+    "keywords": [
+      "山梨県立考古博物館",
+      "弥生時代",
+      "板付遺跡"
+    ]
   },
   {
     "id": "page-unresolved-029",
     "title": "貝の腕輪をたくさん着けた少女はどんな立場だったのか",
     "url": "unresolved/unresolved-029.html",
     "category": "未解決問題",
-    "reading": "かいのうでわをたくさんつけたしょうじょはどんなたちばだったのか"
+    "reading": "かいのうでわをたくさんつけたしょうじょはどんなたちばだったのか",
+    "keywords": [
+      "甕棺墓"
+    ]
   },
   {
     "id": "page-unresolved-030",
     "title": "縄文の盛土はごみ捨て場だったのか",
     "url": "unresolved/unresolved-030.html",
     "category": "未解決問題",
-    "reading": "じょうもんのもりどはごみすてばだったのか"
+    "reading": "じょうもんのもりどはごみすてばだったのか",
+    "keywords": [
+      "三内丸山遺跡",
+      "土偶"
+    ]
   },
   {
     "id": "page-world-001",
     "title": "チャタル・ヒュユクと縄文の集落",
     "url": "world/world-001.html",
     "category": "世界史比較",
-    "reading": "ちゃたるひゅゆくとじょうもんのしゅうらく"
+    "reading": "ちゃたるひゅゆくとじょうもんのしゅうらく",
+    "keywords": [
+      "石器"
+    ]
   },
   {
     "id": "page-world-002",
     "title": "ストーンヘンジと縄文の環状列石",
     "url": "world/world-002.html",
     "category": "世界史比較",
-    "reading": "すとーんへんじとじょうもんのかんじょうれっせき"
+    "reading": "すとーんへんじとじょうもんのかんじょうれっせき",
+    "keywords": [
+      "青銅器",
+      "石器",
+      "遺跡"
+    ]
   },
   {
     "id": "page-world-003",
     "title": "良渚の水利と弥生の水田",
     "url": "world/world-003.html",
     "category": "世界史比較",
-    "reading": "りょうしょのすいりとやよいのすいでん"
+    "reading": "りょうしょのすいりとやよいのすいでん",
+    "keywords": [
+      "板付遺跡",
+      "稲作"
+    ]
   },
   {
     "id": "page-world-004",
     "title": "ギョベクリ・テペと縄文の共同作業",
     "url": "world/world-004.html",
     "category": "世界史比較",
-    "reading": "ぎょべくりてぺとじょうもんのきょうどうさぎょう"
+    "reading": "ぎょべくりてぺとじょうもんのきょうどうさぎょう",
+    "keywords": [
+      "遺跡"
+    ]
   },
   {
     "id": "page-world-005",
     "title": "アルプスの湖畔集落と縄文の低湿地遺跡",
     "url": "world/world-005.html",
     "category": "世界史比較",
-    "reading": "あるぷすのこはんしゅうらくとじょうもんのていしっちいせき"
+    "reading": "あるぷすのこはんしゅうらくとじょうもんのていしっちいせき",
+    "keywords": [
+      "三内丸山遺跡"
+    ]
   },
   {
     "id": "page-world-006",
     "title": "ポヴァティ・ポイントと縄文の盛土",
     "url": "world/world-006.html",
     "category": "世界史比較",
-    "reading": "ぽゔぁてぃぽいんととじょうもんのもりど"
+    "reading": "ぽゔぁてぃぽいんととじょうもんのもりど",
+    "keywords": [
+      "三内丸山遺跡",
+      "土器"
+    ]
   },
   {
     "id": "page-world-007",
     "title": "朝鮮半島の支石墓と弥生の墓",
     "url": "world/world-007.html",
     "category": "世界史比較",
-    "reading": "ちょうせんはんとうのしせきぼとやよいのはか"
+    "reading": "ちょうせんはんとうのしせきぼとやよいのはか",
+    "keywords": [
+      "墳丘墓"
+    ]
   },
   {
     "id": "page-world-008",
     "title": "バーンチエンの金属器と弥生の道具",
     "url": "world/world-008.html",
     "category": "世界史比較",
-    "reading": "ばーんちえんのきんぞくきとやよいのどうぐ"
+    "reading": "ばーんちえんのきんぞくきとやよいのどうぐ",
+    "keywords": [
+      "弥生時代",
+      "青銅器",
+      "土器",
+      "石器",
+      "稲作",
+      "鉄器"
+    ]
   },
   {
     "id": "page-world-009",
     "title": "スカラ・ブレイと縄文の家",
     "url": "world/world-009.html",
     "category": "世界史比較",
-    "reading": "すからぶれいとじょうもんのいえ"
+    "reading": "すからぶれいとじょうもんのいえ",
+    "keywords": [
+      "掘立柱建物",
+      "竪穴建物"
+    ]
   },
   {
     "id": "page-world-010",
     "title": "カラルの広場と縄文の共同空間",
     "url": "world/world-010.html",
     "category": "世界史比較",
-    "reading": "からるのひろばとじょうもんのきょうどうくうかん"
+    "reading": "からるのひろばとじょうもんのきょうどうくうかん",
+    "keywords": [
+      "遺跡"
+    ]
   },
   {
     "id": "page-world-011",
     "title": "ドーラビーラの貯水と弥生の用水",
     "url": "world/world-011.html",
     "category": "世界史比較",
-    "reading": "どーらびーらのちょすいとやよいのようすい"
+    "reading": "どーらびーらのちょすいとやよいのようすい",
+    "keywords": [
+      "板付遺跡",
+      "水路"
+    ]
   },
   {
     "id": "page-world-012",
     "title": "チンチョーロの葬送と縄文の墓",
     "url": "world/world-012.html",
     "category": "世界史比較",
-    "reading": "ちんちょーろのそうそうとじょうもんのはか"
+    "reading": "ちんちょーろのそうそうとじょうもんのはか",
+    "keywords": [
+      "採集",
+      "遺跡"
+    ]
   },
   {
     "id": "page-world-013",
     "title": "マルタの石造建築と縄文のまつり",
     "url": "world/world-013.html",
     "category": "世界史比較",
-    "reading": "まるたのせきぞうけんちくとじょうもんのまつり"
+    "reading": "まるたのせきぞうけんちくとじょうもんのまつり",
+    "keywords": [
+      "大湯環状列石"
+    ]
   },
   {
     "id": "page-world-014",
     "title": "トロイの伝承と邪馬台国の考え方",
     "url": "world/world-014.html",
     "category": "世界史比較",
-    "reading": "とろいのでんしょうとやまたいこくのかんがえかた"
+    "reading": "とろいのでんしょうとやまたいこくのかんがえかた",
+    "keywords": [
+      "弥生時代",
+      "遺跡"
+    ]
   },
   {
     "id": "page-world-015",
@@ -3969,40 +4849,60 @@
     "title": "カホキアの中心集落と吉野ヶ里",
     "url": "world/world-017.html",
     "category": "世界史比較",
-    "reading": "かほきあのちゅうしんしゅうらくとよしのがり"
+    "reading": "かほきあのちゅうしんしゅうらくとよしのがり",
+    "keywords": [
+      "環壕集落"
+    ]
   },
   {
     "id": "page-world-018",
     "title": "ブルキナファソの製鉄と弥生の鉄器",
     "url": "world/world-018.html",
     "category": "世界史比較",
-    "reading": "ぶるきなふぁそのせいてつとやよいのてっき"
+    "reading": "ぶるきなふぁそのせいてつとやよいのてっき",
+    "keywords": [
+      "弥生時代",
+      "遺跡"
+    ]
   },
   {
     "id": "page-world-019",
     "title": "スピエンヌの石材採掘と縄文の交易",
     "url": "world/world-019.html",
     "category": "世界史比較",
-    "reading": "すぴえんぬのせきざいさいくつとじょうもんのこうえき"
+    "reading": "すぴえんぬのせきざいさいくつとじょうもんのこうえき",
+    "keywords": [
+      "黒曜石",
+      "石器"
+    ]
   },
   {
     "id": "page-world-020",
     "title": "チャコ文化と縄文の遠隔地交流",
     "url": "world/world-020.html",
     "category": "世界史比較",
-    "reading": "ちゃこぶんかとじょうもんのえんかくちこうりゅう"
+    "reading": "ちゃこぶんかとじょうもんのえんかくちこうりゅう",
+    "keywords": [
+      "黒曜石"
+    ]
   },
   {
     "id": "page-news-002",
     "title": "恋ヶ窪の土器に残るミズキの種を年代測定",
     "url": "news/news-002.html",
-    "category": "考古学ニュース"
+    "category": "考古学ニュース",
+    "keywords": [
+      "遺跡"
+    ]
   },
   {
     "id": "page-news-003",
     "title": "川田条里遺跡で水田の重なりを確認",
     "url": "news/news-003.html",
-    "category": "考古学ニュース"
+    "category": "考古学ニュース",
+    "keywords": [
+      "弥生時代"
+    ]
   },
   {
     "id": "page-news-004",
@@ -4026,13 +4926,20 @@
     "id": "page-news-007",
     "title": "西岩野遺跡に新たな掘立柱建物",
     "url": "news/news-007.html",
-    "category": "考古学ニュース"
+    "category": "考古学ニュース",
+    "keywords": [
+      "弥生時代",
+      "方角"
+    ]
   },
   {
     "id": "page-news-008",
     "title": "加曽利貝塚の北側集落を再調査",
     "url": "news/news-008.html",
-    "category": "考古学ニュース"
+    "category": "考古学ニュース",
+    "keywords": [
+      "遺物"
+    ]
   },
   {
     "id": "page-news-009",
@@ -4044,7 +4951,11 @@
     "id": "page-news-010",
     "title": "縄文時代初期の人口変動をDNAから推定",
     "url": "news/news-010.html",
-    "category": "考古学ニュース"
+    "category": "考古学ニュース",
+    "keywords": [
+      "ミトコンドリアDNA",
+      "遺跡"
+    ]
   },
   {
     "id": "page-news-011",
@@ -4074,7 +4985,10 @@
     "id": "page-news-015",
     "title": "縄文土器のダイズ装飾を確認",
     "url": "news/news-015.html",
-    "category": "考古学ニュース"
+    "category": "考古学ニュース",
+    "keywords": [
+      "遺跡"
+    ]
   },
   {
     "id": "page-news-016",
@@ -4098,7 +5012,10 @@
     "id": "page-news-019",
     "title": "加曽利B式土器の県南部比較展",
     "url": "news/news-019.html",
-    "category": "考古学ニュース"
+    "category": "考古学ニュース",
+    "keywords": [
+      "遺跡"
+    ]
   },
   {
     "id": "page-news-020",

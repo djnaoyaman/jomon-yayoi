@@ -1,0 +1,32 @@
+name: Verify article SEO and historical-topic coverage
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  article-seo:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Validate generated metadata and indexes
+        run: |
+          python3 tools/prepare_launch.py --check
+          python3 tools/apply_seo_topics.py --check
+          python3 tools/check_seo_topics.py
+      - name: Detect historical-topic regressions against previous revision
+        env:
+          BASE_REF: ${{ github.event.pull_request.base.sha || github.event.before }}
+        run: |
+          if [ -n "$BASE_REF" ] && git cat-file -e "$BASE_REF^{commit}" 2>/dev/null; then
+            python3 tools/check_seo_topics.py --compare-ref "$BASE_REF"
+          else
+            echo 'No prior revision available; registry and full article checks were run.'
+          fi

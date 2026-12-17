@@ -78,6 +78,8 @@ def optimize_images(text: str, page: Path, changes: list[dict]) -> str:
     return re.sub(r'<img\b[^>]*>', replace, text, flags=re.I)
 
 
+from seo_topic_overrides import llms_line
+
 def main() -> None:
     measurement_id, gtm_container_id = load_tracking_config(ROOT)
     changes = []
@@ -128,7 +130,7 @@ def main() -> None:
     ]
     for path in ("features/yamatai.html", "features/transition.html", "features/thought.html", "atlas.html"):
         page = by_path[path]
-        lines.append(f'- [{page["heading"]}]({page["url"]}): {page["description"]}')
+        lines.append(llms_line(page))
     lines += [f'- [正規URLのサイトマップ]({BASE}sitemap.xml)', '',
               '## 引用と出典', '',
               '- 引用には記事名・編集「MINA」・記事の正規URLを記載し、必要に応じてページの更新日を添えてください。',
@@ -137,11 +139,11 @@ def main() -> None:
               '## 分野別の索引', '']
     for page in indexable:
         if page["kind"] == "collection" and page["path"] != "atlas.html":
-            lines.append(f'- [{page["heading"]}]({page["url"]}): {page["description"]}')
+            lines.append(llms_line(page))
     lines += ['', '## 記事', '']
     for category in dict.fromkeys(p["category"] for p in indexable if p["kind"] == "article"):
         lines += [f'### {category}', '']
-        lines.extend(f'- [{p["heading"]}]({p["url"]}): {p["description"]}'
+        lines.extend(llms_line(p)
                      for p in indexable if p["kind"] == "article" and p["category"] == category)
         lines.append('')
     (ROOT / 'llms.txt').write_text('\n'.join(lines))

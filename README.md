@@ -89,3 +89,24 @@ python3 tools/check_launch.py
 有効化時には利用案内へアクセス解析の説明を追加し、公開HTMLの測定ID・重複・CSPを確認したうえで、本サイトのストリームに絞ったGA4のリアルタイム受信を確認します。既存プロパティ内の別サイトの受信を、本サイトの確認結果に数えません。静的検査やイベントの送信キューへの追加だけでは、受信確認は完了しません。
 
 Since 1989 ©️ MINA
+
+### 歴史用語と検索メタデータ
+
+読者向けのH1と本文を自然に保つ一方、検索用タイトル・説明文・構造化データ・索引を別に管理します。
+`data/seo-topic-overrides.json` は現行本文に根拠のある歴史用語と個別メタデータの台帳です。
+人名・地名・史料名・用語の削除や追加の際は台帳も校閲し、無関係な語・根拠のない別名や断定を加えないでください。
+`tools/prepare_launch.py` と `tools/finalize_launch.py` に組み込んでいるため、通常の公開前生成で引き継がれます。
+
+既存HTMLのメタデータだけを更新する場合は以下を使用します。記事の本文、H1、引用、画像、更新日は変更しません。
+
+```sh
+python3 tools/apply_seo_topics.py
+python3 tools/prepare_launch.py --check
+python3 tools/apply_seo_topics.py --check
+python3 tools/check_seo_topics.py --compare-ref HEAD
+```
+
+全570記事の推敲前後の比較を再現するには
+`python3 tools/seo_history_audit.py --out /tmp/mina-seo-audit` を実行してください（対象2コミットを取得済みであること）。
+用語抽出は既存用語集・人物・遺跡・博物館等の辞書に基づく候補抽出で、史実や用語の網羅性を自動で保証するものではありません。
+GitHub Actions は台帳の用語と現行本文の対応、検索メタデータと索引の一貫性を検査します。

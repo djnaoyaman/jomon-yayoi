@@ -31,6 +31,7 @@ HOME_SOCIAL_IMAGE_ALT = "遮光器土偶を描いた『縄文・弥生の教科�
 INVENTORY_PATH = "docs/launch-url-inventory.json"
 ANALYTICS_CONFIG_PATH = "tools/launch-config.json"
 from gtm_shared import config as load_tracking_config, csp_sources, loader_tag, with_fallback
+from seo_topic_overrides import load_topics, validate_topic, apply_page_topic, enrich_article, sync_indexes
 
 MEASUREMENT_ID_RE = re.compile(r"G-[A-Z0-9]{10}\Z")
 HEAD_RE = re.compile(r"(<head\b[^>]*>)([\s\S]*?)(</head>)", re.I)
@@ -341,6 +342,7 @@ def schema_graph(page: dict, category_urls: dict[str, str]) -> dict:
             entry["dateModified"] = page["date_modified"]
         if page.get("citations"):
             entry["citation"] = page["citations"]
+        enrich_article(entry, page.get("seo_topic", {}))
         graph.append(entry)
     # Keep credited in-article diagrams separate from the 1200 x 630 share card.
     for illustration in page.get("illustrations", []):
@@ -530,8 +532,15 @@ def main() -> None:
         raise ValueError(f"Article files are missing: {sorted(missing)}")
     existing_counts = Counter(page["existing_description"] for page in pages if page["existing_description"])
     duplicates = {value for value, count in existing_counts.items() if count > 1}
+    topics = load_topics(root)
+    if missing := set(topics) - set(ledger):
+        raise ValueError(f"SEO topic paths not in article ledger: {sorted(missing)}")
     for page in pages:
         page["description"] = make_description(page, counts, duplicates)
+        if entry := topics.get(page["path"]):
+            validate_topic(page["path"], entry, page["source"])
+            apply_page_topic(page, entry)
+            page["seo_topic"] = entry
     for field in ("title", "description", "url", "image"):
         duplicate_values = [value for value, count in Counter(page[field] for page in pages).items() if count > 1]
         if duplicate_values:
@@ -557,6 +566,7 @@ def main() -> None:
             "path", "url", "title", "heading", "description", "category", "indexable", "kind", "image",
             "date_modified", "sources_url"
         )})
+        inventory_pages[-1].update({key: page[key] for key in ("keywords", "about", "mentions") if key in page})
     inventory = {"schema_version": 2, "base_url": BASE_URL, "site_name": SITE_NAME, "pages": inventory_pages}
     encoded = json.dumps(inventory, ensure_ascii=False, indent=2) + "\n"
     destination = root / INVENTORY_PATH
@@ -565,6 +575,7 @@ def main() -> None:
         if not args.check:
             destination.parent.mkdir(parents=True, exist_ok=True)
             destination.write_text(encoded, encoding="utf-8")
+    changed.extend(sync_indexes(root, topics, args.check))
     print(json.dumps({"pages": len(pages), "articles": sum(page["kind"] == "article" for page in pages),
                       "indexable": sum(page["indexable"] for page in pages),
                       "by_kind": dict(Counter(page["kind"] for page in pages)),
