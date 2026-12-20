@@ -58,3 +58,30 @@
 @media (max-width:570px) {
   .yt-mirror-enlarge { margin-inline-start:0; margin-inline-end:.6em; }
 }
+
+/* The scene sets up a question. The evidence panel below answers it. */
+.yme-chapter .yt-scene {max-width:43rem;margin:1.25rem auto 1.6rem;padding:0;background:white;border:0}
+.yt-scene img {display:block;width:100%;height:auto;margin:auto}
+.yt-scene.yt-specimen img {max-width:28rem}
+.yt-first .yt-scene figcaption,.yme-chapter .yt-scene figcaption {margin:.85rem 0 0;padding:.08em 0 .08em .85rem;border-left:3px solid #ff49c6;color:#493943;font-size:.92rem;line-height:1.75}
+.yt-scene figcaption b {color:#81154f;margin-right:.65em}
+.yt-scene a {color:#81154f;text-underline-offset:.2em}
+.yt-compare .yt-mode .yt-formula {border-top:1px solid #d7c7d0;line-height:1.65;padding:.65rem 0 0;margin:.65rem 0 0;font-weight:500}
+.yt-formula b {display:block;color:#82184f;font-size:1.08rem;margin-bottom:.25rem}
+.yt-compare .yt-mode svg {margin-inline:auto}
+.yt-compare .yt-mode-buttons {display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+.yt-compare .yt-mode-buttons button {padding:.6rem .2rem;text-wrap:balance}
+.yt-first .yt-mode svg text {font-size:18px}
+.yt-first .yt-sea svg text {font-size:24px}
+.yt-first .yt-track svg text {font-size:18px}
+.yt-group-line {display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.1rem .6rem}
+.yt-group-line a {display:inline-flex;align-items:center;min-height:44px}
+.yt-group-line span {margin:0}
+.yt-next a {display:inline-block;min-height:44px;align-content:center}
+.yt-first a:focus-visible,.yt-next a:focus-visible {outline:2px solid #82184f;outline-offset:3px}
+@media(max-width:480px){
+  .yt-first .yt-mode,.yt-first .yt-sea,.yt-first .yt-track {padding:.65rem .35rem}
+  .yt-first .yt-mode-buttons button {font-size:.85rem}
+  .yt-first .yt-mode-buttons b {display:block}
+  .yt-first .yt-group-line {line-height:1.6}
+}

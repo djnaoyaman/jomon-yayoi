@@ -2278,6 +2278,48 @@
    "sha256": "72e3cf99f18f79279854c3ad038040d0e731c3202e9ecc5e170afc9e07e4522d",
    "review_basis": "既刊の資料図を本文・図注・基準画と対照。盛土断面と遺物の例を別枠で示し、特定の層への帰属を描き足さない。",
    "reviewed_on": "2026-12-16"
+  },
+  "assets/features/yamatai-crossing-1200.webp": {
+   "role": "mina-art",
+   "page": "chapters/01-09.html",
+   "sha256": "fc5d31a5bc29d1e94b8cb63e94fba80c43ea0ace1499f0419bd28b8be1c0f0f9",
+   "review_basis": "島へ舟をこぐ人の想像画。行程と往来の動機の違いを読み、船型や人数、航路を断定しない。",
+   "reviewed_on": "2026-12-20"
+  },
+  "assets/features/yamatai-crossing-600.webp": {
+   "role": "mina-art",
+   "page": "chapters/01-09.html",
+   "sha256": "fd156185afa6c42d337026ac3856a42142981b5f03b4a081399edf8e53d23aac",
+   "review_basis": "島へ舟をこぐ人の想像画。行程と往来の動機の違いを読み、船型や人数、航路を断定しない。",
+   "reviewed_on": "2026-12-20"
+  },
+  "assets/features/yamatai-exchange-1200.webp": {
+   "role": "mina-art",
+   "page": "chapters/01-05.html",
+   "sha256": "73d4d6b557909a57350692e1a340bc49654a4f51742da2a9b2cc6413112b31a1",
+   "review_basis": "器の受け渡しを描いた想像画。市での売買か贈答かを区別できない点を示す。特定の出土品ではない。",
+   "reviewed_on": "2026-12-20"
+  },
+  "assets/features/yamatai-exchange-600.webp": {
+   "role": "mina-art",
+   "page": "chapters/01-05.html",
+   "sha256": "6c67f80961d3354bc453f9d5fc4b1d30ab5f01354a31e78b52922659604c083e",
+   "review_basis": "器の受け渡しを描いた想像画。市での売買か贈答かを区別できない点を示す。特定の出土品ではない。",
+   "reviewed_on": "2026-12-20"
+  },
+  "assets/features/yamatai-village-1200.webp": {
+   "role": "mina-art",
+   "page": "chapters/01-14.html",
+   "sha256": "5b528bc08aaabda01919b2a32c6ab91022fdaf9924576127a2a2a1ee1e4c107b",
+   "review_basis": "弥生時代の集落を想像した風景。吉野ヶ里の特定時期の配置や棟数を示さない。",
+   "reviewed_on": "2026-12-20"
+  },
+  "assets/features/yamatai-village-600.webp": {
+   "role": "mina-art",
+   "page": "chapters/01-14.html",
+   "sha256": "d5f0cdf843cb35f6bfc262a835e5b5b6cb0cc7d85b354d8307c1a65c59ffd3b3",
+   "review_basis": "弥生時代の集落を想像した風景。吉野ヶ里の特定時期の配置や棟数を示さない。",
+   "reviewed_on": "2026-12-20"
   }
  },
  "inline_svg": {
