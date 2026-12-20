@@ -1,0 +1,68 @@
+.trip{--rose:#941458;--rule:#dfd1d9;--pale:#faf3f6;--ink:#251d23;color:var(--ink);overflow-wrap:anywhere}
+.trip [hidden]{display:none!important}
+.trip :is(section,article,li,h2,div,figure)[id]{scroll-margin-top:104px}
+.trip .sitebar{position:static}
+.trip-bar{font:650 14px/1.45 system-ui,sans-serif;position:sticky;z-index:80;top:0;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;padding:0 max(5%,(100% - 900px)/2);background:#fffffff7;border-block:1px solid var(--rule)}
+.trip-bar a{display:inline-flex;align-items:center;min-height:42px;text-decoration:none;color:var(--rose)}
+.trip-bar>a{color:var(--ink);font-weight:750}
+.trip-bar div{display:flex;justify-content:space-between;gap:1.3em}
+.trip-bar span{width:100%;display:flex;gap:3px}
+.trip-bar i{height:4px;flex:1;background:#ece4e8}
+.trip-bar i.now{background:var(--rose)}
+.trip-bar i.past{background:#cd83ab}
+.trip-bar i:nth-child(3),.trip-bar i:nth-child(8),.trip-bar i:nth-child(12),.trip-bar i:nth-child(15){margin-right:5px}
+.trip .trip-head,.trip .ya-body,.trip .reading-article>.body,.trip-front,.trip-end{width:100%;max-width:720px;margin-inline:auto;box-sizing:border-box}
+.trip .trip-head{padding:clamp(28px,5vw,64px) 0 24px;border-bottom:1px solid var(--rule);margin-bottom:24px}
+.trip .trip-head :is(p,a),.trip .srcjump{font:650 .86rem/1.8 system-ui,sans-serif;color:var(--rose)}
+.trip .trip-head p{margin:14px 0 6px;color:#64545e}
+.trip .trip-head h1{font:850 clamp(1.78rem,5vw,3.2rem)/1.37 system-ui,sans-serif;letter-spacing:-.03em;text-wrap:balance;margin:0 0 .45em}
+.trip .srcjump{float:right;margin-left:12px}
+.trip .trip-head strong{font-size:clamp(1.06rem,3vw,1.32rem);line-height:1.65;color:var(--rose)}
+.trip .trip-lead,.trip .trip-end>p,.trip .trip-review p,.trip-front p{font:500 clamp(1rem,2.2vw,1.15rem)/2 system-ui,sans-serif;margin:0 0 1.4em}
+.trip .trip-map{display:block;margin:1.5rem auto;max-width:520px;padding:0;border:0;background:white}
+.trip .trip-map img{display:block;width:100%;height:auto;margin:8px auto}
+.trip .trip-map figcaption,.trip .trip-map b{font:550 .94rem/1.72 system-ui,sans-serif}
+.trip .trip-map b,.trip .trip-review b,.trip .finding b{color:var(--rose);font-weight:800}
+.trip .trip-map small,.trip-toc small{display:block;font-size:.85rem;color:#655860;margin-top:.45em;font-weight:450}
+.trip .trip-end{padding:1.6rem 0;border-top:3px solid var(--rose);margin-block:2rem;font-size:.94rem}
+.trip .forward,.trip .ya-start a:first-child{display:block;background:var(--rose);color:white;padding:1em 1.25em;font:740 1rem/1.65 system-ui,sans-serif;text-decoration:none;margin:0 0 1rem}
+.trip .trip-end a:hover,.trip .trip-bar a:hover{filter:brightness(.8);text-decoration:underline}
+.trip .trip-toc h3,.trip #years h3{color:var(--rose);margin:1.7em 0 .6em;font:800 1.14rem/1.55 system-ui,sans-serif}
+.trip :is(.trip-toc,#years,#notes) a{display:block;text-decoration:none;color:var(--ink);padding:1rem .4rem;border-top:1px solid var(--rule);font:650 1.04rem/1.6 system-ui,sans-serif}
+.trip .trip-toc a{display:flex;gap:1em}
+.trip :is(.trip-toc,#years) a b{color:var(--rose);font-variant-numeric:tabular-nums}
+.trip #years b{display:block}
+.trip :is(.trip-toc,#years,#notes) a:is(:hover,[aria-current]){background:var(--pale);box-shadow:inset 3px 0 var(--rose);padding-left:.8em}
+.trip :is(.trip-toc,#maps,#years,#notes,.trip-front,.trip-review) h2{font:800 1.5rem/1.45 system-ui,sans-serif;margin:1.85em 0 .75em}
+.trip :is(.trip-extra,#maps details,.trip-review details) summary{cursor:pointer;border-top:1px solid var(--rule);padding:.9rem .2rem;color:var(--rose);font-weight:740}
+.trip .finding{padding:1.15rem;background:var(--pale);margin:0 0 1.35rem}
+.trip .finding p{font:450 1rem/1.78 system-ui,sans-serif;margin:.5em 0 0}
+.trip .vote{border:1px solid var(--rule);padding:1rem;margin:1.65rem 0;min-width:0}
+.trip .vote legend{font-size:1.12rem;font-weight:750}
+.trip :is(.vote,.layers,.trip-choice) button,.trip dialog button{min-height:44px;background:#fff;border:1px solid var(--rose);color:var(--rose);font:650 .93rem/1.4 system-ui,sans-serif;margin:.2rem;padding:.5em .7em;cursor:pointer}
+.trip button[aria-pressed=true]{background:var(--rose);color:white}
+.trip .vote .forget{border:none;text-decoration:underline}
+.trip dialog{width:min(620px,94vw);box-sizing:border-box;max-height:85dvh;overscroll-behavior:contain;background:white;color:var(--ink);border:none;padding:0 1.2rem 1.2rem}
+.trip dialog::backdrop{background:#190e18aa}
+.trip dialog form{position:sticky;z-index:3;top:0;background:white;text-align:right;border-bottom:1px solid var(--rule)}
+.trip dialog h2{margin-top:.8rem!important}
+.trip dialog [aria-current]{scroll-margin-top:70px}
+.trip .trip-review blockquote,.trip .ya-excerpt blockquote{font:700 clamp(1.13rem,4.8vw,1.65rem)/1.9 serif;border-left:3px solid var(--rose);padding:.7em .45em;margin:1.2em 0;background:var(--pale);text-align:center}
+.trip .yt-opening.yt-first{padding-top:0}
+.trip .ya-opening .ya-start{display:flex;align-items:baseline;gap:1em;flex-wrap:wrap}
+.trip .yt-first .yt-track[hidden]{display:none!important}
+.trip .trip-choice{margin:1em 0}
+.trip :focus-visible{outline:3px solid #751148;outline-offset:3px}
+@media(max-width:690px){.trip-bar{font-size:13px;padding:0 4%}.trip-bar>a{min-height:26px;padding-top:3px}.trip-bar div{width:100%;gap:0}.trip-bar div a{min-height:40px}.trip .trip-head{padding-top:22px}.trip .trip-head h1{font-size:1.8rem}.trip .ya-opening .ya-start{gap:.5em}.trip .ya-start a:first-child{margin-bottom:0}.trip .trip-bar div a{padding:0 4px}}
+.trip header.trip-head{display:block;position:static;background:white;text-align:left;height:auto;min-height:0}
+.trip .trip-head strong{display:block}
+.trip .trip-head h1{display:block;width:auto}
+.trip .trip-bar{position:sticky;top:0}
+.trip .srcjump{float:none;display:block;text-align:right;margin:0 0 8px}
+.trip .trip-head .srcjump{float:right;margin-left:12px}
+.trip .trip-map figcaption small{font-size:.82rem}
+
+.trip .trip-toc em{display:block;white-space:nowrap;font-size:.71rem;font-style:normal;color:#65465b}
+.trip .trip-toc b{min-width:2em}
+.trip #notes summary{font-size:1rem}
+.trip .trip-bar>a{font-variant-numeric:tabular-nums}

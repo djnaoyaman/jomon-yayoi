@@ -226,6 +226,9 @@ def article_description(body: str, heading: str) -> str:
 
 
 def classify(path: str, ledger: dict[str, dict[str, str]]) -> tuple[str, str, bool]:
+    if path == "chapters/01-01.html":
+        # Standalone reading view for the feature indexed at its permanent cover URL.
+        return "feature_intro", "邪馬台国はどこにあったのか？", True
     if path in ledger:
         return "article", ledger[path]["カテゴリ"], True
     if path == "index.html":
@@ -269,6 +272,7 @@ def make_description(page: dict, counts: Counter, duplicate_descriptions: set[st
         category, intro = COLLECTIONS[path.split("/", 1)[0]]
         return f"{category}{counts[category]}記事の一覧。{intro}縄文・弥生の教科書 MINA の各記事と出典へ進めます。"
     featured = {
+        "chapters/01-01.html": "邪馬台国はどこにあったのか？ 第1章。魏志倭人伝の「水行十日、陸行一月」を読み、卑弥呼の都までの出発点を二通りの図で比べます。",
         "features/yamatai.html": "邪馬台国はどこにあったのか？ 魏志倭人伝の方角・距離・日数を読み、九州説と畿内説を比較。卑弥呼、吉野ヶ里遺跡、纒向遺跡を手がかりに、所在地を決めきれない理由を出典とともにたどります。",
         "features/transition.html": "縄文時代と弥生時代は何が違う？ 採集・漁労・狩猟と水田稲作を、食事、住まい、働き方から比較します。列島のどこでも一斉に暮らしが変わったわけではありません。",
         "features/thought.html": "縄文の人々の考えを、土偶、墓、環状列石からどこまで読み取れるか。岡本太郎による縄文土器の再発見もたどり、古代からの連続を示す証拠と、現代の受け止め方を分けて考えます。",
@@ -513,6 +517,8 @@ def main() -> None:
                       else "assets/social/about--editor.png?v=mina" if path == "about/editor.html"
                       else "assets/social/unresolved-026-evidence-v1.png" if path == "unresolved/unresolved-026.html"
                       else "assets/social/" + path.removesuffix(".html").replace("/", "--") + ".png")
+        if path == "chapters/01-01.html":
+            image_path = "assets/social/chapters--01-01.png"
         pages.append({
             "path": path, "url": BASE_URL if path == "index.html" else BASE_URL + path,
             "title": (SITE_NAME + " | " + heading if kind == "home" else "編者について | " + SITE_NAME if kind == "page" else heading + " | " + SITE_NAME),

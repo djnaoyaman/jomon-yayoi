@@ -2320,6 +2320,31 @@
    "sha256": "d5f0cdf843cb35f6bfc262a835e5b5b6cb0cc7d85b354d8307c1a65c59ffd3b3",
    "review_basis": "弥生時代の集落を想像した風景。吉野ヶ里の特定時期の配置や棟数を示さない。",
    "reviewed_on": "2026-12-20"
+  },
+  "assets/features/ya-map-5.svg": {
+   "role": "evidence-diagram",
+   "review_basis": "Natural Earth 1:10m modern coastlines, approximate reference points. No reconstructed routes.",
+   "sha256": "8b348aabc7a10cf39fb9ed1de411221914882e8d2cff55d3ede938e6163416c7"
+  },
+  "assets/features/ya-map-4.svg": {
+   "role": "evidence-diagram",
+   "review_basis": "Natural Earth 1:10m modern coastlines, approximate reference points. No reconstructed routes.",
+   "sha256": "7ffbee39a5b5336a795fb034f2004d0e728351511684b7b84eea1faa4e71d975"
+  },
+  "assets/features/ya-map-3.svg": {
+   "role": "evidence-diagram",
+   "review_basis": "Natural Earth 1:10m modern coastlines, approximate reference points. No reconstructed routes.",
+   "sha256": "020dc5804994eba94671c26457d9f4c49cae3a9465aa41a79942ed9b395adb8e"
+  },
+  "assets/features/ya-map-2.svg": {
+   "role": "evidence-diagram",
+   "review_basis": "Natural Earth 1:10m modern coastlines, approximate reference points. No reconstructed routes.",
+   "sha256": "e21da44f2d78acfc4b4bf877cd499290a4389ac86e4cd06ba870265d208ba2b2"
+  },
+  "assets/features/ya-map-1.svg": {
+   "role": "evidence-diagram",
+   "review_basis": "Natural Earth 1:10m modern coastlines, approximate reference points. No reconstructed routes.",
+   "sha256": "73a6b88f590531eb4355f338066804afd005de999d1fdeaef66f9ed3d44468e4"
   }
  },
  "inline_svg": {
