@@ -2495,6 +2495,21 @@
    "role": "mina-art",
    "sha256": "3745721286fad06f02729662e9dda98abd7df4147bc1faf637f252a5b5f9caf4",
    "review_basis": "第二特集・第20章。生成AIを使用した想像図。湯気が立つ現代のごはん茶碗と一膳の箸。 白地、墨線とピンクのアクセント、図の輪郭と解説を確認。"
+  },
+  "assets/features/clues.webp": {
+   "role": "mina-art",
+   "sha256": "dd8fe275990fef6b3eb4e026e786dee282f137cb375f72affd0c7b53a3d69a6b",
+   "review_basis": "左は田の区画、右は土器の縄目。菜畑で見つかった二つの手がかりを比べる模式図です。実際の形や出土位置は再現していません。　モノクロの細密画にピンクの差し色。"
+  },
+  "assets/features/shore-am.webp": {
+   "role": "mina-art",
+   "sha256": "accce3f6e0df3526da892d6d41ac6de0b61d838260b280fc80c560a194a57d7b",
+   "review_basis": "朝の畦。足跡をたどると、海に出ます。　想像図。菜畑の地形を復元したものではありません。　モノクロの細密画にピンクの差し色。"
+  },
+  "assets/features/shore-pm.webp": {
+   "role": "mina-art",
+   "sha256": "8c55c65c2eff4839d4789d54c90b3deb4e562d8e522d029c057c5b69ba330427",
+   "review_basis": "夕方の畦。朝と同じ道を、今度は二人で。　想像図。菜畑の地形を復元したものではありません。　モノクロの細密画にピンクの差し色。"
   }
  },
  "inline_svg": {
@@ -2563,24 +2578,19 @@
    "sha256": "58527dea32bd035f9443ebd8655570cf7efb9bd152a3da2f446a47e0e828cbea",
    "review_basis": "特集の史料・位置・調査範囲を読む図。色と役割、出典との対応を確認。"
   },
-  "features/transition.html#1": {
-   "role": "evidence-diagram",
-   "sha256": "e52b26aa788c8dc3f75fafad52c37d4cd7272d94ad3d406b81ea48872e2c529f",
-   "review_basis": "第二特集・第1章。左は区切りのある田と水路、右は縄文晩期の土器片を表す。"
-  },
   "chapters/02-02.html#1": {
    "role": "evidence-diagram",
-   "sha256": "bef8259a91260773a8b163e78ad75a55ec80f538c47b8585bed7109cf720664e",
+   "sha256": "1ca5f39e400552e0397a0f6cb81b4490d0dae62af536158040ff62afdbcaa2b4",
    "review_basis": "第二特集・第2章。同じ丸太の断面。外側を削ると、内側にあった太い実線の年輪が、残った柱のいちばん外に来る。消えた輪を破線で示す。"
   },
   "chapters/02-03.html#1": {
    "role": "evidence-diagram",
-   "sha256": "beef0ae8bd8ad3151be33e35634ce263d015bdcc81c23906e75cfd72b0c5674b",
+   "sha256": "0efd9af3acb833d5ab557eaee58c0eb857a41bfce3af16dbf26f834a7af80811",
    "review_basis": "第二特集・第3章。架空の土地の断面。丘には貝塚があり、低地の砂や泥の下には海で積もった層がある。縄文時代前期の岸を想定した帯は、今の岸より内陸にある。"
   },
   "chapters/02-04.html#1": {
    "role": "evidence-diagram",
-   "sha256": "4a8e35b86af4aa99c02f2c061401336b600c0678a867305dc721fcddae44e487",
+   "sha256": "1d165584071a427c9e79ff3d4420c216db9c79f05df89f6cbc5b2730363c5d7d",
    "review_basis": "第二特集・第4章。食卓の魚と木の実を追う例。土の中では小さな骨がばらばらになり、木の実は形を失うことがある。ふるいを使ってようやく目にとまる小骨もある。"
   },
   "chapters/02-08.html#1": {
@@ -2620,17 +2630,17 @@
   },
   "chapters/02-16.html#1": {
    "role": "evidence-diagram",
-   "sha256": "22d1d3722499e726d612bf51167f94aed2bc2685c12c349f3531cae8eda2bc27",
+   "sha256": "86633090c1c27f54ed1ff043951a7a0e94354ac371e42f79d00178b5d00b1bfe",
    "review_basis": "第二特集・第16章。六軒の跡に四軒の跡を重ねた架空の配置図。１と７、２と８、４と９、５と10で輪郭が重なる。"
   },
   "chapters/02-16.html#2": {
    "role": "evidence-diagram",
-   "sha256": "813a7acb224f27f143e8d26f72b4831cca4f32fd2f3678f869c415b34f24d09d",
+   "sha256": "3887bb5a8906464ba606ec671aacf1563071cc3574e42ee4a4101339a5453253",
    "review_basis": "第二特集・第16章。最初の六軒の配置図。上に１、２、３、下に４、５、６が同時に建つ。"
   },
   "chapters/02-16.html#3": {
    "role": "evidence-diagram",
-   "sha256": "e2c1604d5ff0c9fc6e6c8420f96e5bb987bbc13d30b0b5691b507619308642f6",
+   "sha256": "4542b83d2d74996af9ecbadbb74b1f98b4f9821ae028dbaee9af06b108ee16ed",
    "review_basis": "第二特集・第16章。後の四軒の配置図。先の家はすべてなくなり、７、８、９、10の家が建つ。"
   },
   "chapters/02-17.html#1": {
@@ -2653,35 +2663,15 @@
    "sha256": "b3c68c7829c189f2b975021c52759389a6ac4aeff2071387205dee7b5a1f3674",
    "review_basis": "第二特集・第19章。三内丸山では口などを欠いた土器に子どもを納め、住居のそばに葬った。吉野ヶ里には二つの甕を合わせた棺があり、甕棺の墓が道の両側に並ぶ墓地もある。"
   },
-  "chapters/02-20.html#1": {
-   "role": "evidence-diagram",
-   "sha256": "691fd107421a02322b13ca6c436e450f2893269e9b6b5551e4a8d8c94e74f113",
-   "review_basis": "第二特集・第20章。左は区切りのある田と水路、右は縄文晩期の土器片を表す。田での米作りと、土器の特徴に付けた時代の名を分けて読む。"
-  },
-  "features/transition.html#2": {
-   "role": "mina-art",
-   "sha256": "f085a1b2cca07c0245944f93f3504e0ec5ce69abf9770ec43616933d4f5f2396",
-   "review_basis": "第二特集・第1章。朝の海と岸に寄せた舟。田の畦を一人分の足跡がたどる想像図。"
-  },
   "chapters/02-15.html#1": {
    "role": "evidence-diagram",
    "sha256": "e0b8cbf53259f9f797da620536ecb5bb481e93d84904e3d08c85ebd23b5b05b0",
    "review_basis": "第二特集・第15章。新たに調べた縄文の9人と古墳の3人を黒丸、以前の研究から参照した弥生の2人を白丸で区別。"
   },
-  "chapters/02-20.html#2": {
-   "role": "mina-art",
-   "sha256": "488ace8956966e8102bfeded0728e3becb9dae1cafbac7403259c55ade3ccf23",
-   "review_basis": "第二特集・第20章。夕方、沖に小舟が浮かび、畦には二人分の足跡が続く想像図。"
-  },
   "chapters/02-06.html#1": {
    "role": "evidence-diagram",
    "sha256": "090467c8a0cd8b7e9e9980a1fe08434f3fed53cc9bb22d33745bd85fd26a83ca",
    "review_basis": "第二特集・第6章。土器の表面にこびりついた炭と、粘土の中に残る炭化した種実。"
-  },
-  "chapters/02-20.html#3": {
-   "role": "mina-art",
-   "sha256": "5047aa2de2ed67788287e4a403694b07e76c0ee6681ae748a63830eaf89e5e1e",
-   "review_basis": "第二特集・第20章。湯気の立つ、いまの食卓のごはん茶碗。"
   }
  }
 }
