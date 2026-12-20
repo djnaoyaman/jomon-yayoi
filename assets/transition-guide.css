@@ -127,3 +127,13 @@ html:has(.tr-dialog[open]){overflow:hidden}
 .tr-reader .tr-switch [data-view][hidden]{display:block!important}
 .tr-story figure,.tr-story tr{break-inside:avoid}
 }
+
+.tr-story figure:has(>svg){padding-block:1.15rem .2rem;border-block:1px solid var(--rule);break-inside:avoid}
+.tr-story figure:has(>svg) figcaption{padding-inline-start:.9em;border-inline-start:3px solid var(--pink)}
+.tr-story figure.tr-print{max-width:640px;border:none;padding:0;margin-block:1.65em}
+.tr-print svg{overflow:hidden}
+.tr-story .tr-passage:before,#tr-evening:before{content:"";display:block;width:2.7rem;height:3px;background:var(--pink);margin:2em 0 1.25em}
+.tr-story .tr-passage{margin-bottom:1.7em}
+.tr-story #tr-evening h3{margin-top:0}
+.tr-story .tr-last{font:600 clamp(1.16rem,2vw,1.36rem)/2 var(--serif);margin:1.4em 0 2em;text-wrap:pretty}
+.tr-kicker span{white-space:normal}

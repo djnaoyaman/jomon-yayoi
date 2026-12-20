@@ -2557,6 +2557,21 @@
    "role": "evidence-diagram",
    "sha256": "691fd107421a02322b13ca6c436e450f2893269e9b6b5551e4a8d8c94e74f113",
    "review_basis": "第二特集・第20章。左は区切りのある田と水路、右は縄文晩期の土器片を表す。田での米作りと、土器の特徴に付けた時代の名を分けて読む。"
+  },
+  "features/transition.html#2": {
+   "role": "mina-art",
+   "sha256": "f085a1b2cca07c0245944f93f3504e0ec5ce69abf9770ec43616933d4f5f2396",
+   "review_basis": "第二特集・第1章。朝の海と岸に寄せた舟。田の畦を一人分の足跡がたどる想像図。"
+  },
+  "chapters/02-15.html#1": {
+   "role": "evidence-diagram",
+   "sha256": "e0b8cbf53259f9f797da620536ecb5bb481e93d84904e3d08c85ebd23b5b05b0",
+   "review_basis": "第二特集・第15章。新たに調べた縄文の9人と古墳の3人を黒丸、以前の研究から参照した弥生の2人を白丸で区別。"
+  },
+  "chapters/02-20.html#2": {
+   "role": "mina-art",
+   "sha256": "488ace8956966e8102bfeded0728e3becb9dae1cafbac7403259c55ade3ccf23",
+   "review_basis": "第二特集・第20章。夕方、沖に小舟が浮かび、畦には二人分の足跡が続く想像図。"
   }
  }
 }
