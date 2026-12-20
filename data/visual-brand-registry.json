@@ -2395,6 +2395,106 @@
    "role": "evidence-diagram",
    "review_basis": "Natural Earth contemporary shoreline; approximate geography, not reconstructed routes.",
    "sha256": "fbb2271907bb31620053313ebaf9f291bcb3ef9399739ccabfd0926937e89cb9"
+  },
+  "assets/features/field-01.webp": {
+   "role": "mina-art",
+   "sha256": "bb83ada10dd7ee949ca3d0b5a748594360b4223f29dc0f81eadd3a9def7fb602",
+   "review_basis": "第二特集・第1章。生成AIを使用した想像図。縄目の残る土器片の縁に、実った稲穂が重なる。 白地、墨線とピンクのアクセント、図の輪郭と解説を確認。"
+  },
+  "assets/features/field-02.webp": {
+   "role": "mina-art",
+   "sha256": "467a5a3b13948178e08e6ae9ffcd689afa299e6281069de2704d771898cb0cc2",
+   "review_basis": "第二特集・第2章。生成AIを使用した想像図。樹皮が残る丸太の切り口。中心が少し片側に寄っている。 白地、墨線とピンクのアクセント、図の輪郭と解説を確認。"
+  },
+  "assets/features/field-03.webp": {
+   "role": "mina-art",
+   "sha256": "b5a94ef00c1c615e335d15deb4ce25207f835e0e71ab17bfbf0deaae93a84c0d",
+   "review_basis": "第二特集・第3章。生成AIを使用した想像図。二枚貝の外側に並ぶ筋と、内側のなめらかな面。 白地、墨線とピンクのアクセント、図の輪郭と解説を確認。"
+  },
+  "assets/features/field-04.webp": {
+   "role": "mina-art",
+   "sha256": "9848a24826d344824aa9930be49667afb8ec20ee8fb5cfb6261d14ca38327bed",
+   "review_basis": "第二特集・第4章。生成AIを使用した想像図。頭から尾まで、背骨に沿って細い骨がいくつも並ぶ。 白地、墨線とピンクのアクセント、図の輪郭と解説を確認。"
+  },
+  "assets/features/field-05.webp": {
+   "role": "mina-art",
+   "sha256": "11ebd299bf254f0534745a4351d0a6e723419112909db6b312ce540ef98b7055",
+   "review_basis": "第二特集・第5章。生成AIを使用した想像図。土器の盛り上がった帯にくぼみが並ぶ。左には豆。 白地、墨線とピンクのアクセント、図の輪郭と解説を確認。"
+  },
+  "assets/features/field-06.webp": {
+   "role": "mina-art",
+   "sha256": "ad7e27ef23598125804bae542e588e1c6bdf6a66b20a3dfeeb2098ae453cb441",
+   "review_basis": "第二特集・第6章。生成AIを使用した想像図。小さな田を囲む畦と、その間を縫う水路を上から見たところ。 白地、墨線とピンクのアクセント、図の輪郭と解説を確認。"
+  },
+  "assets/features/field-07.webp": {
+   "role": "mina-art",
+   "sha256": "48aed50f5b1db0a839bd1e63c21f3614c7a5f9c5c7f8705e65ca1f865016cd6f",
+   "review_basis": "第二特集・第7章。生成AIを使用した想像図。敷物に載せた魚、栗、貝。食事の一例を想像して描いた。 白地、墨線とピンクのアクセント、図の輪郭と解説を確認。"
+  },
+  "assets/features/field-08.webp": {
+   "role": "mina-art",
+   "sha256": "05e7cb8c7e2dde902bc06a9c33a14f023b1f89178eb0a9efb440a87d53453946",
+   "review_basis": "第二特集・第8章。生成AIを使用した想像図。草で覆われた屋根と低い入口。手前には水辺が広がる。 白地、墨線とピンクのアクセント、図の輪郭と解説を確認。"
+  },
+  "assets/features/field-09.webp": {
+   "role": "mina-art",
+   "sha256": "4ddaad6a259fcb5e99d153bf9a5793f10e9405593aaf363752dbf3daa482c2f0",
+   "review_basis": "第二特集・第9章。生成AIを使用した想像図。長い柄から幅広い刃へ木目が続く木製農具。 白地、墨線とピンクのアクセント、図の輪郭と解説を確認。"
+  },
+  "assets/features/field-10.webp": {
+   "role": "mina-art",
+   "sha256": "94d1c4fa78a9ab4c76c9d3df8a529a95653cf92e84d13298c5e07c41838702b5",
+   "review_basis": "第二特集・第10章。生成AIを使用した想像図。口が狭く、底のほうが広い穴に木の実が入っている。 白地、墨線とピンクのアクセント、図の輪郭と解説を確認。"
+  },
+  "assets/features/field-11.webp": {
+   "role": "mina-art",
+   "sha256": "ba5d45b2e0d31a436e11a0b53b620b82ebfc195a7de0db10cb355dcaf424befc",
+   "review_basis": "第二特集・第11章。生成AIを使用した想像図。いがが開いた栗と、重みで垂れた稲穂。 白地、墨線とピンクのアクセント、図の輪郭と解説を確認。"
+  },
+  "assets/features/field-12.webp": {
+   "role": "mina-art",
+   "sha256": "555d1a7cd5abfd75b45bb4687488174e174837d1ef0ffc71391653912686e854",
+   "review_basis": "第二特集・第12章。生成AIを使用した想像図。杭の間を板が横切り、その下から細い流れが続く。 白地、墨線とピンクのアクセント、図の輪郭と解説を確認。"
+  },
+  "assets/features/field-13.webp": {
+   "role": "mina-art",
+   "sha256": "9642b6c88b9265acc2e17bce3d8965d8aa2fb6c7798db3f6290b89d5b35805df",
+   "review_basis": "第二特集・第13章。生成AIを使用した想像図。柱で床を持ち上げた倉。入口に一本のはしごが掛かる。 白地、墨線とピンクのアクセント、図の輪郭と解説を確認。"
+  },
+  "assets/features/field-14.webp": {
+   "role": "mina-art",
+   "sha256": "228295789036c5bb56f3462dda7270bec6f3b547df6d6fbf09b8f9b1212c8646",
+   "review_basis": "第二特集・第14章。生成AIを使用した想像図。大きな巻貝と、貝で作る輪の形を並べた。 白地、墨線とピンクのアクセント、図の輪郭と解説を確認。"
+  },
+  "assets/features/field-15.webp": {
+   "role": "mina-art",
+   "sha256": "7e86ca44a5444db99c646bf747cc7b882974faf182cfcd35d65c3d3c3642dcf4",
+   "review_basis": "第二特集・第15章。生成AIを使用した想像図。奥歯のかみ合わせの面と、歯の根元の拡大イメージ。 白地、墨線とピンクのアクセント、図の輪郭と解説を確認。"
+  },
+  "assets/features/field-16.webp": {
+   "role": "mina-art",
+   "sha256": "d8e6bedf52a2b2fdd67d006bf6f6fd30f824f680b423ab648b285873b3cb89bd",
+   "review_basis": "第二特集・第16章。生成AIを使用した想像図。地面に残った二つの柱穴の列が、一部で重なっている。 白地、墨線とピンクのアクセント、図の輪郭と解説を確認。"
+  },
+  "assets/features/field-17.webp": {
+   "role": "mina-art",
+   "sha256": "d2616ad5c1bdeaa8167101f087499bafe632f55d718095aab81980ba2e4ca0b2",
+   "review_basis": "第二特集・第17章。生成AIを使用した想像図。細い歯の並んだ櫛と細長いかんざし。 白地、墨線とピンクのアクセント、図の輪郭と解説を確認。"
+  },
+  "assets/features/field-18.webp": {
+   "role": "mina-art",
+   "sha256": "ffc8dd08c03318081cf05f24a065582356f7b569beb3e49e60023edb18a4ad79",
+   "review_basis": "第二特集・第18章。生成AIを使用した想像図。両側の斜面が底で鋭く出会うＶ字形の堀。 白地、墨線とピンクのアクセント、図の輪郭と解説を確認。"
+  },
+  "assets/features/field-19.webp": {
+   "role": "mina-art",
+   "sha256": "8820bb721c14275cbe4284b1adccbe3b2f6730a8d2e1f330c258f7cc8de8ef2d",
+   "review_basis": "第二特集・第19章。生成AIを使用した想像図。横にした二つの大きな甕の口が、中央で向き合っている。 白地、墨線とピンクのアクセント、図の輪郭と解説を確認。"
+  },
+  "assets/features/field-20.webp": {
+   "role": "mina-art",
+   "sha256": "3745721286fad06f02729662e9dda98abd7df4147bc1faf637f252a5b5f9caf4",
+   "review_basis": "第二特集・第20章。生成AIを使用した想像図。湯気が立つ現代のごはん茶碗と一膳の箸。 白地、墨線とピンクのアクセント、図の輪郭と解説を確認。"
   }
  },
  "inline_svg": {

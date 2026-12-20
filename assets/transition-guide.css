@@ -137,3 +137,57 @@ html:has(.tr-dialog[open]){overflow:hidden}
 .tr-story #tr-evening h3{margin-top:0}
 .tr-story .tr-last{font:600 clamp(1.16rem,2vw,1.36rem)/2 var(--serif);margin:1.4em 0 2em;text-wrap:pretty}
 .tr-kicker span{white-space:normal}
+
+/* 第二特集　観察図版 */
+.tr-reader .tr-opening{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);gap:0 1.8rem;align-items:center;padding-block:clamp(1.4rem,4vw,2.7rem) 0;margin-bottom:2.15rem}
+.tr-reader .tr-opening:after{display:none}
+.tr-reader .tr-kicker{grid-column:1/-1;border-bottom:1px solid var(--ink);padding-bottom:.72rem;display:flex;flex-wrap:wrap;align-items:baseline;gap:.2em .8em;color:var(--ink);font-size:.89rem;letter-spacing:.035em}
+.tr-reader .tr-kicker span{margin-right:auto;color:var(--rose)}
+.tr-reader .tr-opening .tr-label{margin:0 0 .65rem;font-size:.8rem;letter-spacing:.11em;font-variant-numeric:tabular-nums;color:var(--rose)}
+.tr-reader .folio-type{padding:1.75rem 0 1.5rem;min-width:0}
+.tr-reader .tr-opening :is(h1,.tr-feature-title){margin:0 0 .72rem;font:650 1rem/1.6 var(--gothic);color:#534b50;letter-spacing:.035em}
+.tr-reader .tr-opening h2{margin:0;font:700 clamp(1.56rem,3.3vw,2.02rem)/1.56 var(--serif);text-wrap:balance;letter-spacing:.015em;word-break:normal;line-break:strict}
+.tr-reader .tr-opening figure{margin:0;min-width:0;padding:1.3rem 0;align-self:center}
+.tr-reader .tr-opening figure img{width:100%;height:auto;display:block;max-height:none;mix-blend-mode:multiply}
+.tr-reader .tr-opening figcaption{font:550 .8rem/1.65 var(--gothic);color:#554951;text-align:center;letter-spacing:.025em}
+.tr-reader .folio-note{grid-column:1/-1;border-block:1px solid var(--rule);margin:0;padding:0;font:500 1rem/1.88 var(--gothic)}
+.tr-reader .folio-note summary{display:flex;align-items:center;gap:.85em;min-height:48px;padding:.87em 0;cursor:pointer;list-style:none;font:650 1rem/1.68 var(--serif);color:var(--ink)}
+.folio-note summary::-webkit-details-marker{display:none}
+.folio-note summary:before{content:"";width:.6em;height:.6em;flex:none;border-radius:50%;background:var(--pink)}
+.folio-note summary:after{content:"＋";color:var(--rose);font:500 1.3rem/1 var(--gothic);margin-left:auto}
+.folio-note[open] summary:after{content:"−"}
+.tr-reader .folio-note p{padding:0 1.45em 1em;margin:0;max-width:38em}
+.tr-reader .tr-story h3{letter-spacing:.015em;text-wrap:pretty;margin:2.45em 0 .85em}
+.tr-reader .tr-story h3:before{content:"";display:block;height:2px;width:1.55em;background:var(--pink);margin-bottom:.68em}
+.tr-reader #tr-evening:before{display:none}
+.tr-reader .tr-story>p:first-child{font:600 clamp(1.13rem,2vw,1.29rem)/1.94 var(--serif);letter-spacing:.015em}
+.tr-reader .tr-story figcaption{font-size:.91rem;line-height:1.9;text-wrap:pretty}
+.tr-reader .tr-story table{font-variant-numeric:tabular-nums}
+.tr-reader .tr-story table caption{font-weight:700;color:var(--ink);text-align:left;padding-bottom:.6em}
+.tr-reader .tr-story table th{background:#f8f6f7}
+.tr-reader .tr-story table thead th{border-block:1px solid var(--ink);background:white}
+.tr-reader .tr-advance .tr-forward{border:0;border-top:2px solid var(--ink);border-bottom:1px solid var(--rule);padding:1.4em .15em}
+.tr-reader .tr-advance .tr-forward:hover{box-shadow:none;border-top-color:var(--pink)}
+.tr-reader .tr-advance .tr-forward span{font-size:clamp(1.23rem,2.65vw,1.6rem)}
+.tr-reader .tr-unit a[data-no]{grid-template-columns:2em minmax(0,1fr) clamp(4.3rem,16vw,7.9rem);align-items:center;column-gap:.7rem}
+.tr-unit .field-thumb{display:block;width:100%;height:auto;mix-blend-mode:multiply}
+.tr-reader .tr-unit a[aria-current]{background:#fff4fb}
+.tr-reader .tr-opening :focus-visible{outline-offset:2px}
+@media(max-width:700px){
+.tr-reader .tr-opening{display:block;margin-bottom:1.7rem}
+.tr-reader .folio-type{padding:1.3rem 0 0}
+.tr-reader .tr-opening .tr-label{display:inline;font-size:.81rem;letter-spacing:.02em;margin-right:.65em}
+.tr-reader .tr-opening :is(h1,.tr-feature-title){display:inline;font-size:.88rem;line-height:1.85}
+.tr-reader .tr-opening h2{font-size:clamp(1.48rem,6.45vw,1.94rem);line-height:1.54;margin-top:.55rem;text-wrap:pretty}
+.tr-reader .tr-opening figure{max-width:18rem;width:81%;margin:auto;padding:1.1rem 0}
+.tr-reader .tr-kicker{font-size:.8rem;gap:.2em}
+.tr-reader .folio-note summary{font-size:.96rem;gap:.5em}
+.tr-reader .folio-note p{padding-inline:1.1em .15em}
+.tr-reader .tr-unit a[data-no]{grid-template-columns:minmax(0,1fr) 4.5rem;gap:.2em .4em;padding:.9em .35em}
+.tr-unit a[data-no]>span{grid-column:1;grid-row:1;font-size:.84rem}
+.tr-unit a[data-no]>div{grid-column:1;grid-row:2}
+.tr-unit .field-thumb{grid-column:2;grid-row:1/3}
+.tr-unit a[data-no] small{font-size:.88rem}
+.tr-reader .tr-story>p:first-child{font-weight:550}
+}
+@media print{.tr-reader .tr-opening{break-inside:avoid}.tr-reader .tr-unit a{break-inside:avoid}}
