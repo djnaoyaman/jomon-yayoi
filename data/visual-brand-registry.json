@@ -2500,13 +2500,13 @@
   },
   "chapters/02-12.html#1": {
    "role": "evidence-diagram",
-   "sha256": "3f5726ba957817655f3d780de5a1a29ea9e6714f3a26d6f7d7076d9972224636",
-   "review_basis": "第二特集・第12章。二つの田の水口を開ける。AにもBにも同時に少しずつ水が入る。"
+   "sha256": "1f014e8c3667c32fbbe29f6f47a51d62a5d79fd5e813b835ce04c0a9f14a4782",
+   "review_basis": "第二特集・第12章。水を同時に分けると、田Aと田Bは半分ずつ。"
   },
   "chapters/02-12.html#2": {
    "role": "evidence-diagram",
-   "sha256": "d2f69279f6c2c21add2eb0e4de5a5abde2a6a8ab1a10e69255c0832cb3c77988",
-   "review_basis": "第二特集・第12章。最初に田Aだけに水を入れる。水の来ない田Bは、Aの水口を閉じてから水を受ける。"
+   "sha256": "cb29528217c6c130ef44e8fcc6c70dd76ad8576cc81f9ab29c48a2dd7521eeb6",
+   "review_basis": "第二特集・第12章。上の田Aが満水。下の田Bは水口が閉じていて空。"
   },
   "chapters/02-13.html#1": {
    "role": "evidence-diagram",
@@ -2572,6 +2572,16 @@
    "role": "mina-art",
    "sha256": "488ace8956966e8102bfeded0728e3becb9dae1cafbac7403259c55ade3ccf23",
    "review_basis": "第二特集・第20章。夕方、沖に小舟が浮かび、畦には二人分の足跡が続く想像図。"
+  },
+  "chapters/02-06.html#1": {
+   "role": "evidence-diagram",
+   "sha256": "090467c8a0cd8b7e9e9980a1fe08434f3fed53cc9bb22d33745bd85fd26a83ca",
+   "review_basis": "第二特集・第6章。土器の表面にこびりついた炭と、粘土の中に残る炭化した種実。"
+  },
+  "chapters/02-20.html#3": {
+   "role": "mina-art",
+   "sha256": "5047aa2de2ed67788287e4a403694b07e76c0ee6681ae748a63830eaf89e5e1e",
+   "review_basis": "第二特集・第20章。湯気の立つ、いまの食卓のごはん茶碗。"
   }
  }
 }
