@@ -139,6 +139,8 @@ html:has(body.trip dialog[open]){overflow:hidden}
 .trip .ya-zoom .large img{width:auto;max-width:none}
 .trip .ya-zoom p{font-size:1rem;line-height:1.85}
 .trip .ya-zoom a{color:var(--rose);text-decoration:underline}
+.trip .reading-article figcaption a[data-preview="object"]{display:flex;align-items:center;box-sizing:border-box;width:fit-content;max-width:100%;min-height:44px;margin-top:.65rem;padding:.5rem .85rem;border:1px solid currentColor;line-height:1.55;font-size:.94rem;text-decoration:none;color:var(--rose);text-wrap:balance}
+.trip .reading-article figcaption a[data-preview="object"]:is(:hover,:focus-visible){background:var(--pale)}
 .trip .two-sides{display:flex;gap:.5rem 1rem;flex-wrap:wrap}
 .trip .two-sides a{min-height:44px;display:inline-flex;align-items:center;color:var(--rose)}
 .trip .reading-article .ya-method a{display:inline-block;min-height:36px;line-height:1.9;margin-right:1em}
