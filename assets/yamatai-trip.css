@@ -111,3 +111,8 @@
 .trip .trip-bar.compact>a:after{content:attr(data-current);font-size:13px}
 .trip .trip-bar.compact div{width:80%}
 }
+/* Sticky controls meet the viewport edge. Offset article anchors individually. */
+html:has(body.trip){scroll-padding-top:0}
+html:has(body.trip) [id]:not(dialog *){scroll-margin-block-start:100px}
+html:has(body.trip) .trip-bar a{scroll-margin:0}
+html:has(body.trip dialog[open]){overflow:hidden}
