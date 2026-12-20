@@ -78,7 +78,7 @@ def optimize_images(text: str, page: Path, changes: list[dict]) -> str:
     return re.sub(r'<img\b[^>]*>', replace, text, flags=re.I)
 
 
-from seo_topic_overrides import llms_line
+from seo_topic_overrides import YAMATAI_COVER, llms_line, yamatai_paths
 
 def main() -> None:
     measurement_id, gtm_container_id = load_tracking_config(ROOT)
@@ -128,7 +128,7 @@ def main() -> None:
         f'- [全記事検索]({BASE}library.html)',
         f'- [編者について]({BASE}about/editor.html): MINAが教科書をつくった背景と、noteに掲載した4本のエッセイ。',
     ]
-    for path in ("features/yamatai.html", "features/transition.html", "features/thought.html", "atlas.html"):
+    for path in (YAMATAI_COVER, "features/transition.html", "features/thought.html", "atlas.html"):
         page = by_path[path]
         lines.append(llms_line(page))
     lines += [f'- [正規URLのサイトマップ]({BASE}sitemap.xml)', '',
@@ -143,8 +143,12 @@ def main() -> None:
     lines += ['', '## 記事', '']
     for category in dict.fromkeys(p["category"] for p in indexable if p["kind"] == "article"):
         lines += [f'### {category}', '']
-        lines.extend(llms_line(p)
-                     for p in indexable if p["kind"] == "article" and p["category"] == category)
+        if category == by_path[YAMATAI_COVER]["category"]:
+            # Cover already listed above. Chapter 1 is an indexable feature_intro.
+            lines.extend(llms_line(by_path[path]) for path in yamatai_paths(ROOT)[1:])
+        else:
+            lines.extend(llms_line(p)
+                         for p in indexable if p["kind"] == "article" and p["category"] == category)
         lines.append('')
     (ROOT / 'llms.txt').write_text('\n'.join(lines))
     print(json.dumps({'pages': len(inventory['pages']), 'sitemap_urls': len(indexable),

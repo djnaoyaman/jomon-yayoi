@@ -6,7 +6,39 @@
     "category": "邪馬台国はどこにあったのか？",
     "keywords": [
       "銅鏡"
-    ]
+    ],
+    "displayLabel": "表紙"
+  },
+  {
+    "id": "page-chapters-01-01",
+    "title": "消えた女王の都",
+    "url": "chapters/01-01.html",
+    "category": "邪馬台国はどこにあったのか？",
+    "aliases": [
+      "魏志倭人伝",
+      "水行十日",
+      "陸行一月",
+      "卑弥呼"
+    ],
+    "displayLabel": "第1章"
+  },
+  {
+    "id": "page-chapters-01-06",
+    "title": "卑弥呼と魏の皇帝",
+    "url": "chapters/01-06.html",
+    "category": "邪馬台国はどこにあったのか？",
+    "keywords": [
+      "現代語訳",
+      "倭人条",
+      "卑弥呼",
+      "原文",
+      "外交"
+    ],
+    "searchTitle": "卑弥呼と魏への外交 ― 女王が人を送り、海の向こうから返事が来た",
+    "aliases": [
+      "原文と現代語訳 III 卑弥呼と外交"
+    ],
+    "displayLabel": "第2章"
   },
   {
     "id": "page-chapters-01-02",
@@ -19,7 +51,11 @@
       "魏書",
       "三国志"
     ],
-    "searchTitle": "陳寿と『三国志』・魏志倭人伝 ― 海をわたった人、本にまとめた人"
+    "searchTitle": "陳寿と『三国志』・魏志倭人伝 ― 海をわたった人、本にまとめた人",
+    "aliases": [
+      "『三国志』と陳寿（ちんじゅ）"
+    ],
+    "displayLabel": "第3章"
   },
   {
     "id": "page-chapters-01-03",
@@ -32,7 +68,11 @@
       "底本",
       "異文"
     ],
-    "searchTitle": "魏志倭人伝の底本と異文 ― 同じような名前に、ちがう一字"
+    "searchTitle": "魏志倭人伝の底本と異文 ― 同じような名前に、ちがう一字",
+    "aliases": [
+      "魏志倭人伝の底本（ていほん）と異文（いぶん）"
+    ],
+    "displayLabel": "第4章"
   },
   {
     "id": "page-chapters-01-04",
@@ -48,34 +88,27 @@
       "末廬国",
       "原文"
     ],
-    "searchTitle": "魏志倭人伝の道のり・原文と現代語訳 ― 地名より先に、「進む」をさがす"
+    "searchTitle": "魏志倭人伝の道のり・原文と現代語訳 ― 地名より先に、「進む」をさがす",
+    "aliases": [
+      "原文と現代語訳 I 道のり"
+    ],
+    "displayLabel": "第5章"
   },
   {
-    "id": "page-chapters-01-05",
-    "title": "壱岐・原の辻遺跡と古代の市場",
-    "url": "chapters/01-05.html",
+    "id": "page-chapters-01-09",
+    "title": "対馬と壱岐を渡る",
+    "url": "chapters/01-09.html",
     "category": "邪馬台国はどこにあったのか？",
     "keywords": [
-      "現代語訳",
+      "一大国",
       "倭人条",
-      "原文",
-      "葬送"
+      "対馬国"
     ],
-    "searchTitle": "倭人条にみる倭の社会 ― 昔の買い物は、どこでしていた?"
-  },
-  {
-    "id": "page-chapters-01-06",
-    "title": "卑弥呼と魏の皇帝",
-    "url": "chapters/01-06.html",
-    "category": "邪馬台国はどこにあったのか？",
-    "keywords": [
-      "現代語訳",
-      "倭人条",
-      "卑弥呼",
-      "原文",
-      "外交"
+    "searchTitle": "朝鮮半島・対馬・壱岐の航路 ― 海の上には、二つの道がある",
+    "aliases": [
+      "朝鮮半島・対馬・壱岐との関係"
     ],
-    "searchTitle": "卑弥呼と魏への外交 ― 女王が人を送り、海の向こうから返事が来た"
+    "displayLabel": "第6章"
   },
   {
     "id": "page-chapters-01-07",
@@ -86,7 +119,11 @@
       "方角",
       "里数"
     ],
-    "searchTitle": "邪馬台国の里数と方角 ― 百里と百里、いつでも足せる?"
+    "searchTitle": "邪馬台国の里数と方角 ― 百里と百里、いつでも足せる?",
+    "aliases": [
+      "里数と方角をどう読むか"
+    ],
+    "displayLabel": "第7章"
   },
   {
     "id": "page-chapters-01-08",
@@ -99,19 +136,11 @@
       "航路",
       "陸行"
     ],
-    "searchTitle": "投馬国・女王国への日数と航路 ― その「十日」は、いつから数える?"
-  },
-  {
-    "id": "page-chapters-01-09",
-    "title": "対馬と壱岐を渡る",
-    "url": "chapters/01-09.html",
-    "category": "邪馬台国はどこにあったのか？",
-    "keywords": [
-      "一大国",
-      "倭人条",
-      "対馬国"
+    "searchTitle": "投馬国・女王国への日数と航路 ― その「十日」は、いつから数える?",
+    "aliases": [
+      "日数と航路をどう読むか"
     ],
-    "searchTitle": "朝鮮半島・対馬・壱岐の航路 ― 海の上には、二つの道がある"
+    "displayLabel": "第8章"
   },
   {
     "id": "page-chapters-01-10",
@@ -122,7 +151,28 @@
       "九州説",
       "白鳥庫吉"
     ],
-    "searchTitle": "白鳥庫吉と邪馬台国九州説 ― 答えを開く前に、白鳥の読み方を見る"
+    "searchTitle": "白鳥庫吉と邪馬台国九州説 ― 答えを開く前に、白鳥の読み方を見る",
+    "aliases": [
+      "九州説の研究史"
+    ],
+    "displayLabel": "第9章"
+  },
+  {
+    "id": "page-chapters-01-05",
+    "title": "壱岐・原の辻遺跡と古代の市場",
+    "url": "chapters/01-05.html",
+    "category": "邪馬台国はどこにあったのか？",
+    "keywords": [
+      "現代語訳",
+      "倭人条",
+      "原文",
+      "葬送"
+    ],
+    "searchTitle": "倭人条にみる倭の社会 ― 昔の買い物は、どこでしていた?",
+    "aliases": [
+      "原文と現代語訳 II 倭の社会"
+    ],
+    "displayLabel": "第10章"
   },
   {
     "id": "page-chapters-01-11",
@@ -135,31 +185,11 @@
       "伊都国",
       "銅鏡"
     ],
-    "searchTitle": "邪馬台国九州説の候補地比較 ― 墓と仕事場では、出てくる物がちがう"
-  },
-  {
-    "id": "page-chapters-01-12",
-    "title": "邪馬台国畿内説",
-    "url": "chapters/01-12.html",
-    "category": "邪馬台国はどこにあったのか？",
-    "keywords": [
-      "内藤湖南",
-      "卑弥呼",
-      "畿内説"
+    "searchTitle": "邪馬台国九州説の候補地比較 ― 墓と仕事場では、出てくる物がちがう",
+    "aliases": [
+      "九州の候補地を比較する"
     ],
-    "searchTitle": "内藤湖南と邪馬台国畿内説 ― 「大和にあった」という考えはいつ生まれた?"
-  },
-  {
-    "id": "page-chapters-01-13",
-    "title": "纒向遺跡と巨大な建物",
-    "url": "chapters/01-13.html",
-    "category": "邪馬台国はどこにあったのか？",
-    "keywords": [
-      "纒向遺跡",
-      "土坑",
-      "柱穴"
-    ],
-    "searchTitle": "纒向遺跡と3世紀の建物跡 ― 本当に残っていたのは柱? 穴?"
+    "displayLabel": "第11章"
   },
   {
     "id": "page-chapters-01-14",
@@ -171,42 +201,43 @@
       "弥生時代",
       "環壕集落"
     ],
-    "searchTitle": "吉野ヶ里遺跡と弥生時代の環壕集落 ― 今立っている建物は、いつの町?"
+    "searchTitle": "吉野ヶ里遺跡と弥生時代の環壕集落 ― 今立っている建物は、いつの町?",
+    "aliases": [
+      "吉野ヶ里（よしのがり）遺跡とクニの形成"
+    ],
+    "displayLabel": "第12章"
   },
   {
-    "id": "page-chapters-01-15",
-    "title": "邪馬台国は移動したのか",
-    "url": "chapters/01-15.html",
+    "id": "page-chapters-01-12",
+    "title": "邪馬台国畿内説",
+    "url": "chapters/01-12.html",
     "category": "邪馬台国はどこにあったのか？",
     "keywords": [
-      "ヤマト王権",
-      "邪馬台国"
+      "内藤湖南",
+      "卑弥呼",
+      "畿内説"
     ],
-    "searchTitle": "邪馬台国の所在地・ヤマト王権と移動説 ― 動いたのは、物? 作り方? 人?"
+    "searchTitle": "内藤湖南と邪馬台国畿内説 ― 「大和にあった」という考えはいつ生まれた?",
+    "aliases": [
+      "畿内説の研究史"
+    ],
+    "displayLabel": "第13章"
   },
   {
-    "id": "page-chapters-01-16",
-    "title": "卑弥呼に贈られた百枚の鏡",
-    "url": "chapters/01-16.html",
+    "id": "page-chapters-01-13",
+    "title": "纒向遺跡と巨大な建物",
+    "url": "chapters/01-13.html",
     "category": "邪馬台国はどこにあったのか？",
     "keywords": [
-      "三角縁神獣鏡",
-      "倭人条",
-      "銅鏡"
+      "纒向遺跡",
+      "土坑",
+      "柱穴"
     ],
-    "searchTitle": "銅鏡と三角縁神獣鏡 ― 鏡のうらで、読めない字をさがす"
-  },
-  {
-    "id": "page-chapters-01-17",
-    "title": "鉄器がたどった道",
-    "url": "chapters/01-17.html",
-    "category": "邪馬台国はどこにあったのか？",
-    "keywords": [
-      "弥生時代",
-      "交易",
-      "鉄器"
+    "searchTitle": "纒向遺跡と3世紀の建物跡 ― 本当に残っていたのは柱? 穴?",
+    "aliases": [
+      "纒向（まきむく）遺跡と3世紀"
     ],
-    "searchTitle": "弥生時代の鉄器・交易・生産 ― 矢じりを見つけた。ここで作った?"
+    "displayLabel": "第14章"
   },
   {
     "id": "page-chapters-01-18",
@@ -218,7 +249,11 @@
       "墓制",
       "盛土"
     ],
-    "searchTitle": "箸墓古墳の墓制・内濠と盛土 ― 積んだ土は、溝の向こうまで続いていた?"
+    "searchTitle": "箸墓古墳の墓制・内濠と盛土 ― 積んだ土は、溝の向こうまで続いていた?",
+    "aliases": [
+      "墓制と箸墓古墳の年代"
+    ],
+    "displayLabel": "第15章"
   },
   {
     "id": "page-chapters-01-19",
@@ -232,7 +267,58 @@
       "帯方郡",
       "外交"
     ],
-    "searchTitle": "卑弥呼と親魏倭王・東アジアの外交 ― 使者の話と、迎えた町の話"
+    "searchTitle": "卑弥呼と親魏倭王・東アジアの外交 ― 使者の話と、迎えた町の話",
+    "aliases": [
+      "東アジアの政治と外交"
+    ],
+    "displayLabel": "第16章"
+  },
+  {
+    "id": "page-chapters-01-16",
+    "title": "卑弥呼に贈られた百枚の鏡",
+    "url": "chapters/01-16.html",
+    "category": "邪馬台国はどこにあったのか？",
+    "keywords": [
+      "三角縁神獣鏡",
+      "倭人条",
+      "銅鏡"
+    ],
+    "searchTitle": "銅鏡と三角縁神獣鏡 ― 鏡のうらで、読めない字をさがす",
+    "aliases": [
+      "銅鏡は何を語るか"
+    ],
+    "displayLabel": "第17章"
+  },
+  {
+    "id": "page-chapters-01-17",
+    "title": "鉄器がたどった道",
+    "url": "chapters/01-17.html",
+    "category": "邪馬台国はどこにあったのか？",
+    "keywords": [
+      "弥生時代",
+      "交易",
+      "鉄器"
+    ],
+    "searchTitle": "弥生時代の鉄器・交易・生産 ― 矢じりを見つけた。ここで作った?",
+    "aliases": [
+      "鉄器・交易・生産"
+    ],
+    "displayLabel": "第18章"
+  },
+  {
+    "id": "page-chapters-01-15",
+    "title": "邪馬台国は移動したのか",
+    "url": "chapters/01-15.html",
+    "category": "邪馬台国はどこにあったのか？",
+    "keywords": [
+      "ヤマト王権",
+      "邪馬台国"
+    ],
+    "searchTitle": "邪馬台国の所在地・ヤマト王権と移動説 ― 動いたのは、物? 作り方? 人?",
+    "aliases": [
+      "その他の所在地説・移動説"
+    ],
+    "displayLabel": "第19章"
   },
   {
     "id": "page-chapters-01-20",
@@ -243,7 +329,11 @@
       "遺跡",
       "邪馬台国"
     ],
-    "searchTitle": "邪馬台国論争・学説比較と残された問い ― 明日、名前のある木の板が出たら"
+    "searchTitle": "邪馬台国論争・学説比較と残された問い ― 明日、名前のある木の板が出たら",
+    "aliases": [
+      "学説横断比較と残された問い"
+    ],
+    "displayLabel": "第20章"
   },
   {
     "id": "page-features-transition",

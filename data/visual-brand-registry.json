@@ -2323,8 +2323,13 @@
   },
   "assets/features/ya-map-5.svg": {
    "role": "evidence-diagram",
-   "review_basis": "Natural Earth contemporary shoreline; approximate geography, not reconstructed routes.",
-   "sha256": "d572c7eaa71040cced01c0b53adbcc0053148370a9e78286c858f62262716b1f"
+   "review_basis": "Natural Earth coastline with approximate regional labels for western Japan, Higo and the Ariake Sea.",
+   "sha256": "2e2b8acaa22628a5139c40ba8c101041045c66f28c378cc8715d3d7d35e32bd9"
+  },
+  "assets/features/ya-map-8.svg": {
+   "role": "evidence-diagram",
+   "review_basis": "Natural Earth coastline, cropped from map 5. Approximate locations of the four regions in the Chugoku iron study cited in chapter 18.",
+   "sha256": "b7acabc4b5a40bd29e97eca16304ac8613608cc1d593d92dc3b91185a528076a"
   },
   "assets/features/ya-map-4.svg": {
    "role": "evidence-diagram",
@@ -2435,12 +2440,12 @@
   },
   "chapters/01-18.html#1": {
    "role": "evidence-diagram",
-   "sha256": "8cac27194823c804adaefe17b82ca788caad2a093a7635a7a617711739114c40",
-   "review_basis": "特集の史料・位置・調査範囲を読む図。色と役割、出典との対応を確認。"
+   "sha256": "1a79342793fe3d35e58d5b384be3df79f6d476de4f69cc8ca3bf5625fe6f1991",
+   "review_basis": "箸墓の後円部径と墳丘全長を示す模式図。本文の数値、寸法線、配色を確認。"
   },
   "chapters/01-18.html#2": {
    "role": "evidence-diagram",
-   "sha256": "58527dea32bd035f9443ebd8655570cf7efb9bd152a3da2f446a47e0e828cbea",
+   "sha256": "8cac27194823c804adaefe17b82ca788caad2a093a7635a7a617711739114c40",
    "review_basis": "特集の史料・位置・調査範囲を読む図。色と役割、出典との対応を確認。"
   },
   "index.html#1": {
@@ -2452,6 +2457,11 @@
    "role": "interface-mark",
    "sha256": "f613481eee7b18d21d0cd1c45aebdb16d974511170ee9cdf8a94346ae70cb7c4",
    "review_basis": "既存のスライド操作用矢印。挿絵ではない。"
+  },
+  "chapters/01-18.html#3": {
+   "role": "evidence-diagram",
+   "sha256": "58527dea32bd035f9443ebd8655570cf7efb9bd152a3da2f446a47e0e828cbea",
+   "review_basis": "特集の史料・位置・調査範囲を読む図。色と役割、出典との対応を確認。"
   }
  }
 }
