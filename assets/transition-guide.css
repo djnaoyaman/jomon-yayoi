@@ -195,3 +195,43 @@ html:has(.tr-dialog[open]){overflow:hidden}
 .tr-opening h2 .breath{display:inline-block;max-width:100%;vertical-align:top;text-wrap:pretty}
 @media(min-width:701px) and (max-width:780px){.tr-reader .tr-opening h2{font-size:1.68rem}}
 @media(max-width:700px){.tr-reader .tr-opening h2{font-size:clamp(1.38rem,6.35vw,1.92rem)}}
+
+.tr-story figure.engraved{border-block:1px solid #d9d4d7;padding:1.1rem 0 .45rem;font:500 clamp(.93rem,3.8vw,1.08rem)/1.65 var(--gothic);color:#252124;text-align:left;letter-spacing:.025em}
+.tr-story .engraved figcaption{border-left:3px solid #ff49c6;padding-left:1em;font-size:.89rem}
+.engraved .diptych,.engraved .journey,.engraved .grid9,.engraved .stores{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.7rem;text-align:center;align-items:center}
+.engraved .specimen{display:grid;grid-template-columns:47% 1fr;gap:5%;align-items:center}
+.engraved .specimen+.specimen{border-top:1px solid #ddd6db}
+.engraved strong{display:block;font:700 1.09em/1.6 var(--mincho,serif);margin:.25em 0}
+.engraved .specimen small,.engraved .keyline{display:block;color:#9a005f;font:700 .82rem/1.6 var(--gothic);letter-spacing:.13em}
+.engraved .journey{grid-template-columns:40% 1fr}
+.engraved .grid9{grid-template-columns:repeat(3,1fr);gap:0;max-width:390px;margin:auto}
+.engraved .track{height:2.1rem;border-left:2px dotted #a20064;width:0;margin:.25rem auto}
+.engraved .stores{grid-template-columns:39% 22% 39%;gap:0;font-size:.88rem}
+.engraved .fence{border:3px double #504249;position:relative;padding:.3em}
+.engraved .fence:after{content:"";position:absolute;height:14%;top:43%;width:6px;right:-4px;background:white;border-block:3px solid #ff49c6}
+.engraved .walk{border-block:1px dotted #a20064;padding:.4em 0}
+.engraved .stores img{max-width:112px!important}
+.engraved .calendar{display:grid;grid-template-columns:repeat(4,1fr);gap:.25em;text-align:center}
+.engraved .calendar>div{border-top:2px solid #282126;padding:.5em 0;font-size:.88rem}
+.engraved .calendar>div:nth-child(3){border-color:#ff49c6;background:#fff3fa}
+.engraved .calendar img{mix-blend-mode:multiply}
+.engraved .band{display:flex;align-items:center;gap:1em;margin-bottom:.6rem}
+.tr-story .engraved .band img{width:29%;margin:0}
+.engraved .recon{border:1px dashed #796971}
+.engraved .remains{padding:.8em 0;border-top:2px solid #352831}
+.engraved .remains i{display:inline-block;background:#342e30;width:.66em;height:1.35em;border-radius:0 0 45% 45%;margin:0 17%}
+.engraved .meterfig{position:relative;height:4rem;border-block:1px solid #362934;background:linear-gradient(to top,#ffd2ec var(--water),transparent var(--water))}
+.engraved .meterfig:before{content:"";display:block;position:absolute;inset:auto 0 var(--water);border-top:3px solid #ff49c6}
+.engraved .meterfig b{position:relative;line-height:4rem}
+.engraved .crop-ring{clip-path:circle(28% at 50% 50%)}
+.engraved .vessels{grid-template-columns:45% 1fr}
+.engraved .vessels>div+div{border-left:1px solid #d9d4d7;padding-left:.6rem}
+.engraved .logcut{position:relative}
+.engraved .logcut img{clip-path:ellipse(25.5% 26% at 50% 50%)}
+.engraved .logcut:before,.engraved .logcut:after{content:"";position:absolute;inset:7% 8%;border:1.4px dashed #887e83;border-radius:50%}
+.engraved .logcut:after{inset:24.5% 25%;border:3px solid #ff49c6}
+.engraved .fishcut{overflow:hidden;aspect-ratio:1;position:relative}
+.engraved .fishcut img{clip-path:inset(0 0 34% 0);transform:translateY(12%)}
+.engraved .meterfig{margin:.35rem auto}
+.engraved .meterfig+b{font-size:.95rem}
+.engraved .stores .walk{font-weight:bold;color:#98005c}

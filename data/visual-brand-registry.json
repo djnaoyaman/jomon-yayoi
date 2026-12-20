@@ -2510,6 +2510,96 @@
    "role": "mina-art",
    "sha256": "8c55c65c2eff4839d4789d54c90b3deb4e562d8e522d029c057c5b69ba330427",
    "review_basis": "夕方の畦。朝と同じ道を、今度は二人で。　想像図。菜畑の地形を復元したものではありません。　モノクロの細密画にピンクの差し色。"
+  },
+  "assets/features/study-04.webp": {
+   "role": "mina-art",
+   "sha256": "02ca2995495c64e69c2beb394e524196fc310ed159c899ba08694174701b4f4a",
+   "review_basis": "年輪が見える木の切り口。図説用の想像図。墨の細線とピンク。"
+  },
+  "assets/features/study-05.webp": {
+   "role": "mina-art",
+   "sha256": "cb52203538727d230942158f34415bd76fbc271437386fb0203beb46a983c083",
+   "review_basis": "土に積もる貝殻。図説用の想像図。墨の細線とピンク。"
+  },
+  "assets/features/study-00.webp": {
+   "role": "mina-art",
+   "sha256": "d686bde6cd0fc703bf0890a661c1d5cdbd1e4bcaadc54f1459ee968340005e88",
+   "review_basis": "魚と二つの木の実。図説用の想像図。墨の細線とピンク。"
+  },
+  "assets/features/study-01.webp": {
+   "role": "mina-art",
+   "sha256": "1311bdbf2bf3289a856ad6092c19f46772a8032825479b3bd6bf8e51b97177ec",
+   "review_basis": "土にまじる小さな魚の骨。図説用の想像図。墨の細線とピンク。"
+  },
+  "assets/features/study-02.webp": {
+   "role": "mina-art",
+   "sha256": "66b7f68fb01e2d955693d26dfee24d893f19711604073a51a02083ee4b5e8bd1",
+   "review_basis": "木枠のふるいと網に残った骨。図説用の想像図。墨の細線とピンク。"
+  },
+  "assets/features/study-06.webp": {
+   "role": "mina-art",
+   "sha256": "16be2d47672e7eb43935aab5948a0b38722e1c39d13d6491c4f14618fb6f31d3",
+   "review_basis": "器の表面に残る焦げ。図説用の想像図。墨の細線とピンク。"
+  },
+  "assets/features/study-07.webp": {
+   "role": "mina-art",
+   "sha256": "e90fc467fbb7e8b7c13c652584fc2b5ffdb3a6b59bca5c85a9666318e2c54172",
+   "review_basis": "割れ口の粘土に埋もれた粒。図説用の想像図。墨の細線とピンク。"
+  },
+  "assets/features/study-08.webp": {
+   "role": "mina-art",
+   "sha256": "f9420169d3715706b54b77b4435bdc89f368c045a34c2fd00c2f07cc46f4fbae",
+   "review_basis": "草ぶきの住まい。図説用の想像図。墨の細線とピンク。"
+  },
+  "assets/features/study-09.webp": {
+   "role": "mina-art",
+   "sha256": "b7cf742845cceddc10e834c005b183b414a5d5e7cc03d8248d6eaa0fcbadb75f",
+   "review_basis": "柱の上に床を上げた倉。図説用の想像図。墨の細線とピンク。"
+  },
+  "assets/features/study-11.webp": {
+   "role": "mina-art",
+   "sha256": "6304b5a853051af21379c3c3c3dfe8f7758e2c8d19093181de3a878e68868c16",
+   "review_basis": "入り口より底が広い貯蔵穴の断面。図説用の想像図。墨の細線とピンク。"
+  },
+  "assets/features/study-10.webp": {
+   "role": "mina-art",
+   "sha256": "cf96d750f43ccd8952f7bc823ed4929c97fb7b98d14ff5116a086ae85c76e239",
+   "review_basis": "畦に囲まれた水田。図説用の想像図。墨の細線とピンク。"
+  },
+  "assets/features/study-12.webp": {
+   "role": "mina-art",
+   "sha256": "44a6b3f549aacd9d819291d0101a814eee3e7812c96150536986fd91f473059c",
+   "review_basis": "いがからのぞくクリ。図説用の想像図。墨の細線とピンク。"
+  },
+  "assets/features/study-14.webp": {
+   "role": "mina-art",
+   "sha256": "80cf14c5cd302c0370db23dfc8766b27e4e3720c95d801b78cf6358c53d1f6e4",
+   "review_basis": "実った稲穂。図説用の想像図。墨の細線とピンク。"
+  },
+  "assets/features/study-13.webp": {
+   "role": "mina-art",
+   "sha256": "e8bf118a0198bf407b6c17c52579715da45e38cb9d7146f868a814c0d8d497f9",
+   "review_basis": "網を繕う道具と網。図説用の想像図。墨の細線とピンク。"
+  },
+  "assets/features/study-15.webp": {
+   "role": "mina-art",
+   "sha256": "2665a56ea3c9ebba87b198631bf461340069f27726f779b9fdc15d9392a2b43c",
+   "review_basis": "黒曜石の割れた面。図説用の想像図。墨の細線とピンク。"
+  },
+  "assets/features/study-16.webp": {
+   "role": "mina-art",
+   "sha256": "0b051897a4eab47edc32de247089d0ada1da2801805037cb928621affc1a6763",
+   "review_basis": "櫛の形を表す挿絵。図説用の想像図。墨の細線とピンク。"
+  },
+  "assets/features/study-17.webp": {
+   "role": "mina-art",
+   "sha256": "442970968dbc7ba6be41379abe6e2ab4304377b28ba59979a7f6105d7a1b246f",
+   "review_basis": "口が欠けた土器。図説用の想像図。墨の細線とピンク。"
+  },
+  "assets/features/study-18.webp": {
+   "role": "mina-art",
+   "sha256": "d36d6f8bc353d9dcdc9d9706e02038339737197160161ea6caf8ed37b2b0451e",
+   "review_basis": "口を合わせた二つの甕。図説用の想像図。墨の細線とピンク。"
   }
  },
  "inline_svg": {
@@ -2578,100 +2668,45 @@
    "sha256": "58527dea32bd035f9443ebd8655570cf7efb9bd152a3da2f446a47e0e828cbea",
    "review_basis": "特集の史料・位置・調査範囲を読む図。色と役割、出典との対応を確認。"
   },
-  "chapters/02-02.html#1": {
-   "role": "evidence-diagram",
-   "sha256": "1ca5f39e400552e0397a0f6cb81b4490d0dae62af536158040ff62afdbcaa2b4",
-   "review_basis": "第二特集・第2章。同じ丸太の断面。外側を削ると、内側にあった太い実線の年輪が、残った柱のいちばん外に来る。消えた輪を破線で示す。"
-  },
   "chapters/02-03.html#1": {
    "role": "evidence-diagram",
    "sha256": "0efd9af3acb833d5ab557eaee58c0eb857a41bfce3af16dbf26f834a7af80811",
-   "review_basis": "第二特集・第3章。架空の土地の断面。丘には貝塚があり、低地の砂や泥の下には海で積もった層がある。縄文時代前期の岸を想定した帯は、今の岸より内陸にある。"
-  },
-  "chapters/02-04.html#1": {
-   "role": "evidence-diagram",
-   "sha256": "1d165584071a427c9e79ff3d4420c216db9c79f05df89f6cbc5b2730363c5d7d",
-   "review_basis": "第二特集・第4章。食卓の魚と木の実を追う例。土の中では小さな骨がばらばらになり、木の実は形を失うことがある。ふるいを使ってようやく目にとまる小骨もある。"
-  },
-  "chapters/02-08.html#1": {
-   "role": "evidence-diagram",
-   "sha256": "cbeaf60181ecfef2cf9e1028df5f3050fce3ffc514848eedc7f5d245b23db7f8",
-   "review_basis": "第二特集・第8章。上が北。垣ノ島は住まいの南に墓、登呂は住まいと倉庫の南に田が広がる。点線は南へ歩くと仮定した道。"
-  },
-  "chapters/02-10.html#1": {
-   "role": "evidence-diagram",
-   "sha256": "b006f69bdbe3fff56fd96c15f9e3b8f704cab9ec8e6647e61f082dbd87298a8e",
-   "review_basis": "第二特集・第10章。三内丸山は口が狭く底が広い穴を実線で、登呂は地中の柱穴を実線で示す。柱の上に想像した床と屋根は破線。地面の線は比較用。"
-  },
-  "chapters/02-11.html#1": {
-   "role": "evidence-diagram",
-   "sha256": "354ebb64ed0e229bb635d56e28a45aa513b019348dd5ed5d9e3ed24f0f1d6084",
-   "review_basis": "第二特集・第11章。仮の作業暦。春は田を耕し、夏は川で魚をとり田の水をみる。秋は森のクリ拾いと田の稲刈りが重なる。冬は川で使う網を直す。"
-  },
-  "chapters/02-12.html#1": {
-   "role": "evidence-diagram",
-   "sha256": "1f014e8c3667c32fbbe29f6f47a51d62a5d79fd5e813b835ce04c0a9f14a4782",
-   "review_basis": "第二特集・第12章。水を同時に分けると、田Aと田Bは半分ずつ。"
-  },
-  "chapters/02-12.html#2": {
-   "role": "evidence-diagram",
-   "sha256": "cb29528217c6c130ef44e8fcc6c70dd76ad8576cc81f9ab29c48a2dd7521eeb6",
-   "review_basis": "第二特集・第12章。上の田Aが満水。下の田Bは水口が閉じていて空。"
-  },
-  "chapters/02-13.html#1": {
-   "role": "evidence-diagram",
-   "sha256": "6a4eb2b9ac84935e57e4b3a26bb146e359996d67f117642ee920270ebdd06673",
-   "review_basis": "第二特集・第13章。架空の村。西の倉三棟は柵の中。東に三軒の家が並び、家から倉へ行くには共通の入口を通る。"
+   "review_basis": "架空の土地の断面。丘には貝塚があり、低地の砂や泥の下には海で積もった層がある。縄文時代前期の岸を想定した帯は、今の岸より内陸にある。"
   },
   "chapters/02-14.html#1": {
    "role": "evidence-diagram",
    "sha256": "e6f6e99b33b468eb29d0b916aff15a23b73137998b7476eb14c1ea91f03616fd",
-   "review_basis": "第二特集・第14章。島の位置を確かめる略図。１は東京の南の御蔵島。北西に黒曜石が採れる神津島。２は九州の北の壱岐、３は沖縄本島の北西の伊江島、４は北海道の札幌。"
-  },
-  "chapters/02-16.html#1": {
-   "role": "evidence-diagram",
-   "sha256": "86633090c1c27f54ed1ff043951a7a0e94354ac371e42f79d00178b5d00b1bfe",
-   "review_basis": "第二特集・第16章。六軒の跡に四軒の跡を重ねた架空の配置図。１と７、２と８、４と９、５と10で輪郭が重なる。"
-  },
-  "chapters/02-16.html#2": {
-   "role": "evidence-diagram",
-   "sha256": "3887bb5a8906464ba606ec671aacf1563071cc3574e42ee4a4101339a5453253",
-   "review_basis": "第二特集・第16章。最初の六軒の配置図。上に１、２、３、下に４、５、６が同時に建つ。"
-  },
-  "chapters/02-16.html#3": {
-   "role": "evidence-diagram",
-   "sha256": "4542b83d2d74996af9ecbadbb74b1f98b4f9821ae028dbaee9af06b108ee16ed",
-   "review_basis": "第二特集・第16章。後の四軒の配置図。先の家はすべてなくなり、７、８、９、10の家が建つ。"
-  },
-  "chapters/02-17.html#1": {
-   "role": "evidence-diagram",
-   "sha256": "5a8125934e25cb5863f9efc33705d4904e2025ba7456eed3566fe35a3beb68ca",
-   "review_basis": "第二特集・第17章。カリンバ遺跡119号墓。北側の一人の頭のそばに櫛が九つ。墓に葬られたのは二人と推定。"
-  },
-  "chapters/02-18.html#1": {
-   "role": "evidence-diagram",
-   "sha256": "a66804b967133607d1363ab8513f7c4d15eb7998e62fb734b7bebbf82a2ae613",
-   "review_basis": "第二特集・第18章。調べた全員で2,576人のうち23人で、約0.89パーセント。棒の目盛りは0から2パーセント。"
-  },
-  "chapters/02-18.html#2": {
-   "role": "evidence-diagram",
-   "sha256": "57039e5432be68c1c3b11af7922c82e08dce20ade46463b61e768ca1d198d39f",
-   "review_basis": "第二特集・第18章。成人に絞ると1,269人のうち23人で、約1.81パーセント。棒の目盛りは0から2パーセント。"
-  },
-  "chapters/02-19.html#1": {
-   "role": "evidence-diagram",
-   "sha256": "b3c68c7829c189f2b975021c52759389a6ac4aeff2071387205dee7b5a1f3674",
-   "review_basis": "第二特集・第19章。三内丸山では口などを欠いた土器に子どもを納め、住居のそばに葬った。吉野ヶ里には二つの甕を合わせた棺があり、甕棺の墓が道の両側に並ぶ墓地もある。"
+   "review_basis": "島の位置を確かめる略図。１は東京の南の御蔵島。北西に黒曜石が採れる神津島。２は九州の北の壱岐、３は沖縄本島の北西の伊江島、４は北海道の札幌。"
   },
   "chapters/02-15.html#1": {
    "role": "evidence-diagram",
-   "sha256": "e0b8cbf53259f9f797da620536ecb5bb481e93d84904e3d08c85ebd23b5b05b0",
-   "review_basis": "第二特集・第15章。新たに調べた縄文の9人と古墳の3人を黒丸、以前の研究から参照した弥生の2人を白丸で区別。"
+   "sha256": "1f1a2b8c513cb2f1791c4e966956729c32514446eb4d87f54b2cefa6c62a6d30",
+   "review_basis": "新たに調べた縄文の9人と古墳の3人を黒丸、以前の研究から参照した弥生の2人を白丸で区別。"
   },
-  "chapters/02-06.html#1": {
+  "chapters/02-16.html#1": {
    "role": "evidence-diagram",
-   "sha256": "090467c8a0cd8b7e9e9980a1fe08434f3fed53cc9bb22d33745bd85fd26a83ca",
-   "review_basis": "第二特集・第6章。土器の表面にこびりついた炭と、粘土の中に残る炭化した種実。"
+   "sha256": "49c400c70a0ec0b30e023ac3d643dddd22327d562b8c641f59d8dae39ec38ba0",
+   "review_basis": "六軒の跡に四軒の跡を重ねた架空の配置図。１と７、２と８、４と９、５と10で輪郭が重なる。"
+  },
+  "chapters/02-16.html#2": {
+   "role": "evidence-diagram",
+   "sha256": "e536450579754973ba5ec2d407161b044b4c7b08a97bc35659725194cc6a8953",
+   "review_basis": "最初の六軒の配置図。上に１、２、３、下に４、５、６が同時に建つ。"
+  },
+  "chapters/02-16.html#3": {
+   "role": "evidence-diagram",
+   "sha256": "a9c3880df4273f00cab6841b17cb48a69b811314244bc7377848f656ec3e0cc7",
+   "review_basis": "後の四軒の配置図。先の家はすべてなくなり、７、８、９、10の家が建つ。"
+  },
+  "chapters/02-18.html#1": {
+   "role": "evidence-diagram",
+   "sha256": "9e96e7d5d2c31adbea70a5434c1faf9a495e9623d8b18d60a677cd7efcf4bb5e",
+   "review_basis": "調べた全員で2,576人のうち23人で、約0.89パーセント。棒の目盛りは0から2パーセント。"
+  },
+  "chapters/02-18.html#2": {
+   "role": "evidence-diagram",
+   "sha256": "800e3318d19fe091a99d3efa29fb2550608366c6c986cdcccca4689a1d4ba0c7",
+   "review_basis": "成人に絞ると1,269人のうち23人で、約1.81パーセント。棒の目盛りは0から2パーセント。"
   }
  }
 }
