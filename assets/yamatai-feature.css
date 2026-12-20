@@ -46,21 +46,46 @@
 .ya-notes p,.ya-watch p{font-size:.87rem;line-height:1.73;margin:.65rem 0 0}
 .ya-route{margin:1.8rem 0;padding:clamp(1rem,3.55vw,2.3rem);border:1px solid var(--ya-rule);background:#fff}
 .ya-route h3{font:750 clamp(1.3rem,3vw,2rem)/1.38 "Yu Mincho","Noto Serif CJK JP",serif;margin:.2rem 0 .6rem}
-.ya-places{display:flex;flex-wrap:wrap;gap:.4rem;padding:0;margin:.85rem 0 1.2rem;list-style:none}
-.ya-places li{font-size:.79rem;padding:.35rem .55rem;background:var(--ya-mist);border:1px solid #ecd6e4}
-.ya-places li:not(:last-child)::after{content:" ›";color:var(--ya-pink);font-weight:800}
-.ya-route-choices{display:flex;flex-wrap:wrap;gap:.48rem;margin:0 0 .7rem}
+.ya-route .ya-order-title{font-size:.8rem;font-weight:700;margin:1.1rem 0 .45rem}
+.ya-places{display:flex;flex-wrap:wrap;gap:.75rem 1rem;padding:.85rem 0;margin:0 0 1.35rem;list-style:none;border-block:1px solid var(--ya-rule);counter-reset:place}
+.ya-places li{font-size:.84rem;line-height:1.55;counter-increment:place}
+.ya-places li::before{content:counter(place,decimal-leading-zero);color:var(--ya-pink);font:700 .72rem system-ui;margin-right:.32rem}
+.ya-route-choices{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.4rem;margin-bottom:.7rem}
 .ya-route-choices[hidden],.ya-route-panel[hidden]{display:none}
-.ya-route-choices button{font:750 .86rem/1.35 system-ui,sans-serif;min-height:44px;padding:.6rem .8rem;border:1px solid #9e4e7d;background:#fff;color:var(--ya-pink);cursor:pointer;text-align:left}
+.ya-route-choices button{font:750 .86rem/1.35 system-ui,sans-serif;min-height:44px;padding:.55rem .2rem;border:1px solid #9e4e7d;background:#fff;color:var(--ya-pink);cursor:pointer;text-align:center;text-wrap:balance}
 .ya-route-choices button[aria-pressed=true]{background:var(--ya-pink);color:#fff}
 .ya-route-choices button:focus-visible,.ya-feature summary:focus-visible{outline:3px solid var(--ya-pink);outline-offset:3px}
 .ya-route-panel{min-width:0;background:var(--ya-mist);padding:clamp(.65rem,2vw,1.18rem);margin:.5rem 0 .65rem}
 .ya-route-panel h4{font-size:clamp(1rem,1.7vw,1.35rem);margin:.15rem 0 .45rem}
 .ya-route-panel p:not(.ya-kicker){margin:.6rem 0 .15rem;font-size:.91rem;line-height:1.72}
-.ya-route-diagram{display:flex;gap:.36rem;flex-wrap:wrap;align-items:center;margin:.7rem 0;font-size:.85rem;font-weight:780}
-.ya-route-diagram span{display:inline-block;background:white;border:1px solid #ddb1cd;padding:.32rem .58rem}
-.ya-route-diagram i{color:var(--ya-pink);font-style:normal}
-.ya-route-diagram div{display:flex;gap:.35rem;flex-wrap:wrap}
+.ya-route-choices button b{font-size:1rem;margin-right:.2rem}
+@media(max-width:480px){.ya-route-choices button b{display:block;margin:0 0 .18rem}}
+.ya-route-diagram{display:grid;justify-items:center;margin:1.15rem auto;max-width:28rem;font-weight:750;text-align:center;line-height:1.45}
+.ya-route-diagram span{background:white;padding:.5rem .2rem;min-width:min(6rem,100%);border-block:1px solid var(--ya-rule);font-size:1rem}
+.ya-route-diagram i{position:relative;display:grid;align-items:center;padding-left:.9rem;min-height:3.4rem;font:700 .82rem/1.45 system-ui;color:var(--ya-pink);text-align:left}
+.ya-route-diagram i::before,.ya-route-diagram i::after,.ya-fork::before,.ya-fork::after{content:"";position:absolute;background:var(--ya-pink)}
+.ya-route-diagram i::before{left:-1px;top:0;width:2px;height:calc(100% - 4px);transform-origin:top}
+.ya-route-diagram i::after{left:-5px;bottom:0;width:10px;height:8px;clip-path:polygon(0 0,100% 0,50% 100%)}
+#ya-sequential i{width:50%;box-sizing:border-box;justify-self:end;padding-block:.35rem}
+.ya-fork{position:relative;width:100%;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));padding-top:1.2rem}
+.ya-fork::before{top:0;left:calc(50% - 1px);height:1.2rem;width:2px;transform-origin:top}
+.ya-fork::after{top:1.2rem;left:calc(25% - 1px);width:calc(50% + 2px);height:2px}
+.ya-fork>div{display:grid;grid-template-rows:1fr auto;justify-items:center}
+.ya-fork i{justify-items:center;text-align:center;padding:1rem 0;min-height:2.6rem}
+.ya-fork i::before{left:calc(50% - 1px);background:linear-gradient(currentColor .78rem,transparent .78rem calc(100% - .55rem),currentColor calc(100% - .55rem))}
+.ya-fork i::after{left:calc(50% - 5px)}
+@media(prefers-reduced-motion:no-preference){
+  .ya-route[data-ready] i::before,.ya-fork::before{animation:ya-draw .32s ease-out both}
+  #ya-sequential i:nth-of-type(2){--delay:.36s}
+  .ya-fork::before{animation-duration:.15s}
+  .ya-fork::after{animation:ya-split .22s .15s ease-out both}
+  .ya-fork i{--delay:.37s}
+  .ya-route[data-ready] i::before{animation-delay:var(--delay,0s)}
+  .ya-route[data-ready] i::after{animation:ya-tip .1s calc(var(--delay,0s) + .27s) both}
+  @keyframes ya-draw{from{transform:scaleY(0)}}
+  @keyframes ya-split{from{transform:scaleX(0)}}
+  @keyframes ya-tip{from{opacity:0}}
+}
 .ya-route-announcer{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 .ya-method{font-size:.84rem;line-height:1.73;color:var(--ya-gray);margin:.7rem 0 0}
 .ya-field{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin:1.45rem 0}

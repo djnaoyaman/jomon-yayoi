@@ -36,7 +36,7 @@
 
 
 
-<link rel="stylesheet" href="../assets/yamatai-feature.css?v=1">
+<link rel="stylesheet" href="../assets/yamatai-feature.css?v=2">
 <script src="../assets/yamatai-feature.js?v=1" defer></script>
 <link rel="stylesheet" href="../assets/yamatai-serial.css?v=pink1">
 <link rel="stylesheet" href="../assets/yamatai-first-read.css">
@@ -91,27 +91,32 @@
       <p class="ya-kicker">READING DESK / 読み方を試す</p>
       <h3>出発点を入れ替えてみる。</h3>
       <p><ruby>不彌国<rt>ふみこく</rt></ruby>までは、国の名を追っていくと道のりが「里」で出てきます。ところが次の<ruby>投馬国<rt>とうまこく</rt></ruby>で、いきなり「水行二十日」。数え方が変わったところで、出発点も変わったのでしょうか。</p>
-      <ol class="ya-places" aria-label="道程記事に登場する国名の順">
+      <p class="ya-order-title">史料に出てくる順番</p>
+      <ol class="ya-places" role="list" aria-label="道程記事に登場する国名の順">
         <li><ruby>帯方郡<rt>たいほうぐん</rt></ruby></li><li><ruby>狗邪韓国<rt>くやかんこく</rt></ruby></li><li><ruby>対海国<rt>つかいこく</rt></ruby>・<ruby>一大国<rt>いちだいこく</rt></ruby></li><li><ruby>末盧国<rt>まつろこく</rt></ruby></li><li><strong><ruby>伊都国<rt>いとこく</rt></ruby></strong></li><li><ruby>奴国<rt>なこく</rt></ruby>・<ruby>不彌国<rt>ふみこく</rt></ruby></li>
       </ol>
       <div class="ya-route-choices" role="group" aria-label="道程の読み方" hidden>
-        <button type="button" data-ya-show="ya-sequential" aria-controls="ya-sequential" aria-pressed="true">A｜一つ前の国から</button>
-        <button type="button" data-ya-show="ya-hub" aria-controls="ya-hub" aria-pressed="false">B｜同じ場所から</button>
+        <button type="button" data-ya-show="ya-sequential" aria-controls="ya-sequential" aria-pressed="true"><b>A</b> 一つ前の国から</button>
+        <button type="button" data-ya-show="ya-hub" aria-controls="ya-hub" aria-pressed="false"><b>B</b> 同じ場所から</button>
       </div>
       <div class="ya-route-panels">
         <section class="ya-route-panel" id="ya-sequential">
           <p class="ya-kicker">A / 順につなぐ読み方</p>
           <h4>次の一文も、その前の国から。</h4>
           <div class="ya-route-diagram" aria-label="不彌国から投馬国、投馬国から邪馬壹国へつなぐ仮の読み">
-            <span><ruby>不彌国<rt>ふみこく</rt></ruby></span><i>↓ 水行二十日</i><span><ruby>投馬国<rt>とうまこく</rt></ruby></span><i>↓ 水行十日・陸行一月</i><span><ruby>邪馬壹国<rt>やまいちこく</rt></ruby></span>
+            <span><ruby>不彌国<rt>ふみこく</rt></ruby></span><i>水行二十日</i><span><ruby>投馬国<rt>とうまこく</rt></ruby></span><i>水行十日・陸行一月</i><span><ruby>邪馬壹国<rt>やまいちこく</rt></ruby></span>
           </div>
           <p>一つ前に出てきた国から、次の国へ。そのたびに「南」へ進み、日数も順々に足していきます。そうしてたどった先が、候補に挙げた土地と合うかどうかを確かめます。</p>
         </section>
         <section class="ya-route-panel" id="ya-hub">
           <p class="ya-kicker">B / <ruby>拠点<rt>きょてん</rt></ruby>から読み直す一例</p>
-          <h4>行程の途中で、ものさしを置き直す。</h4>
+          <h4>どちらも伊都国から出発したとしたら？</h4>
           <div class="ya-route-diagram" aria-label="伊都国を仮の起点とし、投馬国と邪馬壹国への二方向を別々に読む">
-            <span><ruby>伊都国<rt>いとこく</rt></ruby>（仮の共通<ruby>起点<rt>きてん</rt></ruby>）</span><i>↓ 二つの道を分けて読む</i><div><span><ruby>投馬国<rt>とうまこく</rt></ruby></span><span><ruby>邪馬壹国<rt>やまいちこく</rt></ruby></span></div>
+            <span><ruby>伊都国<rt>いとこく</rt></ruby></span>
+            <div class="ya-fork">
+              <div><i>水行二十日</i><span><ruby>投馬国<rt>とうまこく</rt></ruby></span></div>
+              <div><i>水行十日<br>陸行一月</i><span><ruby>邪馬壹国<rt>やまいちこく</rt></ruby></span></div>
+            </div>
           </div>
           <p><ruby>伊都国<rt>いとこく</rt></ruby>には、郡の使いが行き来の途中でいつも滞在したとあります。ならば、ここを<ruby>拠点<rt>きょてん</rt></ruby>に道のりを読み直せないか、という考えです。本文に「ここから計り直す」とあるわけではありません。</p>
         </section>
