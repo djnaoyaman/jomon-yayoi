@@ -191,3 +191,7 @@ html:has(.tr-dialog[open]){overflow:hidden}
 .tr-reader .tr-story>p:first-child{font-weight:550}
 }
 @media print{.tr-reader .tr-opening{break-inside:avoid}.tr-reader .tr-unit a{break-inside:avoid}}
+.tr-reader .tr-opening h2{font-size:clamp(1.45rem,3.2vw,1.9rem);text-wrap:wrap;letter-spacing:0}
+.tr-opening h2 .breath{display:inline-block;max-width:100%;vertical-align:top;text-wrap:pretty}
+@media(min-width:701px) and (max-width:780px){.tr-reader .tr-opening h2{font-size:1.68rem}}
+@media(max-width:700px){.tr-reader .tr-opening h2{font-size:clamp(1.38rem,6.35vw,1.92rem)}}
