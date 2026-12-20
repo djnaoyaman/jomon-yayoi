@@ -66,3 +66,6 @@
 .trip .trip-toc b{min-width:2em}
 .trip #notes summary{font-size:1rem}
 .trip .trip-bar>a{font-variant-numeric:tabular-nums}
+.trip figure.trip-art{width:100%;max-width:720px;margin:1.2rem auto 2rem}
+.trip figure.trip-art img,.trip .ya-opening .ya-opening-art img{display:block;width:100%;height:auto;aspect-ratio:auto;object-fit:contain}
+.trip figure.trip-art figcaption{font:500 .85rem/1.75 system-ui,sans-serif;color:#584a51;margin:.8em 0 0}

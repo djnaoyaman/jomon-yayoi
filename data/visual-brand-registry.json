@@ -2345,6 +2345,21 @@
    "role": "evidence-diagram",
    "review_basis": "Natural Earth 1:10m modern coastlines, approximate reference points. No reconstructed routes.",
    "sha256": "73a6b88f590531eb4355f338066804afd005de999d1fdeaef66f9ed3d44468e4"
+  },
+  "assets/features/ya-horizon.webp": {
+   "role": "mina-art",
+   "review_basis": "MINA editorial illustration. Imagined scene explicitly labelled. White ground, ink and pink accent.",
+   "sha256": "6e46502a5309c52bb4dfed5783e28b54c1684860a06690a17ca86b0ad5eec674"
+  },
+  "assets/features/ya-gift.webp": {
+   "role": "mina-art",
+   "review_basis": "MINA editorial illustration. Imagined scene explicitly labelled. White ground, ink and pink accent.",
+   "sha256": "2b7c727184142a1fb57bc1c5fd777abd855b45d39374b91c6b63b1ace165329d"
+  },
+  "assets/features/ya-scribe.webp": {
+   "role": "mina-art",
+   "review_basis": "MINA editorial illustration. Imagined scene explicitly labelled. White ground, ink and pink accent.",
+   "sha256": "98d76c64f5cd5738a4d8b6087cd7d08834dafd58e6aa20dc51390a955b39f811"
   }
  },
  "inline_svg": {
