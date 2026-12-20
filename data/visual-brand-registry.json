@@ -2368,13 +2368,13 @@
   },
   "assets/features/travel-3.webp": {
    "role": "mina-art",
-   "review_basis": "Editorial interpretation in ink with caption distinguishing imagined elements from excavation data.",
-   "sha256": "eff13da068991b85e96651cb13896c3a02100645f22afa57c9f148e94eecb34b"
+   "sha256": "3c9897b08853f39838278d19bb4dcccb6daadeb69dcc37aec9717b240ffeb0d1",
+   "review_basis": "箸墓の水面。黒の細密画にピンクの差し色。原資料と想像図を区別。"
   },
   "assets/features/travel-2.webp": {
    "role": "mina-art",
-   "review_basis": "Editorial interpretation in ink with caption distinguishing imagined elements from excavation data.",
-   "sha256": "ebd41e843ee4fb9e66c38713ba66a3c01bfa68a552336b63552899437e6237dc"
+   "sha256": "9224c495c5e065483f79b7c7cb4a508fd23b3a4b760b23ebaffeaf75263cf9bf",
+   "review_basis": "纒向の建物の柱。黒の細密画にピンクの差し色。原資料と想像図を区別。"
   },
   "assets/features/travel-1.webp": {
    "role": "mina-art",
@@ -2600,6 +2600,121 @@
    "role": "mina-art",
    "sha256": "d36d6f8bc353d9dcdc9d9706e02038339737197160161ea6caf8ed37b2b0451e",
    "review_basis": "口を合わせた二つの甕。図説用の想像図。墨の細線とピンク。"
+  },
+  "assets/features/specimen-14.webp": {
+   "role": "mina-art",
+   "sha256": "b9f1c2c075b061410429b47e041391746d72de754e3841029e6549ee0ead95f8",
+   "review_basis": "土の中に残った柱根と穴の断面の例。黒の細密画にピンクの差し色。原資料と想像図を区別。"
+  },
+  "assets/features/specimen-15.webp": {
+   "role": "mina-art",
+   "sha256": "c961a98b97c017021cc4035533355f450842e8d46b5eace4274cd0348ac8a4ac",
+   "review_basis": "掘り下げた土の断面に見える層。黒の細密画にピンクの差し色。原資料と想像図を区別。"
+  },
+  "assets/features/specimen-13.webp": {
+   "role": "mina-art",
+   "sha256": "fb33f181e3229813246b434ea8fa456bb506f5be7f0e8a92fa684534ef0abdfa",
+   "review_basis": "土器片や灰を含む層が重なった断面の例。黒の細密画にピンクの差し色。原資料と想像図を区別。"
+  },
+  "assets/features/specimen-18.webp": {
+   "role": "mina-art",
+   "sha256": "01958d7cb6cba30c9aaed68b05a4e3e8ab71ae7c495d53e514a9172bc04139d0",
+   "review_basis": "集落の外を囲む溝の想像図。黒の細密画にピンクの差し色。原資料と想像図を区別。"
+  },
+  "assets/features/specimen-19.webp": {
+   "role": "mina-art",
+   "sha256": "3e86c1391c148db1782e367bcb064c87a88270cea914086ececd192494b10143",
+   "review_basis": "四角い溝と、その内側の盛土の想像図。黒の細密画にピンクの差し色。原資料と想像図を区別。"
+  },
+  "assets/features/specimen-11.webp": {
+   "role": "mina-art",
+   "sha256": "839f651861c4e5eaec988932ae1dbb489cf091b030d5f51bccc0b60cb3f71569",
+   "review_basis": "湿った土に残った足跡。ピンクはかかとの縁。黒の細密画にピンクの差し色。原資料と想像図を区別。"
+  },
+  "assets/features/specimen-29.webp": {
+   "role": "mina-art",
+   "sha256": "ef259524b4a503961108bca8072ae6ef1986e01df6234950b4128a39e60c7c46",
+   "review_basis": "土器の内側に残った黒い付着物。黒の細密画にピンクの差し色。原資料と想像図を区別。"
+  },
+  "assets/features/specimen-27.webp": {
+   "role": "mina-art",
+   "sha256": "5eca67742690629022a02e4c33dab5606b310a394eb8cbff56a2eb3af6253aa8",
+   "review_basis": "犬の下顎と、すり減りを調べる奥歯。黒の細密画にピンクの差し色。原資料と想像図を区別。"
+  },
+  "assets/features/specimen-01.webp": {
+   "role": "mina-art",
+   "sha256": "5b3f7a29aff510ce1904dd5efb435058f90670ea3b1425f53f47e282398e3711",
+   "review_basis": "骨の割れた縁を強調した想像図。黒の細密画にピンクの差し色。原資料と想像図を区別。"
+  },
+  "assets/features/specimen-00.webp": {
+   "role": "mina-art",
+   "sha256": "1ff7e98b5c2e22cbe088916e06e3f1d647e7282d79ce2cf39334c4c008d69d3c",
+   "review_basis": "胴の一部を欠いた土偶。ピンクは割れ口。黒の細密画にピンクの差し色。原資料と想像図を区別。"
+  },
+  "assets/features/specimen-02.webp": {
+   "role": "mina-art",
+   "sha256": "357d224910633ff54ba5623dfe244cfea16434f314c0f9e9610d6919ec00049a",
+   "review_basis": "歯の付け根と下顎の骨。黒の細密画にピンクの差し色。原資料と想像図を区別。"
+  },
+  "assets/features/specimen-03.webp": {
+   "role": "mina-art",
+   "sha256": "a56466cf7e3ecabb65ba9a6701e1a4cf819fb767ee448ae9344da0e40a65f5b3",
+   "review_basis": "銅鐸の裾と内側をのぞく向き。黒の細密画にピンクの差し色。原資料と想像図を区別。"
+  },
+  "assets/features/specimen-04.webp": {
+   "role": "mina-art",
+   "sha256": "451bd4be18aee2fe1d727575c3cbaf866940fddf06f39947cbb16a3c95ca42ab",
+   "review_basis": "黒曜石を打ち欠いた矢じり。黒の細密画にピンクの差し色。原資料と想像図を区別。"
+  },
+  "assets/features/specimen-28.webp": {
+   "role": "mina-art",
+   "sha256": "498ec94ce5da87f0f89132e05b833706663cdbdb3c1b64feb72db1a25d8380c8",
+   "review_basis": "穴をあけて磨いた大珠と、加工前の石の例。黒の細密画にピンクの差し色。原資料と想像図を区別。"
+  },
+  "assets/features/specimen-16.webp": {
+   "role": "mina-art",
+   "sha256": "f128d883382f927dcf5fa7156948530fe50ecc949e69375c800e74c1503a6a19",
+   "review_basis": "輪のように石を置いた例。実測配置ではない。黒の細密画にピンクの差し色。原資料と想像図を区別。"
+  },
+  "assets/features/specimen-06.webp": {
+   "role": "mina-art",
+   "sha256": "5ee49301c51806c108fc267694ee85b305adedf76fa8cc7788e548a5d165bda1",
+   "review_basis": "成長の線が重なる貝殻。ピンクは殻の縁。黒の細密画にピンクの差し色。原資料と想像図を区別。"
+  },
+  "assets/features/specimen-21.webp": {
+   "role": "mina-art",
+   "sha256": "eb0160483d4af6e0e963b60a4a85f05a493d856d60fc3f980b5969eef8e8b919",
+   "review_basis": "隆起した線とくぼんだ線が見える土器片。黒の細密画にピンクの差し色。原資料と想像図を区別。"
+  },
+  "assets/features/specimen-23.webp": {
+   "role": "mina-art",
+   "sha256": "1669c99e1d32f67bdf4215ad3bf86b5925533c2df8b6a064ab27da83442b1af2",
+   "review_basis": "田を細かく区切る畦。黒の細密画にピンクの差し色。原資料と想像図を区別。"
+  },
+  "assets/features/specimen-07.webp": {
+   "role": "mina-art",
+   "sha256": "18fc875a3cc60c8d6e3d80765bb07d0fda896bff817fe645ecb8af1e27df213a",
+   "review_basis": "縁の一部が残る銅鏡の破片。黒の細密画にピンクの差し色。原資料と想像図を区別。"
+  },
+  "assets/features/specimen-08.webp": {
+   "role": "mina-art",
+   "sha256": "d7dfe13265af958ac3b7aaa929ea2e745e104007fe9c0f1c916e64c32b8c66c8",
+   "review_basis": "端がほつれ、糸の交差が見える布片。黒の細密画にピンクの差し色。原資料と想像図を区別。"
+  },
+  "assets/features/specimen-09.webp": {
+   "role": "mina-art",
+   "sha256": "ae4a9e5ec3cdccc2a4061f1bcfe397802a8457fcf6c8ebd9dd373edd71ac1c21",
+   "review_basis": "木をくりぬいた丸木舟と櫂。黒の細密画にピンクの差し色。原資料と想像図を区別。"
+  },
+  "assets/features/specimen-10.webp": {
+   "role": "mina-art",
+   "sha256": "920a0b8b62468c9b64f6a88f60b945adf412d2dc7534d44d4fb63aae709c7191",
+   "review_basis": "表面を磨いた石棒の破片。ピンクは欠けた縁。黒の細密画にピンクの差し色。原資料と想像図を区別。"
+  },
+  "assets/features/specimen-12.webp": {
+   "role": "mina-art",
+   "sha256": "99cc74c45de019bdaf7514fd7369294e7dca7c3772253ab561c51f5a4303a87b",
+   "review_basis": "貝を輪に加工した腕輪の一例。黒の細密画にピンクの差し色。原資料と想像図を区別。"
   }
  },
  "inline_svg": {
@@ -2610,12 +2725,12 @@
   },
   "chapters/01-07.html#1": {
    "role": "evidence-diagram",
-   "sha256": "772f322290a6c93623872cb5b79d7405e31401ec0a3bd0bb0d571cb8a53ad2b0",
+   "sha256": "19de3de130d19882619cb6219894ef22f2310ca3abf2e9fb0afdb131c70afc24",
    "review_basis": "特集の史料・位置・調査範囲を読む図。色と役割、出典との対応を確認。"
   },
   "chapters/01-07.html#2": {
    "role": "evidence-diagram",
-   "sha256": "4fb6816b606e89612ff718d46a926ec852344179dff7cc9231917731e401424b",
+   "sha256": "8b018e887d6bd5708d3281051f7579359739f61ff72d4820f67c99c103a73a7b",
    "review_basis": "特集の史料・位置・調査範囲を読む図。色と役割、出典との対応を確認。"
   },
   "chapters/01-08.html#1": {
@@ -2640,12 +2755,12 @@
   },
   "chapters/01-13.html#1": {
    "role": "evidence-diagram",
-   "sha256": "388d1b24049a3f4bc24d7fc4452a068bad5087697fa60977163dceb3dd9eda5d",
+   "sha256": "4a1bf5a21aae32b6b2e831bf78abfe46543a10e947e958633749b0d508d5507c",
    "review_basis": "特集の史料・位置・調査範囲を読む図。色と役割、出典との対応を確認。"
   },
   "chapters/01-18.html#1": {
    "role": "evidence-diagram",
-   "sha256": "1a79342793fe3d35e58d5b384be3df79f6d476de4f69cc8ca3bf5625fe6f1991",
+   "sha256": "694d2b1dfcb314b19cf089c9bda071322d345705c1d7ae796ef138656021d854",
    "review_basis": "箸墓の後円部径と墳丘全長を示す模式図。本文の数値、寸法線、配色を確認。"
   },
   "chapters/01-18.html#2": {
@@ -2665,7 +2780,7 @@
   },
   "chapters/01-18.html#3": {
    "role": "evidence-diagram",
-   "sha256": "58527dea32bd035f9443ebd8655570cf7efb9bd152a3da2f446a47e0e828cbea",
+   "sha256": "85019c894af40638607e3a9a945c99812f96a67059c701a80a0c3b185771f000",
    "review_basis": "特集の史料・位置・調査範囲を読む図。色と役割、出典との対応を確認。"
   },
   "chapters/02-03.html#1": {

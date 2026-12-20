@@ -1,0 +1,23 @@
+.mina-study{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:clamp(1rem,3vw,2rem);padding:1rem 0 1.35rem;border-block:1px solid #dbd5d8;color:#231e22;text-align:left;letter-spacing:.025em}
+.mina-study>a{display:block;max-width:360px;margin:auto;width:100%}
+.mina-study img,.mina-portrait img{width:100%;height:auto;display:block;margin:auto}
+.mina-study .study-copy{font:500 1rem/1.9 "Noto Sans JP",sans-serif}
+.mina-study .study-copy strong{display:block;font:700 1.28rem/1.55 "Yu Mincho","Noto Serif JP",serif;text-wrap:balance;margin:0 0 .65em}
+.mina-study .study-copy strong:before{display:block;content:"";width:2.1rem;border-top:3px solid #ff49c6;margin-bottom:.7rem}
+.mina-study .study-copy .study-question{display:block;margin-top:.65em;font-weight:650}
+.mina-study .study-copy small{display:block;font-size:.8rem;line-height:1.6;color:#64585e;margin-top:1rem}
+.mina-portrait{display:block;max-width:320px;width:88%;margin:auto}
+.mina-portrait img{max-height:330px;object-fit:contain}
+.header-illustration .mina-pair{margin:0 auto;display:grid;gap:1rem}
+.header-illustration .mina-pair .header-image-media{aspect-ratio:auto;border-top:1px solid #d5cdd0;padding-top:.75rem}
+.header-illustration .mina-pair img.header-image-main{height:auto}
+.header-illustration .mina-pair small{display:block;text-align:center;color:#52434c;font:500 .84rem/1.7 sans-serif}
+.mina-plan{margin:.7rem auto}
+.mina-plan summary{cursor:pointer;color:#920061;font-weight:bold;padding:.45em 0}
+.mina-plan img{width:100%;height:auto}
+.mina-ch-study{display:flex;align-items:center;gap:1.2em;margin:.6rem auto 1rem;max-width:34rem;font:600 1rem/1.8 sans-serif}
+.mina-ch-study img{width:43%;height:auto}
+@media(max-width:620px){.mina-study{grid-template-columns:1fr;gap:1rem}.mina-study>a{width:76%;max-width:265px}.mina-study .study-copy{font-size:.98rem}.mina-ch-study{font-size:.91rem}.hero.header-image-hero .mina-pair{grid-template-columns:1fr 1fr;align-items:center;gap:.55rem}.hero.header-image-hero .mina-pair .header-image-media{border:0;padding:0}.hero.header-image-hero .mina-pair .mina-portrait{width:100%}}
+.bangles,.postmarks{display:grid;grid-template-columns:repeat(3,1fr);gap:.7rem;max-width:10rem;margin:1rem auto;justify-items:center}
+.bangles i,.postmarks i{width:1.8rem;aspect-ratio:1;border-radius:50%;border:3px double #3a3639}
+.postmarks i{background:#333}.bangles i:nth-child(3n),.postmarks i:nth-child(3n){border-color:#ff49c6}
