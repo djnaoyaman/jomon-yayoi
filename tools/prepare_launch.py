@@ -277,6 +277,9 @@ def make_description(page: dict, counts: Counter, duplicate_descriptions: set[st
         "features/transition.html": "縄文時代と弥生時代は何が違う？ 採集・漁労・狩猟と水田稲作を、食事、住まい、働き方から比較します。列島のどこでも一斉に暮らしが変わったわけではありません。",
         "features/thought.html": "縄文の人々の考えを、土偶、墓、環状列石からどこまで読み取れるか。岡本太郎による縄文土器の再発見もたどり、古代からの連続を示す証拠と、現代の受け止め方を分けて考えます。",
     }
+    # Feature 02 has reviewed summaries independent of its interactive chapter openings.
+    if path.startswith("chapters/02-") and existing:
+        return existing
     if path in featured:
         return featured[path]
     summary = page.get("article_description") or existing
