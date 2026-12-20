@@ -2323,28 +2323,28 @@
   },
   "assets/features/ya-map-5.svg": {
    "role": "evidence-diagram",
-   "review_basis": "Natural Earth 1:10m modern coastlines, approximate reference points. No reconstructed routes.",
-   "sha256": "8b348aabc7a10cf39fb9ed1de411221914882e8d2cff55d3ede938e6163416c7"
+   "review_basis": "Natural Earth contemporary shoreline; approximate geography, not reconstructed routes.",
+   "sha256": "d572c7eaa71040cced01c0b53adbcc0053148370a9e78286c858f62262716b1f"
   },
   "assets/features/ya-map-4.svg": {
    "role": "evidence-diagram",
-   "review_basis": "Natural Earth 1:10m modern coastlines, approximate reference points. No reconstructed routes.",
-   "sha256": "7ffbee39a5b5336a795fb034f2004d0e728351511684b7b84eea1faa4e71d975"
+   "review_basis": "Natural Earth contemporary shoreline; approximate geography, not reconstructed routes.",
+   "sha256": "ceb6419a62dccc70d19093ddc71e8168fd5dec8457359783c807c669d9c1e4f8"
   },
   "assets/features/ya-map-3.svg": {
    "role": "evidence-diagram",
-   "review_basis": "Natural Earth 1:10m modern coastlines, approximate reference points. No reconstructed routes.",
-   "sha256": "020dc5804994eba94671c26457d9f4c49cae3a9465aa41a79942ed9b395adb8e"
+   "review_basis": "Natural Earth contemporary shoreline; approximate geography, not reconstructed routes.",
+   "sha256": "6ef72cb6ffc3ee31402cf5fb960f38542d22908147cdf6a785d97e7fece4fe52"
   },
   "assets/features/ya-map-2.svg": {
    "role": "evidence-diagram",
-   "review_basis": "Natural Earth 1:10m modern coastlines, approximate reference points. No reconstructed routes.",
-   "sha256": "e21da44f2d78acfc4b4bf877cd499290a4389ac86e4cd06ba870265d208ba2b2"
+   "review_basis": "Natural Earth contemporary shoreline; approximate geography, not reconstructed routes.",
+   "sha256": "a5acc65b86e8fefbe982ebfee710936de9c1d178656940cbd6817326c14c7296"
   },
   "assets/features/ya-map-1.svg": {
    "role": "evidence-diagram",
-   "review_basis": "Natural Earth 1:10m modern coastlines, approximate reference points. No reconstructed routes.",
-   "sha256": "73a6b88f590531eb4355f338066804afd005de999d1fdeaef66f9ed3d44468e4"
+   "review_basis": "Natural Earth contemporary shoreline; approximate geography, not reconstructed routes.",
+   "sha256": "e7a5fb89c16a2a6817cea0325c7a19582cc88724f2d99d06848ea7149fb836e3"
   },
   "assets/features/ya-horizon.webp": {
    "role": "mina-art",
@@ -2360,6 +2360,36 @@
    "role": "mina-art",
    "review_basis": "MINA editorial illustration. Imagined scene explicitly labelled. White ground, ink and pink accent.",
    "sha256": "98d76c64f5cd5738a4d8b6087cd7d08834dafd58e6aa20dc51390a955b39f811"
+  },
+  "assets/features/travel-3.webp": {
+   "role": "mina-art",
+   "review_basis": "Editorial interpretation in ink with caption distinguishing imagined elements from excavation data.",
+   "sha256": "eff13da068991b85e96651cb13896c3a02100645f22afa57c9f148e94eecb34b"
+  },
+  "assets/features/travel-2.webp": {
+   "role": "mina-art",
+   "review_basis": "Editorial interpretation in ink with caption distinguishing imagined elements from excavation data.",
+   "sha256": "ebd41e843ee4fb9e66c38713ba66a3c01bfa68a552336b63552899437e6237dc"
+  },
+  "assets/features/travel-1.webp": {
+   "role": "mina-art",
+   "review_basis": "Editorial interpretation in ink with caption distinguishing imagined elements from excavation data.",
+   "sha256": "885224842444b1df8f0d8f10135b415f63e6343724ebab2f563389e807f32264"
+  },
+  "assets/features/travel-0.webp": {
+   "role": "mina-art",
+   "review_basis": "Editorial interpretation in ink with caption distinguishing imagined elements from excavation data.",
+   "sha256": "c6119a3a1404890576b6f83b43dcce770b8c9ffae9a116f0b6ec6576192b2441"
+  },
+  "assets/features/ya-map-7.svg": {
+   "role": "evidence-diagram",
+   "review_basis": "Natural Earth contemporary shoreline; approximate geography, not reconstructed routes.",
+   "sha256": "c0d2263286833a585bbbcc9f891483b0044f86b72de12fb3af9102faf786ceb3"
+  },
+  "assets/features/ya-map-6.svg": {
+   "role": "evidence-diagram",
+   "review_basis": "Natural Earth contemporary shoreline; approximate geography, not reconstructed routes.",
+   "sha256": "fbb2271907bb31620053313ebaf9f291bcb3ef9399739ccabfd0926937e89cb9"
   }
  },
  "inline_svg": {

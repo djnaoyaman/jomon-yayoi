@@ -69,3 +69,45 @@
 .trip figure.trip-art{width:100%;max-width:720px;margin:1.2rem auto 2rem}
 .trip figure.trip-art img,.trip .ya-opening .ya-opening-art img{display:block;width:100%;height:auto;aspect-ratio:auto;object-fit:contain}
 .trip figure.trip-art figcaption{font:500 .85rem/1.75 system-ui,sans-serif;color:#584a51;margin:.8em 0 0}
+.trip .voy-story{margin:2.3rem 0 1rem;color:var(--ink)}
+.trip .voy-story h2{font:800 clamp(1.22rem,3.1vw,1.58rem)/1.55 system-ui,sans-serif;color:var(--ink);text-wrap:balance;margin:0 0 1rem}
+.trip .voy-story p,.trip .voy-note p,.trip .voy-group p{font:450 clamp(1rem,2vw,1.12rem)/2.04 system-ui,sans-serif;margin:.85em 0 1.2em}
+.trip .voy-note,.trip .saved-summary{padding:1rem 1.15rem;background:var(--pale);margin:1.25rem auto;border-inline-start:3px solid var(--rose);max-width:720px}
+.trip .voy-note b,.trip .voy-art b{color:var(--rose);font:750 .94rem/1.6 system-ui,sans-serif}
+.trip .voy-note p{margin:.5em 0}
+.trip .voy-source>summary,.trip .voy-group>summary{font:700 1.04rem/1.65 system-ui,sans-serif;padding:1em .3em;border-top:1px solid var(--rule);cursor:pointer;color:var(--rose)}
+.trip .voy-source .part{margin:1.5rem 0}
+.trip .voy-art{margin:1.6rem auto;max-width:460px;padding:0;border:none}
+.trip .voy-art img{display:block;width:100%;height:auto}
+.trip .voy-art figcaption{font:450 .91rem/1.85 system-ui,sans-serif;margin-top:.7em;text-align:left}
+.trip .geo-stage{position:relative;isolation:isolate;display:block;margin:.55rem 0}
+.trip .geo-stage img{margin:0;display:block;width:100%;height:auto}
+.trip .geo-target{pointer-events:none;position:absolute;width:22px;height:22px;transform:translate(-50%,-50%);border-radius:50%;border:3px solid #c30072;box-shadow:0 0 0 2px white;background:#ff49c62b;transition:left .32s,top .32s}
+.trip .geo-buttons,.trip .book-tabs,.trip .time-tabs{display:flex;flex-wrap:wrap;gap:5px;margin:.6rem 0}
+.trip :is(.geo-buttons,.book-tabs,.time-tabs,.saved-summary) button,.trip button.keep{border:1px solid #af7394;background:white;color:var(--rose);font:700 .9rem/1.4 system-ui,sans-serif;cursor:pointer;min-height:44px;padding:.42em .68em;border-radius:3px;margin:0}
+.trip :is(.geo-buttons,.book-tabs,.time-tabs) button{flex:auto}
+.trip :is(.geo-buttons,.book-tabs,.time-tabs) button[aria-pressed="true"],.trip button.keep[aria-pressed="true"]{background:var(--rose);color:white}
+.trip .geo-caption{margin:.6rem 0 .85rem;padding:.72em 1em;min-height:4em;background:var(--pale);color:var(--ink);font:550 1rem/1.8 system-ui,sans-serif}
+.trip .geo-stage~figcaption{color:#655760;font-size:.86rem}
+.trip .trip-map>figcaption small{margin-top:.35em}
+.trip .voy-group article{border-left:3px solid var(--rule);padding-left:1em;margin:.9em 0 .6em}
+.trip .voy-group article.chosen{border-color:var(--rose)}
+.trip .voy-group article p{font-size:1rem;line-height:1.8;margin:.5em 0}
+.trip #notes .voy-group article a{border:0;padding:.15em 0;color:var(--rose)}
+.trip .voy-group button.keep{margin:0 0 .9em 1.2em}
+.trip .saved-summary button{margin:.2rem}
+.trip .epoch{margin-bottom:1.4rem}
+.trip #years .epoch a{position:relative;display:block;border:none;border-left:2px solid var(--rule);padding:.3rem .4rem 1.4rem 1.25rem;margin-left:10px;font-weight:450}
+.trip #years .epoch a:before{content:"";position:absolute;top:.65em;left:-7px;width:12px;height:12px;border-radius:50%;background:var(--rose);box-shadow:0 0 0 4px #fff}
+.trip #years .epoch a b{font-size:1.12rem;margin-bottom:.3rem}
+.trip .trip-head{border-top:none}
+.trip .trip-end{padding-top:1rem;margin:1rem auto 1.4rem;border-top:0}
+.trip .trip-bar div a{min-height:44px}
+.trip .srcjump{float:none}
+@media(prefers-reduced-motion:reduce){.trip .geo-target{transition:none}}
+@media(min-width:375px) and (max-width:690px){
+.trip .trip-bar.compact{flex-wrap:wrap;padding:0 2%}
+.trip .trip-bar.compact>a{font-size:0;width:19%;padding:0;display:flex;align-items:center}
+.trip .trip-bar.compact>a:after{content:attr(data-current);font-size:13px}
+.trip .trip-bar.compact div{width:80%}
+}
