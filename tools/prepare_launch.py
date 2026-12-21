@@ -514,7 +514,7 @@ def main() -> None:
             schema = re.search(r'<script type="application/ld\+json">([\s\S]*?)</script>', head.group(2))
             if schema:
                 for item in json.loads(schema[1]).get("@graph", []):
-                    if item.get("@type") == "ImageObject" and item.get("url","").startswith(BASE_URL + "assets/illustrations/"):
+                    if item.get("@type") == "ImageObject" and item.get("url","").startswith((BASE_URL + "assets/illustrations/", BASE_URL + "assets/features/specimen-", BASE_URL + "assets/features/study-")):
                         illustrations.append(item)
         image_path = (HOME_SOCIAL_IMAGE if path == "index.html"
                       else "assets/social/about--editor.png?v=mina" if path == "about/editor.html"
