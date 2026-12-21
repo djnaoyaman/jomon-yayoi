@@ -112,7 +112,8 @@
           "width": 1440
         }
       ],
-      "intro": "形、素材、見つかった場所から、一つひとつの出土品を読み解きます。"
+      "intro": "形、素材、見つかった場所から、一つひとつの出土品を読み解きます。",
+      "preserve_editorial_layout": true
     },
     {
       "page": "themes/index.html",
@@ -207,7 +208,8 @@
         }
       ],
       "status": "ready",
-      "intro": "形や仕組みを見ながら、考古学の言葉を一つずつ確かめます。"
+      "intro": "形や仕組みを見ながら、考古学の言葉を一つずつ確かめます。",
+      "preserve_editorial_layout": true
     },
     {
       "page": "unresolved/index.html",
@@ -314,7 +316,8 @@
           "url": "https://www.iwate-maibun.jp/work"
         }
       ],
-      "status": "ready"
+      "status": "ready",
+      "preserve_editorial_layout": true
     },
     {
       "page": "world/world-002.html",
@@ -678,7 +681,11 @@
           "src": "assets/headers/object-003-v1-1440.webp",
           "width": 1440
         }
-      ]
+      ],
+      "related_article": {
+        "page": "objects/object-003.html",
+        "label": "出土品図鑑で詳しく読む"
+      }
     },
     {
       "page": "sites/site-039.html",
@@ -708,7 +715,11 @@
           "src": "assets/headers/object-006-v1-1440.webp",
           "width": 1440
         }
-      ]
+      ],
+      "related_article": {
+        "page": "objects/object-006.html",
+        "label": "出土品図鑑で詳しく読む"
+      }
     },
     {
       "page": "sites/site-099.html",
@@ -738,7 +749,11 @@
           "src": "assets/headers/object-007-v1-1440.webp",
           "width": 1440
         }
-      ]
+      ],
+      "related_article": {
+        "page": "objects/object-007.html",
+        "label": "出土品図鑑で詳しく読む"
+      }
     },
     {
       "page": "sites/site-096.html",
@@ -768,7 +783,11 @@
           "src": "assets/headers/object-008-v1-1440.webp",
           "width": 1440
         }
-      ]
+      ],
+      "related_article": {
+        "page": "objects/object-008.html",
+        "label": "出土品図鑑で詳しく読む"
+      }
     },
     {
       "page": "sites/1632-005.html",
@@ -798,7 +817,11 @@
           "src": "assets/headers/object-010-v1-1440.webp",
           "width": 1440
         }
-      ]
+      ],
+      "related_article": {
+        "page": "objects/object-010.html",
+        "label": "出土品図鑑で詳しく読む"
+      }
     },
     {
       "page": "museums/museum-002.html",
@@ -828,7 +851,11 @@
           "src": "assets/headers/object-004-v1-1440.webp",
           "width": 1440
         }
-      ]
+      ],
+      "related_article": {
+        "page": "objects/object-004.html",
+        "label": "出土品図鑑で詳しく読む"
+      }
     },
     {
       "page": "museums/museum-004.html",
@@ -858,7 +885,11 @@
           "src": "assets/headers/object-005-v1-1440.webp",
           "width": 1440
         }
-      ]
+      ],
+      "related_article": {
+        "page": "objects/object-005.html",
+        "label": "出土品図鑑で詳しく読む"
+      }
     },
     {
       "page": "museums/museum-007.html",
@@ -888,7 +919,11 @@
           "src": "assets/headers/object-003-v1-1440.webp",
           "width": 1440
         }
-      ]
+      ],
+      "related_article": {
+        "page": "objects/object-003.html",
+        "label": "出土品図鑑で詳しく読む"
+      }
     },
     {
       "page": "museums/museum-010.html",
@@ -918,7 +953,11 @@
           "src": "assets/headers/object-002-v1-1440.webp",
           "width": 1440
         }
-      ]
+      ],
+      "related_article": {
+        "page": "objects/object-002.html",
+        "label": "出土品図鑑で詳しく読む"
+      }
     },
     {
       "page": "museums/museum-017.html",
@@ -948,7 +987,11 @@
           "src": "assets/headers/object-009-v1-1440.webp",
           "width": 1440
         }
-      ]
+      ],
+      "related_article": {
+        "page": "objects/object-009.html",
+        "label": "出土品図鑑で詳しく読む"
+      }
     },
     {
       "page": "museums/museum-048.html",
@@ -978,7 +1021,11 @@
           "src": "assets/headers/object-007-v1-1440.webp",
           "width": 1440
         }
-      ]
+      ],
+      "related_article": {
+        "page": "objects/object-007.html",
+        "label": "出土品図鑑で詳しく読む"
+      }
     },
     {
       "page": "terms/term-006.html",
@@ -998,7 +1045,8 @@
           "url": "https://www.occh.or.jp/センターの活動/文化財の発掘調査/発掘調査とは/"
         }
       ],
-      "status": "ready"
+      "status": "ready",
+      "preserve_editorial_layout": true
     },
     {
       "page": "terms/term-007.html",
@@ -1018,7 +1066,8 @@
           "url": "https://www.iwate-maibun.jp/work"
         }
       ],
-      "status": "ready"
+      "status": "ready",
+      "preserve_editorial_layout": true
     },
     {
       "page": "terms/term-008.html",
@@ -1038,7 +1087,8 @@
           "url": "https://tsugane.jp/meiji/doki_iseki/hakkutu.html"
         }
       ],
-      "status": "ready"
+      "status": "ready",
+      "preserve_editorial_layout": true
     },
     {
       "page": "terms/term-009.html",
@@ -1054,7 +1104,8 @@
           "url": "https://jomon-japan.jp/learn/glossary"
         }
       ],
-      "status": "ready"
+      "status": "ready",
+      "preserve_editorial_layout": true
     },
     {
       "page": "terms/term-010.html",
@@ -1074,7 +1125,8 @@
           "url": "https://www.pref.saga.lg.jp/kiji0031320/index.html"
         }
       ],
-      "status": "ready"
+      "status": "ready",
+      "preserve_editorial_layout": true
     },
     {
       "page": "terms/term-011.html",
@@ -1094,7 +1146,8 @@
           "url": "https://www.yoshinogari.jp/ym/episode02/feature02.html"
         }
       ],
-      "status": "ready"
+      "status": "ready",
+      "preserve_editorial_layout": true
     },
     {
       "page": "terms/term-012.html",
@@ -1114,7 +1167,8 @@
           "url": "https://www.pref.mie.lg.jp/maibun/hp/p0041000484.htm"
         }
       ],
-      "status": "ready"
+      "status": "ready",
+      "preserve_editorial_layout": true
     },
     {
       "page": "terms/term-013.html",
@@ -1130,7 +1184,8 @@
           "url": "https://www.yoshinogari.jp/introduction/restore/kamekanboretsu/"
         }
       ],
-      "status": "ready"
+      "status": "ready",
+      "preserve_editorial_layout": true
     },
     {
       "page": "objects/object-011.html",
@@ -3875,6 +3930,1490 @@
           "width": 1440
         }
       ]
+    },
+    {
+      "page": "terms/term-021.html",
+      "src": "assets/headers/object-016-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "弘前市・十腰内出土の石匙。片側につまみが張り出し、反対側に薄い刃がのびる。",
+      "caption": "出土例。東京国立博物館の公開写真を参照した石匙の挿絵。つまみの形と打ち欠いた縁を描き、ひもは補っていません。",
+      "kind": "artifact-reference",
+      "sources": [
+        {
+          "label": "東京国立博物館・文化遺産オンライン「石匙」",
+          "url": "https://online.bunka.go.jp/heritages/detail/440701"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/object-016-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/object-016-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/object-016-v1-1440.webp",
+          "width": 1440
+        }
+      ],
+      "related_article": {
+        "page": "objects/object-016.html",
+        "label": "出土品図鑑で詳しく読む"
+      }
+    },
+    {
+      "page": "terms/term-022.html",
+      "src": "assets/headers/object-042-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "大畑町ほか出土の石鏃群のうち四点。輪郭や欠け方に違いのある小さな石製品の挿絵",
+      "caption": "出土例。大畑町ほか出土の石鏃群から、九州国立博物館の集合写真の上段右端に並ぶ四点を選んだ。欠けた形や表面を残した挿絵。",
+      "kind": "artifact-reference",
+      "sources": [
+        {
+          "label": "文化遺産オンライン：石鏃群の写真と解説",
+          "url": "https://api.online.bunka.go.jp/heritages/detail/578662"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/object-042-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/object-042-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/object-042-v1-1440.webp",
+          "width": 1440
+        }
+      ],
+      "related_article": {
+        "page": "objects/object-042.html",
+        "label": "出土品図鑑で詳しく読む"
+      }
+    },
+    {
+      "page": "terms/term-024.html",
+      "src": "assets/headers/object-093-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "刺突文のある紡錘車。中央の穴と、その周りに広がる小さなくぼみを描いた挿絵",
+      "caption": "出土例。中央に一つの孔があり、周囲には細かな刺突が残る。収蔵資料の公開写真に基づく挿絵。",
+      "kind": "artifact-reference",
+      "sources": [
+        {
+          "label": "文化遺産オンライン：この資料の写真と解説",
+          "url": "https://online.bunka.go.jp/heritages/detail/593979"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/object-093-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/object-093-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/object-093-v1-1440.webp",
+          "width": 1440
+        }
+      ],
+      "related_article": {
+        "page": "objects/object-093.html",
+        "label": "出土品図鑑で詳しく読む"
+      }
+    },
+    {
+      "page": "terms/term-025.html",
+      "src": "assets/headers/object-036-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "菅生字中出土の深鉢形土器。厚く内に返る口縁と、縦長の胴を走る縄目の文様を描いた挿絵",
+      "caption": "出土例。厚い口縁の下に細い縄目が続く深鉢。東京都あきる野市菅生字中出土の資料写真に基づく挿絵。",
+      "kind": "artifact-reference",
+      "sources": [
+        {
+          "label": "文化遺産オンライン：資料写真と解説",
+          "url": "https://api.online.bunka.go.jp/heritages/detail/484486"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/object-036-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/object-036-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/object-036-v1-1440.webp",
+          "width": 1440
+        }
+      ],
+      "related_article": {
+        "page": "objects/object-036.html",
+        "label": "出土品図鑑で詳しく読む"
+      }
+    },
+    {
+      "page": "terms/term-027.html",
+      "src": "assets/headers/object-060-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "日向南遺跡出土の小型注口土器。丸い胴の上に短い注ぎ口、口縁と両肩に小さな突起がある",
+      "caption": "出土例。日向南遺跡出土の小型注口土器。口縁と両肩の突起、丸い胴から出る短い注ぎ口を、実物にある形のまま描いた。",
+      "kind": "artifact-reference",
+      "sources": [
+        {
+          "label": "文化遺産オンライン「小型注口土器」",
+          "url": "https://online.bunka.go.jp/heritages/detail/96030"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/object-060-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/object-060-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/object-060-v1-1440.webp",
+          "width": 1440
+        }
+      ],
+      "related_article": {
+        "page": "objects/object-060.html",
+        "label": "出土品図鑑で詳しく読む"
+      }
+    },
+    {
+      "page": "terms/term-029.html",
+      "src": "assets/headers/object-070-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "船橋遺跡出土の高坏。浅く広い坏の下に細い台脚が続き、台脚の下端は大きく開く",
+      "caption": "出土例。船橋遺跡出土の高坏。浅い器から細い台脚へ移る曲線と、下端が開いた据わりのよい形が見える。",
+      "kind": "artifact-reference",
+      "sources": [
+        {
+          "label": "文化遺産オンライン「高坏」",
+          "url": "https://online.bunka.go.jp/heritages/detail/471873"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/object-070-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/object-070-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/object-070-v1-1440.webp",
+          "width": 1440
+        }
+      ],
+      "related_article": {
+        "page": "objects/object-070.html",
+        "label": "出土品図鑑で詳しく読む"
+      }
+    },
+    {
+      "page": "terms/term-030.html",
+      "src": "assets/headers/object-053-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "女方遺跡出土の瓢形壺。小さなふくらみと大きな胴の間が長くくびれている",
+      "caption": "出土例。女方遺跡出土の瓢形壺。上下のふくらみのあいだが細く、細長い器にも文様の痕跡が残る。",
+      "kind": "artifact-reference",
+      "sources": [
+        {
+          "label": "文化遺産オンライン「瓢形壺」",
+          "url": "https://online.bunka.go.jp/heritages/detail/460833"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/object-053-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/object-053-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/object-053-v1-1440.webp",
+          "width": 1440
+        }
+      ],
+      "related_article": {
+        "page": "objects/object-053.html",
+        "label": "出土品図鑑で詳しく読む"
+      }
+    },
+    {
+      "page": "terms/term-031.html",
+      "src": "assets/headers/object-097-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "春日市岡本出土と伝わる丹塗磨研甕。球に近い胴と、口のすぐ下の帯を描いた挿絵",
+      "caption": "出土例。丸く張り出した胴と、口元をめぐる帯。丹塗の色を墨の濃淡に置き換え、九州国立博物館の公開写真から描いた挿絵。",
+      "kind": "artifact-reference",
+      "sources": [
+        {
+          "label": "文化遺産オンライン：この資料の写真と解説",
+          "url": "https://online.bunka.go.jp/heritages/detail/578692"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/object-097-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/object-097-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/object-097-v1-1440.webp",
+          "width": 1440
+        }
+      ],
+      "related_article": {
+        "page": "objects/object-097.html",
+        "label": "出土品図鑑で詳しく読む"
+      }
+    },
+    {
+      "page": "terms/term-033.html",
+      "src": "assets/headers/object-043-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "東久留米出土の磨製石斧三点。丸みのある幅広いもの、角ばった濃い色のもの、細長いものが並ぶ",
+      "caption": "出土例。東久留米出土の磨製石斧三点を、所蔵館の写真の並びで描いた。丸み、縁の形、幅の違いを見比べられる。",
+      "kind": "artifact-reference",
+      "sources": [
+        {
+          "label": "文化遺産オンライン「磨製石斧」",
+          "url": "https://online.bunka.go.jp/heritages/detail/534852"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/object-043-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/object-043-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/object-043-v1-1440.webp",
+          "width": 1440
+        }
+      ],
+      "related_article": {
+        "page": "objects/object-043.html",
+        "label": "出土品図鑑で詳しく読む"
+      }
+    },
+    {
+      "page": "terms/term-034.html",
+      "src": "assets/headers/object-078-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "菅生字中出土の石皿と磨石。細かな穴のある平たい石皿に小さな丸い磨石を置いた挿絵",
+      "caption": "出土例。二つの石を大きさと表面で見比べる。石皿の中央に磨石を置いた、東京国立博物館の資料写真に基づく挿絵。",
+      "kind": "artifact-reference",
+      "sources": [
+        {
+          "label": "文化遺産オンライン：資料写真と解説",
+          "url": "https://online.bunka.go.jp/heritages/detail/522101"
+        },
+        {
+          "label": "東京国立博物館 ColBase：石皿・磨石（J-37836）",
+          "url": "https://colbase.nich.go.jp/collection_items/tnm/J-37836?locale=ja"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/object-078-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/object-078-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/object-078-v1-1440.webp",
+          "width": 1440
+        }
+      ],
+      "related_article": {
+        "page": "objects/object-078.html",
+        "label": "出土品図鑑で詳しく読む"
+      }
+    },
+    {
+      "page": "terms/term-035.html",
+      "src": "assets/headers/object-078-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "菅生字中出土の石皿と磨石。細かな穴のある平たい石皿に小さな丸い磨石を置いた挿絵",
+      "caption": "出土例。二つの石を大きさと表面で見比べる。石皿の中央に磨石を置いた、東京国立博物館の資料写真に基づく挿絵。",
+      "kind": "artifact-reference",
+      "sources": [
+        {
+          "label": "文化遺産オンライン：資料写真と解説",
+          "url": "https://online.bunka.go.jp/heritages/detail/522101"
+        },
+        {
+          "label": "東京国立博物館 ColBase：石皿・磨石（J-37836）",
+          "url": "https://colbase.nich.go.jp/collection_items/tnm/J-37836?locale=ja"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/object-078-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/object-078-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/object-078-v1-1440.webp",
+          "width": 1440
+        }
+      ],
+      "related_article": {
+        "page": "objects/object-078.html",
+        "label": "出土品図鑑で詳しく読む"
+      }
+    },
+    {
+      "page": "terms/term-036.html",
+      "src": "assets/headers/object-092-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "半場出土の石錘二点。細い溝のある小さい石と、幅の広い大きい石を描いた挿絵",
+      "caption": "出土例。石錘の二点を、溝や輪郭の違いが見える向きで描いた挿絵。東京国立博物館の掲載写真に基づく。",
+      "kind": "artifact-reference",
+      "sources": [
+        {
+          "label": "文化遺産オンライン：資料の写真と解説",
+          "url": "https://online.bunka.go.jp/heritages/detail/487023"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/object-092-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/object-092-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/object-092-v1-1440.webp",
+          "width": 1440
+        }
+      ],
+      "related_article": {
+        "page": "objects/object-092.html",
+        "label": "出土品図鑑で詳しく読む"
+      }
+    },
+    {
+      "page": "terms/term-037.html",
+      "src": "assets/headers/object-040-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "戸井貝塚出土の角偶。頭や胴に丸い孔があり、両脚の間が開いた人形の挿絵",
+      "caption": "出土例。戸井貝塚の骨角器から、エゾシカの角でつくられた人形の角偶を選んだ。文化遺産オンライン掲載写真に基づく挿絵。",
+      "kind": "artifact-reference",
+      "sources": [
+        {
+          "label": "文化遺産オンライン：資料写真と解説",
+          "url": "https://online.bunka.go.jp/heritages/detail/377854"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/object-040-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/object-040-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/object-040-v1-1440.webp",
+          "width": 1440
+        }
+      ],
+      "related_article": {
+        "page": "objects/object-040.html",
+        "label": "出土品図鑑で詳しく読む"
+      }
+    },
+    {
+      "page": "terms/term-041.html",
+      "src": "assets/headers/object-023-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "田結貝塚から出土した二つの貝輪。片方は細長く、もう一方は丸みと幅がある",
+      "caption": "出土例。文化遺産オンラインの資料写真をもとにした田結貝塚の貝輪二点。輪の形は同じではなく、縁の幅にも違いがある。",
+      "kind": "artifact-reference",
+      "sources": [
+        {
+          "label": "文化遺産オンライン「田結貝塚出土貝輪」",
+          "url": "https://online.bunka.go.jp/heritages/detail/623049"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/object-023-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/object-023-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/object-023-v1-1440.webp",
+          "width": 1440
+        }
+      ],
+      "related_article": {
+        "page": "objects/object-023.html",
+        "label": "出土品図鑑で詳しく読む"
+      }
+    },
+    {
+      "page": "terms/term-042.html",
+      "src": "assets/headers/object-090-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "上浜田遺跡の玦状耳飾のうち一点。中央に穴があり、外縁まで細い切れ込みが通る石の輪の挿絵",
+      "caption": "出土例。上浜田遺跡の耳飾六点の写真から、輪の下に細い切れ込みがある一点を選んで描いた挿絵。",
+      "kind": "artifact-reference",
+      "sources": [
+        {
+          "label": "文化遺産オンライン：資料写真と解説",
+          "url": "https://online.bunka.go.jp/heritages/detail/600360"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/object-090-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/object-090-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/object-090-v1-1440.webp",
+          "width": 1440
+        }
+      ],
+      "related_article": {
+        "page": "objects/object-090.html",
+        "label": "出土品図鑑で詳しく読む"
+      }
+    },
+    {
+      "page": "terms/term-043.html",
+      "src": "assets/headers/object-056-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "比丘尼屋敷墳墓出土のガラス製勾玉。弧を描く五点を、形や大きさの違いが分かるよう並べた挿絵",
+      "caption": "出土例。比丘尼屋敷墳墓の装身具のうち、ガラス製勾玉五点に絞った挿絵。もとの埋葬時の並びではなく、公開写真に基づいている。",
+      "kind": "artifact-reference",
+      "sources": [
+        {
+          "label": "文化遺産オンライン：資料写真と解説",
+          "url": "https://online.bunka.go.jp/heritages/detail/519592"
+        },
+        {
+          "label": "文化遺産オンライン：同じ墳墓の管玉",
+          "url": "https://online.bunka.go.jp/heritages/detail/545269"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/object-056-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/object-056-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/object-056-v1-1440.webp",
+          "width": 1440
+        }
+      ],
+      "related_article": {
+        "page": "objects/object-056.html",
+        "label": "出土品図鑑で詳しく読む"
+      }
+    },
+    {
+      "page": "terms/term-045.html",
+      "src": "assets/headers/object-100-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "羽方西ノ谷出土の平形銅剣。細長い輪郭と、両側に残る小さな突起を描いた挿絵",
+      "caption": "出土例。羽方西ノ谷出土の平形銅剣。資料写真をもとに現存する輪郭だけを描き、欠けた部分や柄は補っていない挿絵。",
+      "kind": "artifact-reference",
+      "sources": [
+        {
+          "label": "文化遺産オンライン：資料写真と解説",
+          "url": "https://online.bunka.go.jp/heritages/detail/526029"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/object-100-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/object-100-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/object-100-v1-1440.webp",
+          "width": 1440
+        }
+      ],
+      "related_article": {
+        "page": "objects/object-100.html",
+        "label": "出土品図鑑で詳しく読む"
+      }
+    },
+    {
+      "page": "terms/term-046.html",
+      "src": "assets/headers/object-032-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "瓦谷出土の中細形銅矛。縦長で細身の輪郭と、腐食した表面を描いた挿絵",
+      "caption": "出土例。瓦谷出土の中細形銅矛一点の挿絵。所蔵資料の写真に見える細身の輪郭と、表面のむらを描いた。",
+      "kind": "artifact-reference",
+      "sources": [
+        {
+          "label": "文化遺産オンライン：資料写真と解説",
+          "url": "https://api.online.bunka.go.jp/heritages/detail/468117"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/object-032-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/object-032-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/object-032-v1-1440.webp",
+          "width": 1440
+        }
+      ],
+      "related_article": {
+        "page": "objects/object-032.html",
+        "label": "出土品図鑑で詳しく読む"
+      }
+    },
+    {
+      "page": "terms/term-047.html",
+      "src": "assets/headers/object-057-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "桜ヶ丘で出土した銅戈のうち一点。丸みのある細長い青銅器を現存の形で描いた挿絵",
+      "caption": "出土例。桜ヶ丘から出た銅戈七点の公開写真から、中央右の一点を選んだ挿絵。柄などは補っていない。",
+      "kind": "artifact-reference",
+      "sources": [
+        {
+          "label": "文化遺産オンライン：資料写真と解説",
+          "url": "https://api.online.bunka.go.jp/heritages/detail/401441"
+        },
+        {
+          "label": "神戸市立博物館：桜ヶ丘銅戈",
+          "url": "https://www.kobecitymuseum.jp/collection/detail?heritage=365161"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/object-057-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/object-057-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/object-057-v1-1440.webp",
+          "width": 1440
+        }
+      ],
+      "related_article": {
+        "page": "objects/object-057.html",
+        "label": "出土品図鑑で詳しく読む"
+      }
+    },
+    {
+      "page": "terms/term-048.html",
+      "src": "assets/headers/object-098-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "田能遺跡の砂岩製の鋳型片。斜めに欠けた上端と、表面のくぼみが見える。",
+      "caption": "出土例。尼崎市の公開写真を参照した、田能遺跡の鋳型片の挿絵。残る石の形だけを示し、欠けた部分は補っていません。",
+      "kind": "artifact-reference",
+      "sources": [
+        {
+          "label": "尼崎市・文化遺産オンライン「田能遺跡出土銅剣鋳型」",
+          "url": "https://online.bunka.go.jp/heritages/detail/134778"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/object-098-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/object-098-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/object-098-v1-1440.webp",
+          "width": 1440
+        }
+      ],
+      "related_article": {
+        "page": "objects/object-098.html",
+        "label": "出土品図鑑で詳しく読む"
+      }
+    },
+    {
+      "page": "terms/term-049.html",
+      "src": "assets/headers/object-051-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "登呂遺跡で見つかった田下駄の板。両端が丸く中央に四つの細い孔がある木製品の挿絵",
+      "caption": "出土例。登呂遺跡の田下駄の板を一枚選んで描いた。國學院大學公開の発掘写真2729に写る上側の資料で、現代の復元品ではない。",
+      "kind": "artifact-reference",
+      "sources": [
+        {
+          "label": "國學院大學：登呂遺跡編 写真番号2729（PDF）",
+          "url": "https://www2.kokugakuin.ac.jp/frontier/publication/ob1.pdf#page=323"
+        },
+        {
+          "label": "文化遺産オンライン：登呂遺跡出土品（一括）",
+          "url": "https://online.bunka.go.jp/heritages/detail/274692"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/object-051-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/object-051-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/object-051-v1-1440.webp",
+          "width": 1440
+        }
+      ],
+      "related_article": {
+        "page": "objects/object-051.html",
+        "label": "出土品図鑑で詳しく読む"
+      }
+    },
+    {
+      "page": "terms/term-060.html",
+      "src": "assets/headers/object-026-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "中里遺跡の木製の鍬の一部。斜めに細まる不規則な木の板の中央寄りに穴がある",
+      "caption": "出土例。小田原市の特別展資料に掲載された木製の鍬のうち、手前に置かれた一点。柄を想像でつけず、残った板状の部分を描いた。",
+      "kind": "artifact-reference",
+      "sources": [
+        {
+          "label": "小田原市特別展「弥生の大集落 中里遺跡」出品資料",
+          "url": "https://www.city.odawara.kanagawa.jp/public-i/facilities/kyodo/topics/exhibition-2022.html"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/object-026-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/object-026-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/object-026-v1-1440.webp",
+          "width": 1440
+        }
+      ],
+      "related_article": {
+        "page": "objects/object-026.html",
+        "label": "出土品図鑑で詳しく読む"
+      }
+    },
+    {
+      "page": "terms/term-090.html",
+      "src": "assets/headers/venus-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "縄文のビーナスの丸い腰、張り出した腹、短い腕と二つの脚。",
+      "caption": "出土例。茅野市の公開資料を参照した「縄文のビーナス」のイラスト。",
+      "kind": "artifact-illustration",
+      "sources": [
+        {
+          "label": "茅野市尖石縄文考古館",
+          "url": "https://www.city.chino.lg.jp/site/togariishi/1755.html"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/venus-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/venus-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/venus-v1-1440.webp",
+          "width": 1440
+        }
+      ],
+      "related_article": {
+        "page": "objects/object-001.html",
+        "label": "出土品図鑑で詳しく読む"
+      }
+    },
+    {
+      "page": "terms/term-091.html",
+      "src": "assets/headers/object-014-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "緑川東遺跡出土の四本の石棒。端をそろえ、先端の段や下端の形を見比べられるように並べた絵。",
+      "caption": "出土例。くにたち郷土文化館の企画展図録を参照し、緑川東遺跡の四本を図録の1〜4の順に描いた挿絵。実測図ではなく、発掘時とは異なる並べ方です。",
+      "kind": "artifact-reference",
+      "sources": [
+        {
+          "label": "くにたち郷土文化館『国指定重要文化財 緑川東遺跡出土 石棒展』5ページ",
+          "url": "https://kuzaidan.or.jp/province/wp-content/uploads/sites/4/2019/09/%E2%91%A0%E7%9F%B3%E6%A3%92%E5%B1%95%E5%86%8A%E5%AD%90.pdf#page=4"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/object-014-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/object-014-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/object-014-v1-1440.webp",
+          "width": 1440
+        }
+      ],
+      "related_article": {
+        "page": "objects/object-014.html",
+        "label": "出土品図鑑で詳しく読む"
+      }
+    },
+    {
+      "page": "terms/term-092.html",
+      "src": "assets/headers/object-011-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "亀ヶ岡出土の土面。大きな目、丸く盛り上がった鼻と、額や頬の曲線を描いた正面の絵。",
+      "caption": "出土例。東京国立博物館の公開資料を参照した亀ヶ岡出土の土面の挿絵。実物写真ではありません。",
+      "kind": "artifact-reference",
+      "sources": [
+        {
+          "label": "文化遺産オンライン・東京国立博物館「土面」",
+          "url": "https://online.bunka.go.jp/heritages/detail/534539"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/object-011-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/object-011-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/object-011-v1-1440.webp",
+          "width": 1440
+        }
+      ],
+      "related_article": {
+        "page": "objects/object-011.html",
+        "label": "出土品図鑑で詳しく読む"
+      }
+    },
+    {
+      "page": "terms/term-093.html",
+      "src": "assets/headers/object-012-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "荒谷遺跡の土版。丸みのある板に、中央の縦溝へ向かって重なる四組の弧を描いた絵。",
+      "caption": "出土例。九州国立博物館の公開写真を参照し、八戸市・荒谷遺跡の土版の形と模様を描いた挿絵。模様の意味は分かっていません。",
+      "kind": "artifact-reference",
+      "sources": [
+        {
+          "label": "九州国立博物館・文化遺産オンライン「土版」",
+          "url": "https://online.bunka.go.jp/heritages/detail/515004"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/object-012-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/object-012-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/object-012-v1-1440.webp",
+          "width": 1440
+        }
+      ],
+      "related_article": {
+        "page": "objects/object-012.html",
+        "label": "出土品図鑑で詳しく読む"
+      }
+    },
+    {
+      "page": "terms/term-094.html",
+      "src": "assets/headers/object-067-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "加茂岩倉遺跡の4号銅鐸A面。低めの半円の穴を持つ鈕、縁が裾へ開く輪郭と胴の小さな穴",
+      "caption": "出土例。加茂岩倉遺跡の銅鐸群から4号鐸のA面を描いた。群全体の並べ方は復元せず、輪郭と確認できる欠損だけを表した。",
+      "kind": "artifact-reference",
+      "sources": [
+        {
+          "label": "島根県遺跡データベース「加茂岩倉遺跡 4号鐸A面」",
+          "url": "https://iseki.shimane-u.ac.jp/image.php?id=1771"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/object-067-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/object-067-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/object-067-v1-1440.webp",
+          "width": 1440
+        }
+      ],
+      "related_article": {
+        "page": "objects/object-067.html",
+        "label": "出土品図鑑で詳しく読む"
+      }
+    },
+    {
+      "page": "terms/term-095.html",
+      "src": "assets/headers/object-068-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "荒神谷遺跡出土の6号銅鐸。上端の大きな輪と、裾に向かってゆるく広がる輪郭の挿絵",
+      "caption": "出土例。荒神谷の青銅器群から、6号銅鐸を選んだ。島根県立古代出雲歴史博物館の公開写真に基づく挿絵。",
+      "kind": "artifact-reference",
+      "sources": [
+        {
+          "label": "島根県立古代出雲歴史博物館：荒神谷6号銅鐸",
+          "url": "https://www.izm.ed.jp/db/osusume.php"
+        },
+        {
+          "label": "文化遺産オンライン：島根県荒神谷遺跡出土品",
+          "url": "https://api.online.bunka.go.jp/heritages/detail/158038"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/object-068-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/object-068-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/object-068-v1-1440.webp",
+          "width": 1440
+        }
+      ],
+      "related_article": {
+        "page": "objects/object-068.html",
+        "label": "出土品図鑑で詳しく読む"
+      }
+    },
+    {
+      "page": "terms/term-096.html",
+      "src": "assets/headers/object-072-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "三殿台遺跡出土の板状鉄斧。角や縁が欠け、表面に腐食が見える平たい鉄片を描いた挿絵",
+      "caption": "出土例。板の輪郭がわかる角度で描いた挿絵。錆びた表面と欠けを残し、木の柄は補っていない。",
+      "kind": "artifact-reference",
+      "sources": [
+        {
+          "label": "文化遺産オンライン：資料写真と解説",
+          "url": "https://online.bunka.go.jp/heritages/detail/658550"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/object-072-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/object-072-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/object-072-v1-1440.webp",
+          "width": 1440
+        }
+      ],
+      "related_article": {
+        "page": "objects/object-072.html",
+        "label": "出土品図鑑で詳しく読む"
+      }
+    },
+    {
+      "page": "terms/term-098.html",
+      "src": "assets/headers/object-047-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "堀米A遺跡出土の翡翠製大珠一点。細長く両端が丸い輪郭と中央より左の丸い孔を描いた挿絵",
+      "caption": "出土例。堀米A遺跡出土の大珠五点から、端が丸い細長い一点を選び、実物の掲載写真をもとに描いた挿絵。",
+      "kind": "artifact-reference",
+      "sources": [
+        {
+          "label": "文化遺産オンライン：資料写真と解説",
+          "url": "https://online.bunka.go.jp/heritages/detail/232938"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/object-047-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/object-047-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/object-047-v1-1440.webp",
+          "width": 1440
+        }
+      ],
+      "related_article": {
+        "page": "objects/object-047.html",
+        "label": "出土品図鑑で詳しく読む"
+      }
+    },
+    {
+      "page": "terms/term-100.html",
+      "src": "assets/headers/object-082-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "是川中居遺跡で見つかった籃胎漆器の内面。輪の一部が二つの弧状の破片として残る",
+      "caption": "出土例。是川中居遺跡の籃胎漆器一点（資料ID345）。紀要の内面写真をもとに、残る二つの弧を描いた。欠けた箇所は描き足していない。",
+      "kind": "artifact-reference",
+      "sources": [
+        {
+          "label": "是川縄文館『研究紀要 第14号』図版10",
+          "url": "https://www.korekawa-jomon.jp/wp-content/uploads/2025/04/%E6%98%AF%E5%B7%9D%E7%B8%84%E6%96%87%E9%A4%A8%E7%A0%94%E7%A9%B6%E7%B4%80%E8%A6%8114.pdf#page=19"
+        },
+        {
+          "label": "是川縄文館『研究紀要 第14号』実測図（図版14）",
+          "url": "https://www.korekawa-jomon.jp/wp-content/uploads/2025/04/%E6%98%AF%E5%B7%9D%E7%B8%84%E6%96%87%E9%A4%A8%E7%A0%94%E7%A9%B6%E7%B4%80%E8%A6%8114.pdf#page=23"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/object-082-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/object-082-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/object-082-v1-1440.webp",
+          "width": 1440
+        }
+      ],
+      "related_article": {
+        "page": "objects/object-082.html",
+        "label": "出土品図鑑で詳しく読む"
+      }
+    },
+    {
+      "page": "sites/1632-010.html",
+      "src": "assets/headers/object-041-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "入江貝塚出土品のうち、中央に孔のある丸い玉の五点を選んで描いた挿絵",
+      "caption": "入江貝塚の骨角牙貝製品から、集合写真の下段で中央に孔が見える玉の一部を選んで描いた挿絵。",
+      "kind": "artifact-reference",
+      "sources": [
+        {
+          "label": "文化遺産オンライン：資料写真と解説",
+          "url": "https://online.bunka.go.jp/heritages/detail/286299"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/object-041-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/object-041-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/object-041-v1-1440.webp",
+          "width": 1440
+        }
+      ],
+      "related_article": {
+        "page": "objects/object-041.html",
+        "label": "出土品図鑑で詳しく読む"
+      }
+    },
+    {
+      "page": "sites/1632-017.html",
+      "src": "assets/headers/object-082-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "是川中居遺跡で見つかった籃胎漆器の内面。輪の一部が二つの弧状の破片として残る",
+      "caption": "是川中居遺跡の籃胎漆器一点（資料ID345）。紀要の内面写真をもとに、残る二つの弧を描いた。欠けた箇所は描き足していない。",
+      "kind": "artifact-reference",
+      "sources": [
+        {
+          "label": "是川縄文館『研究紀要 第14号』図版10",
+          "url": "https://www.korekawa-jomon.jp/wp-content/uploads/2025/04/%E6%98%AF%E5%B7%9D%E7%B8%84%E6%96%87%E9%A4%A8%E7%A0%94%E7%A9%B6%E7%B4%80%E8%A6%8114.pdf#page=19"
+        },
+        {
+          "label": "是川縄文館『研究紀要 第14号』実測図（図版14）",
+          "url": "https://www.korekawa-jomon.jp/wp-content/uploads/2025/04/%E6%98%AF%E5%B7%9D%E7%B8%84%E6%96%87%E9%A4%A8%E7%A0%94%E7%A9%B6%E7%B4%80%E8%A6%8114.pdf#page=23"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/object-082-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/object-082-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/object-082-v1-1440.webp",
+          "width": 1440
+        }
+      ],
+      "related_article": {
+        "page": "objects/object-082.html",
+        "label": "出土品図鑑で詳しく読む"
+      }
+    },
+    {
+      "page": "sites/site-024.html",
+      "src": "assets/headers/object-051-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "登呂遺跡で見つかった田下駄の板。両端が丸く中央に四つの細い孔がある木製品の挿絵",
+      "caption": "登呂遺跡の田下駄の板を一枚選んで描いた。國學院大學公開の発掘写真2729に写る上側の資料で、現代の復元品ではない。",
+      "kind": "artifact-reference",
+      "sources": [
+        {
+          "label": "國學院大學：登呂遺跡編 写真番号2729（PDF）",
+          "url": "https://www2.kokugakuin.ac.jp/frontier/publication/ob1.pdf#page=323"
+        },
+        {
+          "label": "文化遺産オンライン：登呂遺跡出土品（一括）",
+          "url": "https://online.bunka.go.jp/heritages/detail/274692"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/object-051-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/object-051-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/object-051-v1-1440.webp",
+          "width": 1440
+        }
+      ],
+      "related_article": {
+        "page": "objects/object-051.html",
+        "label": "出土品図鑑で詳しく読む"
+      }
+    },
+    {
+      "page": "sites/site-051.html",
+      "src": "assets/headers/object-076-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "平原1号墓から出た内行花文鏡の10号鏡。中央の盛り上がり、残る円環、割れた痕を描いた挿絵",
+      "caption": "平原1号墓の出土品から、糸島市の公開写真に載る内行花文鏡10号を選んだ挿絵。失われた模様は補っていない。",
+      "kind": "artifact-reference",
+      "sources": [
+        {
+          "label": "糸島市：平原1号墓の内行花文鏡10号",
+          "url": "https://www.city.itoshima.lg.jp/s033/010/020/010/010/240/20180620110227.html"
+        },
+        {
+          "label": "文化遺産オンライン：平原方形周溝墓出土品",
+          "url": "https://online.bunka.go.jp/heritages/detail/188462"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/object-076-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/object-076-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/object-076-v1-1440.webp",
+          "width": 1440
+        }
+      ],
+      "related_article": {
+        "page": "objects/object-076.html",
+        "label": "出土品図鑑で詳しく読む"
+      }
+    },
+    {
+      "page": "sites/site-063.html",
+      "src": "assets/headers/object-068-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "荒神谷遺跡出土の6号銅鐸。上端の大きな輪と、裾に向かってゆるく広がる輪郭の挿絵",
+      "caption": "荒神谷の青銅器群から、6号銅鐸を選んだ。島根県立古代出雲歴史博物館の公開写真に基づく挿絵。",
+      "kind": "artifact-reference",
+      "sources": [
+        {
+          "label": "島根県立古代出雲歴史博物館：荒神谷6号銅鐸",
+          "url": "https://www.izm.ed.jp/db/osusume.php"
+        },
+        {
+          "label": "文化遺産オンライン：島根県荒神谷遺跡出土品",
+          "url": "https://api.online.bunka.go.jp/heritages/detail/158038"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/object-068-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/object-068-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/object-068-v1-1440.webp",
+          "width": 1440
+        }
+      ],
+      "related_article": {
+        "page": "objects/object-068.html",
+        "label": "出土品図鑑で詳しく読む"
+      }
+    },
+    {
+      "page": "sites/site-093.html",
+      "src": "assets/headers/object-017-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "真福寺貝塚の土製耳飾。丸い輪郭の表面に、中央と周縁の摩耗した突起が残る。",
+      "caption": "東京国立博物館の公開写真を参照した、さいたま市・真福寺貝塚の土製耳飾の挿絵。耳への着け方は描いていません。",
+      "kind": "artifact-reference",
+      "sources": [
+        {
+          "label": "東京国立博物館・文化遺産オンライン「土製耳飾」",
+          "url": "https://online.bunka.go.jp/heritages/detail/497097"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/object-017-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/object-017-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/object-017-v1-1440.webp",
+          "width": 1440
+        }
+      ],
+      "related_article": {
+        "page": "objects/object-017.html",
+        "label": "出土品図鑑で詳しく読む"
+      }
+    },
+    {
+      "page": "sites/site-098.html",
+      "src": "assets/headers/object-067-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "加茂岩倉遺跡の4号銅鐸A面。低めの半円の穴を持つ鈕、縁が裾へ開く輪郭と胴の小さな穴",
+      "caption": "加茂岩倉遺跡の銅鐸群から4号鐸のA面を描いた。群全体の並べ方は復元せず、輪郭と確認できる欠損だけを表した。",
+      "kind": "artifact-reference",
+      "sources": [
+        {
+          "label": "島根県遺跡データベース「加茂岩倉遺跡 4号鐸A面」",
+          "url": "https://iseki.shimane-u.ac.jp/image.php?id=1771"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/object-067-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/object-067-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/object-067-v1-1440.webp",
+          "width": 1440
+        }
+      ],
+      "related_article": {
+        "page": "objects/object-067.html",
+        "label": "出土品図鑑で詳しく読む"
+      }
+    },
+    {
+      "page": "museums/museum-012.html",
+      "src": "assets/headers/object-051-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "登呂遺跡で見つかった田下駄の板。両端が丸く中央に四つの細い孔がある木製品の挿絵",
+      "caption": "登呂遺跡の田下駄の板を一枚選んで描いた。國學院大學公開の発掘写真2729に写る上側の資料で、現代の復元品ではない。 現在の展示状況は施設の案内で確認してください。",
+      "kind": "artifact-reference",
+      "sources": [
+        {
+          "label": "國學院大學：登呂遺跡編 写真番号2729（PDF）",
+          "url": "https://www2.kokugakuin.ac.jp/frontier/publication/ob1.pdf#page=323"
+        },
+        {
+          "label": "文化遺産オンライン：登呂遺跡出土品（一括）",
+          "url": "https://online.bunka.go.jp/heritages/detail/274692"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/object-051-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/object-051-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/object-051-v1-1440.webp",
+          "width": 1440
+        }
+      ],
+      "related_article": {
+        "page": "objects/object-051.html",
+        "label": "出土品図鑑で詳しく読む"
+      }
+    },
+    {
+      "page": "museums/museum-022.html",
+      "src": "assets/headers/object-076-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "平原1号墓から出た内行花文鏡の10号鏡。中央の盛り上がり、残る円環、割れた痕を描いた挿絵",
+      "caption": "平原1号墓の出土品から、糸島市の公開写真に載る内行花文鏡10号を選んだ挿絵。失われた模様は補っていない。 現在の展示状況は施設の案内で確認してください。",
+      "kind": "artifact-reference",
+      "sources": [
+        {
+          "label": "糸島市：平原1号墓の内行花文鏡10号",
+          "url": "https://www.city.itoshima.lg.jp/s033/010/020/010/010/240/20180620110227.html"
+        },
+        {
+          "label": "文化遺産オンライン：平原方形周溝墓出土品",
+          "url": "https://online.bunka.go.jp/heritages/detail/188462"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/object-076-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/object-076-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/object-076-v1-1440.webp",
+          "width": 1440
+        }
+      ],
+      "related_article": {
+        "page": "objects/object-076.html",
+        "label": "出土品図鑑で詳しく読む"
+      }
+    },
+    {
+      "page": "museums/museum-024.html",
+      "src": "assets/headers/object-068-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "荒神谷遺跡出土の6号銅鐸。上端の大きな輪と、裾に向かってゆるく広がる輪郭の挿絵",
+      "caption": "荒神谷の青銅器群から、6号銅鐸を選んだ。島根県立古代出雲歴史博物館の公開写真に基づく挿絵。 現在の展示状況は施設の案内で確認してください。",
+      "kind": "artifact-reference",
+      "sources": [
+        {
+          "label": "島根県立古代出雲歴史博物館：荒神谷6号銅鐸",
+          "url": "https://www.izm.ed.jp/db/osusume.php"
+        },
+        {
+          "label": "文化遺産オンライン：島根県荒神谷遺跡出土品",
+          "url": "https://api.online.bunka.go.jp/heritages/detail/158038"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/object-068-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/object-068-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/object-068-v1-1440.webp",
+          "width": 1440
+        }
+      ],
+      "related_article": {
+        "page": "objects/object-068.html",
+        "label": "出土品図鑑で詳しく読む"
+      }
+    },
+    {
+      "page": "museums/museum-038.html",
+      "src": "assets/headers/object-027-v1-1440.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "朝日遺跡出土の円窓付土器。丸く張った胴の上側に大きな円窓があり、下に台がつく",
+      "caption": "朝日遺跡の円窓付土器のうち、所蔵館の写真で左端に写る一点。胴の円い窓と、短く開いた台の位置を見比べたい。 現在の展示状況は施設の案内で確認してください。",
+      "kind": "artifact-reference",
+      "sources": [
+        {
+          "label": "あいち朝日遺跡ミュージアム「円窓付土器」",
+          "url": "https://aichi-asahi.jp/collection/191/"
+        }
+      ],
+      "status": "ready",
+      "variants": [
+        {
+          "src": "assets/headers/object-027-v1-480.webp",
+          "width": 480
+        },
+        {
+          "src": "assets/headers/object-027-v1-960.webp",
+          "width": 960
+        },
+        {
+          "src": "assets/headers/object-027-v1-1440.webp",
+          "width": 1440
+        }
+      ],
+      "related_article": {
+        "page": "objects/object-027.html",
+        "label": "出土品図鑑で詳しく読む"
+      }
     }
   ]
 }

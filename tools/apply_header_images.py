@@ -215,6 +215,14 @@ def validate_entry(entry: dict, root: Path, cache: dict) -> dict:
         if not isinstance(url, str) or urlsplit(url).scheme not in {"https", "http"} or not urlsplit(url).netloc:
             raise ValueError("Source URLs must use http or https")
     result["sources"] = sources
+    related = entry.get("related_article")
+    if related is not None:
+        if not isinstance(related, dict) or not isinstance(related.get("label"), str) or not related["label"].strip():
+            raise ValueError("Related article needs a plain-text label")
+        _, target = local_path(root, related.get("page", ""))
+        if not re.fullmatch(r"objects/object-\d{3}\.html", target) or target == result["page"]:
+            raise ValueError(f"Invalid related catalogue article: {target}")
+        result["related_article"] = {"page": PREFIX + target, "label": related["label"].strip()}
     return result
 
 
@@ -229,6 +237,11 @@ def illustration(entry: dict, signature: str) -> str:
                         + escape(ref["label"]) + '</a></li>' for ref in entry["sources"])
         references = ('<details class="header-image-sources"><summary>図の参照資料</summary>'
                       '<ul>' + links + '</ul></details>')
+    related_link = ""
+    if entry.get("related_article"):
+        related = entry["related_article"]
+        related_link = ('<a class="header-image-related" href="' + escape(related["page"], quote=True)
+                        + '">' + escape(related["label"]) + '</a>')
     return (
         '<figure class="header-illustration" data-header-image="1" data-kind="'
         + escape(entry["kind"], quote=True) + '">'
@@ -237,7 +250,7 @@ def illustration(entry: dict, signature: str) -> str:
         + f'" width="{entry["width"]}" height="{entry["height"]}"'
         + srcset + ' loading="eager" fetchpriority="high" decoding="async"></div>'
         + signature + '<figcaption><p class="header-image-caption">'
-        + escape(entry["caption"]) + '</p>' + references + '</figcaption></figure>'
+        + escape(entry["caption"]) + '</p>' + related_link + references + '</figcaption></figure>'
     )
 
 
@@ -264,6 +277,25 @@ def transform(source: str, entry: dict) -> tuple[str, str]:
     owned = [node for node in document.nodes if node.tag == "figure" and "data-header-image" in node.attrs and node.inside(hero)]
     if len(owned) > 1:
         raise ValueError("Multiple managed header illustrations")
+    # Editorially enhanced headers may contain a carousel, additional views or hand-edited
+    # navigation. Validate the primary artwork and keep the complete layout intact.
+    if entry.get("preserve_editorial_layout"):
+        if len(owned) != 1:
+            raise ValueError("Protected editorial header is missing its managed figure")
+        expected = entry["src"]
+        def same_image(node):
+            if node.tag != "img" or not node.inside(owned[0]):
+                return False
+            url = node.attrs.get("src", "")
+            if url == expected:
+                return True
+            relative = PurePosixPath(entry["page"]).parent
+            import posixpath
+            return PREFIX + posixpath.normpath(str(relative / url)) == expected
+        if not any(same_image(node) for node in document.nodes):
+            raise ValueError("Protected editorial header is missing its registered image")
+        return source, "preserved_existing"
+
     media = [node for node in document.nodes if node.tag in {"img", "picture", "svg", "figure"} and node.inside(hero)]
     if any(not any(node is figure or node.inside(figure) for figure in owned) for node in media):
         return source, "preserved_existing"
@@ -291,7 +323,9 @@ def transform(source: str, entry: dict) -> tuple[str, str]:
         navs = [node for node in document.nodes if node.tag == "nav" and node.start >= hero.end]
         if not navs:
             raise ValueError("Could not find the chapter article list")
-        nav = navs[0]
+        # Prefer the existing article-list anchor; editorial guide navigation can precede it.
+        nav = next((node for node in navs if node.attrs.get("id") == "chapter-articles"),
+                   next((node for node in navs if node.has_class("toc")), navs[0]))
         target = nav.attrs.get("id", "chapter-articles")
         if not nav.attrs.get("id") and any(node.attrs.get("id") == target for node in document.nodes):
             raise ValueError("The chapter article-list id is already used")

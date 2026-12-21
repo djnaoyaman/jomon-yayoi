@@ -28,3 +28,21 @@
   .body .mina-engraving--book-cover { grid-template-columns: minmax(0, 1fr); }
   .mina-engraving--book-cover .mina-book-cover-zoom { width: min(100%, 15.5rem); }
 }
+
+/* Keep two documented objects side by side without implying a common scale. */
+.mina-comparison-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+  gap: .65rem 1.1rem;
+  margin-bottom: .85rem;
+}
+.mina-comparison-item { min-width: 0; }
+.mina-comparison-item img { aspect-ratio: 3 / 2; object-fit: contain; }
+.mina-comparison-item p { margin: .25rem 0 0; line-height: 1.5; font-size: .92rem; overflow-wrap: anywhere; }
+.mina-comparison-item p a { min-height: 44px; font-weight: 650; }
+.mina-comparison-item p small { font-size: .82rem; }
+@media (max-width: 420px) {
+  .mina-comparison-grid { gap: .5rem; }
+  .mina-comparison-item p { font-size: .85rem; }
+}

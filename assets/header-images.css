@@ -181,3 +181,15 @@
     display: none;
   }
 }
+
+/* A related catalogue article is distinct from the primary reference materials. */
+.header-image-related {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: #930066;
+  font-size: .9rem;
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
+.header-image-related:focus-visible { outline: 2px solid #1e1e1e; outline-offset: 3px; }

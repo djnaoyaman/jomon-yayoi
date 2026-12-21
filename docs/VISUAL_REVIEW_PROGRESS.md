@@ -29,3 +29,62 @@
 
 ## 第三特集の追加配置（2026-12-21）
 既存登録済み観察画10箇所（異なる絵は9点）を本文と対応させた。一般画は実測図ではないこと、資料に基づく画も本文で扱う他遺跡の出土品と混同しないことを明記。第13・14章は同じ貯蔵穴を別の観点から読む意図的な再使用。新しい絵が必要かは資料を照合してから判断する。
+
+
+## 第4回　実物に結び付く図版と導線（2026-12-21）
+
+対象台帳570記事を再点検。改修前、意味のある代替文を持つ本文の画像は214記事・305参照（装飾ロゴ・OGP・レスポンシブ別サイズは含めない）。すでに出土品図鑑100件には参照画がある。無関係なイメージを増やさず、実物の形態が用語・遺跡・博物館の読解へつながる箇所を優先した。
+
+- 用語集31項目、遺跡図鑑7項目、博物館図鑑4項目に、出土品図鑑で公開・照合済みの細密画を新規配置。計42記事、異なる原画34点。新規の原画制作ではない。作品の参照写真・説明と同じ素材を使用し、博物館の現在の展示状況は保証しない。
+- 既存の資料対応ヘッダー11記事にも出土品図鑑への直接リンクを追加。図の原資料とサイト内の関連記事を区別した。
+- 第三特集8章は二つの国宝土偶の形・内部構造・実物寸法、9章は火焔型土器と深鉢の口縁・胴、10章は石製の玦状耳飾と土製耳飾の比較へ。16章は9章と同一の笹山遺跡の火焔型土器を再観察する構成に変更。絵が実物写真や同一縮尺を意味しないことを表示し、各資料への導線を保持した。8章は茅野市公式の二体の資料およびX線調査解説を再確認。
+- 出土品図鑑一覧のスワイプと用語集10ページの編集済み比較図は、再生成で消さないよう manifest の preserve_editorial_layout を設定。一次画像の一致を確認して手編集を保持する。関連出土品リンクの生成も台帳化。
+- 選定した原画をコンタクトシートで再目視。小原田出土石包丁はサムネイルで穴などの観察点が判別しづらいため用語集への転用を見合わせた。原画の全点を原写真と再照合したわけではない。
+- 残りは図版未掲載の各記事について掲載の必要性、原資料の確認・権利・描写とキャプションを優先順位付けし、曖昧な作品は差し替える。570記事に一律で絵を付けることを完成条件にしない。未解決問題の図、索引と特集の旧絵についても用途と史料を個別に再評価する。
+
+### 新規配置の対応表
+
+| 掲載先 | 参照画の出土品記事 |
+| --- | --- |
+| [石匙](../terms/term-021.html) | [石匙（十腰内出土）](../objects/object-016.html) |
+| [石鏃](../terms/term-022.html) | [石鏃群（大畑町ほか出土）](../objects/object-042.html) |
+| [紡錘車](../terms/term-024.html) | [刺突文のある紡錘車](../objects/object-093.html) |
+| [深鉢](../terms/term-025.html) | [曽利式深鉢形土器（菅生出土）](../objects/object-036.html) |
+| [注口土器](../terms/term-027.html) | [小型注口土器（日向南遺跡出土）](../objects/object-060.html) |
+| [高坏](../terms/term-029.html) | [高坏（船橋遺跡出土）](../objects/object-070.html) |
+| [壺形土器](../terms/term-030.html) | [瓢形壺（女方遺跡出土）](../objects/object-053.html) |
+| [甕形土器](../terms/term-031.html) | [丹塗磨研甕（伝春日市岡本出土）](../objects/object-097.html) |
+| [磨製石斧](../terms/term-033.html) | [磨製石斧群（東久留米出土）](../objects/object-043.html) |
+| [石皿](../terms/term-034.html) | [石皿・磨石（菅生字中出土）](../objects/object-078.html) |
+| [磨石](../terms/term-035.html) | [石皿・磨石（菅生字中出土）](../objects/object-078.html) |
+| [石錘](../terms/term-036.html) | [石錘（佐久間町半場出土）](../objects/object-092.html) |
+| [骨角器](../terms/term-037.html) | [戸井貝塚出土骨角器・関連資料](../objects/object-040.html) |
+| [貝輪](../terms/term-041.html) | [田結貝塚出土貝輪](../objects/object-023.html) |
+| [耳飾](../terms/term-042.html) | [上浜田遺跡出土玦状耳飾](../objects/object-090.html) |
+| [勾玉](../terms/term-043.html) | [比丘尼屋敷墳墓出土ガラス製勾玉・管玉](../objects/object-056.html) |
+| [銅剣](../terms/term-045.html) | [平形銅剣（羽方西ノ谷出土）](../objects/object-100.html) |
+| [銅矛](../terms/term-046.html) | [中細形銅矛（瓦谷出土）](../objects/object-032.html) |
+| [銅戈](../terms/term-047.html) | [桜ヶ丘出土銅戈](../objects/object-057.html) |
+| [鋳型](../terms/term-048.html) | [田能遺跡出土銅剣鋳型](../objects/object-098.html) |
+| [田下駄](../terms/term-049.html) | [登呂遺跡出土農耕具・建築部材](../objects/object-051.html) |
+| [鍬](../terms/term-060.html) | [中里遺跡出土木製農具・石器](../objects/object-026.html) |
+| [土偶](../terms/term-090.html) | [縄文のビーナス](../objects/object-001.html) |
+| [石棒](../terms/term-091.html) | [石棒（緑川東遺跡出土）](../objects/object-014.html) |
+| [土面](../terms/term-092.html) | [土面（亀ヶ岡出土）](../objects/object-011.html) |
+| [土版](../terms/term-093.html) | [土版（荒谷遺跡出土）](../objects/object-012.html) |
+| [銅鐸](../terms/term-094.html) | [加茂岩倉遺跡出土銅鐸群](../objects/object-067.html) |
+| [青銅器](../terms/term-095.html) | [荒神谷遺跡出土青銅器群](../objects/object-068.html) |
+| [鉄器](../terms/term-096.html) | [板状鉄斧（三殿台遺跡出土）](../objects/object-072.html) |
+| [翡翠](../terms/term-098.html) | [堀米A遺跡出土翡翠製大珠](../objects/object-047.html) |
+| [漆器](../terms/term-100.html) | [是川中居遺跡出土木器・漆器](../objects/object-082.html) |
+| [入江貝塚](../sites/1632-010.html) | [入江貝塚出土骨角牙貝製品](../objects/object-041.html) |
+| [是川石器時代遺跡](../sites/1632-017.html) | [是川中居遺跡出土木器・漆器](../objects/object-082.html) |
+| [登呂遺跡](../sites/site-024.html) | [登呂遺跡出土農耕具・建築部材](../objects/object-051.html) |
+| [平原遺跡](../sites/site-051.html) | [平原1号墓出土銅鏡・玉類](../objects/object-076.html) |
+| [荒神谷遺跡](../sites/site-063.html) | [荒神谷遺跡出土青銅器群](../objects/object-068.html) |
+| [真福寺貝塚](../sites/site-093.html) | [土製耳飾（真福寺貝塚出土）](../objects/object-017.html) |
+| [加茂岩倉遺跡](../sites/site-098.html) | [加茂岩倉遺跡出土銅鐸群](../objects/object-067.html) |
+| [静岡市立登呂博物館](../museums/museum-012.html) | [登呂遺跡出土農耕具・建築部材](../objects/object-051.html) |
+| [糸島市立伊都国歴史博物館](../museums/museum-022.html) | [平原1号墓出土銅鏡・玉類](../objects/object-076.html) |
+| [島根県立古代出雲歴史博物館](../museums/museum-024.html) | [荒神谷遺跡出土青銅器群](../objects/object-068.html) |
+| [あいち朝日遺跡ミュージアム](../museums/museum-038.html) | [朝日遺跡出土円窓付土器・関連資料](../objects/object-027.html) |
