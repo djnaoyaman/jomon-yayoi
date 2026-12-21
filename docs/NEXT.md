@@ -1,5 +1,7 @@
 # 次の作業
 
+2026年12月21日、全570記事の図版参照を点検し、粗い模式図の7ページを修正。画風判定・原資料照合の残りと第三特集の継続制作は [図版品質点検](VISUAL_REVIEW_PROGRESS.md) を参照。
+
 2026年12月16日、制作台帳の全570記事を推敲。今後の新稿・更新は [文章編集指針](EDITORIAL.md) に沿って現行HTMLをもとに執筆し、隣接記事も通読する。公開前には `python3 tools/review_prose.py --show` と [更新手順](../README.md#更新時の手順) を参照。文章の推敲は、全史料の原報告照合や学説の正式判定を意味しない。過去の画像制作・定期タスクの記録は以下の時点のもの。
 
 2026年12月12日（日本時間）の追加確認を反映。ローンチパックv2の全体記録は [LAUNCH_PACKAGE.md](LAUNCH_PACKAGE.md)、今回の変更と観測は [launch-followup-audit.json](launch-followup-audit.json) を参照。

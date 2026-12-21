@@ -2097,13 +2097,6 @@
    "review_basis": "既刊の資料図を本文・図注・基準画と対照。土偶の破面と二つの破片の照合。故意に壊した場面を補っていない。",
    "reviewed_on": "2026-12-16"
   },
-  "assets/illustrations/unresolved-007-evidence-v1.svg": {
-   "role": "evidence-diagram",
-   "page": "unresolved/unresolved-007.html",
-   "sha256": "9d9a71f340cd2b4cd5b5fd4b79c4862b791af4ae30a703b269dccecf6e2a183d",
-   "review_basis": "既刊の資料図を本文・図注・基準画と対照。三時期の人骨資料の札と祖先成分を分け、移住回数の解釈が一つに固定されない。",
-   "reviewed_on": "2026-12-16"
-  },
   "assets/illustrations/unresolved-008-evidence-v1.svg": {
    "role": "evidence-diagram",
    "page": "unresolved/unresolved-008.html",
@@ -2130,13 +2123,6 @@
    "page": "unresolved/unresolved-011.html",
    "sha256": "7bfe9bbd8f016501c27bc1cf78239247480e410d44ebf0c290e165596f769453",
    "review_basis": "既刊の資料図を本文・図注・基準画と対照。銅鐸の内側に着目し、下からの見え方と舌が触れる部分を対照できる。",
-   "reviewed_on": "2026-12-16"
-  },
-  "assets/illustrations/unresolved-012-evidence-v1.svg": {
-   "role": "evidence-diagram",
-   "page": "unresolved/unresolved-012.html",
-   "sha256": "288128c1717d9c5dd5c2f4fd46c02220513c7894446bbcf060b35e5fae2cc00b",
-   "review_basis": "既刊の資料図を本文・図注・基準画と対照。何の年代を測っているかを水田・土器・測定試料別に示す。",
    "reviewed_on": "2026-12-16"
   },
   "assets/illustrations/unresolved-013-evidence-v1.svg": {
@@ -2753,20 +2739,10 @@
    "sha256": "d3f92ebe4df190d4abd15af726b18b3614e1a2d279dea4cf52dae18007b94256",
    "review_basis": "特集の史料・位置・調査範囲を読む図。色と役割、出典との対応を確認。"
   },
-  "chapters/01-13.html#1": {
-   "role": "evidence-diagram",
-   "sha256": "4a1bf5a21aae32b6b2e831bf78abfe46543a10e947e958633749b0d508d5507c",
-   "review_basis": "特集の史料・位置・調査範囲を読む図。色と役割、出典との対応を確認。"
-  },
   "chapters/01-18.html#1": {
    "role": "evidence-diagram",
    "sha256": "694d2b1dfcb314b19cf089c9bda071322d345705c1d7ae796ef138656021d854",
    "review_basis": "箸墓の後円部径と墳丘全長を示す模式図。本文の数値、寸法線、配色を確認。"
-  },
-  "chapters/01-18.html#2": {
-   "role": "evidence-diagram",
-   "sha256": "8cac27194823c804adaefe17b82ca788caad2a093a7635a7a617711739114c40",
-   "review_basis": "特集の史料・位置・調査範囲を読む図。色と役割、出典との対応を確認。"
   },
   "index.html#1": {
    "role": "interface-mark",
@@ -2777,16 +2753,6 @@
    "role": "interface-mark",
    "sha256": "f613481eee7b18d21d0cd1c45aebdb16d974511170ee9cdf8a94346ae70cb7c4",
    "review_basis": "既存のスライド操作用矢印。挿絵ではない。"
-  },
-  "chapters/01-18.html#3": {
-   "role": "evidence-diagram",
-   "sha256": "85019c894af40638607e3a9a945c99812f96a67059c701a80a0c3b185771f000",
-   "review_basis": "特集の史料・位置・調査範囲を読む図。色と役割、出典との対応を確認。"
-  },
-  "chapters/02-03.html#1": {
-   "role": "evidence-diagram",
-   "sha256": "0efd9af3acb833d5ab557eaee58c0eb857a41bfce3af16dbf26f834a7af80811",
-   "review_basis": "架空の土地の断面。丘には貝塚があり、低地の砂や泥の下には海で積もった層がある。縄文時代前期の岸を想定した帯は、今の岸より内陸にある。"
   },
   "chapters/02-14.html#1": {
    "role": "evidence-diagram",

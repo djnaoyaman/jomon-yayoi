@@ -16,6 +16,18 @@ RETIRED_TRANSITION_PLATES = {
     "54b98cf4e56e30ce1c02.webp", "ee16b2d8f26407c07ce7.webp", "5b3fb91dcc0bb0b5db74.webp",
     "63efe0ba2c66f791aed9.webp",
 }
+# These specific compositions were retired after editorial review: they
+# add generic shapes or repeat prose without helping the reader observe evidence.
+RETIRED_LOW_VALUE_DIAGRAMS = {
+    "unresolved-007-evidence-v1.svg",
+    "unresolved-012-evidence-v1.svg",
+}
+RETIRED_INLINE_MARKERS = re.compile(
+    r"\b(?:yme-hole-title|yme-plan-title|yme-cut-title|yme-earth-texture|yme-cut-earth)\b"
+    r"|aria-label=[\"']架空の土地の断面"
+    r"|class=[\"']remains[\"']"
+    r"|class=[\"']ya-plan[\"']"
+)
 RETIRED_DRAFT_ARTWORK = {
     "1b9ebca7713bd816bfa4.webp",
     "1f654dc83aa902cca639.webp",
@@ -93,6 +105,8 @@ def inventory(root):
     for file in pages:
         page=file.relative_to(root).as_posix()
         s=file.read_text()
+        if RETIRED_INLINE_MARKERS.search(s):
+            issues.append((page,"retired low-value diagram: use reviewed artwork, factual text or a necessary measured diagram"))
         if re.search(r"図解試作|正式挿絵の考証は未完了|画風見本",s):
             issues.append((page,"public placeholder or draft visual caption"))
         h=Images();h.feed(s)
@@ -112,7 +126,7 @@ def inventory(root):
                 asset=rel_asset(root,page,url)
                 if asset and page in TRANSITION and Path(asset).name in RETIRED_TRANSITION_PLATES:
                     issues.append((page, f"retired placeholder plate ({asset})"))
-                if asset and Path(asset).name in RETIRED_DRAFT_ARTWORK:
+                if asset and Path(asset).name in RETIRED_DRAFT_ARTWORK | RETIRED_LOW_VALUE_DIAGRAMS:
                     issues.append((page,f"retired draft art ({asset})"))
                 if asset:paths.setdefault(asset,set()).add(page)
             except ValueError as e: issues.append((page,str(e)))
@@ -123,7 +137,7 @@ def inventory(root):
                 continue
             try:
                 asset=rel_asset(root,page,value)
-                if asset and Path(asset).name in RETIRED_DRAFT_ARTWORK:
+                if asset and Path(asset).name in RETIRED_DRAFT_ARTWORK | RETIRED_LOW_VALUE_DIAGRAMS:
                     issues.append((page,f"retired draft art ({asset})"))
                 if asset:paths.setdefault(asset,set()).add(page)
             except ValueError as e: issues.append((page,str(e)))
