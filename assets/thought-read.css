@@ -95,3 +95,10 @@
  .thought-cover h1 { font-size:clamp(1.65rem,3.45vw,3rem); }
 }
 .thought-cover figcaption a { display:inline-block; }
+
+/* A single object to examine, with the source and scope beside it. */
+.body .mina-engraving--study { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); align-items:center; gap:1rem 1.5rem; }
+.mina-engraving--study img { max-width:380px; margin-inline:auto; }
+@media(max-width:640px) {
+ .body .mina-engraving--study { grid-template-columns:minmax(0,1fr); gap:.65rem; }
+}
