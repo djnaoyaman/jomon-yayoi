@@ -44,3 +44,54 @@
 .thought-edition .comparison { table-layout: fixed; }
 .thought-edition .comparison :is(td,th) { white-space: normal; overflow-wrap: anywhere; }
 .thought-edition .comparison :is(td,th):first-child { width: 21%; }
+
+/* A returning motif, first-person observations and five reading parts. */
+.thought-edition .hero.thought-cover { grid-template-columns:minmax(0,1fr) minmax(0,1fr); align-items:center; gap:clamp(1rem,4vw,3.6rem); padding-block:clamp(1rem,4vw,3rem); }
+.thought-cover h1 { font-size:clamp(1.85rem,4.3vw,3.6rem); line-height:1.43; letter-spacing:-.035em; }
+.thought-cover h1 span { display:block; }
+.thought-cover .thought-cover-intro { margin:.9rem 0; font-size:clamp(1rem,2vw,1.2rem); line-height:1.8; }
+.thought-cover figure { margin:0; align-self:center; }
+.thought-cover figure img { width:100%; height:auto; }
+.thought-edition a.thought-primary { background:#161616; color:#fff; padding:.6rem 1.1rem; text-decoration:none; }
+.thought-memo[hidden] { display:none!important; }
+.thought-memo { margin:1rem 0; padding:.7rem 0; border-block:1px solid #ccc; }
+.thought-memo label,.thought-memo-before small { font-size:.88rem; font-weight:700; display:block; line-height:1.6; }
+.thought-memo-row { display:flex; gap:.45rem; margin:.4rem 0; align-items:stretch; }
+.thought-memo input { min-width:0; width:100%; border:1px solid #767676; border-radius:0; padding:.5rem; min-height:44px; font:inherit; font-size:16px; background:#fff; color:#111; }
+.thought-memo button { min-height:44px; min-width:50px; padding:.4rem .6rem; border:1px solid #767676; background:white; color:#161616; font:inherit; font-size:.85rem; cursor:pointer; white-space:nowrap; }
+.thought-memo :is(button,input):focus-visible { outline:2px solid #95005f; outline-offset:2px; }
+.thought-memo small { color:#444; }
+.thought-memo-before { padding-left:1rem; border-left:4px solid #ff49c6; }
+.thought-memo-before output { display:block; font-size:1.22rem; font-weight:700; overflow-wrap:anywhere; white-space:pre-wrap; }
+.thought-voices,.thought-counts,.thought-routes { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:clamp(1rem,3vw,2rem); margin:1.5rem 0; }
+.thought-voices>section,.thought-counts>section,.thought-routes>section,.thought-three>section { border-top:2px solid #111; padding-top:.85rem; min-width:0; }
+.thought-voices h3 { font-size:clamp(1.65rem,4vw,2.8rem); font-family:serif; line-height:1.5; margin:.4rem 0; }
+.thought-voices small { font-weight:700; color:#710959; }
+.thought-pull { border-left:4px solid #ff49c6; padding-left:1rem; margin:1.5rem 0; font-size:clamp(1.12rem,2.5vw,1.48rem); font-weight:700; line-height:1.85; }
+.thought-three { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:1rem; margin:1rem 0 2rem; }
+.thought-three h3,.thought-routes h3 { font-size:1.18rem; margin:0 0 .4rem; }
+.thought-counts section { display:grid; grid-template-columns:auto 1fr; align-items:end; gap:.75rem; }
+.thought-counts strong { color:#151515; font-size:clamp(3rem,8vw,5.5rem); line-height:.95; font-variant-numeric:tabular-nums; letter-spacing:-.05em; }
+.thought-counts span { font-size:.92rem; line-height:1.5; font-weight:700; }
+.thought-tally { grid-column:1/-1; display:grid; grid-template-columns:repeat(17,minmax(0,1fr)); gap:3px; }
+.thought-tally i { display:block; height:12px; background:#ff49c6; }
+.thought-total i:nth-child(n+11) { background:#171717; }
+.thought-return .mina-engraving { max-width:100%; }
+.thought-crosslink { display:inline-flex; min-height:44px; align-items:center; text-decoration-color:#aa006d; font-weight:700; text-underline-offset:.24em; }
+.thought-routes nav { display:flex; flex-wrap:wrap; gap:.3rem .65rem; }
+.thought-routes nav a { display:inline-flex; align-items:center; min-height:44px; text-decoration-color:#aa006d; }
+.thought-routes p { margin:.2rem 0; }
+@media(max-width:700px) {
+ .thought-edition .hero.thought-cover { display:flex; flex-direction:column; align-items:stretch; }
+ .thought-cover figure { order:-1; }
+ .thought-cover h1 { font-size:clamp(1.75rem,7.2vw,2.75rem); }
+ .thought-three { grid-template-columns:minmax(0,1fr); }
+}
+@media(max-width:510px) {
+ .thought-voices,.thought-counts,.thought-routes { grid-template-columns:minmax(0,1fr); }
+ .thought-cover .thought-hero-links { margin-top:.4rem; }
+}
+@media(min-width:701px) {
+ .thought-cover h1 { font-size:clamp(1.65rem,3.45vw,3rem); }
+}
+.thought-cover figcaption a { display:inline-block; }

@@ -73,3 +73,6 @@ GA4管理画面は再読み込み後に復旧。既存19ストリームを確認
 ヘッダー画像だけの追加は `tools/prepare_header_assets.py`、`tools/apply_header_images.py`、同 `--check`、`tools/check_launch.py` の順で処理する。本文や共有カードを変更しないため、全共有カードの再生成は不要。公開後は変更した画像と代表HTMLを照合し、全サイト巡回の過去記録と混同しない。
 
 記事の追加・差し替え時は `tools/prepare_launch.py`、`tools/build_social_cards.py`、`tools/finalize_launch.py`、`tools/check_launch.py` の順に再生成・検証し、公開後も `--live` で確認する。検査器は表紙5枚のJS内パスも対象に追加済み。今回の主監査と補完を混ぜて件数を書き換えず、各報告の日時と範囲を維持する。
+
+## 2026年12月21日　第三特集の再改訂
+最新の作業範囲・未完了の15章・図版・検査・サイト全体の残件は [第三特集の進捗と引き継ぎ](THOUGHT_FEATURE_PROGRESS.md) を参照。過去の計測設定・監査記録は当時の履歴として保持する。

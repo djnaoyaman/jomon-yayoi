@@ -110,7 +110,7 @@ def category_label(page: dict) -> str:
         return "特集 01　邪馬台国"
     if category.startswith("縄文時代と弥生時代"):
         return "特集 02　縄文と弥生"
-    if category.startswith("現代にも"):
+    if category.startswith(("現代にも", "私たちは、縄文")):
         return "特集 03　縄文思想"
     if page["kind"] == "collection" and category == page["heading"]:
         return "図鑑・通史の索引"

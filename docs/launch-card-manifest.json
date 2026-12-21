@@ -1292,25 +1292,25 @@
       "path": "assets/social/features--thought.png",
       "width": 1200,
       "height": 630,
-      "bytes": 24623,
-      "sha256": "fe94dff5dd36efcf628d8f69bae8ac278c21b7816d9ed25fbe132e551ad706aa",
+      "bytes": 23779,
+      "sha256": "23fb2004c7a1d6ce71e4487ab423ca354278543a3f60baf4c92afcb40a4a82e0",
       "font_size": 78,
       "lines": [
-        "現代にも受け継",
-        "がれる縄文思想。"
+        "私たちは、縄文に",
+        "何を見ているのか。"
       ],
       "title_bounds": [
         [
           78,
           283,
-          626,
-          361
+          702,
+          365
         ],
         [
           78,
           395,
-          702,
-          471
+          780,
+          470
         ]
       ]
     },

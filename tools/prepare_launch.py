@@ -55,7 +55,7 @@ COLLECTIONS = {
 FEATURES = {
     "邪馬台国はどこにあったのか？": "features/yamatai.html",
     "縄文時代と弥生時代の決定的な違い。": "features/transition.html",
-    "現代にも受け継がれる縄文思想。": "features/thought.html",
+    "私たちは、縄文に何を見ているのか。": "features/thought.html",
 }
 MANAGED_NAMES = {"description", "viewport", "robots", "theme-color"}
 MANAGED_RELS = {
@@ -275,7 +275,7 @@ def make_description(page: dict, counts: Counter, duplicate_descriptions: set[st
         "chapters/01-01.html": "邪馬台国はどこにあったのか？ 第1章。魏志倭人伝の「水行十日、陸行一月」を読み、卑弥呼の都までの出発点を二通りの図で比べます。",
         "features/yamatai.html": "邪馬台国はどこにあったのか？ 魏志倭人伝の方角・距離・日数を読み、九州説と畿内説を比較。卑弥呼、吉野ヶ里遺跡、纒向遺跡を手がかりに、所在地を決めきれない理由を出典とともにたどります。",
         "features/transition.html": "縄文時代と弥生時代は何が違う？ 採集・漁労・狩猟と水田稲作を、食事、住まい、働き方から比較します。列島のどこでも一斉に暮らしが変わったわけではありません。",
-        "features/thought.html": "縄文の人々の考えを、土偶、墓、環状列石からどこまで読み取れるか。岡本太郎による縄文土器の再発見もたどり、古代からの連続を示す証拠と、現代の受け止め方を分けて考えます。",
+        "features/thought.html": "縄文思想をめぐる20の問い。垣ノ島遺跡の足形付土版、土偶、墓、環状列石、岡本太郎の縄文土器論を通して、古代の痕跡と現代の解釈を読み分けます。",
     }
     # Feature 02 has reviewed summaries independent of its interactive chapter openings.
     if path.startswith("chapters/02-") and existing:
