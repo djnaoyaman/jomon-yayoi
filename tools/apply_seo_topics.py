@@ -42,6 +42,8 @@ def apply(root,check=False):
             return m[1]+json.dumps(obj,ensure_ascii=False,separators=(',',':')).replace('</','<\\/')+m[3]
         head=re.sub(r'(<script type="application/ld\+json">)([\s\S]*?)(</script>)',schema,head)
         result=head+'</head>'+tail
+        from site_security import refresh_inline_hashes
+        result=refresh_inline_hashes(result)
         assert body(result)==body(old)
         parsed=read_page(result)
         assert parsed['title']==page['title'] and parsed['description']==page['description'],p

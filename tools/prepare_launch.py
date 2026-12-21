@@ -567,6 +567,9 @@ def main() -> None:
         if page["path"] == "about/editor.html":
             updated = page["original_source"]
         updated = with_fallback(updated, gtm_container_id)
+        # JSON-LD changes must not leave the previous CSP hash behind.
+        from site_security import refresh_inline_hashes
+        updated = refresh_inline_hashes(updated)
         if updated != page["original_source"]:
             changed.append(page["path"])
             if not args.check:
