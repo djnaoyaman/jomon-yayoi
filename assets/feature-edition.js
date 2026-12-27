@@ -4,7 +4,8 @@
   'use strict';
   const first = [1, 6, 2, 3, 4, 9, 7, 8, 10, 5, 11, 14, 12, 13, 18, 19, 16, 17, 15, 20];
   const key = 'mina.thought.chapter.v1';
-  const here = document.querySelector('article[id^="page-chapters-03-"]');
+  // Some earlier chapters keep their shorter article IDs for existing links.
+  const here = document.querySelector('article[id^="page-chapters-03-"], article[id^="page-03-"]');
   const trail = document.getElementById(location.hash.slice(1))?.classList.contains('folio-via') || location.hash==='#trail-next';
   if (trail) {
     const route=document.getElementById('trail-next');
