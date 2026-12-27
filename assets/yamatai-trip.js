@@ -3,7 +3,9 @@
  const cover='../features/yamatai.html', key='mina.yamatai.v2.';
  const memory={};
  function get(id){try{return localStorage.getItem(key+id)??memory[id]}catch{return memory[id]}}
- function set(id,val){if(val!=null)val=String(val);memory[id]=val;try{if(val==null)localStorage.removeItem(key+id);else localStorage.setItem(key+id,val)}catch{}}
+ const onTrail=document.getElementById(location.hash.slice(1))?.classList.contains('folio-via') || location.hash==='#trail-next'; // Preserve the main bookmark while reading a three-chapter trail.
+ if(onTrail){const route=document.getElementById('trail-next');if(route)route.open=true;}
+ function set(id,val){if(onTrail && (id==='current'||id==='place'))return;if(val!=null)val=String(val);memory[id]=val;try{if(val==null)localStorage.removeItem(key+id);else localStorage.setItem(key+id,val)}catch{}}
  const legacy=['#mina-origin','#ya-text','#ya-text-title','#ya-route-read','#ya-sequential','#ya-hub'];
  function hash(){
    if(!step&&legacy.includes(location.hash)){location.replace('../chapters/01-01.html'+location.hash);return}

@@ -1,0 +1,95 @@
+/* MINA 三特集 — 入口と章間をつなぐ小さな目次。本文は各特集の組版を使う。 */
+:root{
+  --folio-ink:#191518;--folio-accent:#91005d;--folio-line:#beb8bc;
+  --folio-sans:system-ui,"Hiragino Sans","Yu Gothic","Noto Sans CJK JP",sans-serif;
+  --folio-serif:"Hiragino Mincho ProN","Yu Mincho","Noto Serif CJK JP",serif;
+}
+#features .features{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(18px,3vw,50px)}
+#features .folio-pick{display:flex;flex-direction:column;border-bottom:1px solid #181518;min-width:0}
+#features .folio-cover{flex:auto;display:flex;flex-direction:column;color:var(--folio-ink);text-decoration:none;padding:22px 0 0}
+#features .folio-code{display:flex;gap:1em;align-items:center;font:700 .8rem/1.5 var(--folio-sans);letter-spacing:.08em}
+#features .folio-code strong{font:bold clamp(2rem,3.5vw,3.2rem)/1 Arial;color:var(--mina-pink,#ff49c6);letter-spacing:-.045em}
+#features .folio-art{display:block;overflow:hidden;aspect-ratio:16/9;margin:.65rem 0 .9rem}
+#features .folio-cover img{display:block;width:100%;height:100%;object-fit:contain}
+#features .folio-pick:nth-child(3) img{transform:translateX(10%)}
+#features .folio-cover b span{display:block}
+#features .folio-cover b{font:750 clamp(1.24rem,2vw,1.7rem)/1.55 var(--folio-serif);letter-spacing:.015em;text-wrap:balance;line-break:strict}
+#features .folio-lead{margin:.8em 0 .6em;font:450 1rem/1.85 var(--folio-sans);text-wrap:pretty}
+#features .folio-start{margin-top:auto;display:block;padding:.6em 0 .9em;color:var(--folio-accent);font:750 .98rem/1.5 var(--folio-sans)}
+#features .folio-start span{padding-left:.5em}
+#features .folio-tools{border-top:1px solid var(--folio-line);display:flex;gap:0 1em;flex-wrap:wrap;justify-content:space-between}
+#features .folio-tools a,.folio-reopen:not([hidden]){display:inline-flex;align-items:center;min-height:44px;font:680 .86rem/1.55 var(--folio-sans);color:var(--folio-ink);text-decoration:underline;text-underline-offset:.21em}
+#features .folio-tools a[hidden],.folio-reopen[hidden]{display:none}
+#features .folio-tools a[data-last],.thought-cover a.folio-reopen{color:var(--folio-accent)}
+#features a:hover b,#features a:hover,#trails a:hover,.site-header a.folio-home:hover{color:var(--folio-accent);text-decoration:underline;text-underline-offset:.24em}
+#trails{padding-block:2.6rem .2rem;scroll-margin-top:1rem}
+#trails h3{margin:0;font:750 clamp(1.35rem,2.4vw,2rem)/1.5 var(--folio-serif)}
+#trails p{margin:.45rem 0 1.25rem;font:480 .96rem/1.8 var(--folio-sans)}
+#trails .folio-path{display:grid;grid-template-columns:1.48fr repeat(3,1fr);align-items:stretch;column-gap:1.3rem;border-top:1px solid var(--folio-line)}
+#trails h4{margin:0;display:flex;align-items:center;gap:1rem;font:700 1rem/1.6 var(--folio-serif);text-wrap:pretty}
+#trails h4 span{font:750 2rem/1.35 var(--folio-serif);color:var(--folio-ink);background:linear-gradient(transparent 77%,#ff49c6 77%,#ff49c6 85%,transparent 85%)}
+#trails a{display:flex;flex-wrap:wrap;gap:.2rem;align-content:center;min-height:44px;padding:1rem 0;color:var(--folio-ink);text-decoration:none;font:670 .95rem/1.6 var(--folio-sans)}
+#trails a small{width:100%;font-size:.76rem;letter-spacing:.04em;color:var(--folio-accent)}
+#trails a span{color:var(--folio-accent)}
+.sitebar.site-header .folio-home{margin-left:auto;display:inline-flex;align-items:center;color:var(--folio-accent);text-decoration:none;font:700 .84rem/1.5 var(--folio-sans);min-height:44px;white-space:nowrap}
+.sitebar.site-header .site-publisher{margin-left:.9rem}
+.tr-reader .transition-feature .hero .transition-title-line{display:block;text-wrap:balance}
+.tr-reader .transition-feature .hero .num{float:none;font:780 clamp(2rem,3vw,3rem)/1 Arial;color:var(--mina-pink,#ff49c6);margin:.9rem 0 .45rem}
+.tr-reader .transition-feature .hero .folio-deck{font:520 clamp(1rem,1.45vw,1.15rem)/1.9 var(--folio-sans);margin:.8rem 0}
+.folio-via{display:none}
+.folio-via:target{display:flex;align-items:center;flex-wrap:wrap;justify-content:space-between;gap:0 1em;margin:0 auto;padding:0 max(5vw,16px);font:700 .82rem/1.55 var(--folio-sans);background:#fff6fc;scroll-margin-top:7.5rem}
+.folio-via a{display:inline-flex;align-items:center;min-height:44px;color:var(--folio-accent);text-decoration:none}
+.reading-article .folio-bridge{margin:2.5rem auto;max-width:43rem;padding:1.2rem 0 .55rem;border-block:1px solid var(--folio-ink);color:var(--folio-ink);text-align:left;scroll-margin-top:8rem}
+.reading-article .folio-bridge strong{display:block;color:var(--folio-accent);font:750 .88rem/1.65 var(--folio-sans);letter-spacing:.06em}
+.reading-article .folio-bridge strong:before{content:"";display:inline-block;vertical-align:middle;width:1.9rem;height:4px;background:#ff49c6;margin-right:.8em}
+.reading-article .folio-bridge p{margin:.55em 0 .45em;font:530 1.05rem/1.9 var(--folio-serif);letter-spacing:.02em;text-wrap:pretty}
+.reading-article .folio-bridge a{display:inline-flex;align-items:center;min-height:44px;color:var(--folio-accent);font:680 .85rem/1.6 var(--folio-sans);text-decoration:underline;text-underline-offset:.24em}
+.reading-article .folio-bridge .folio-forward{display:block;padding:.4rem 0;min-height:0;color:var(--folio-ink);font:750 1.1rem/1.65 var(--folio-sans);text-decoration:none}
+.reading-article .folio-bridge .folio-forward small{display:block;font-size:.84rem;color:var(--folio-accent);margin-top:.2em}
+.reading-article .folio-bridge .folio-forward span{color:var(--folio-accent);white-space:nowrap}
+.reading-article .folio-bridge .folio-forward:hover{color:var(--folio-accent);text-decoration:underline}
+.reading-article .folio-bridge div{display:flex;justify-content:space-between;gap:.2em .7em;flex-wrap:wrap}
+@media(max-width:920px){
+ #trails .folio-path{grid-template-columns:repeat(3,minmax(0,1fr));column-gap:.9rem}
+ #trails h4{grid-column:1/-1;margin-top:.8rem}
+ .tr-reader .transition-feature .hero .transition-title-line{font-size:clamp(1.45rem,6.55vw,2.3rem)}
+}
+@media(max-width:740px){
+ #features .features{grid-template-columns:1fr;gap:0}
+ #features .folio-cover{display:grid;grid-template-columns:minmax(0,1.68fr) minmax(0,1fr);grid-template-rows:auto auto 1fr auto;gap:.5rem .5rem;align-items:center;padding-top:1.25rem}
+ #features .folio-art{grid-column:2;grid-row:1/3;align-self:center;margin:0;width:100%;height:auto}
+ #features .folio-cover b{grid-column:1;font-size:clamp(.97rem,5vw,1.4rem);text-wrap:pretty}
+ #features .folio-code{font-size:.76rem;gap:.75em}
+ #features .folio-lead{grid-column:1/-1;margin:.1rem 0 0;font-size:.95rem}
+ #features .folio-start{grid-column:1/-1;padding:0 0 .64rem}
+ #trails{padding-top:2.25rem}
+ #trails .folio-path{display:block;padding-bottom:.7rem}
+ #trails h4{margin:.7rem 0 .4rem;font-size:1rem}
+ #trails h4 span{font-size:1.75rem}
+ #trails a{display:grid;grid-template-columns:auto 1fr auto;align-items:center;column-gap:.85em;padding:.34em 0;font-size:.9rem}
+ #trails a small{font-size:.75rem;letter-spacing:0}
+ .sitebar.site-header .site-publisher{margin-left:.3rem}
+}
+@media(max-width:450px){
+ .sitebar.site-header{padding-inline:12px;gap:8px}
+ .sitebar.site-header .site-brand{font-size:clamp(14px,4.4vw,18px);gap:4px}
+ .sitebar.site-header .site-brand img{width:32px;height:32px}
+ .sitebar.site-header .site-publisher{font-size:12px;margin-left:0}
+ .sitebar.site-header .folio-home{font-size:.78rem}
+}
+@media(max-width:342px){
+ #trails a{font-size:.84rem;column-gap:.45em}
+ #trails a small{font-size:.69rem}
+ .sitebar.site-header{padding-inline:8px;gap:6px}
+ .sitebar.site-header .site-brand img{width:26px;height:26px}
+ .folio-via:target{font-size:.76rem}
+}
+@media print{.folio-via,.folio-home,[data-last]{display:none!important}}
+/* A detour should never interrupt the next chapter in a regular reading. */
+.reading-article details.folio-bridge#trail-next{margin:1.65rem auto;padding:.2rem 0;background:white;border:0;border-block:1px solid #c8bdc4;border-radius:0;scroll-margin-top:8rem}
+.reading-article details.folio-bridge#trail-next[open]{margin:2.3rem auto;padding:.6rem 0;border-color:#181518}
+.reading-article details.folio-bridge#trail-next summary{display:list-item;padding:.7rem 0;background:transparent;cursor:pointer;list-style:revert;color:var(--folio-accent);font:720 .88rem/1.65 var(--folio-sans);letter-spacing:.04em}
+.reading-article details.folio-bridge#trail-next summary::marker{color:var(--folio-accent)}
+.reading-article details.folio-bridge#trail-next summary::after,.reading-article details.folio-bridge#trail-next summary::before{content:none}
+.reading-article details.folio-bridge#trail-next p{margin:.2em 0 .6em}
+.trip .folio-via:target{scroll-margin-top:13rem}

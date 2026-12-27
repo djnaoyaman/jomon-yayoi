@@ -6,7 +6,9 @@
   const key='mina.transition.v1.', home=q('.tr-home').href;
   const chapters=Array.from({length:20},(_,i)=>i?new URL('../chapters/02-'+String(i+1).padStart(2,'0')+'.html',home).href:home);
   const indexOf=url=>chapters.indexOf(url.origin+url.pathname)+1;
-  const store=(k,obj,once=false)=>{
+  const onTrail=document.getElementById(location.hash.slice(1))?.classList.contains('folio-via') || location.hash==='#trail-next'; // Preserve the main bookmark while reading a three-chapter trail.
+ if(onTrail){const route=document.getElementById('trail-next');if(route)route.open=true;}
+ const store=(k,obj,once=false)=>{if(onTrail && k==='bookmark')return true;
     try{const st=once?sessionStorage:localStorage;
       if(obj==null)st.removeItem(key+k);else st.setItem(key+k,JSON.stringify(obj));return true
     }catch{return false}
