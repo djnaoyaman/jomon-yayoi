@@ -9,6 +9,7 @@ import re
 from urllib.parse import urljoin
 
 from prepare_launch import enhance_sources
+from seo_history_audit import library_entries
 
 ROOT = Path(__file__).resolve().parents[1]
 BASE = 'https://djnaoyaman.github.io/jomon-yayoi/'
@@ -77,6 +78,12 @@ def main():
         article = next(x for x in json.loads(payload)['@graph'] if x['@type'] == 'Article')
         _, refs = enhance_sources(page.text.split('</head>')[1], add_jump=False)
         assert refs and refs == article.get('citation'), (name, 'schema citations')
+    index = json.loads((ROOT / 'data/search-index.json').read_text(encoding='utf-8'))
+    library = library_entries((ROOT / 'library.html').read_text(encoding='utf-8'))
+    assert [row['url'] for row in index if row['url'] in CHAPTERS] == CHAPTERS
+    assert [path for path in library if path in CHAPTERS] == CHAPTERS
+    for n, name in enumerate(CHAPTERS, 1):
+        assert f'第三特集第{n}章' in library[name]['data_title'], name
     first, *_, last = pages.values()
     assert first.images[0] in last.images, 'Opening and closing impressions must use the same image'
     print(f'{len(pages)} chapters, {count} linked fragments, '
