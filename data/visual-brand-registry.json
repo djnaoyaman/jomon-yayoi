@@ -2701,6 +2701,11 @@
    "role": "mina-art",
    "sha256": "99cc74c45de019bdaf7514fd7369294e7dca7c3772253ab561c51f5a4303a87b",
    "review_basis": "貝を輪に加工した腕輪の一例。黒の細密画にピンクの差し色。原資料と想像図を区別。"
+  },
+  "assets/illustrations/observation/03-13-tochi-v1.webp": {
+   "role": "mina-art",
+   "sha256": "058f57562590fc03f62671b84c3a3207508fdbaee9b866041871337b27a08630",
+   "review_basis": "第三特集第13章。トチノキの厚い果皮、種子とへそを描き分ける植物の想像図。墨の細線とピンク。森林総合研究所九州支所の解説を参照。出土品の復元ではない。制作記録は docs/THOUGHT_FEATURE_PROGRESS.md。"
   }
  },
  "inline_svg": {
