@@ -1,0 +1,90 @@
+{
+  "version": "2.2.0",
+  "site_url": "https://djnaoyaman.github.io/jomon-yayoi/",
+  "public_root": ".",
+  "source_mode": "generated",
+  "analytics_mode": "consent",
+  "loader": "assets/analytics.js",
+  "source": [
+    "docs/production-ledger.csv",
+    "data/seo-topic-overrides.json",
+    "tools/prepare_launch.py",
+    "tools/apply_seo_topics.py",
+    "tools/apply_site_analytics.py"
+  ],
+  "authority": "The published HTML listed in docs/production-ledger.csv is the source. Regenerate launch metadata, search topics and analytics. Never restore text from drafts.",
+  "exclude": [],
+  "required_files": [
+    "index.html",
+    "sitemap.xml",
+    "404.html",
+    "robots.txt",
+    "assets/analytics.js",
+    "library.html",
+    "features/yamatai.html",
+    "researchers/researcher-001.html",
+    "sites/site-034.html",
+    "assets/headers/mina-logo.svg",
+    "history/index.html"
+  ],
+  "required_repo_files": [
+    "docs/production-ledger.csv",
+    "data/seo-topic-overrides.json",
+    "tools/prepare_launch.py",
+    "tools/apply_seo_topics.py",
+    "tools/apply_site_analytics.py",
+    ".github/workflows/seo-topic-quality.yml",
+    ".github/workflows/site-analytics.yml"
+  ],
+  "live_samples": [
+    "assets/analytics.js",
+    "robots.txt",
+    "library.html",
+    "features/yamatai.html",
+    "researchers/researcher-001.html",
+    "sites/site-034.html",
+    "assets/headers/mina-logo.svg",
+    "history/index.html"
+  ],
+  "samples": [
+    "library.html",
+    "features/yamatai.html",
+    "researchers/researcher-001.html",
+    "sites/site-034.html"
+  ],
+  "control": [
+    "library.html",
+    "#q",
+    "土器"
+  ],
+  "catalog": "docs/production-ledger.csv",
+  "build_commands": [
+    [
+      "python3",
+      "tools/prepare_launch.py"
+    ],
+    [
+      "python3",
+      "tools/apply_seo_topics.py"
+    ],
+    [
+      "python3",
+      "tools/apply_site_analytics.py"
+    ],
+    [
+      "python3",
+      "tools/prepare_launch.py",
+      "--check"
+    ],
+    [
+      "python3",
+      "tools/apply_seo_topics.py",
+      "--check"
+    ],
+    [
+      "python3",
+      "tools/apply_site_analytics.py",
+      "--check"
+    ]
+  ]
+}
