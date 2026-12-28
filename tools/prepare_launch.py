@@ -449,9 +449,11 @@ def make_head(page: dict, old_head: str, category_urls: dict[str, str],
     ]
     schema = json.dumps(schema_graph(page, category_urls), ensure_ascii=False, separators=(",", ":"))
     schema = schema.replace("<", "\\u003c").replace("\u2028", "\\u2028").replace("\u2029", "\\u2029")
-    shared += [f'<script type="application/ld+json">{schema}</script>',
-               loader_tag(measurement_id, gtm_container_id),
-               f'<script src="{BASE_PATH}assets/launch.js" defer></script>']
+    shared.append(f'<script type="application/ld+json">{schema}</script>')
+    analytics_tag = loader_tag(measurement_id, gtm_container_id, page["url"] if page["indexable"] else None)
+    if analytics_tag:
+        shared.append(analytics_tag)
+    shared.append(f'<script src="{BASE_PATH}assets/launch.js" defer></script>')
     # Preserve the relative order of the common and section-specific styles.
     launch_style = f'<link rel="stylesheet" href="{BASE_PATH}assets/launch.css">'
     if launch_style in old_head and re.search(r'<style\b|<link [^>]*rel="stylesheet"',old_head.split(launch_style, 1)[1]):
@@ -565,7 +567,8 @@ def main() -> None:
         assert updated[HEAD_RE.search(updated).end():] == source[match.end():]
         # The editor's separately composed ProfilePage has a Person as its main entity.
         if page["path"] == "about/editor.html":
-            updated = page["original_source"]
+            from apply_site_analytics import patch as patch_analytics
+            updated = patch_analytics(page["original_source"], measurement_id, gtm_container_id, page["url"] if page["indexable"] else None)
         updated = with_fallback(updated, gtm_container_id)
         # JSON-LD changes must not leave the previous CSP hash behind.
         from site_security import refresh_inline_hashes

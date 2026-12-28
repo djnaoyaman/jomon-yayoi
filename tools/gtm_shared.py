@@ -1,75 +1,68 @@
-"""One public analytics-loader contract shared by generation and release checks."""
+"""One consent-first MINA analytics contract shared by generation and release checks."""
 from __future__ import annotations
 
 import html
 import json
 import re
 from pathlib import Path
+from urllib.parse import urlsplit
 
 CONFIG = "tools/launch-config.json"
+BASE = "https://djnaoyaman.github.io/jomon-yayoi/"
 SCRIPT_PATH = "/jomon-yayoi/assets/analytics.js"
-GTM_VERSION = "gtm1"
+GTM_VERSION = "mina20261228"
 GTM_ORIGIN = "https://www.googletagmanager.com"
-GA_MEASUREMENT = re.compile(r"G-[A-Z0-9]{10}\Z")
-GTM_CONTAINER = re.compile(r"GTM-[A-Z0-9]{6,10}\Z")
+MINA_GTM = "GTM-5C8NB8QH"
 BODY = re.compile(r"<body\b[^>]*>", re.I)
 FALLBACK = re.compile(r"<noscript\b(?=[^>]*\bdata-mina-gtm-noscript\b)[^>]*>.*?</noscript\s*>", re.I | re.S)
+PUBLIC_PATH = re.compile(r"/jomon-yayoi/(?:|(?:[a-z0-9-]+/)?[A-Za-z0-9-]+\.html)\Z")
+EXCLUDED = {"404.html", "about/use.html", "library.html", "search-v06.html"}
 
 
 def config(root: Path) -> tuple[str | None, str | None]:
     obj = json.loads((root / CONFIG).read_text(encoding="utf-8"))
-    if (not isinstance(obj, dict) or not {"schema_version", "ga4_measurement_id"}.issubset(obj)
-            or set(obj) - {"schema_version", "ga4_measurement_id", "gtm_container_id"}
+    if (not isinstance(obj, dict) or set(obj) != {"schema_version", "ga4_measurement_id", "gtm_container_id"}
             or type(obj["schema_version"]) is not int or obj["schema_version"] != 1):
         raise ValueError("Invalid launch-config.json schema")
-    ga, gtm = obj["ga4_measurement_id"], obj.get("gtm_container_id")
-    if ga is not None and (not isinstance(ga, str) or not GA_MEASUREMENT.fullmatch(ga)
-                           or ga in {"G-XXXXXXXXXX", "G-0000000000", "G-YYYYYYYYYY"}):
-        raise ValueError("Expected an issued GA4 G-... measurement ID or null")
-    if gtm is not None and (not isinstance(gtm, str) or not GTM_CONTAINER.fullmatch(gtm)):
-        raise ValueError("Expected a GTM-... container ID or null")
-    if ga and gtm:
-        raise ValueError("Choose GTM or a direct GA4 tag, not both")
+    ga, gtm = obj["ga4_measurement_id"], obj["gtm_container_id"]
+    if ga is not None or gtm not in (None, MINA_GTM):
+        raise ValueError("Use the existing common MINA GTM or disable analytics; never direct GA")
     return ga, gtm
 
 
-def loader_tag(ga: str | None, gtm: str | None) -> str:
-    if gtm:
-        return f'<script src="{SCRIPT_PATH}?v={GTM_VERSION}" data-gtm-container-id="{html.escape(gtm)}" defer></script>'
-    data = f' data-measurement-id="{html.escape(ga)}"' if ga else ""
-    return f'<script src="{SCRIPT_PATH}"{data} defer></script>'
+def public_path(url: str) -> str:
+    u = urlsplit(url)
+    if (u.scheme != "https" or u.netloc != "djnaoyaman.github.io" or u.query or u.fragment
+            or not PUBLIC_PATH.fullmatch(u.path) or u.path.removeprefix("/jomon-yayoi/") in EXCLUDED):
+        raise ValueError("Invalid approved MINA page")
+    return u.path
 
 
-def fallback_tag(gtm: str) -> str:
-    return (f'<noscript data-mina-gtm-noscript><iframe src="{GTM_ORIGIN}/ns.html?id={html.escape(gtm)}" '
-            'height="0" width="0" hidden aria-hidden="true" title="Google Tag Manager"></iframe></noscript>')
+def loader_tag(ga: str | None, gtm: str | None, page_url: str | None = None) -> str:
+    if ga is not None:
+        raise ValueError("Direct GA is not permitted")
+    if not gtm or not page_url:
+        return ""
+    if gtm != MINA_GTM:
+        raise ValueError("Not the common MINA GTM")
+    p = html.escape(public_path(page_url), quote=True)
+    return (f'<script src="{SCRIPT_PATH}?v={GTM_VERSION}" data-gtm-container-id="{gtm}" '
+            f'data-mina-page="{p}" defer></script>')
 
 
 def with_fallback(text: str, gtm: str | None) -> str:
-    text = FALLBACK.sub("", text)
-    if not gtm:
-        return text
-    m = BODY.search(text)
-    if not m:
-        raise ValueError("HTML missing opening body tag")
-    return text[:m.end()] + fallback_tag(gtm) + text[m.end():]
+    # Do not load remote frames when JavaScript or consent is unavailable.
+    return FALLBACK.sub("", text)
 
 
 def csp_sources(ga: str | None, gtm: str | None) -> dict[str, list[str]]:
-    # Google Tag Manager and Google Analytics without Ads. Do not add
-    # unsafe-inline, unsafe-eval, broad host wildcards, or ad endpoints.
     src = {"script-src": [], "img-src": [], "connect-src": [], "frame-src": []}
+    if ga is not None:
+        raise ValueError("Direct GA is not permitted")
     if gtm:
         src.update({
             "script-src": [GTM_ORIGIN],
             "img-src": [GTM_ORIGIN, "https://*.google-analytics.com"],
             "connect-src": [GTM_ORIGIN, "https://*.google-analytics.com", "https://*.analytics.google.com"],
-            "frame-src": [GTM_ORIGIN],
-        })
-    elif ga:
-        src.update({
-            "script-src": [GTM_ORIGIN],
-            "img-src": [GTM_ORIGIN, "https://*.google-analytics.com"],
-            "connect-src": [GTM_ORIGIN, "https://*.google-analytics.com", "https://*.google.com"],
         })
     return src

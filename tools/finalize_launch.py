@@ -35,7 +35,7 @@ def security(text: str, measurement_id: str | None = None, gtm_container_id: str
         "style-src 'self' 'unsafe-inline'", " ".join(["img-src 'self' data:"] + analytics["img-src"]),
         "font-src 'self'", " ".join(["connect-src 'self'"] + analytics["connect-src"]), "manifest-src 'self'",
         "form-action 'self'", "upgrade-insecure-requests",
-        *(["frame-src " + " ".join(analytics["frame-src"])] if analytics["frame-src"] else []),
+        "frame-src 'none'",
     ])
     text = re.sub(r'<meta\b(?=[^>]*(?:http-equiv\s*=\s*[\"\']Content-Security-Policy[\"\']|name\s*=\s*[\"\']referrer[\"\']))[^>]*>\s*', '', text, flags=re.I)
     tags = ('\n<meta http-equiv="Content-Security-Policy" content="' + html.escape(policy, quote=True) + '">'

@@ -31,7 +31,7 @@ from urllib.parse import unquote, urljoin, urlsplit
 from urllib.request import Request, urlopen
 import xml.etree.ElementTree as ET
 from prepare_launch import analytics_csp_sources, load_analytics_id, load_gtm_id
-from gtm_shared import GTM_VERSION
+from gtm_shared import GTM_VERSION, public_path
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -428,13 +428,14 @@ class Audit:
                 self.issue("analytics_csp", path, "計測設定とCSPの外部許可先が一致しません。", {
                     "directive": directive, "actual": sorted(external), "expected": expected_sources[directive]})
 
-    def analytics_check(self, path: str, parsed: Page) -> None:
+    def analytics_check(self, path: str, parsed: Page, expected: dict) -> None:
         expected_src = self.base_parts.path + "assets/analytics.js" + (f"?v={GTM_VERSION}" if self.gtm_id else "")
         runtimes = [script for script in parsed.scripts
                     if urlsplit(script["attrs"].get("src", "")).path.endswith("/assets/analytics.js")]
-        if len(runtimes) != 1:
-            self.issue("analytics_runtime_count", path, "共通計測scriptが1件ではありません。", len(runtimes))
-        else:
+        approved = bool(expected["indexable"] and self.gtm_id)
+        if len(runtimes) != int(approved):
+            self.issue("analytics_runtime_count", path, "許可ページのみ共通計測scriptが1件必要です。", len(runtimes))
+        elif approved:
             runtime = runtimes[0]
             attrs = runtime["attrs"]
             if attrs.get("src") != expected_src or "defer" not in attrs or "async" in attrs or not runtime["in_head"]:
@@ -443,10 +444,15 @@ class Audit:
                 self.issue("analytics_measurement_id", path, "測定IDが設定ファイルと一致しません。", attrs.get("data-measurement-id"))
             if attrs.get("data-gtm-container-id", "") != (self.gtm_id or ""):
                 self.issue("analytics_gtm_id", path, "コンテナIDが設定ファイルと一致しません。", attrs.get("data-gtm-container-id"))
+            if attrs.get("data-mina-page") != public_path(expected["url"]):
+                self.issue("analytics_route_marker", path, "計測許可パスが正規URLと一致しません。")
             launch = [script for script in parsed.scripts
                       if urlsplit(script["attrs"].get("src", "")).path.endswith("/assets/launch.js")]
             if len(launch) != 1 or parsed.scripts.index(runtime) >= parsed.scripts.index(launch[0]):
                 self.issue("analytics_runtime_order", path, "計測scriptが共通UI scriptより前に1回だけ読み込まれていません。")
+        for ref in parsed.references:
+            if ref["tag"] == "iframe" and (urlsplit(ref["value"]).hostname or "").endswith(("googletagmanager.com", "google-analytics.com")):
+                self.issue("analytics_iframe", path, "同意前に送信するiframeは許可されません。")
         for script in parsed.scripts:
             attrs = script["attrs"]
             host = urlsplit(urljoin(self.base, attrs.get("src", ""))).hostname or ""
@@ -619,7 +625,7 @@ class Audit:
                 self.issue("duplicate_ids", path, "HTML内のidが重複しています。", repeated_ids)
             self.json_ld(path, expected, parsed)
             self.csp_check(path, parsed)
-            self.analytics_check(path, parsed)
+            self.analytics_check(path, parsed, expected)
             self.references_check(path, expected, parsed)
             for link in parsed.links:
                 roles = link.get("rel", "").lower().split()

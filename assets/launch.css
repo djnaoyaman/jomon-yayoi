@@ -362,3 +362,9 @@ body {
 .source-jump { margin-block: .65rem 0; font-size: .9rem; }
 .source-jump a { text-underline-offset: .18em; }
 #references { scroll-margin-top: 5rem; }
+
+/* Consent control is separate from the reading and search UI. */
+.mina-analytics-consent{box-sizing:border-box;max-width:65rem;margin:1rem auto;padding:12px 20px;color:inherit;line-height:1.6;font-size:.875rem;overflow-wrap:anywhere}
+.mina-analytics-consent .mina-choice{font:inherit;min-height:44px;padding:7px 12px;background:transparent;color:inherit;border:1px solid currentColor;border-radius:4px;cursor:pointer;white-space:normal}
+.mina-analytics-consent .mina-choice:disabled{opacity:.5;cursor:default}
+.mina-analytics-consent .mina-details:not([hidden]){display:block;max-width:38em;padding:8px 0}
