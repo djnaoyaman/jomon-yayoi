@@ -161,57 +161,11 @@
     else document.body.append(tools);
   }
 
-  function addSearchMeasurement() {
-    const path = new URL(pageUrl()).pathname;
-    const searchLocation = path === `${SITE_PATH}library.html` ? 'library' :
-      (path === SITE_PATH || path === `${SITE_PATH}index.html` ? 'home' : '');
-    if (!searchLocation) return;
-    const input = document.getElementById('q');
-    const results = document.getElementById(searchLocation === 'home' ? 'results' : 'list');
-    if (!input || !results) return;
-
-    let composing = false;
-    let timer;
-    // Kept only in memory for deduplication; search text is never sent or persisted.
-    let lastTerm = '';
-    function schedule(event) {
-      clearTimeout(timer);
-      if (composing || (event && event.isComposing)) return;
-      timer = setTimeout(() => {
-        if (composing) return;
-        const term = input.value.trim().toLowerCase();
-        if (!term) {
-          lastTerm = '';
-          return;
-        }
-        if (term === lastTerm) return;
-        // Read the result of the existing synchronous filter; do not run a
-        // second search or alter which entries are displayed.
-        const resultCount = searchLocation === 'home' ? results.querySelectorAll('a').length :
-          Array.from(results.querySelectorAll('li')).filter(item => !item.hidden).length;
-        lastTerm = term;
-        track('site_search', { location: searchLocation, result_count: resultCount });
-      }, 400);
-    }
-    input.addEventListener('compositionstart', () => {
-      composing = true;
-      clearTimeout(timer);
-    });
-    input.addEventListener('compositionend', () => {
-      composing = false;
-      schedule();
-    });
-    input.addEventListener('input', schedule);
-    const form = searchLocation === 'home' ? document.getElementById('filter') : null;
-    if (form) form.addEventListener('submit', schedule);
-  }
-
   function init() {
     if (document.documentElement.dataset.minaLaunchReady === 'true') return;
     document.documentElement.dataset.minaLaunchReady = 'true';
     addSkipLink();
     addPageTools();
-    addSearchMeasurement();
   }
 
   if (document.readyState === 'loading') {

@@ -11,10 +11,23 @@ permissions:
 
 jobs:
   every-page:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
-      - name: Require the configured tag on every HTML page
+      - name: Require exactly one consent-first tag on approved pages and no tag elsewhere
         run: python3 tools/apply_site_analytics.py --check
       - name: Reject unreviewed visual assets and off-brand feature drawings
         run: python3 tools/check_visual_brand.py
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Test all public routes and isolated privacy exclusions
+        run: node tests/mina-tag.cjs
+      - name: Test the generation and CSP contracts
+        run: |
+          python3 tools/prepare_launch.py --check
+          python3 tools/test_site_security.py
+      - run: npm install --no-save --ignore-scripts playwright@1.56.1
+      - run: npx playwright install --with-deps chromium
+      - name: Isolated mobile browser (all HTTP intercepted)
+        run: node tests/mina-browser.cjs
