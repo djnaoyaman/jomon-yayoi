@@ -28,6 +28,48 @@ jobs:
           python3 tools/prepare_launch.py --check
           python3 tools/test_site_security.py
       - run: npm install --no-save --ignore-scripts playwright@1.56.1
-      - run: npx playwright install --with-deps chromium
+      - name: Prepare exact Node Playwright 1.56.1 on Ubuntu 24.04 without APT
+        env:
+          # Official Noble image, verified by Sakanamushi native profile job 162927283762.
+          IMAGE: mcr.microsoft.com/playwright:v1.56.1-noble@sha256:f1e7e01021efd65dd1a2c56064be399f3e4de00fd021ac561325f2bfbb2b837a
+        run: |
+          set -euo pipefail
+          docker pull --platform linux/amd64 "$IMAGE"
+          NODE_BIN="$(readlink -f "$(command -v node)")"
+          test -x "$NODE_BIN"
+          docker run --rm -i --pull=never --network none --user "$(id -u):$(id -g)" \
+            --cap-drop=ALL --security-opt=no-new-privileges -e HOME=/tmp \
+            -e PLAYWRIGHT_BROWSERS_PATH=/ms-playwright -e EXPECTED_NODE_VERSION="$(node -p process.versions.node)" \
+            -v "$NODE_BIN:/opt/mina-node:ro" -v "$GITHUB_WORKSPACE:/work:ro" -w /work \
+            --entrypoint /opt/mina-node "$IMAGE" - <<'NODE'
+          const assert = require('node:assert/strict');
+          const fs = require('node:fs');
+          const path = require('node:path');
+          const { chromium } = require('playwright');
+          assert.match(fs.readFileSync('/etc/os-release', 'utf8'), /^VERSION_ID="?24\.04"?$/m);
+          assert.equal(process.arch, 'x64');
+          assert.equal(process.versions.node, process.env.EXPECTED_NODE_VERSION);
+          assert.equal(require('playwright/package.json').version, '1.56.1');
+          assert.equal(process.env.PLAYWRIGHT_BROWSERS_PATH, '/ms-playwright');
+          const core = path.dirname(require.resolve('playwright-core'));
+          const builds = JSON.parse(fs.readFileSync(path.join(core, 'browsers.json'), 'utf8')).browsers;
+          for (const name of ['chromium', 'chromium-headless-shell']) {
+            const build = builds.find(item => item.name === name);
+            assert.ok(build, name);
+            const dir = path.join('/ms-playwright', name.replace(/-/g, '_') + '-' + build.revision);
+            assert.ok(fs.statSync(dir).isDirectory(), dir);
+            console.log(name, build.browserVersion, build.revision, dir);
+          }
+          fs.accessSync(chromium.executablePath(), fs.constants.X_OK);
+          console.log('Node', process.versions.node, 'Playwright', require('playwright/package.json').version);
+          NODE
+          echo "MINA_NATIVE_PW_IMAGE=$IMAGE" >> "$GITHUB_ENV"
+          echo "MINA_NATIVE_NODE_BIN=$NODE_BIN" >> "$GITHUB_ENV"
       - name: Isolated mobile browser (all HTTP intercepted)
-        run: node tests/mina-browser.cjs
+        run: |
+          set -euo pipefail
+          docker run --rm --pull=never --network none --init --shm-size=1g \
+            --user "$(id -u):$(id -g)" --cap-drop=ALL --security-opt=no-new-privileges \
+            -e HOME=/tmp -e PLAYWRIGHT_BROWSERS_PATH=/ms-playwright \
+            -v "$MINA_NATIVE_NODE_BIN:/opt/mina-node:ro" -v "$GITHUB_WORKSPACE:/work:ro" -w /work \
+            --entrypoint /opt/mina-node "$MINA_NATIVE_PW_IMAGE" tests/mina-browser.cjs
